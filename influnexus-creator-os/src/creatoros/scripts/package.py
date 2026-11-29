@@ -12,6 +12,7 @@ from ..research import content_db
 from ..util import write_json
 from . import lint
 from . import storytelling as sv
+from . import editorial as gci
 
 REQUIRED = ["date", "language", "slug", "keys", "topic", "category", "topic_type", "announced_at", "why_selected", "evidence_confidence",
             "research_summary", "primary_sources", "supporting_sources", "key_facts", "uncertainties", "context",
@@ -320,6 +321,12 @@ def is_v11(p: dict) -> bool:
     return is_v9(p) and (str(p.get("date", "")) >= sv.V11_FROM or "story_engine" in p)
 
 
+def is_v12(p: dict) -> bool:
+    """GCI-8 (Global Creator Intelligence V8.0, 29 Nov 2026): mandatory from 2026-11-30, replaces Storytelling V5.0."""
+    d = str(p.get("date", ""))
+    return is_v9(p) and (d >= gci.GCI8_FROM or (d >= gci.ACCEPTED_FROM and "editorial" in p))
+
+
 def _norm(t: str) -> str:
     import re as _re
     return _re.sub(r"[^a-z0-9]+", " ", str(t).lower()).strip()
@@ -551,7 +558,7 @@ def validate(p: dict) -> tuple[list[str], dict]:
     problems = [f"missing: {k}" for k in base + extra if k not in p]
     if problems:
         return problems, {}
-    scheme = "v11" if is_v11(p) else "v9" if is_v9(p) else "v7" if is_v7(p) else "v6" if is_v6(p) else "v5" if is_v5(p) else ("v3" if is_v3(p) else None)   # length: v5 85-105 words / 35-45 s; v3 and v4 90-105 / 40-45
+    scheme = "v12" if is_v12(p) else "v11" if is_v11(p) else "v9" if is_v9(p) else "v7" if is_v7(p) else "v6" if is_v6(p) else "v5" if is_v5(p) else ("v3" if is_v3(p) else None)   # length: v5 85-105 words / 35-45 s; v3 and v4 90-105 / 40-45
     window = p.get("research_window") if is_v3(p) else None
     if is_v3(p):
         problems += window_problems(window, (24, 48, 72) if is_v5(p) else (WINDOW_HOURS,))
@@ -665,7 +672,9 @@ def validate(p: dict) -> tuple[list[str], dict]:
         problems += v7_problems(p, ready, tiers)
     if is_v8(p):
         problems += v8_problems(p, skip_quality=is_v11(p))       # V11: quality_v11 replaces the V8 rubric
-    if is_v11(p):
+    if is_v12(p):                                       # GCI-8 replaces the Storytelling V5.0 checks
+        problems += gci.package_problems(p, chk)
+    elif is_v11(p):
         problems += sv.problems(p, chk)
     if is_v9(p):
         problems += v9_problems(p, chk)
@@ -1049,8 +1058,52 @@ def render_today_v11(p: dict, info: dict) -> str:
     return "\n".join(L) + "\n"
 
 
+def render_today_v12(p: dict, info: dict) -> str:
+    """GCI-8 short-form output: topic, date and rationale; cover headline; script; length; vocal guidance; Instagram and
+    LinkedIn captions; 3-5 hashtags; verified sources and limitations; the compact editorial validation summary."""
+    chk, rd, ig, li, ed = info["lint"], info["ready"], p["instagram"], p["linkedin"], p["editorial"]
+    t, rec, r = info.get("tiers") or {}, info.get("editorial_record") or {}, p.get("recording_v9") or {}
+    used = [c for c in p["factcheck"]["claims"] if c.get("in_script")]
+    L = [f"# Today's reel: {p['date']}", "", f"**STATUS: {rd['status']}**" + ("  |  **FALLBACK STORY**" if t.get("fallback") else ""), ""]
+    if rd["reasons"]:
+        L += ["Do not record. Unresolved:"] + [f"- {x}" for x in rd["reasons"]] + [""]
+    L += ["## 1. Topic, date and why it was chosen", "", f"**{p['topic']}**", "",
+          f"Event {p['event_date']} · published {p['announced_at']} · series: {ed['series']}"
+          + (" · research window: previous calendar day" if ed.get("window_mode") == "previous_calendar_day" else ""), "",
+          p["why_this_story"], ""] + _tier_lines(p, info) + ["",
+          "## 2. Cover headline", "", f"**{p['distribution']['cover_headline']}**", "",
+          "## 3. Final script", "", "```", p["script"].strip(), "```", "",
+          "## 4. Word count and duration", "", f"{chk['words']} spoken words, about {chk['seconds']} s ({chk['pace_basis']}).", "",
+          "## 5. Vocal delivery", ""]
+    for k, lab in (("opening_expression", "Opening"), ("emphasis", "Emphasis"), ("pauses", "Pauses"), ("pace", "Pace"),
+                   ("pronunciation", "Pronunciation")):
+        v = r.get(k)
+        if v:
+            L.append(f"- **{lab}:** {'; '.join(v) if isinstance(v, list) else v}")
+    L += ["", "## 6. Instagram caption", "", ig["caption"], "", "## 7. LinkedIn caption", "", li["caption"], "",
+          "## 8. Hashtags", "", " ".join(ig["hashtags"]), "", "## 9. Verified sources and limitations", ""]
+    seen = set()
+    for c in used:
+        for it in c.get("evidence") or []:
+            if isinstance(it, dict) and it["url"] not in seen:
+                seen.add(it["url"])
+                L.append(f"- [{ev.outlet(it)}]({it['url']}) ({it.get('date') or 'date unknown'}; "
+                         + ("opened directly" if it.get("access") == "opened" else "search excerpt only, not verified") + ")")
+    lims = list(ed.get("limitations") or []) + list(p.get("uncertainties") or [])
+    if lims:
+        L += ["", "Limitations:"] + [f"- {u}" for u in dict.fromkeys(lims)]
+    f = ed["future"]
+    L += ["", f"Next milestone: {f['next_milestone']} (success: {f['success_looks_like']}; could prevent it: {f['could_prevent']})",
+          "", "## 10. Editorial validation", ""] + gci.summary_lines(rec) + ["",
+          "---", "", "Storyboard, music and the editing handoff: `package.md`, `recording.md`, `production_handoff.json`. "
+          "Full validation record: `validation.json`.", "", f"RUN STATUS: {run_status_line(p['date'])}"]
+    return "\n".join(L) + "\n"
+
+
 def render_today(p: dict, info: dict) -> str:
     """The daily deliverable, in the order the creator asked for. Concise; full detail stays in package.md."""
+    if is_v12(p):
+        return render_today_v12(p, info)
     if is_v11(p):
         return render_today_v11(p, info)
     if is_v9(p):
@@ -1264,6 +1317,10 @@ def save(p: dict, out: Path | None = None, record: bool = True) -> dict:
         return {"ok": False, "problems": problems}
     out = out or config.path("daily", p["date"])
     out.mkdir(parents=True, exist_ok=True)
+    if is_v12(p):
+        info["editorial_record"] = gci.record({**p, "editorial": {"kind": "short", **p["editorial"]}}, info["lint"], [],
+                                              [c for c in p["factcheck"]["claims"] if c.get("in_script")])
+        write_json(out / "validation.json", info["editorial_record"])
     (out / "package.md").write_text(render(p, info), encoding="utf-8")
     (out / "script.txt").write_text(p["script"].strip() + "\n", encoding="utf-8")
     (out / "captions.txt").write_text("\n".join(caption_lines(p["script"])) + "\n", encoding="utf-8")
@@ -1292,12 +1349,21 @@ def save(p: dict, out: Path | None = None, record: bool = True) -> dict:
                          sources=[s["url"] for s in p["primary_sources"] + p["supporting_sources"]], hook=p["hook"],
                          script=p["script"].strip(), material_update_of=p.get("material_update_of"))
     status = info["ready"]["status"]
-    content_db.update(p["date"], p["slug"], status="scripted" if status == ver.READY else "held",
+    content_db.update(p["date"], p["slug"], status=("approved" if is_v12(p) else "scripted") if status == ver.READY else "held",
                       hold_reasons=info["ready"]["reasons"], language=p["language"], hook=p["hook"], script=p["script"].strip())
     if is_v3(p):
         content_db.update(p["date"], p["slug"], pillar=p["pillar"], format=p["format"])
         write_json(out / "research.json", research_record(p, info))
-    if is_v11(p):                                    # Storytelling V5.0 records: series, hook experiments, milestones
+    if is_v12(p):                                    # GCI-8 records: topic history, hook technique, series, follow-ups
+        r = gci.story_record(p, info["editorial_record"])
+        content_db.update(p["date"], p["slug"], series=r["series"], hook_structure=r["hook_technique"],
+                          next_milestone=r["next_milestone"], framework=gci.FRAMEWORK)
+        _append_unique(config.path("research", "story_log.jsonl"), r)
+        nl = p["editorial"].get("next_loop") or {}
+        _append_unique(config.path("research", "milestones.jsonl"),
+                       {"date": p["date"], "slug": p["slug"], "topic": p["topic"], "milestone": r["next_milestone"],
+                        "watch_for": nl.get("opens"), "promised_on_air": bool(nl.get("tracked")), "status": "open"})
+    elif is_v11(p):                                    # Storytelling V5.0 records: series, hook experiments, milestones
         r = sv.record(p)
         content_db.update(p["date"], p["slug"], series=r["series"], hook_structure=r["hook_structure"],
                           experiment=r["experiment"], next_milestone=r["next_milestone"])

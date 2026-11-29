@@ -62,6 +62,11 @@ def main(argv=None) -> int:
     p = sub.add_parser("content-update", help="update a content entry: key=value ..."); p.add_argument("--date", required=True)
     p.add_argument("--slug", required=True); p.add_argument("pairs", nargs="+")
     p = sub.add_parser("weekly", help="write reports/weekly/END.md"); p.add_argument("--end", required=True)
+    p = sub.add_parser("editorial-check", help="GCI-8 check of a long-form or revised script document (JSON)")
+    p.add_argument("--file", required=True)
+    p = sub.add_parser("window", help="research window: --yesterday prints the previous IST calendar day")
+    p.add_argument("--date"); p.add_argument("--yesterday", action="store_true")
+    p = sub.add_parser("followups", help="the follow-up register (milestones worth returning to)"); p.add_argument("--all", action="store_true")
     p = sub.add_parser("calibrate", help="record the creator's measured pace from a finished edit"); p.add_argument("--date", required=True)
     p = sub.add_parser("metrics-add", help="store one analytics row: key=value ..."); p.add_argument("pairs", nargs="+")
     p = sub.add_parser("metrics-report"); p.add_argument("--dim", default="topic"); p.add_argument("--checkpoint", default="7d"); p.add_argument("--platform", default="instagram")
@@ -236,6 +241,27 @@ def main(argv=None) -> int:
             k, v = pair.split("=", 1)
             fields[k] = v.split(",") if k == "platforms" else v
         _print(content_db.update(a.date, a.slug, **fields))
+    elif a.cmd == "editorial-check":
+        from pathlib import Path
+        from .scripts import editorial
+        f = Path(a.file)
+        r = editorial.check_document(read_json(f))
+        write_json(f.with_name(f.stem + ".validation.json"), r["record"])
+        _print({"approved": r["approved"], "problems": r["problems"],
+                "record": str(f.with_name(f.stem + ".validation.json"))})
+        return 0 if r["approved"] else 3
+    elif a.cmd == "window":
+        from .scripts import editorial
+        d = a.date or ist_today()
+        if not a.yesterday:
+            print("use `creatoros runlog start` for the normal 24-hour window; --yesterday for the previous calendar day")
+            return 2
+        _print(editorial.previous_day_window(d))
+    elif a.cmd == "followups":
+        import json as _j
+        f = config.path("research", "milestones.jsonl")
+        rows = [_j.loads(x) for x in f.read_text(encoding="utf-8").splitlines() if x.strip()] if f.exists() else []
+        _print([r for r in rows if a.all or r.get("status") == "open"])
     elif a.cmd == "weekly":
         from .analytics import weekly
         print(weekly.save(a.end))

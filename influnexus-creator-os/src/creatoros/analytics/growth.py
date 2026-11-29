@@ -210,7 +210,7 @@ def dashboard(date: str, followers_path: Path | None = None, perf_path: Path | N
     out["daily_views_needed_at_observed_conversion"] = (round(need / fpk * 1000) if isinstance(fpk, float) and fpk > 0
                                                         and isinstance(need, int) else UNKNOWN)
     window = [e for e in content_db.entries(db_path) if start <= dt.date.fromisoformat(e["date"]) <= today
-              and e.get("status") in ("scripted", "published")]
+              and e.get("status") in ("scripted", "approved", "recorded", "published")]
     out["scripted"] = len(window)
     out["published"] = sum(1 for e in window if e.get("status") == "published")
     out["pillar_mix"] = mix(window, "pillar", PILLARS)

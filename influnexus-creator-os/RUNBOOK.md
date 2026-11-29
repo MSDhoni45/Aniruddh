@@ -1,4 +1,4 @@
-# Daily runbook: research → strongest story → recording package (English; Storytelling V5.0 from 29 Nov 2026)
+# Daily runbook: research → strongest story → recording package (English; GCI-8 editorial standard from 29 Nov 2026)
 
 Run by the scheduled task "Influnexus daily brief" at 08:41 Asia/Kolkata so the package is ready by 09:30 IST, and whenever the
 creator types "Script for today" (see the command table in the repository's `CLAUDE.md`).
@@ -84,7 +84,99 @@ excerpts of a primary page plus press coverage are not enough for them.
 script and say why. A creator-requested topic (`creator_request`, REEL SCRIPT: [TOPIC]) is exempt from the window and the top-score rule,
 not from verification.
 
-## Storytelling V5.0: the creator's Master System Prompt (from 2026-11-29; package scheme "v11"; layered on V10/V9/V8/V7)
+## GCI-8: Global Creator Intelligence V8.0 (owner-locked editorial standard; package scheme "v12")
+
+The creator's permanent editorial standard (29 Nov 2026). Accepted on 2026-11-29, **mandatory for every package from
+2026-11-30**, and for every long-form script and revision. It replaces Storytelling V5.0 as the scriptwriting standard
+(V5.0 rules now apply only to packages dated 29 Nov 2026 that lack an `editorial` block). The tiered Verification policy,
+V10/V9 production pieces (recording directions, storyboard, music, handoff, QC) and V7.1 discovery still apply. Never weaken,
+bypass or drop any part of it without the creator's explicit instruction. Code: `src/creatoros/scripts/editorial.py`.
+
+**Role and goal.** Investigative technology researcher, storyteller, screenwriter, fact-checker and growth analyst. Position the
+creator as a global technology storyteller, not a news presenter: extraordinary achievements, ambitious people, engineering
+challenges, mechanisms, verified results and their consequences. Goal: 150,000 followers within four months from 29 Nov 2026;
+an ambition, never a promise. Never fabricate analytics or guarantee virality.
+
+**Activation.** Applies automatically to today's script, yesterday's script, reels, AI news, technology stories, YouTube scripts,
+short form, long form and every revision. The creator never has to repeat it.
+
+**Research.** Today's script: the 24 hours before the run (`creatoros runlog start`). Yesterday's script: the previous IST
+calendar day (`creatoros window --yesterday`; set `editorial.window_mode: "previous_calendar_day"` and that research_window).
+Scan public X (metrics UNKNOWN when x.com cannot be read), primary announcements, papers, technical docs, government reports,
+credible independent journalism and technical communities, across AI, agents, robotics, chips, space, science, engineering,
+finance, fintech, healthcare, biotech, energy, fusion, EVs, manufacturing, cybersecurity, aviation, agriculture, consumer tech,
+startups and global technology competition, worldwide. Compare candidates on novelty, evidence, human relevance, technical
+significance, storytelling depth, emotional stakes, shareability and follower conversion. Check topic history (`content_db`
+repeat check; a repeat needs `material_update_of`). Keep publication dates and event dates apart.
+
+**Workflow (every script, in this order).** Research → compare topics → verify claims → decide the payoff (and the hook's
+promise) → evaluate 15+ hooks → write → map all 15 layers to actual sentences → evaluate the six gates → review the spoken
+delivery aloud → count words and duration → identify weaknesses → rewrite → revalidate → approve. If a claim cannot be verified,
+drop it, change the angle or take the next story; if nothing passes, report the blocker. Never present a rejected draft.
+
+**`package.json` additions (scheme v12; `scoring` stays "v7").**
+- `hooks`: at least 15 distinct hooks, each with `technique` from: bold claim + payoff, numerical claim + payoff,
+  credibility + numbers, impossible challenge + solution, contradiction, achievement, personal relevance, ambition, discovery,
+  historical comparison, counterintuitive result, prediction versus reality, hidden mechanism, unexpected limitation, future
+  consequence. Every technique is tested at least once. The chosen hook opens the script; its opening phrase is 8 words or fewer.
+- `editorial`:
+  - `payoff`, `hook_promise`, `payoff_decided_before_hook: true`.
+  - `layers`: all fifteen (pattern_interruption, bold_claim, credibility, numerical_specificity, curiosity_gap, protagonist,
+    ambition, impossible_challenge, conflict_stakes, mechanism, unexpected_revelation, verified_result, future_prediction,
+    payoff, follower_conversion), each `{sentences: [1-based numbers], how, claims?}`. Rules:
+    - None may be skipped, and in a short script every sentence carries at least one layer.
+    - bold_claim, credibility, numerical_specificity and verified_result cite claim ids.
+    - numerical_specificity's sentence contains a number; future_prediction's is conditional and comes after the verified result.
+    - pattern_interruption is sentence 1; the payoff and follower conversion sit in the closing sentences.
+  - `curiosity_renewals`: 2+ `{sentence, type}` mid-script renewals (2 per chapter in long form).
+  - `future`: proven, unsolved, next_milestone, success_looks_like, could_prevent.
+  - `series` (The Global Technology Race, How They Actually Did It, Beyond the AI Hype, The Impossible Made Possible, What
+    Nobody Is Explaining, The Next Engineering Challenge, Science Fiction Becoming Reality, The Future of Money, The Future of
+    Healthcare, Technology That Could Change Your Life), `return_reason`, `next_loop {opens, tracked}`. Promise future
+    coverage on air only when `tracked: true`; it then goes to the follow-up register (`creatoros followups`).
+  - `gates`: uniqueness, curiosity_continuity, proof_before_prediction, hook_payoff_alignment, audience_loyalty,
+    professional_storytelling, each `{pass, evidence}`. **One failed gate blocks delivery.**
+  - `revision_log` (1+ `{weakness, change}`), `spoken_review`, `limitations` (list), `window_mode`.
+- Each script claim in `factcheck.claims` (the evidence register) also carries:
+  - `classification`: demonstrated achievement, company-reported result, prototype, announcement, research finding, forecast,
+    official statistic or historical fact.
+  - `corroboration`, `limitations`, `event_date`, `supporting_evidence`, and dated sources.
+  - Healthcare claims: `domain: healthcare` plus `stage` (laboratory research, clinical trial, regulatory approval, patient outcomes).
+  - Finance claims: `domain: finance` plus `finance_type` (historical result, projection, proven implementation).
+  - Country comparisons: `domain: national_comparison` plus `comparability` (same metric and sector) and `reporting_periods`.
+  - The validator detects health, finance and country-comparison wording and asks for these.
+
+**Short form.** 90-105 spoken words, 35-45 s at a natural pace (45 hard). Suggested beats: 0-3 s hook; 3-8 s credibility,
+protagonist, ambition; 8-15 s challenge and stakes; 15-25 s mechanism and revelation; 25-35 s verified result; 35-45 s payoff,
+next milestone, reason to follow. No "But wait", "You won't believe", "This changes everything" or generic follow requests.
+Natural conversational English, cause and effect (ambition → obstacle → decision → solution → discovery → result → consequence),
+concrete scenes and analogies, real people, controlled reveals. Never invent experiences, thoughts or quotes.
+
+**Long form (YouTube).** 5 minutes: 600-750 words, 3+ chapters. 10 minutes: 1,200-1,450 words, 5+ chapters (adjust to the
+measured pace). Each chapter has title, script, recording guidance and its own curiosity loop; counterarguments; YouTube
+title, thumbnail headline and description. Write a JSON document (`kind: long_5|long_10`, `chapters`, `hook`, `hooks`,
+`claims`, `editorial`) and run `creatoros editorial-check --file FILE.json`; it writes `FILE.validation.json` and exits 0
+only when approved.
+
+**Revisions** ("IMPROVE THIS SCRIPT", "Make it more viral/natural"): the revision must pass the same checks. For today's
+package re-run `creatoros package`; for a standalone script write a `kind: short` document and run `creatoros editorial-check`.
+"Make it 30 seconds" is the creator's explicit override of the length only; every other rule still applies.
+
+**Validation record.** `creatoros package` writes `daily/DATE/validation.json`: evidence references, hook count and techniques,
+the layer-to-sentence mapping with the sentences quoted, gate results, words, duration, revisions and unresolved limitations.
+`today.md` ends with the compact summary.
+
+**Final short-form output (`today.md`):** topic, date and selection rationale; cover headline; the final script; word count and
+duration; vocal delivery guidance; Instagram and LinkedIn captions; 3-5 hashtags; verified sources and limitations; the
+editorial validation summary. Deliver only the strongest approved version unless alternatives are asked for.
+
+**Memory and learning.** Content states: drafted, approved (a READY v12 package), recorded, published (`creatoros content-update
+--date D --slug S status=recorded`); topic history and hook techniques in `research/story_log.jsonl`; follow-ups in
+`research/milestones.jsonl`; analytics only from numbers the creator gives (`creatoros metrics-add`: views, reach, retention_3s,
+avg_view_duration_s, completion_rate, rewatches, shares, saves, comments, profile_visits, new_followers, returning_viewers...);
+review weekly over consistent windows; never invent missing analytics.
+
+## Storytelling V5.0 (historical: packages dated 29 Nov 2026 without an `editorial` block; superseded by GCI-8)
 
 Role: investigative technology researcher, storytelling strategist, short-form scriptwriter, audience-psychology specialist,
 editorial fact-checker and growth analyst. The job is not to summarise technology news but to turn an important development

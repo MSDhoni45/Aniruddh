@@ -41,7 +41,7 @@ def build(end: str, db_path: Path | None = None, perf_path: Path | None = None) 
           f"remaining: {g['remaining_followers']}; needed per day: {g['daily_net_growth_required']}; trajectory: "
           f"{g['trajectory'] if isinstance(g['trajectory'], str) else g['trajectory']['status']}. "
           f"Observed followers per 1,000 views: {g['conversion']['followers_per_1k_views']}."]
-    week_items = [x for x in items if x.get("status") in ("scripted", "published")]
+    week_items = [x for x in items if x.get("status") in ("scripted", "approved", "recorded", "published")]
     L += ["", "## Content mix this week", "", "| Pillar | Scripts | Share | Starting target |", "|---|---|---|---|"]
     from ..scripts.package import PILLARS
     L += [f"| {m['pillar']} | {m['count']} | {m['share_pct']}% | {m['target_pct'] if m['target_pct'] is not None else '-'}% |"

@@ -12,7 +12,7 @@ from pathlib import Path
 from .. import config
 
 DB = "research/content_db.jsonl"
-STATUSES = ["scripted", "held", "recorded", "published", "dropped", "superseded"]
+STATUSES = ["drafted", "approved", "scripted", "held", "recorded", "published", "dropped", "superseded"]
 _STOP = set("the a an of in on for to and is are was with by from at as its it this that says say new ai".split())
 
 
