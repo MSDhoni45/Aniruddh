@@ -1,0 +1,50 @@
+{
+  "primary": [
+    {
+      "label": "NASA Space Station blog, 29 Nov 2026: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+    },
+    {
+      "label": "NASA, 18 Nov 2026: NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/"
+    },
+    {
+      "label": "NASA, 24 Nov 2026: Northrop Grumman CRS-25 Mission Overview",
+      "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/"
+    },
+    {
+      "label": "Northrop Grumman: NASA Commercial Resupply Mission NG-25",
+      "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+    },
+    {
+      "label": "Northrop Grumman: Cygnus Spacecraft",
+      "url": "https://www.northropgrumman.com/what-we-do/space/spacecraft/cygnus"
+    }
+  ],
+  "supporting": [
+    {
+      "label": "Space.com (Mike Wall), 29 Nov 2026: SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+    },
+    {
+      "label": "NASA history: Apollo 13, The Successful Failure",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/"
+    },
+    {
+      "label": "NASA history: 50 Years Ago, The Apollo Lunar Module",
+      "url": "https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/"
+    },
+    {
+      "label": "NASA: Space Station Facts and Figures",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    },
+    {
+      "label": "NASA Space Station blog, 24 Nov 2026 (crew of seven; capture plan)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/"
+    }
+  ],
+  "x_signals": [],
+  "access_limits": [
+    "NASA, Northrop Grumman and Space.com pages opened directly; NASASpaceflight.com and Spaceflight Now 403; x.com not read."
+  ]
+}

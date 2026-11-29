@@ -1,0 +1,1643 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:50:00+00:00",
+  "research_window": {
+    "start_utc": "2026-11-28T16:47:40+00:00",
+    "end_utc": "2026-11-29T16:47:40+00:00",
+    "start_ist": "2026-11-28T22:17:40+05:30",
+    "end_ist": "2026-11-29T22:17:40+05:30",
+    "hours": 24
+  },
+  "candidates": [
+    {
+      "headline": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+      "published_at": "2026-11-29T16:19:16+00:00",
+      "original_source": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+      "trend_score": 61.0,
+      "eligible": true,
+      "ineligible_reason": null,
+      "scores": {
+        "broad_relevance": 7,
+        "surprise": 7,
+        "usefulness": 4,
+        "social_momentum": 3,
+        "visual": 9,
+        "consequence": 6,
+        "discussion": 6,
+        "timeliness": 10
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "primary",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+          "title": "NASA: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+          "retrieved_at": "2026-11-29T16:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "unknown"
+          }
+        },
+        {
+          "platform": "news",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "title": "Space.com: SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS",
+          "retrieved_at": "2026-11-29T16:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "unknown"
+          }
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "evidence_confidence": "HIGH",
+      "new_development": null,
+      "claim_status": "CONFIRMED"
+    },
+    {
+      "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+      "published_at": "2026-11-28T14:40:00+00:00",
+      "original_source": "https://x.com/durov/status/2126453172403355908",
+      "trend_score": 70.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: published 79 minutes before the window; Durov's 'massive scale' is a company claim; 9to5Mac's vulnerability counts not checked on Apple's pages",
+      "scores": {
+        "broad_relevance": 9,
+        "surprise": 6,
+        "usefulness": 9,
+        "social_momentum": 6,
+        "visual": 5,
+        "consequence": 6,
+        "discussion": 7,
+        "timeliness": 6
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://x.com/durov/status/2126453172403355908"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "College Board (SAT maker) says attackers used AI tools to find a weak signup page; new accounts and the CSS Profile financial-aid form switched off days before aid deadlines and the 5 Dec SAT",
+      "published_at": "2026-11-28T17:45:59+00:00",
+      "original_source": "https://newsroom.collegeboard.org/securityupdate",
+      "trend_score": 69.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: GCI-8 (from 29 Nov 22:2x IST): cannot carry the ambition and impossible-challenge layers with verified sources (no documented attacker goal or engineering obstacle); delivered earlier today as the V5.0 package, now archived",
+      "scores": {
+        "broad_relevance": 8,
+        "surprise": 7,
+        "usefulness": 8,
+        "social_momentum": 3,
+        "visual": 6,
+        "consequence": 8,
+        "discussion": 8,
+        "timeliness": 9
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "primary",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "title": "College Board: Security Incident Updates",
+          "retrieved_at": "2026-11-29T16:20:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "unknown"
+          }
+        },
+        {
+          "platform": "news",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "title": "BleepingComputer: College Board confirms data breach after unauthorized password changes",
+          "retrieved_at": "2026-11-29T16:20:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "unknown"
+          }
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "evidence_confidence": "HIGH",
+      "new_development": "28 Nov 2026 12:45 ET (inside the window): College Board told BleepingComputer the attackers used AI-powered tools to find a vulnerability in the signup page for professional accounts; CBS News (28 Nov, 15:23 ET) quoted a spokesperson that the affected subset is small. College Board's own update page is dated 27 Nov 8:30 PM EST, just before the window.",
+      "claim_status": "CONFIRMED"
+    },
+    {
+      "headline": "A complete guide to the global crackdown on Meta smart glasses (2+ dozen venues, schools, courts, councils restricting camera glasses)",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "original_source": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "trend_score": 63.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: explainer roundup; most bans predate the window; only one primary source (Wageningen) opened",
+      "scores": {
+        "broad_relevance": 8,
+        "surprise": 6,
+        "usefulness": 6,
+        "social_momentum": 2,
+        "visual": 9,
+        "consequence": 6,
+        "discussion": 8,
+        "timeliness": 6
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Audible removed the website download option for purchased audiobooks (US)",
+      "published_at": "2026-08-11",
+      "original_source": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "trend_score": 61.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 7,
+        "surprise": 6,
+        "usefulness": 6,
+        "social_momentum": 7,
+        "visual": 4,
+        "consequence": 5,
+        "discussion": 9,
+        "timeliness": 2
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50676723",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 1422,
+            "comments": 528
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Gmail ends 'Send as' for third-party addresses, Gmailify and POP fetch in January 2027",
+      "published_at": "2026-11-27",
+      "original_source": "https://support.google.com/mail/answer/17101213",
+      "trend_score": 60.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 7,
+        "surprise": 5,
+        "usefulness": 8,
+        "social_momentum": 6,
+        "visual": 3,
+        "consequence": 6,
+        "discussion": 7,
+        "timeliness": 4
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://support.google.com/mail/answer/17101213"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50681509",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 519,
+            "comments": 280
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": "Plant-root-inspired adhesive with AI-read wireless sensor cuts microvascular anastomosis from 39 to under 9 minutes in rats (Science)",
+      "published_at": "2026-11-29T14:52:00+00:00",
+      "original_source": "https://interestingengineering.com/science/plant-adhesive-trims-blood-vessel-repair",
+      "trend_score": 56.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: Science paper published before the window (12 Nov per a search excerpt of a Chinese report); the 29 Nov article is a re-report, not a new development; paper not opened; animal study only",
+      "scores": {
+        "broad_relevance": 6,
+        "surprise": 8,
+        "usefulness": 5,
+        "social_momentum": 2,
+        "visual": 7,
+        "consequence": 7,
+        "discussion": 6,
+        "timeliness": 4
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://interestingengineering.com/science/plant-adhesive-trims-blood-vessel-repair"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Malicious GGUF LLM models on Hugging Face reached 2,428 downloads; RAT hidden after last tensor, chat template armed later",
+      "published_at": "2026-11-27",
+      "original_source": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "trend_score": 56.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 8,
+        "usefulness": 6,
+        "social_momentum": 5,
+        "visual": 5,
+        "consequence": 5,
+        "discussion": 6,
+        "timeliness": 4
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "Claude Code 'sabotage' debate: Tim Sweeney says silently degrading model capability 'IS sabotage'; Anthropic's Edwin Arbus denies sabotage; preliminary study finds more turns under certain framings",
+      "published_at": "2026-11-28T14:20:29+00:00",
+      "original_source": "https://x.com/TimSweeneyEpic/status/2126682647862862063",
+      "trend_score": 54.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 7,
+        "usefulness": 3,
+        "social_momentum": 8,
+        "visual": 3,
+        "consequence": 5,
+        "discussion": 9,
+        "timeliness": 4
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://x.com/TimSweeneyEpic/status/2126682647862862063"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50678901",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 951,
+            "comments": 370
+          }
+        }
+      ],
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "SPECULATIVE"
+    },
+    {
+      "headline": "A single injection could lubricate joints and fight osteoarthritis for weeks",
+      "published_at": "2026-11-29T08:26:00+00:00",
+      "original_source": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+      "trend_score": 50.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: preclinical; press-release repost only; paper not opened",
+      "scores": {
+        "broad_relevance": 6,
+        "surprise": 6,
+        "usefulness": 5,
+        "social_momentum": 2,
+        "visual": 4,
+        "consequence": 6,
+        "discussion": 5,
+        "timeliness": 7
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.sciencedaily.com/releases/2026/11/261128010154.htm"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "'Google account banned due to Gemini usage' — user fear of losing whole Google account over Gemini ToS flags",
+      "published_at": "2026-11-29T14:01:07+00:00",
+      "original_source": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "trend_score": 50.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 6,
+        "surprise": 5,
+        "usefulness": 4,
+        "social_momentum": 5,
+        "visual": 2,
+        "consequence": 4,
+        "discussion": 7,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://twitter.com/complex_maths/status/2126864616538165581"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50687973",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 278,
+            "comments": 169
+          }
+        }
+      ],
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "SPECULATIVE"
+    },
+    {
+      "headline": "Setting up Apple's new iOS 27 parental controls was 'an absolute bloody nightmare' (WIRED hands-on)",
+      "published_at": "2026-11-29T10:30:00+00:00",
+      "original_source": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+      "trend_score": 47.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 6,
+        "surprise": 4,
+        "usefulness": 6,
+        "social_momentum": 2,
+        "visual": 5,
+        "consequence": 3,
+        "discussion": 6,
+        "timeliness": 7
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Tiny subsurface vibrations under airplane wings could delay turbulence and cut drag",
+      "published_at": "2026-11-29T13:07:00+00:00",
+      "original_source": "https://doi.org/10.1103/766t-tqsy",
+      "trend_score": 46.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 7,
+        "usefulness": 3,
+        "social_momentum": 2,
+        "visual": 6,
+        "consequence": 6,
+        "discussion": 4,
+        "timeliness": 5
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://doi.org/10.1103/766t-tqsy"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "Show HN: a tiny live replica of SFO airport",
+      "published_at": "2026-11-28T20:19:37+00:00",
+      "original_source": "https://tinysfo.com/",
+      "trend_score": 45.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 6,
+        "usefulness": 2,
+        "social_momentum": 5,
+        "visual": 9,
+        "consequence": 1,
+        "discussion": 4,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://tinysfo.com/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50681616",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 520,
+            "comments": 156
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "published_at": "2026-11-29T15:36:00+00:00",
+      "original_source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "trend_score": 44.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the leader for the GCI-8 layers; read from feeds and front pages only); single report and no ambition-to-result arc for the 15 layers",
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 5,
+        "usefulness": 4,
+        "social_momentum": 2,
+        "visual": 3,
+        "consequence": 5,
+        "discussion": 6,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "JUNO's 12-storey neutrino detector 700 m underground wins a structural engineering supreme award",
+      "published_at": "2026-11-29T14:44:00+00:00",
+      "original_source": "https://interestingengineering.com/culture/juno-neutrino-detector-wins-structural-awards-supreme-award",
+      "trend_score": 44.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: article could not be opened (redirected to a section page); award body's own announcement not found or opened; award date unverified",
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 6,
+        "usefulness": 2,
+        "social_momentum": 2,
+        "visual": 8,
+        "consequence": 4,
+        "discussion": 4,
+        "timeliness": 6
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://interestingengineering.com/culture/juno-neutrino-detector-wins-structural-awards-supreme-award"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "New Balance Japan breach exposes 3.74M customer records via PLAID's KARTE analytics platform (570 Japanese firms hit)",
+      "published_at": "2026-11-29T15:16:00+00:00",
+      "original_source": "https://company.newbalance.jp/press/2026/p-74134",
+      "trend_score": 44.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: regional (Japan); the company statement was linked but not opened",
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 4,
+        "usefulness": 5,
+        "social_momentum": 2,
+        "visual": 3,
+        "consequence": 6,
+        "discussion": 4,
+        "timeliness": 9
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://company.newbalance.jp/press/2026/p-74134"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Rubber-like semiconductor stretches 100% and survives 1,000 cycles without cracking",
+      "published_at": "2026-11-29T13:49:00+00:00",
+      "original_source": "https://interestingengineering.com/science/stretchable-rubberlike-semiconductor-1000-cycles",
+      "trend_score": 42.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: article could not be opened (redirected to a section page); paper not identified",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 6,
+        "usefulness": 3,
+        "social_momentum": 2,
+        "visual": 5,
+        "consequence": 5,
+        "discussion": 4,
+        "timeliness": 7
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://interestingengineering.com/science/stretchable-rubberlike-semiconductor-1000-cycles"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Autonomous crane control reaches 60 port machines, 26 container moves an hour",
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "original_source": "https://interestingengineering.com/transportation/autane-autonomous-control-port-cranes",
+      "trend_score": 41.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: company-reported figures only; COMPANY-CLAIMED is not eligible",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 5,
+        "usefulness": 3,
+        "social_momentum": 2,
+        "visual": 6,
+        "consequence": 5,
+        "discussion": 4,
+        "timeliness": 7
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://interestingengineering.com/transportation/autane-autonomous-control-port-cranes"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": "Ice at Mars' north pole far cleaner than thought (~3% dust vs 25%)",
+      "published_at": "2026-11-29T12:55:00+00:00",
+      "original_source": "https://doi.org/10.1038/s44453-026-00054-9",
+      "trend_score": 38.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 6,
+        "usefulness": 2,
+        "social_momentum": 2,
+        "visual": 7,
+        "consequence": 3,
+        "discussion": 3,
+        "timeliness": 5
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://doi.org/10.1038/s44453-026-00054-9"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Earth's plate-tectonic engine may have switched on 2.5 billion years ago",
+      "published_at": "2026-11-28T23:15:00+00:00",
+      "original_source": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "trend_score": 37.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: press-release repost only; paper not opened; not a technology story",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 6,
+        "usefulness": 1,
+        "social_momentum": 2,
+        "visual": 4,
+        "consequence": 4,
+        "discussion": 4,
+        "timeliness": 7
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "BMW says it skips CarPlay Ultra to keep user data in-house",
+      "published_at": "2026-11-28T23:42:00+00:00",
+      "original_source": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+      "trend_score": 36.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 3,
+        "usefulness": 3,
+        "social_momentum": 2,
+        "visual": 5,
+        "consequence": 3,
+        "discussion": 5,
+        "timeliness": 7
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Google Research DeepCrossAttention: comparable model quality up to 3x faster",
+      "published_at": "2026-11-27T23:06:29+00:00",
+      "original_source": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "trend_score": 36.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 5,
+        "usefulness": 2,
+        "social_momentum": 5,
+        "visual": 3,
+        "consequence": 4,
+        "discussion": 4,
+        "timeliness": 3
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://research.google/blog/supercharging-transformer-residual-connections/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50672565",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 617,
+            "comments": 216
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": ">50% of WordPress sites run PHP that is end-of-life by January",
+      "published_at": "2026-11-29T01:14:32+00:00",
+      "original_source": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "trend_score": 35.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 4,
+        "usefulness": 3,
+        "social_momentum": 4,
+        "visual": 1,
+        "consequence": 4,
+        "discussion": 4,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://adamgreenough.net/blog/wordpress-php-versions/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50683972",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 206,
+            "comments": 97
+          }
+        }
+      ],
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "Google Antigravity CLI 'custom-agent' consumes 4x quota per token (GitHub issue)",
+      "published_at": "2026-11-29T10:46:31+00:00",
+      "original_source": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "trend_score": 34.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 4,
+        "usefulness": 3,
+        "social_momentum": 5,
+        "visual": 1,
+        "consequence": 2,
+        "discussion": 5,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50686688",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 353,
+            "comments": 170
+          }
+        }
+      ],
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "SPECULATIVE"
+    },
+    {
+      "headline": "Black hole mergers may follow a simple maximum-entropy law",
+      "published_at": "2026-11-29T11:03:00+00:00",
+      "original_source": "https://doi.org/10.1103/hvp6-ydbq",
+      "trend_score": 33.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 6,
+        "usefulness": 1,
+        "social_momentum": 2,
+        "visual": 6,
+        "consequence": 2,
+        "discussion": 3,
+        "timeliness": 5
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://doi.org/10.1103/hvp6-ydbq"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "Q-Dir and DesktopOK Windows utilities compromised to push a Python RAT",
+      "published_at": "2026-11-28T15:32:00+00:00",
+      "original_source": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-pytho",
+      "trend_score": 33.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 4,
+        "usefulness": 4,
+        "social_momentum": 2,
+        "visual": 2,
+        "consequence": 4,
+        "discussion": 3,
+        "timeliness": 6
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-pytho"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Graph 'sandwich' conjecture (2004) solved",
+      "published_at": "2026-11-29T11:30:00+00:00",
+      "original_source": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+      "trend_score": 26.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 5,
+        "usefulness": 1,
+        "social_momentum": 1,
+        "visual": 4,
+        "consequence": 2,
+        "discussion": 3,
+        "timeliness": 5
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "PocketBase moves off GitHub",
+      "published_at": "2026-11-28T22:12:15+00:00",
+      "original_source": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "trend_score": 24.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 1,
+        "surprise": 3,
+        "usefulness": 1,
+        "social_momentum": 4,
+        "visual": 1,
+        "consequence": 1,
+        "discussion": 4,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://github.com/pocketbase/pocketbase/issues/7872"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50682659",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 371,
+            "comments": 190
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": "Optical 'fingerprints' could identify atomic defects in h-BN for quantum light",
+      "published_at": "2026-11-29T11:26:00+00:00",
+      "original_source": "https://doi.org/10.1021/acs.nanolett.6c03684",
+      "trend_score": 21.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 3,
+        "usefulness": 1,
+        "social_momentum": 1,
+        "visual": 4,
+        "consequence": 2,
+        "discussion": 2,
+        "timeliness": 3
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://doi.org/10.1021/acs.nanolett.6c03684"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    }
+  ],
+  "hooks": [
+    {
+      "text": "This spaceship is built never to come home.",
+      "technique": "bold claim + payoff",
+      "structure": "bold claim + payoff",
+      "approach": "contradiction",
+      "accuracy": 10,
+      "clarity": 9,
+      "curiosity": 9,
+      "specificity": 7,
+      "emotional": 8,
+      "comprehension": 9,
+      "total": 52,
+      "eligible": true
+    },
+    {
+      "text": "A ship named for a survivor is designed to burn.",
+      "technique": "contradiction",
+      "structure": "contradiction",
+      "approach": "contradiction",
+      "accuracy": 9,
+      "clarity": 8,
+      "curiosity": 9,
+      "specificity": 6,
+      "emotional": 8,
+      "comprehension": 8,
+      "total": 48,
+      "eligible": true
+    },
+    {
+      "text": "No pilot, and the station moves five miles a second.",
+      "technique": "impossible challenge + solution",
+      "structure": "impossible challenge + solution",
+      "approach": "surprising capability",
+      "accuracy": 9,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 8,
+      "emotional": 6,
+      "comprehension": 8,
+      "total": 47,
+      "eligible": true
+    },
+    {
+      "text": "NASA's newest delivery carries an Apollo 13 name.",
+      "technique": "credibility + numbers",
+      "structure": "credibility + numbers",
+      "approach": "major product reveal",
+      "accuracy": 9,
+      "clarity": 8,
+      "curiosity": 7,
+      "specificity": 7,
+      "emotional": 7,
+      "comprehension": 8,
+      "total": 46,
+      "eligible": true
+    },
+    {
+      "text": "This cargo ship carries a hidden Apollo 13 story.",
+      "technique": "discovery",
+      "structure": "discovery",
+      "approach": "unexpected consequence",
+      "accuracy": 9,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 6,
+      "emotional": 7,
+      "comprehension": 8,
+      "total": 46,
+      "eligible": true
+    },
+    {
+      "text": "Apollo 13's lifeboat and this ship share a builder.",
+      "technique": "historical comparison",
+      "structure": "historical comparison",
+      "approach": "unexpected consequence",
+      "accuracy": 8,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 7,
+      "emotional": 7,
+      "comprehension": 8,
+      "total": 46,
+      "eligible": true
+    },
+    {
+      "text": "The best spaceship here is the one that burns up.",
+      "technique": "counterintuitive result",
+      "structure": "counterintuitive result",
+      "approach": "contradiction",
+      "accuracy": 8,
+      "clarity": 8,
+      "curiosity": 9,
+      "specificity": 5,
+      "emotional": 7,
+      "comprehension": 8,
+      "total": 45,
+      "eligible": true
+    },
+    {
+      "text": "Only one ISS cargo ship is reusable. Not this one.",
+      "technique": "unexpected limitation",
+      "structure": "unexpected limitation",
+      "approach": "contradiction",
+      "accuracy": 9,
+      "clarity": 8,
+      "curiosity": 7,
+      "specificity": 7,
+      "emotional": 5,
+      "comprehension": 8,
+      "total": 44,
+      "eligible": true
+    },
+    {
+      "text": "Nobody steers this ship to the space station.",
+      "technique": "hidden mechanism",
+      "structure": "hidden mechanism",
+      "approach": "surprising capability",
+      "accuracy": 8,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 5,
+      "emotional": 6,
+      "comprehension": 8,
+      "total": 43,
+      "eligible": true
+    },
+    {
+      "text": "Sunday's launch went perfectly. That was the easy part.",
+      "technique": "achievement",
+      "structure": "achievement",
+      "approach": "surprising capability",
+      "accuracy": 8,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 4,
+      "emotional": 6,
+      "comprehension": 8,
+      "total": 42,
+      "eligible": true
+    },
+    {
+      "text": "We picture astronauts docking. Here, an arm catches it.",
+      "technique": "prediction versus reality",
+      "structure": "prediction versus reality",
+      "approach": "unusual demonstration",
+      "accuracy": 8,
+      "clarity": 8,
+      "curiosity": 7,
+      "specificity": 6,
+      "emotional": 5,
+      "comprehension": 8,
+      "total": 42,
+      "eligible": true
+    },
+    {
+      "text": "Northrop Grumman built a bigger Cygnus to carry more.",
+      "technique": "ambition",
+      "structure": "ambition",
+      "approach": "major product reveal",
+      "accuracy": 9,
+      "clarity": 8,
+      "curiosity": 5,
+      "specificity": 6,
+      "emotional": 4,
+      "comprehension": 8,
+      "total": 40,
+      "eligible": true
+    },
+    {
+      "text": "11,000 pounds just left Florida, and none of it returns.",
+      "technique": "numerical claim + payoff",
+      "structure": "numerical claim + payoff",
+      "approach": "unexpected consequence",
+      "accuracy": 6,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 9,
+      "emotional": 6,
+      "comprehension": 8,
+      "total": 45,
+      "eligible": false
+    },
+    {
+      "text": "A lifeboat company now builds space garbage trucks.",
+      "technique": "contradiction",
+      "structure": "contradiction",
+      "approach": "contradiction",
+      "accuracy": 6,
+      "clarity": 7,
+      "curiosity": 8,
+      "specificity": 5,
+      "emotional": 7,
+      "comprehension": 7,
+      "total": 40,
+      "eligible": false
+    },
+    {
+      "text": "Everything you eat in orbit arrives like this.",
+      "technique": "personal relevance",
+      "structure": "personal relevance",
+      "approach": "practical discovery",
+      "accuracy": 6,
+      "clarity": 7,
+      "curiosity": 7,
+      "specificity": 4,
+      "emotional": 6,
+      "comprehension": 8,
+      "total": 38,
+      "eligible": false
+    },
+    {
+      "text": "Moon bases will need deliveries like Tuesday's catch.",
+      "technique": "future consequence",
+      "structure": "future consequence",
+      "approach": "important warning",
+      "accuracy": 6,
+      "clarity": 7,
+      "curiosity": 6,
+      "specificity": 4,
+      "emotional": 5,
+      "comprehension": 7,
+      "total": 35,
+      "eligible": false
+    }
+  ],
+  "backups": [],
+  "limitations": [
+    "x.com was not read for this story; X signal NOT VERIFIED; engagement UNKNOWN.",
+    "NASASpaceflight.com and Spaceflight Now returned HTTP 403; hnrss 502; Interesting Engineering article links for JUNO and the semiconductor redirected to section pages.",
+    "Only the leader was verified to RUNBOOK step 2; other candidates come from feeds and front pages."
+  ],
+  "source_audit": {
+    "checked_at_utc": "2026-11-29T16:47:43+00:00",
+    "groups": {
+      "x": {
+        "status": "WORKING",
+        "reachable": [
+          "x.com",
+          "api.twitter.com"
+        ],
+        "blocked": [],
+        "needs_credentials": [
+          "api.twitter.com: needs X API bearer token"
+        ]
+      },
+      "reddit": {
+        "status": "WORKING",
+        "reachable": [
+          "www.reddit.com",
+          "oauth.reddit.com"
+        ],
+        "blocked": [],
+        "needs_credentials": [
+          "oauth.reddit.com: needs Reddit API app credentials"
+        ]
+      },
+      "youtube": {
+        "status": "WORKING",
+        "reachable": [
+          "www.youtube.com",
+          "www.googleapis.com"
+        ],
+        "blocked": [],
+        "needs_credentials": [
+          "www.googleapis.com: needs YouTube Data API key"
+        ]
+      },
+      "instagram": {
+        "status": "WORKING",
+        "reachable": [
+          "www.instagram.com",
+          "graph.instagram.com"
+        ],
+        "blocked": [],
+        "needs_credentials": [
+          "graph.instagram.com: needs Instagram Graph API token"
+        ]
+      },
+      "linkedin": {
+        "status": "WORKING",
+        "reachable": [
+          "www.linkedin.com"
+        ],
+        "blocked": [],
+        "needs_credentials": []
+      },
+      "google_trends": {
+        "status": "WORKING",
+        "reachable": [
+          "trends.google.com"
+        ],
+        "blocked": [],
+        "needs_credentials": []
+      },
+      "primary": {
+        "status": "WORKING",
+        "reachable": [
+          "openai.com",
+          "www.anthropic.com",
+          "blog.google",
+          "nvidianews.nvidia.com",
+          "arxiv.org",
+          "www.nature.com",
+          "huggingface.co",
+          "github.com"
+        ],
+        "blocked": [],
+        "needs_credentials": []
+      },
+      "news": {
+        "status": "WORKING",
+        "reachable": [
+          "www.reuters.com",
+          "apnews.com",
+          "www.theverge.com",
+          "techcrunch.com",
+          "arstechnica.com",
+          "www.wired.com",
+          "www.technologyreview.com",
+          "spectrum.ieee.org"
+        ],
+        "blocked": [],
+        "needs_credentials": []
+      }
+    },
+    "hosts": {
+      "api.twitter.com": {
+        "host": "api.twitter.com",
+        "reachable": true,
+        "http": 404
+      },
+      "apnews.com": {
+        "host": "apnews.com",
+        "reachable": true,
+        "http": 403
+      },
+      "arstechnica.com": {
+        "host": "arstechnica.com",
+        "reachable": true,
+        "http": 200
+      },
+      "arxiv.org": {
+        "host": "arxiv.org",
+        "reachable": true,
+        "http": 200
+      },
+      "blog.google": {
+        "host": "blog.google",
+        "reachable": true,
+        "http": 200
+      },
+      "github.com": {
+        "host": "github.com",
+        "reachable": true,
+        "http": 400
+      },
+      "graph.instagram.com": {
+        "host": "graph.instagram.com",
+        "reachable": true,
+        "http": 400
+      },
+      "huggingface.co": {
+        "host": "huggingface.co",
+        "reachable": true,
+        "http": 200
+      },
+      "nvidianews.nvidia.com": {
+        "host": "nvidianews.nvidia.com",
+        "reachable": true,
+        "http": 200
+      },
+      "oauth.reddit.com": {
+        "host": "oauth.reddit.com",
+        "reachable": true,
+        "http": 403
+      },
+      "openai.com": {
+        "host": "openai.com",
+        "reachable": true,
+        "http": 200
+      },
+      "spectrum.ieee.org": {
+        "host": "spectrum.ieee.org",
+        "reachable": true,
+        "http": 200
+      },
+      "techcrunch.com": {
+        "host": "techcrunch.com",
+        "reachable": true,
+        "http": 200
+      },
+      "trends.google.com": {
+        "host": "trends.google.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.anthropic.com": {
+        "host": "www.anthropic.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.googleapis.com": {
+        "host": "www.googleapis.com",
+        "reachable": true,
+        "http": 404
+      },
+      "www.instagram.com": {
+        "host": "www.instagram.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.linkedin.com": {
+        "host": "www.linkedin.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.nature.com": {
+        "host": "www.nature.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.reddit.com": {
+        "host": "www.reddit.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.reuters.com": {
+        "host": "www.reuters.com",
+        "reachable": true,
+        "http": 401
+      },
+      "www.technologyreview.com": {
+        "host": "www.technologyreview.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.theverge.com": {
+        "host": "www.theverge.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.wired.com": {
+        "host": "www.wired.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.youtube.com": {
+        "host": "www.youtube.com",
+        "reachable": true,
+        "http": 200
+      },
+      "x.com": {
+        "host": "x.com",
+        "reachable": true,
+        "http": 200
+      }
+    },
+    "note": "Reachability from this cloud environment. BLOCKED groups can only be researched through web-search excerpts (SEARCH-INDEX) or secondary reporting; their engagement numbers are UNKNOWN."
+  },
+  "selection_tiers": {
+    "best_discovered": {
+      "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+      "score": 70.5,
+      "broad_relevance": 9
+    },
+    "best_verified": {
+      "headline": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+      "score": 61.0,
+      "broad_relevance": 7
+    },
+    "best_ready": {
+      "headline": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+      "score": 61.0,
+      "broad_relevance": 7
+    },
+    "blockers": [
+      {
+        "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+        "score": 70.5,
+        "blocker": "published 79 minutes before the window; Durov's 'massive scale' is a company claim; 9to5Mac's vulnerability counts not checked on Apple's pages"
+      },
+      {
+        "headline": "College Board (SAT maker) says attackers used AI tools to find a weak signup page; new accounts and the CSS Profile financial-aid form switched off days before aid deadlines and the 5 Dec SAT",
+        "score": 69.5,
+        "blocker": "GCI-8 (from 29 Nov 22:2x IST): cannot carry the ambition and impossible-challenge layers with verified sources (no documented attacker goal or engineering obstacle); delivered earlier today as the V5.0 package, now archived"
+      },
+      {
+        "headline": "A complete guide to the global crackdown on Meta smart glasses (2+ dozen venues, schools, courts, councils restricting camera glasses)",
+        "score": 63.0,
+        "blocker": "explainer roundup; most bans predate the window; only one primary source (Wageningen) opened"
+      },
+      {
+        "headline": "Audible removed the website download option for purchased audiobooks (US)",
+        "score": 61.5,
+        "blocker": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+      }
+    ],
+    "fallback": false
+  },
+  "script_checks": {
+    "hook_clarity": {
+      "pass": true,
+      "why": "Eight words, a plain contradiction anyone understands instantly."
+    },
+    "factual_accuracy": {
+      "pass": true,
+      "why": "Every sentence maps to claims c1-c9, each with a primary source opened and independent corroboration."
+    },
+    "natural_delivery": {
+      "pass": true,
+      "why": "Short spoken sentences with semicolon beats; read aloud twice."
+    },
+    "narrative_coherence": {
+      "pass": true,
+      "why": "One story: a ship built to deliver and disappear, framed by Lovell's lifeboat."
+    },
+    "audience_relevance": {
+      "pass": true,
+      "why": "Apollo 13 is globally known and the capture is days away."
+    },
+    "practical_takeaway": {
+      "pass": true,
+      "why": "Viewers can watch Tuesday's capture and understand what they are seeing."
+    },
+    "ending_quality": {
+      "pass": true,
+      "why": "Ends on the lifeboat contrast, then a specific tracked follow-up."
+    },
+    "no_redundancy": {
+      "pass": true,
+      "why": "Each sentence adds a new fact, obstacle, result or insight."
+    },
+    "no_jargon": {
+      "pass": true,
+      "why": "Canadarm2 is said as 'a robotic arm'; no acronyms on air."
+    },
+    "no_unsupported_implications": {
+      "pass": true,
+      "why": "Capture is conditional; 'helps supply' avoids implying Cygnus alone sustains the crew."
+    }
+  },
+  "audience_check": {
+    "why_care_today": "It launched hours ago and the capture is two days away.",
+    "affects_life_or_work": "Indirectly: research on board covers cancer, muscle loss and crops.",
+    "can_they_use_it": "They can watch the capture live on NASA's coverage.",
+    "surprising": "A new spaceship is built to burn up, and it carries Apollo 13's commander's name.",
+    "demonstrable": "NASA launch and capture imagery shows every step.",
+    "clear_consequence": "The crew gets about 11,000 pounds of supplies and science.",
+    "would_share": "Space fans and Apollo 13 fans will pass on the lifeboat link.",
+    "right_audience": "Global audience curious about how technology really works."
+  },
+  "practical_takeaway": {
+    "who_can_use": "Anyone curious how the space station is supplied",
+    "what_it_does": "Explains a cargo launch, capture and disposal",
+    "availability": "Capture coverage on NASA+ from 1:10 a.m. EST Tue 1 Dec (NASA)",
+    "price": "not applicable",
+    "difference": "Connects the hardware to Apollo 13 history with verified sources",
+    "limitations": "Capture not yet happened",
+    "why_it_matters": "Long missions depend on routine, disposable logistics"
+  },
+  "scrutiny": null,
+  "learning_applied": "No Instagram performance data is connected or recorded yet, so today's choice follows GCI-8 unchanged.",
+  "story": {
+    "story_id": "2026-11-29-cygnus-xl-lovell",
+    "company": "Northrop Grumman",
+    "event_date": "2026-11-29",
+    "announced_at": "29 Nov 2026, 10:47 a.m. EST launch (21:17 IST); NASA launch post 11:19 a.m. EST; Space.com update 11 a.m. ET"
+  }
+}

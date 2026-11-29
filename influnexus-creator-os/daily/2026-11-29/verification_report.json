@@ -1,0 +1,258 @@
+{
+ "date": "2026-11-29",
+ "run_id": "2026-11-29-manual-221740",
+ "story": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+ "verified_at_utc": "2026-11-29T16:55:00+00:00",
+ "method": "Every source was fetched directly with curl between 16:30 and 16:55 UTC; each script statement was matched to quoted text from the fetched HTML (sha256 recorded). NASA's station blog RSS and newsroom were checked for corrections or withdrawals: none seen. x.com was not read.",
+ "sources": {
+  "nasa_launch_blog": {
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+   "host_owner": "NASA",
+   "opened": true,
+   "http": 200,
+   "sha256": "5a1b519efbee0440df9e5aa0205379e1e5f866796d75226391eadc2289493f17",
+   "publication_date": "2026-11-29T16:19:16Z"
+  },
+  "nasa_coverage_release": {
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+   "host_owner": "NASA",
+   "opened": true,
+   "http": 200,
+   "sha256": "ebceaa0d0c44c3a2c98197dd33a9a2f845672bc0547310a7f0aa61ec90bc0611",
+   "publication_date": "2026-11-18T22:19:17Z"
+  },
+  "nasa_mission_overview": {
+   "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+   "host_owner": "NASA",
+   "opened": true,
+   "http": 200,
+   "sha256": "8075ded5030147af93ec5aacb50a7d637a59cfd7c61a7683662abb08d3f66674",
+   "publication_date": "2026-11-24T14:09:16-05:00"
+  },
+  "nasa_blog_24nov": {
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/",
+   "host_owner": "NASA",
+   "opened": true,
+   "http": 200,
+   "sha256": "84a3ac5525b4d46f80e6e051d990f0faef7bb2b815709ef2318053292ae58fc9",
+   "publication_date": "2026-11-24T15:05:29Z"
+  },
+  "nasa_station_facts": {
+   "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+   "host_owner": "NASA",
+   "opened": true,
+   "http": 200,
+   "sha256": "46be63340a20aad13dc4acf7306d44fa5bda18fd2e9dc83d02df32f07b1cad35",
+   "publication_date": "updated 2024-07-16"
+  },
+  "nasa_apollo13": {
+   "url": "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/",
+   "host_owner": "NASA (history)",
+   "opened": true,
+   "http": 200,
+   "sha256": "805ad03610593a828adb2b039ace2455801f58da343d3eeb2f993edfada18b0d",
+   "publication_date": "2020-04-06"
+  },
+  "nasa_lunar_module": {
+   "url": "https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/",
+   "host_owner": "NASA (history)",
+   "opened": true,
+   "http": 200,
+   "sha256": "b1d14983a6054ff66ee8596ce76c0d22a69a115f8efab8812d9354cd33b71fb9",
+   "publication_date": "2018-01-22"
+  },
+  "northrop_ng25": {
+   "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+   "host_owner": "Northrop Grumman (company)",
+   "opened": true,
+   "http": 200,
+   "sha256": "2536deeac03ea2bb28861d21632675301e3d58092f4cf1b513a464af2b2bb2b5",
+   "publication_date": "2026-11-10"
+  },
+  "northrop_cygnus": {
+   "url": "https://www.northropgrumman.com/what-we-do/space/spacecraft/cygnus",
+   "host_owner": "Northrop Grumman (company)",
+   "opened": true,
+   "http": 200,
+   "sha256": "969a94c8891897f7657350f5608d34d34a60eb32259d9a6d95d269e9950643f5",
+   "publication_date": "2026-11-10"
+  },
+  "space_com": {
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+   "host_owner": "Space.com (independent, Future plc)",
+   "opened": true,
+   "http": 200,
+   "sha256": "23baea3c40ba777968e717770b90ce29a8b9d6419b6206df62f3b9865783cf85",
+   "publication_date": "2026-11-29T11:00:00Z, updated 2026-11-29T16:22:28Z"
+  },
+  "nasaspaceflight": {
+   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+   "opened": false,
+   "http": 403,
+   "note": "blocked (403); headline seen in its RSS feed only, not used as evidence"
+  },
+  "spaceflightnow": {
+   "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+   "opened": false,
+   "http": 403,
+   "note": "blocked (403); not used as evidence"
+  }
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "claim": "Cygnus XL is not designed to return: NASA says it will stay at the station until May 2027, then depart with several thousand pounds of disposal items and burn up during re-entry",
+   "evidence": "NASA (18 Nov): 'The spacecraft is scheduled to remain at the orbiting laboratory until May 2027, then depart with several thousand pounds of disposal items and other unneeded cargo, burning up harmlessly during re-entry.' Space.com (29 Nov): 'will stay docked to the ISS until May 2027, when it will be loaded up with thousands of pounds of trash and sent to burn up in Earth's atmosphere ... Only Dragon is reusable.'",
+   "urls": [
+    "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   ],
+   "event_date": "2027-05",
+   "announced": "2026-11-18, 2026-11-29",
+   "classification": "announcement",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "none found",
+   "decision": "USE (attributed as written)"
+  },
+  {
+   "id": "c2",
+   "claim": "Northrop Grumman's Cygnus XL, the larger, more cargo-capable Cygnus, launched on Sunday 29 Nov 2026 carrying about 11,000 pounds of science and cargo",
+   "evidence": "NASA (29 Nov): 'At 10:47 a.m. EST, approximately 11,000 pounds of scientific investigations and cargo launched to the International Space Station aboard Northrop Grumman's Cygnus XL spacecraft'. NASA overview (24 Nov): 'the third flight of the company's Cygnus XL, the larger, more cargo-capable version of the company's solar-powered spacecraft.' Space.com: 'launched more than 5 tons of cargo ... Everything went well.'",
+   "urls": [
+    "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+    "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   ],
+   "event_date": "2026-11-29",
+   "announced": "2026-11-24, 2026-11-29",
+   "classification": "demonstrated achievement",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "Space.com calls NG-25 the fourth Cygnus XL flight; NASA's overview says the third. Not used in the script.",
+   "decision": "USE (attributed as written)"
+  },
+  {
+   "id": "c3",
+   "claim": "The spacecraft is named the S.S. James 'Jim' A. Lovell, after the Apollo 13 commander",
+   "evidence": "NASA (18 Nov): 'Northrop Grumman named the spacecraft the S.S. James “Jim” A. Lovell in honor of the former NASA astronaut. Lovell flew four missions, including ... the Apollo 13 mission around the Moon.' Northrop Grumman: 'Meet NG-25: The S.S. James “Jim” A. Lovell'. Space.com: 'It's called the S.S. James \"Jim\" A. Lovell'.",
+   "urls": [
+    "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+    "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   ],
+   "event_date": "2026-11-29",
+   "announced": "2026-11-10, 2026-11-18, 2026-11-29",
+   "classification": "announcement",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "none found",
+   "decision": "USE (attributed as written)"
+  },
+  {
+   "id": "c4",
+   "claim": "On Apollo 13 (April 1970), after an oxygen tank exploded, the crew survived using the lunar module Aquarius as a lifeboat; the lunar module was built by Grumman",
+   "evidence": "NASA (Apollo 13, The Successful Failure): 'the explosion of oxygen tank number two ... The immediate response plan was to enter what was known as “lifeboat mode.” Here, the lunar module, Aquarius became central ... Aquarius' full oxygen tank and descent engine both proved critical in keeping the crew alive and returning them to Earth.' NASA (Apollo Lunar Module): 'Lunar Module (LM), built by the Grumman Corporation in Bethpage, NY'. Northrop Grumman: 'the crew used the Northrop Grumman-built lunar module as a lifeboat'.",
+   "urls": [
+    "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/",
+    "https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/",
+    "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+   ],
+   "event_date": "1970-04-13",
+   "announced": "2018-01-22, 2020-04-06, 2026-11-10",
+   "classification": "historical fact",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "none found",
+   "decision": "USE (attributed as written)"
+  },
+  {
+   "id": "c5",
+   "claim": "Cygnus is uncrewed and flies an autonomous rendezvous to a station that travels at about five miles per second",
+   "evidence": "Northrop Grumman (Cygnus): 'guidance and navigation components that allow for fully autonomous rendezvous operations'. Space.com: 'Northrop Grumman's robotic Cygnus XL freighter'. NASA facts: 'traveling at a speed of five miles per second, orbiting Earth about every 90 minutes.'",
+   "urls": [
+    "https://www.northropgrumman.com/what-we-do/space/spacecraft/cygnus",
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   ],
+   "event_date": "2026-11-29",
+   "announced": "2024-07-16, 2026-11-10, 2026-11-29",
+   "classification": "demonstrated achievement",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "none found",
+   "decision": "USE (attributed as written)"
+  },
+  {
+   "id": "c6",
+   "claim": "After it arrives, astronauts capture Cygnus with the station's Canadarm2 robotic arm, then ground controllers install it on the Unity module",
+   "evidence": "NASA overview: 'astronauts aboard the space station will use the Canadarm2 to grapple the spacecraft before ground controllers robotically install it to the Unity module's Earth-facing port'. Space.com: 'will capture Cygnus using the station's Canadarm2 robotic arm'.",
+   "urls": [
+    "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   ],
+   "event_date": "2026-12-01",
+   "announced": "2026-11-24, 2026-11-29",
+   "classification": "announcement",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "none found",
+   "decision": "USE (attributed as written)"
+  },
+  {
+   "id": "c7",
+   "claim": "The 29 Nov launch went to plan and Cygnus XL was deployed into orbit on schedule",
+   "evidence": "NASA (29 Nov): 'approximately 11,000 pounds of scientific investigations and cargo launched ... aboard Northrop Grumman's Cygnus XL'. Space.com (29 Nov): 'Everything went well ... the rocket's upper stage deployed Cygnus XL into low Earth orbit a little less than 15 minutes after liftoff, also on schedule.'",
+   "urls": [
+    "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   ],
+   "event_date": "2026-11-29",
+   "announced": "2026-11-29",
+   "classification": "demonstrated achievement",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "none found",
+   "decision": "USE (attributed as written)"
+  },
+  {
+   "id": "c8",
+   "claim": "If all goes to plan, astronauts Jessica Watkins and Luke Delaney will capture Cygnus on Tuesday 1 Dec 2026",
+   "evidence": "NASA (29 Nov): 'NASA astronauts Jessica Watkins and Luke Delaney will capture Cygnus using the station's Canadarm2 robotic arm at approximately 2:35 a.m.' (Tuesday, Dec. 1). Space.com: 'The Cygnus will arrive at the ISS on Tuesday (Dec. 1), if all goes according to plan.'",
+   "urls": [
+    "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   ],
+   "event_date": "2026-12-01",
+   "announced": "2026-11-29",
+   "classification": "forecast",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "none found",
+   "decision": "USE as a conditional schedule ('if all goes well')"
+  },
+  {
+   "id": "c9",
+   "claim": "The station has a crew of seven (Expedition 75), whom Cygnus helps supply alongside other cargo ships",
+   "evidence": "NASA (24 Nov): 'the seven Expedition 75 crew members stayed busy on Tuesday'. NASA facts: 'An international crew of seven people live and work'. Space.com: 'Cygnus XL is one of four robotic resupply vehicles that currently service the ISS'. NASA overview: 'In addition to food, supplies, and equipment for the crew'.",
+   "urls": [
+    "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/",
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+   ],
+   "event_date": "2026-11-24",
+   "announced": "2024-07-16, 2026-11-24, 2026-11-29",
+   "classification": "official statistic",
+   "status": "VERIFIED",
+   "confidence": "HIGH",
+   "contradictions": "none found",
+   "decision": "USE (attributed as written)"
+  }
+ ],
+ "corrections_or_withdrawals": "none seen on NASA's station blog feed (checked 16:55 UTC) or the Space.com article (updated 16:22 UTC)",
+ "open_items": [
+  "Capture is scheduled for Tue 1 Dec 2026 ~2:35 a.m. EST; re-check before recording.",
+  "Solar-array deployment not confirmed in the sources read."
+ ],
+ "final_decision": "VERIFIED — SAFE TO PUBLISH"
+}

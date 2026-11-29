@@ -1,0 +1,2595 @@
+{
+ "date": "2026-11-29",
+ "language": "english",
+ "scoring": "v7",
+ "slug": "cygnus-xl-jim-lovell-launch",
+ "keys": [
+  "cygnus-xl",
+  "ng-25",
+  "iss-cargo",
+  "jim-lovell"
+ ],
+ "topic": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+ "category": "SPACE",
+ "topic_type": "BREAKING",
+ "announced_at": "29 Nov 2026, 10:47 a.m. EST launch (21:17 IST); NASA launch post 11:19 a.m. EST; Space.com update 11 a.m. ET",
+ "event_date": "2026-11-29",
+ "story_id": "2026-11-29-cygnus-xl-lovell",
+ "company": "Northrop Grumman",
+ "generated_at": "2026-11-29T16:50:00+00:00",
+ "research_window": {
+  "start_utc": "2026-11-28T16:47:40+00:00",
+  "end_utc": "2026-11-29T16:47:40+00:00",
+  "start_ist": "2026-11-28T22:17:40+05:30",
+  "end_ist": "2026-11-29T22:17:40+05:30",
+  "hours": 24
+ },
+ "window_expansion_reason": null,
+ "why_selected": "The strongest in-window story that honestly carries all 15 GCI-8 layers: a real launch inside the window (NASA and Space.com opened), a named protagonist and documented ambition (the larger Cygnus XL), a genuine engineering challenge and mechanism (autonomous rendezvous and robotic-arm capture), a verified result and a dated next milestone.",
+ "why_short": "A brand-new spaceship named after Apollo 13's commander launched; it is built to deliver, then burn up.",
+ "why_beats_alternatives": "The College Board breach (earlier today's V5.0 package) cannot carry the ambition and impossible-challenge layers with verified sources. The plant-root surgical adhesive is a strong story but its Science paper predates the window and was not opened. JUNO's award and the stretchable semiconductor articles could not be opened. Cygnus XL launched inside the window, its primary and independent sources were opened, and every layer maps to a verified fact.",
+ "why_this_story": "Cygnus XL launched at 10:47 a.m. EST on 29 Nov (21:17 IST) with about 11,000 pounds for the station; Northrop Grumman named it after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module. It flies itself to a station moving five miles a second, is caught by a robotic arm, and will burn up with the crew's trash in 2027. A concrete engineering story with a human thread. X signal not verified; covered by NASA and Space.com.",
+ "evidence_confidence": "HIGH",
+ "confidence": "HIGH",
+ "verified_development": "NASA's station blog (29 Nov, 11:19 a.m. EST) reports the 10:47 a.m. EST launch of about 11,000 pounds aboard Cygnus XL on a Falcon 9 and a Canadarm2 capture by Jessica Watkins and Luke Delaney at about 2:35 a.m. on Tuesday 1 Dec; Space.com (29 Nov) reports that everything went well and Cygnus reached orbit on schedule. NASA's release names the ship S.S. James 'Jim' A. Lovell and says it will burn up during re-entry after leaving in May 2027.",
+ "disclosure": "Disclosure: written by Claude, an Anthropic model. The story does not involve Anthropic or Claude. Not sponsored.",
+ "research_summary": "A sweep of the 24-hour window (28 Nov 22:17 to 29 Nov 22:17 IST) read ScienceDaily, Interesting Engineering, TechCrunch, The Verge, Ars Technica, IEEE Spectrum, MIT Technology Review, Nature, MIT News, NASA, Space.com, Spaceflight Now and NASASpaceflight feeds, plus the earlier 23-candidate pool, giving 30 candidates; Black Friday deals, military and war stories were excluded. GCI-8 needs a protagonist, ambition, real challenge, mechanism and verified result. Cygnus XL's launch fits: NASA's launch post, mission overview and release, Northrop Grumman's pages, NASA history pages and Space.com were all opened directly. The surgical-adhesive paper predates the window; College Board lacks the ambition and challenge layers.",
+ "primary_sources": [
+  {
+   "label": "NASA Space Station blog, 29 Nov 2026: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+  },
+  {
+   "label": "NASA, 18 Nov 2026: NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/"
+  },
+  {
+   "label": "NASA, 24 Nov 2026: Northrop Grumman CRS-25 Mission Overview",
+   "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/"
+  },
+  {
+   "label": "Northrop Grumman: NASA Commercial Resupply Mission NG-25",
+   "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+  },
+  {
+   "label": "Northrop Grumman: Cygnus Spacecraft",
+   "url": "https://www.northropgrumman.com/what-we-do/space/spacecraft/cygnus"
+  }
+ ],
+ "supporting_sources": [
+  {
+   "label": "Space.com (Mike Wall), 29 Nov 2026: SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+  },
+  {
+   "label": "NASA history: Apollo 13, The Successful Failure",
+   "url": "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/"
+  },
+  {
+   "label": "NASA history: 50 Years Ago, The Apollo Lunar Module",
+   "url": "https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/"
+  },
+  {
+   "label": "NASA: Space Station Facts and Figures",
+   "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+  },
+  {
+   "label": "NASA Space Station blog, 24 Nov 2026 (crew of seven; capture plan)",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/"
+  }
+ ],
+ "key_facts": [
+  "Liftoff 10:47 a.m. EST, 29 Nov 2026, Falcon 9, SLC-40, with about 11,000 pounds (NASA).",
+  "Cygnus XL is the larger, more cargo-capable Cygnus; NG-25 is its third flight (NASA overview).",
+  "Named S.S. James 'Jim' A. Lovell (NASA, Northrop Grumman, Space.com).",
+  "Apollo 13's crew survived using the Grumman-built lunar module Aquarius as a lifeboat (NASA history).",
+  "Capture by Canadarm2 planned ~2:35 a.m. EST Tue 1 Dec by Jessica Watkins and Luke Delaney (NASA).",
+  "Departs May 2027 with disposal items and burns up during re-entry (NASA)."
+ ],
+ "uncertainties": [
+  "Capture is a schedule, not a result.",
+  "Solar-array deployment was not confirmed in the sources read at 16:55 UTC.",
+  "Space.com calls this the fourth Cygnus XL flight; NASA's overview says the third. The script uses neither."
+ ],
+ "excluded_claims": [
+  "'About 30% more cargo' (Space.com only; NASA says 'more cargo-capable'): not used.",
+  "Flight number of Cygnus XL (sources disagree): not used.",
+  "Experiment details (Ohalo III crop chamber, miBrains fluid system): accurate but cut for length; in the caption only."
+ ],
+ "context": "Cygnus XL is one of four robotic resupply vehicles serving the station, with Progress, HTV-X and Dragon; only Dragon is reusable (Space.com).",
+ "script": "This spaceship is built never to come home.\n\nNorthrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies.\n\nIt's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module.\n\nUnpiloted, it must reach a station moving five miles a second.\n\nIt flies itself close; then a robotic arm grabs it.\n\nIt reached orbit on time; if all goes well, the catch is Tuesday.\n\nNext May, it leaves full of trash and burns up.\n\nLovell's lifeboat brought three home; this one helps supply seven crew.\n\nI break down launch engineering; I'm tracking Tuesday's catch.",
+ "hook": "This spaceship is built never to come home.",
+ "hooks": [
+  {
+   "text": "This spaceship is built never to come home.",
+   "technique": "bold claim + payoff",
+   "structure": "bold claim + payoff",
+   "approach": "contradiction",
+   "accuracy": 10,
+   "clarity": 9,
+   "curiosity": 9,
+   "specificity": 7,
+   "emotional": 8,
+   "comprehension": 9
+  },
+  {
+   "text": "11,000 pounds just left Florida, and none of it returns.",
+   "technique": "numerical claim + payoff",
+   "structure": "numerical claim + payoff",
+   "approach": "unexpected consequence",
+   "accuracy": 6,
+   "clarity": 8,
+   "curiosity": 8,
+   "specificity": 9,
+   "emotional": 6,
+   "comprehension": 8
+  },
+  {
+   "text": "NASA's newest delivery carries an Apollo 13 name.",
+   "technique": "credibility + numbers",
+   "structure": "credibility + numbers",
+   "approach": "major product reveal",
+   "accuracy": 9,
+   "clarity": 8,
+   "curiosity": 7,
+   "specificity": 7,
+   "emotional": 7,
+   "comprehension": 8
+  },
+  {
+   "text": "No pilot, and the station moves five miles a second.",
+   "technique": "impossible challenge + solution",
+   "structure": "impossible challenge + solution",
+   "approach": "surprising capability",
+   "accuracy": 9,
+   "clarity": 8,
+   "curiosity": 8,
+   "specificity": 8,
+   "emotional": 6,
+   "comprehension": 8
+  },
+  {
+   "text": "A lifeboat company now builds space garbage trucks.",
+   "technique": "contradiction",
+   "structure": "contradiction",
+   "approach": "contradiction",
+   "accuracy": 6,
+   "clarity": 7,
+   "curiosity": 8,
+   "specificity": 5,
+   "emotional": 7,
+   "comprehension": 7
+  },
+  {
+   "text": "Sunday's launch went perfectly. That was the easy part.",
+   "technique": "achievement",
+   "structure": "achievement",
+   "approach": "surprising capability",
+   "accuracy": 8,
+   "clarity": 8,
+   "curiosity": 8,
+   "specificity": 4,
+   "emotional": 6,
+   "comprehension": 8
+  },
+  {
+   "text": "Everything you eat in orbit arrives like this.",
+   "technique": "personal relevance",
+   "structure": "personal relevance",
+   "approach": "practical discovery",
+   "accuracy": 6,
+   "clarity": 7,
+   "curiosity": 7,
+   "specificity": 4,
+   "emotional": 6,
+   "comprehension": 8
+  },
+  {
+   "text": "Northrop Grumman built a bigger Cygnus to carry more.",
+   "technique": "ambition",
+   "structure": "ambition",
+   "approach": "major product reveal",
+   "accuracy": 9,
+   "clarity": 8,
+   "curiosity": 5,
+   "specificity": 6,
+   "emotional": 4,
+   "comprehension": 8
+  },
+  {
+   "text": "This cargo ship carries a hidden Apollo 13 story.",
+   "technique": "discovery",
+   "structure": "discovery",
+   "approach": "unexpected consequence",
+   "accuracy": 9,
+   "clarity": 8,
+   "curiosity": 8,
+   "specificity": 6,
+   "emotional": 7,
+   "comprehension": 8
+  },
+  {
+   "text": "Apollo 13's lifeboat and this ship share a builder.",
+   "technique": "historical comparison",
+   "structure": "historical comparison",
+   "approach": "unexpected consequence",
+   "accuracy": 8,
+   "clarity": 8,
+   "curiosity": 8,
+   "specificity": 7,
+   "emotional": 7,
+   "comprehension": 8
+  },
+  {
+   "text": "The best spaceship here is the one that burns up.",
+   "technique": "counterintuitive result",
+   "structure": "counterintuitive result",
+   "approach": "contradiction",
+   "accuracy": 8,
+   "clarity": 8,
+   "curiosity": 9,
+   "specificity": 5,
+   "emotional": 7,
+   "comprehension": 8
+  },
+  {
+   "text": "We picture astronauts docking. Here, an arm catches it.",
+   "technique": "prediction versus reality",
+   "structure": "prediction versus reality",
+   "approach": "unusual demonstration",
+   "accuracy": 8,
+   "clarity": 8,
+   "curiosity": 7,
+   "specificity": 6,
+   "emotional": 5,
+   "comprehension": 8
+  },
+  {
+   "text": "Nobody steers this ship to the space station.",
+   "technique": "hidden mechanism",
+   "structure": "hidden mechanism",
+   "approach": "surprising capability",
+   "accuracy": 8,
+   "clarity": 8,
+   "curiosity": 8,
+   "specificity": 5,
+   "emotional": 6,
+   "comprehension": 8
+  },
+  {
+   "text": "Only one ISS cargo ship is reusable. Not this one.",
+   "technique": "unexpected limitation",
+   "structure": "unexpected limitation",
+   "approach": "contradiction",
+   "accuracy": 9,
+   "clarity": 8,
+   "curiosity": 7,
+   "specificity": 7,
+   "emotional": 5,
+   "comprehension": 8
+  },
+  {
+   "text": "Moon bases will need deliveries like Tuesday's catch.",
+   "technique": "future consequence",
+   "structure": "future consequence",
+   "approach": "important warning",
+   "accuracy": 6,
+   "clarity": 7,
+   "curiosity": 6,
+   "specificity": 4,
+   "emotional": 5,
+   "comprehension": 7
+  },
+  {
+   "text": "A ship named for a survivor is designed to burn.",
+   "technique": "contradiction",
+   "structure": "contradiction",
+   "approach": "contradiction",
+   "accuracy": 9,
+   "clarity": 8,
+   "curiosity": 9,
+   "specificity": 6,
+   "emotional": 8,
+   "comprehension": 8
+  }
+ ],
+ "revisions": 3,
+ "practical_takeaway": {
+  "who_can_use": "Anyone curious how the space station is supplied",
+  "what_it_does": "Explains a cargo launch, capture and disposal",
+  "availability": "Capture coverage on NASA+ from 1:10 a.m. EST Tue 1 Dec (NASA)",
+  "price": "not applicable",
+  "difference": "Connects the hardware to Apollo 13 history with verified sources",
+  "limitations": "Capture not yet happened",
+  "why_it_matters": "Long missions depend on routine, disposable logistics"
+ },
+ "audience_check": {
+  "why_care_today": "It launched hours ago and the capture is two days away.",
+  "affects_life_or_work": "Indirectly: research on board covers cancer, muscle loss and crops.",
+  "can_they_use_it": "They can watch the capture live on NASA's coverage.",
+  "surprising": "A new spaceship is built to burn up, and it carries Apollo 13's commander's name.",
+  "demonstrable": "NASA launch and capture imagery shows every step.",
+  "clear_consequence": "The crew gets about 11,000 pounds of supplies and science.",
+  "would_share": "Space fans and Apollo 13 fans will pass on the lifeboat link.",
+  "right_audience": "Global audience curious about how technology really works."
+ },
+ "script_checks": {
+  "hook_clarity": {
+   "pass": true,
+   "why": "Eight words, a plain contradiction anyone understands instantly."
+  },
+  "factual_accuracy": {
+   "pass": true,
+   "why": "Every sentence maps to claims c1-c9, each with a primary source opened and independent corroboration."
+  },
+  "natural_delivery": {
+   "pass": true,
+   "why": "Short spoken sentences with semicolon beats; read aloud twice."
+  },
+  "narrative_coherence": {
+   "pass": true,
+   "why": "One story: a ship built to deliver and disappear, framed by Lovell's lifeboat."
+  },
+  "audience_relevance": {
+   "pass": true,
+   "why": "Apollo 13 is globally known and the capture is days away."
+  },
+  "practical_takeaway": {
+   "pass": true,
+   "why": "Viewers can watch Tuesday's capture and understand what they are seeing."
+  },
+  "ending_quality": {
+   "pass": true,
+   "why": "Ends on the lifeboat contrast, then a specific tracked follow-up."
+  },
+  "no_redundancy": {
+   "pass": true,
+   "why": "Each sentence adds a new fact, obstacle, result or insight."
+  },
+  "no_jargon": {
+   "pass": true,
+   "why": "Canadarm2 is said as 'a robotic arm'; no acronyms on air."
+  },
+  "no_unsupported_implications": {
+   "pass": true,
+   "why": "Capture is conditional; 'helps supply' avoids implying Cygnus alone sustains the crew."
+  }
+ },
+ "recording_guidance": {
+  "hook_emphasis": "Lean on 'never'.",
+  "important_pause": "A beat after 'Unpiloted'.",
+  "final_tone": "Warm, quietly impressed; no hype."
+ },
+ "learning_applied": "No Instagram performance data is connected or recorded yet, so today's choice follows GCI-8 unchanged.",
+ "recording": {
+  "tone": "Curious, warm, precise.",
+  "opening_expression": "Slight head tilt and a small frown on 'never'.",
+  "emphasis": [
+   "never",
+   "11,000 pounds",
+   "Jim Lovell",
+   "five miles a second",
+   "burns up",
+   "three home"
+  ],
+  "pauses": [
+   "after 'Unpiloted'",
+   "before 'Next May'",
+   "before the last line"
+  ],
+  "pronunciation": [
+   "Cygnus: SIG-nus",
+   "Lovell: luh-VELL",
+   "Grumman: GRUM-un"
+  ]
+ },
+ "visuals": [
+  "NASA launch imagery of NG-25 (NASA media, credited)",
+  "NASA archive photo of Apollo 13's lunar module Aquarius (credited)",
+  "Own graphic: station speed five miles a second"
+ ],
+ "pillar": "future_tech_robotics",
+ "format": "G",
+ "backups": [],
+ "backup_shortfall_reason": "No other in-window candidate was verified to RUNBOOK step 2 and able to carry all 15 GCI-8 layers.",
+ "audience": {
+  "stop_scroll": "A spaceship built never to come home is a contradiction.",
+  "watch_to_end": "The Apollo 13 link and why it burns up.",
+  "share": "Apollo 13 fans will forward the lifeboat connection.",
+  "save": "Tuesday's capture time is worth keeping.",
+  "comment": "People will share what they know about Apollo 13 or Cygnus.",
+  "follow": "Engineering stories told through people, with tracked follow-ups."
+ },
+ "editing": {
+  "opening_visual": "Creator to camera; text 'BUILT NEVER TO COME HOME'",
+  "key_moments": [
+   "Jim Lovell name",
+   "five miles a second",
+   "burns up"
+  ],
+  "broll": [
+   "NASA NG-25 launch imagery",
+   "Apollo 13 Aquarius archive",
+   "earlier Cygnus capture by Canadarm2 (labelled)"
+  ],
+  "on_screen_text": [
+   "NEVER COMING HOME",
+   "S.S. JIM LOVELL",
+   "5 MILES / SECOND",
+   "TUE: THE CATCH"
+  ],
+  "demonstrations": [
+   "none (no invented demos)"
+  ],
+  "stats": [
+   "11,000 lb",
+   "5 miles per second",
+   "May 2027"
+  ],
+  "rhythm": "One fact per shot; pause on the lifeboat line",
+  "caption_emphasis": [
+   "never",
+   "Lovell",
+   "burns up"
+  ],
+  "sound": "Low, warm space-ambient bed"
+ },
+ "limitations": [
+  "x.com was not read for this story; X signal NOT VERIFIED; engagement UNKNOWN.",
+  "NASASpaceflight.com and Spaceflight Now returned HTTP 403; hnrss 502; Interesting Engineering article links for JUNO and the semiconductor redirected to section pages.",
+  "Only the leader was verified to RUNBOOK step 2; other candidates come from feeds and front pages."
+ ],
+ "instagram": {
+  "cover_headline": "Built never to come home",
+  "caption": "Northrop Grumman's Cygnus XL launched on 29 Nov with about 11,000 pounds for the space station. It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module. If all goes well, astronauts catch it with a robotic arm on Tuesday; in May 2027 it leaves full of trash and burns up. Sources: NASA, Space.com.",
+  "hashtags": [
+   "#Space",
+   "#NASA",
+   "#Engineering",
+   "#Apollo13"
+  ]
+ },
+ "linkedin": {
+  "caption": "Northrop Grumman's Cygnus XL launched on 29 November with about 11,000 pounds of science and supplies for the International Space Station. It flies an autonomous rendezvous to a station moving five miles a second, is captured by the Canadarm2 robotic arm, and in May 2027 leaves with the crew's disposal items to burn up on re-entry. It is named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module. The lesson for any operations team: the most important systems are often the reliable, unglamorous ones designed to do one job well and then get out of the way.",
+  "business_relevance": "Reliable, disposable logistics is what keeps a high-value operation running.",
+  "discussion_prompt": "Which unglamorous system keeps your organisation running?"
+ },
+ "x": {
+  "post": "Cygnus XL launched 29 Nov with ~11,000 lb for the ISS. It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module. Capture planned Tuesday; in May 2027 it burns up with the crew's trash."
+ },
+ "youtube": {
+  "title": "Built Never to Come Home: The S.S. Jim Lovell",
+  "description": "Sources: NASA launch post and CRS-25 release (Nov 2026); Space.com (29 Nov 2026); NASA Apollo 13 history.",
+  "keywords": [
+   "Cygnus XL",
+   "Jim Lovell",
+   "Apollo 13",
+   "ISS cargo"
+  ]
+ },
+ "growth": {
+  "watch": "A contradiction, a human thread, then the reveal.",
+  "share": "Apollo 13 is universally known.",
+  "follow": "Engineering explained, with tracked follow-ups.",
+  "segment": "Space, engineering and history fans worldwide.",
+  "underperform": "Cargo launches can feel routine without the Lovell angle."
+ },
+ "x_signals": [],
+ "candidates": [
+  {
+   "headline": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+   "category": "SPACE",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T16:19:16+00:00",
+   "original_source": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+   "main_claim": "Cygnus XL (NG-25) launched 29 Nov 2026 10:47 a.m. EST on a Falcon 9 with about 11,000 lb; named S.S. James 'Jim' A. Lovell; capture by Canadarm2 planned 1 Dec; it will burn up on re-entry after May 2027.",
+   "verification_status": "VERIFIED",
+   "why_it_matters": "Cygnus XL (NG-25) launched 29 Nov 2026 10:47 a.m. EST on a Falcon 9 with about 11,000 lb; named S.S. James 'Jim' A. Lovell; capture by Canadarm2 planned 1 Dec; it will burn up on re-entry after May 20",
+   "potential_hook": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, laun",
+   "target_audience": "global technology audience",
+   "uncertainty": "Capture is scheduled, not done; solar-array deployment not yet confirmed in the sources read.",
+   "evidence_confidence": "HIGH",
+   "already_covered": false,
+   "claim_status": "CONFIRMED",
+   "latest_development": "Cygnus XL (NG-25) launched 29 Nov 2026 10:47 a.m. EST on a Falcon 9 with about 11,000 lb; named S.S. James 'Jim' A. Lovell; capture by Canadarm2 planned 1 Dec; it will burn up on re-entry after May 2027.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Explains how the station is supplied and why cargo ships are disposable",
+   "visual_potential": "NASA launch footage and photos (public domain, NASA media guidelines), Canadarm2 capture imagery, Apollo 13 archive",
+   "potential_controversy": "none",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+     "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 7,
+    "surprise": 7,
+    "usefulness": 4,
+    "social_momentum": 3,
+    "visual": 9,
+    "consequence": 6,
+    "discussion": 6,
+    "timeliness": 10
+   },
+   "signals": [
+    {
+     "platform": "primary",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+     "title": "NASA: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+     "retrieved_at": "2026-11-29T16:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "unknown"
+     }
+    },
+    {
+     "platform": "news",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+     "title": "Space.com: SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS",
+     "retrieved_at": "2026-11-29T16:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "unknown"
+     }
+    }
+   ]
+  },
+  {
+   "headline": "Plant-root-inspired adhesive with AI-read wireless sensor cuts microvascular anastomosis from 39 to under 9 minutes in rats (Science)",
+   "category": "HEALTHCARE & BIOTECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T14:52:00+00:00",
+   "original_source": "https://interestingengineering.com/science/plant-adhesive-trims-blood-vessel-repair",
+   "main_claim": "Army Medical University (Chongqing) and University of Manitoba team: microneedle-interlocking adhesive joins 1 mm rat arteries 78% faster; battery-free sensor flags narrowing.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Army Medical University (Chongqing) and University of Manitoba team: microneedle-interlocking adhesive joins 1 mm rat arteries 78% faster; battery-free sensor flags narrowing.",
+   "potential_hook": "Plant-root-inspired adhesive with AI-read wireless sensor cuts microvascular anastomosis from 39 to ",
+   "target_audience": "global technology audience",
+   "uncertainty": "not verified beyond the report",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Army Medical University (Chongqing) and University of Manitoba team: microneedle-interlocking adhesive joins 1 mm rat arteries 78% faster; battery-free sensor flags narrowing.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "limited",
+   "visual_potential": "headline and screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://interestingengineering.com/science/plant-adhesive-trims-blood-vessel-repair"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 6,
+    "surprise": 8,
+    "usefulness": 5,
+    "social_momentum": 2,
+    "visual": 7,
+    "consequence": 7,
+    "discussion": 6,
+    "timeliness": 4
+   },
+   "hold_reason": "Science paper published before the window (12 Nov per a search excerpt of a Chinese report); the 29 Nov article is a re-report, not a new development; paper not opened; animal study only"
+  },
+  {
+   "headline": "Rubber-like semiconductor stretches 100% and survives 1,000 cycles without cracking",
+   "category": "SCIENCE",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T13:49:00+00:00",
+   "original_source": "https://interestingengineering.com/science/stretchable-rubberlike-semiconductor-1000-cycles",
+   "main_claim": "Lab material for stretchable electronics; article page redirected and was not read.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Lab material for stretchable electronics; article page redirected and was not read.",
+   "potential_hook": "Rubber-like semiconductor stretches 100% and survives 1,000 cycles without cracking",
+   "target_audience": "global technology audience",
+   "uncertainty": "not verified beyond the report",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Lab material for stretchable electronics; article page redirected and was not read.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "limited",
+   "visual_potential": "headline and screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://interestingengineering.com/science/stretchable-rubberlike-semiconductor-1000-cycles"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 4,
+    "surprise": 6,
+    "usefulness": 3,
+    "social_momentum": 2,
+    "visual": 5,
+    "consequence": 5,
+    "discussion": 4,
+    "timeliness": 7
+   },
+   "hold_reason": "article could not be opened (redirected to a section page); paper not identified"
+  },
+  {
+   "headline": "Autonomous crane control reaches 60 port machines, 26 container moves an hour",
+   "category": "ROBOTICS",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T12:00:00+00:00",
+   "original_source": "https://interestingengineering.com/transportation/autane-autonomous-control-port-cranes",
+   "main_claim": "Company-reported deployment figures for automated port cranes.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Company-reported deployment figures for automated port cranes.",
+   "potential_hook": "Autonomous crane control reaches 60 port machines, 26 container moves an hour",
+   "target_audience": "global technology audience",
+   "uncertainty": "not verified beyond the report",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "COMPANY-CLAIMED",
+   "latest_development": "Company-reported deployment figures for automated port cranes.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "limited",
+   "visual_potential": "headline and screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://interestingengineering.com/transportation/autane-autonomous-control-port-cranes"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 4,
+    "surprise": 5,
+    "usefulness": 3,
+    "social_momentum": 2,
+    "visual": 6,
+    "consequence": 5,
+    "discussion": 4,
+    "timeliness": 7
+   },
+   "hold_reason": "company-reported figures only; COMPANY-CLAIMED is not eligible"
+  },
+  {
+   "headline": "JUNO's 12-storey neutrino detector 700 m underground wins a structural engineering supreme award",
+   "category": "SCIENCE",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T14:44:00+00:00",
+   "original_source": "https://interestingengineering.com/culture/juno-neutrino-detector-wins-structural-awards-supreme-award",
+   "main_claim": "Engineering award for China's JUNO detector.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Engineering award for China's JUNO detector.",
+   "potential_hook": "JUNO's 12-storey neutrino detector 700 m underground wins a structural engineering supreme award",
+   "target_audience": "global technology audience",
+   "uncertainty": "not verified beyond the report",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Engineering award for China's JUNO detector.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "limited",
+   "visual_potential": "headline and screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://interestingengineering.com/culture/juno-neutrino-detector-wins-structural-awards-supreme-award"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 5,
+    "surprise": 6,
+    "usefulness": 2,
+    "social_momentum": 2,
+    "visual": 8,
+    "consequence": 4,
+    "discussion": 4,
+    "timeliness": 6
+   },
+   "hold_reason": "article could not be opened (redirected to a section page); award body's own announcement not found or opened; award date unverified"
+  },
+  {
+   "headline": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "category": "AI",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T15:36:00+00:00",
+   "original_source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "main_claim": "AI app-builder startup closing (TechCrunch).",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "AI app-builder startup closing (TechCrunch).",
+   "potential_hook": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "target_audience": "global technology audience",
+   "uncertainty": "not verified beyond the report",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "AI app-builder startup closing (TechCrunch).",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "limited",
+   "visual_potential": "headline and screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 5,
+    "surprise": 5,
+    "usefulness": 4,
+    "social_momentum": 2,
+    "visual": 3,
+    "consequence": 5,
+    "discussion": 6,
+    "timeliness": 8
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the leader for the GCI-8 layers; read from feeds and front pages only); single report and no ambition-to-result arc for the 15 layers"
+  },
+  {
+   "headline": "A single injection could lubricate joints and fight osteoarthritis for weeks",
+   "category": "HEALTHCARE & BIOTECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T08:26:00+00:00",
+   "original_source": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+   "main_claim": "Preclinical joint-lubricant injection (university release).",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Preclinical joint-lubricant injection (university release).",
+   "potential_hook": "A single injection could lubricate joints and fight osteoarthritis for weeks",
+   "target_audience": "global technology audience",
+   "uncertainty": "not verified beyond the report",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "PRELIMINARY",
+   "latest_development": "Preclinical joint-lubricant injection (university release).",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "limited",
+   "visual_potential": "headline and screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://www.sciencedaily.com/releases/2026/11/261128010154.htm"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 6,
+    "surprise": 6,
+    "usefulness": 5,
+    "social_momentum": 2,
+    "visual": 4,
+    "consequence": 6,
+    "discussion": 5,
+    "timeliness": 7
+   },
+   "hold_reason": "preclinical; press-release repost only; paper not opened"
+  },
+  {
+   "headline": "Earth's plate-tectonic engine may have switched on 2.5 billion years ago",
+   "category": "SCIENCE",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-28T23:15:00+00:00",
+   "original_source": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+   "main_claim": "Geology study (university release).",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Geology study (university release).",
+   "potential_hook": "Earth's plate-tectonic engine may have switched on 2.5 billion years ago",
+   "target_audience": "global technology audience",
+   "uncertainty": "not verified beyond the report",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "PRELIMINARY",
+   "latest_development": "Geology study (university release).",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "limited",
+   "visual_potential": "headline and screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 4,
+    "surprise": 6,
+    "usefulness": 1,
+    "social_momentum": 2,
+    "visual": 4,
+    "consequence": 4,
+    "discussion": 4,
+    "timeliness": 7
+   },
+   "hold_reason": "press-release repost only; paper not opened; not a technology story"
+  },
+  {
+   "headline": "College Board (SAT maker) says attackers used AI tools to find a weak signup page; new accounts and the CSS Profile financial-aid form switched off days before aid deadlines and the 5 Dec SAT",
+   "category": "CYBERSECURITY",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-28T17:45:59+00:00",
+   "original_source": "https://newsroom.collegeboard.org/securityupdate",
+   "main_claim": "Attackers accessed College Board's account-creation and CSS Profile systems, saw basic account info for a subset of users and triggered password resets; College Board's preliminary assessment is that sophisticated AI tools were involved; CSS Profile and new account creation are offline.",
+   "verification_status": "VERIFIED",
+   "why_it_matters": "Attackers accessed College Board's account-creation and CSS Profile systems, saw basic account info for a subset of users and triggered password resets; College Board's preliminary assessment is that ",
+   "potential_hook": "College Board (SAT/AP maker) confirms breach it says involved 'sophisticated AI tools'; CSS Profile ",
+   "target_audience": "global technology audience",
+   "uncertainty": "Number of affected users unknown; whether sensitive financial data was accessed unknown; attacker unknown",
+   "evidence_confidence": "HIGH",
+   "already_covered": false,
+   "claim_status": "CONFIRMED",
+   "latest_development": "Attackers accessed College Board's account-creation and CSS Profile systems, saw basic account info for a subset of users and triggered password resets; College Board's preliminary assessment is that sophisticated AI tools were involved; CSS Profile and new account creation are offline.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Attackers accessed College Board's account-creation and CSS Profile systems, saw basic account info for a subset of users and triggered password resets; College Board's preliminary assessment is that ",
+   "visual_potential": "College Board update page (credited), creator to camera, own calendar graphic Dec 1 / Dec 5",
+   "potential_controversy": "The AI attribution is College Board's preliminary assessment; scope and the vendor incident are under investigation",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 8,
+    "surprise": 7,
+    "usefulness": 8,
+    "social_momentum": 3,
+    "visual": 6,
+    "consequence": 8,
+    "discussion": 8,
+    "timeliness": 9
+   },
+   "new_development": "28 Nov 2026 12:45 ET (inside the window): College Board told BleepingComputer the attackers used AI-powered tools to find a vulnerability in the signup page for professional accounts; CBS News (28 Nov, 15:23 ET) quoted a spokesperson that the affected subset is small. College Board's own update page is dated 27 Nov 8:30 PM EST, just before the window.",
+   "signals": [
+    {
+     "platform": "primary",
+     "url": "https://newsroom.collegeboard.org/securityupdate",
+     "title": "College Board: Security Incident Updates",
+     "retrieved_at": "2026-11-29T16:20:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "unknown"
+     }
+    },
+    {
+     "platform": "news",
+     "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "title": "BleepingComputer: College Board confirms data breach after unauthorized password changes",
+     "retrieved_at": "2026-11-29T16:20:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "unknown"
+     }
+    }
+   ],
+   "hold_reason": "GCI-8 (from 29 Nov 22:2x IST): cannot carry the ambition and impossible-challenge layers with verified sources (no documented attacker goal or engineering obstacle); delivered earlier today as the V5.0 package, now archived"
+  },
+  {
+   "headline": "A complete guide to the global crackdown on Meta smart glasses (2+ dozen venues, schools, courts, councils restricting camera glasses)",
+   "category": "CONSUMER TECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T11:00:00+00:00",
+   "original_source": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+   "main_claim": "Governments, schools, courts and businesses from the US to Australia are restricting camera smart glasses such as Ray-Ban Meta; WIRED lists more than two dozen places, newest in November 2026.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Compilation explainer; most individual bans predate the window. WIRED date in window.",
+   "potential_hook": "A complete guide to the global crackdown on Meta smart glasses (2+ dozen venues, schools, courts, co",
+   "target_audience": "global technology audience",
+   "uncertainty": "Compilation explainer; most individual bans predate the window. WIRED date in window.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Governments, schools, courts and businesses from the US to Australia are restricting camera smart glasses such as Ray-Ban Meta; WIRED lists more than two dozen places, newest in November 2026.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Governments, schools, courts and businesses from the US to Australia are restricting camera smart glasses such as Ray-Ban Meta; WIRED lists more than two dozen places, newest in November 2026.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 8,
+    "surprise": 6,
+    "usefulness": 6,
+    "social_momentum": 2,
+    "visual": 9,
+    "consequence": 6,
+    "discussion": 8,
+    "timeliness": 6
+   },
+   "hold_reason": "explainer roundup; most bans predate the window; only one primary source (Wageningen) opened"
+  },
+  {
+   "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+   "category": "CYBERSECURITY",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-28T14:40:00+00:00",
+   "original_source": "https://x.com/durov/status/2126453172403355908",
+   "main_claim": "Telegram is alerting users on outdated iOS to update; 9to5Mac counts 707 iOS vulnerabilities fixed in 2026 so far vs 334 in all 2025, amid AI-powered exploit discovery.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Just outside the 24h window; useful 'update your phone' angle; Apple vulnerability counts need Apple's security page opened before use.",
+   "potential_hook": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+   "target_audience": "global technology audience",
+   "uncertainty": "Just outside the 24h window; useful 'update your phone' angle; Apple vulnerability counts need Apple's security page opened before use.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Telegram is alerting users on outdated iOS to update; 9to5Mac counts 707 iOS vulnerabilities fixed in 2026 so far vs 334 in all 2025, amid AI-powered exploit discovery.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Telegram is alerting users on outdated iOS to update; 9to5Mac counts 707 iOS vulnerabilities fixed in 2026 so far vs 334 in all 2025, amid AI-powered exploit discovery.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://x.com/durov/status/2126453172403355908"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 9,
+    "surprise": 6,
+    "usefulness": 9,
+    "social_momentum": 6,
+    "visual": 5,
+    "consequence": 6,
+    "discussion": 7,
+    "timeliness": 6
+   },
+   "hold_reason": "published 79 minutes before the window; Durov's 'massive scale' is a company claim; 9to5Mac's vulnerability counts not checked on Apple's pages"
+  },
+  {
+   "headline": "New Balance Japan breach exposes 3.74M customer records via PLAID's KARTE analytics platform (570 Japanese firms hit)",
+   "category": "CYBERSECURITY",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T15:16:00+00:00",
+   "original_source": "https://company.newbalance.jp/press/2026/p-74134",
+   "main_claim": "Third-party breach at KARTE exposed customer numbers, gender, birth dates, purchased products and 120,000 hashed emails; no names, cards or passwords.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Regional; primary statement not opened.",
+   "potential_hook": "New Balance Japan breach exposes 3.74M customer records via PLAID's KARTE analytics platform (570 Ja",
+   "target_audience": "global technology audience",
+   "uncertainty": "Regional; primary statement not opened.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Third-party breach at KARTE exposed customer numbers, gender, birth dates, purchased products and 120,000 hashed emails; no names, cards or passwords.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Third-party breach at KARTE exposed customer numbers, gender, birth dates, purchased products and 120,000 hashed emails; no names, cards or passwords.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://company.newbalance.jp/press/2026/p-74134"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 5,
+    "surprise": 4,
+    "usefulness": 5,
+    "social_momentum": 2,
+    "visual": 3,
+    "consequence": 6,
+    "discussion": 4,
+    "timeliness": 9
+   },
+   "hold_reason": "regional (Japan); the company statement was linked but not opened"
+  },
+  {
+   "headline": "Malicious GGUF LLM models on Hugging Face reached 2,428 downloads; RAT hidden after last tensor, chat template armed later",
+   "category": "AI",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-27",
+   "original_source": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "main_claim": "Scan of 3,273,389 public HF repos on 26 Nov found 5 malicious GGUF models with 2,428 downloads (downloads, not people).",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Before window; vendor promotes own tool.",
+   "potential_hook": "Malicious GGUF LLM models on Hugging Face reached 2,428 downloads; RAT hidden after last tensor, cha",
+   "target_audience": "global technology audience",
+   "uncertainty": "Before window; vendor promotes own tool.",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "PRELIMINARY",
+   "latest_development": "Scan of 3,273,389 public HF repos on 26 Nov found 5 malicious GGUF models with 2,428 downloads (downloads, not people).",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Scan of 3,273,389 public HF repos on 26 Nov found 5 malicious GGUF models with 2,428 downloads (downloads, not people).",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 5,
+    "surprise": 8,
+    "usefulness": 6,
+    "social_momentum": 5,
+    "visual": 5,
+    "consequence": 5,
+    "discussion": 6,
+    "timeliness": 4
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Claude Code 'sabotage' debate: Tim Sweeney says silently degrading model capability 'IS sabotage'; Anthropic's Edwin Arbus denies sabotage; preliminary study finds more turns under certain framings",
+   "category": "AI",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-28T14:20:29+00:00",
+   "original_source": "https://x.com/TimSweeneyEpic/status/2126682647862862063",
+   "main_claim": "Dispute over whether Claude models degrade AI-research work; Anthropic says a June 2026 non-visible safeguard was a mistake reversed June 10.",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Pre-window, developer-niche, contested; not selectable.",
+   "potential_hook": "Claude Code 'sabotage' debate: Tim Sweeney says silently degrading model capability 'IS sabotage'; A",
+   "target_audience": "global technology audience",
+   "uncertainty": "Pre-window, developer-niche, contested; not selectable.",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "SPECULATIVE",
+   "latest_development": "Dispute over whether Claude models degrade AI-research work; Anthropic says a June 2026 non-visible safeguard was a mistake reversed June 10.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Dispute over whether Claude models degrade AI-research work; Anthropic says a June 2026 non-visible safeguard was a mistake reversed June 10.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://x.com/TimSweeneyEpic/status/2126682647862862063"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 4,
+    "surprise": 7,
+    "usefulness": 3,
+    "social_momentum": 8,
+    "visual": 3,
+    "consequence": 5,
+    "discussion": 9,
+    "timeliness": 4
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50678901",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 951,
+      "comments": 370
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Audible removed the website download option for purchased audiobooks (US)",
+   "category": "CONSUMER TECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-08-11",
+   "original_source": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "main_claim": "US desktop site now streams via Cloud Player; downloads only via Windows AudibleSync.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Old news (August 2026); fails timeliness.",
+   "potential_hook": "Audible removed the website download option for purchased audiobooks (US)",
+   "target_audience": "global technology audience",
+   "uncertainty": "Old news (August 2026); fails timeliness.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "US desktop site now streams via Cloud Player; downloads only via Windows AudibleSync.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "US desktop site now streams via Cloud Player; downloads only via Windows AudibleSync.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 7,
+    "surprise": 6,
+    "usefulness": 6,
+    "social_momentum": 7,
+    "visual": 4,
+    "consequence": 5,
+    "discussion": 9,
+    "timeliness": 2
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50676723",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 1422,
+      "comments": 528
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Gmail ends 'Send as' for third-party addresses, Gmailify and POP fetch in January 2027",
+   "category": "CONSUMER TECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-27",
+   "original_source": "https://support.google.com/mail/answer/17101213",
+   "main_claim": "From January 2027 Gmail web/mobile stops sending from non-Google-hosted addresses; forwarding and IMAP keep working.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Announcement is months old; Google help page not opened.",
+   "potential_hook": "Gmail ends 'Send as' for third-party addresses, Gmailify and POP fetch in January 2027",
+   "target_audience": "global technology audience",
+   "uncertainty": "Announcement is months old; Google help page not opened.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "COMPANY-CLAIMED",
+   "latest_development": "From January 2027 Gmail web/mobile stops sending from non-Google-hosted addresses; forwarding and IMAP keep working.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "From January 2027 Gmail web/mobile stops sending from non-Google-hosted addresses; forwarding and IMAP keep working.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://support.google.com/mail/answer/17101213"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 7,
+    "surprise": 5,
+    "usefulness": 8,
+    "social_momentum": 6,
+    "visual": 3,
+    "consequence": 6,
+    "discussion": 7,
+    "timeliness": 4
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50681509",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 519,
+      "comments": 280
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "'Google account banned due to Gemini usage' — user fear of losing whole Google account over Gemini ToS flags",
+   "category": "AI",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T14:01:07+00:00",
+   "original_source": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "main_claim": "Anecdotal post about Gemini-triggered account bans and blast radius.",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Anecdote, no confirmation.",
+   "potential_hook": "'Google account banned due to Gemini usage' — user fear of losing whole Google account over Gemini T",
+   "target_audience": "global technology audience",
+   "uncertainty": "Anecdote, no confirmation.",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "SPECULATIVE",
+   "latest_development": "Anecdotal post about Gemini-triggered account bans and blast radius.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Anecdotal post about Gemini-triggered account bans and blast radius.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://twitter.com/complex_maths/status/2126864616538165581"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 6,
+    "surprise": 5,
+    "usefulness": 4,
+    "social_momentum": 5,
+    "visual": 2,
+    "consequence": 4,
+    "discussion": 7,
+    "timeliness": 8
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50687973",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 278,
+      "comments": 169
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Google Antigravity CLI 'custom-agent' consumes 4x quota per token (GitHub issue)",
+   "category": "AI",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T10:46:31+00:00",
+   "original_source": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "main_claim": "User-reported quota bug.",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Niche.",
+   "potential_hook": "Google Antigravity CLI 'custom-agent' consumes 4x quota per token (GitHub issue)",
+   "target_audience": "global technology audience",
+   "uncertainty": "Niche.",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "SPECULATIVE",
+   "latest_development": "User-reported quota bug.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "User-reported quota bug.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 2,
+    "surprise": 4,
+    "usefulness": 3,
+    "social_momentum": 5,
+    "visual": 1,
+    "consequence": 2,
+    "discussion": 5,
+    "timeliness": 8
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50686688",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 353,
+      "comments": 170
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Ice at Mars' north pole far cleaner than thought (~3% dust vs 25%)",
+   "category": "SPACE",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T12:55:00+00:00",
+   "original_source": "https://doi.org/10.1038/s44453-026-00054-9",
+   "main_claim": "UW study revises exposed north-polar ice dust content down.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "UW study revises exposed north-polar ice dust content down.",
+   "potential_hook": "Ice at Mars' north pole far cleaner than thought (~3% dust vs 25%)",
+   "target_audience": "global technology audience",
+   "uncertainty": "see research_pool.json",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "UW study revises exposed north-polar ice dust content down.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "UW study revises exposed north-polar ice dust content down.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://doi.org/10.1038/s44453-026-00054-9"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 4,
+    "surprise": 6,
+    "usefulness": 2,
+    "social_momentum": 2,
+    "visual": 7,
+    "consequence": 3,
+    "discussion": 3,
+    "timeliness": 5
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Tiny subsurface vibrations under airplane wings could delay turbulence and cut drag",
+   "category": "AVIATION",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T13:07:00+00:00",
+   "original_source": "https://doi.org/10.1103/766t-tqsy",
+   "main_claim": "'Super-resonance' and 'scatterless interference' phononic subsurfaces delay laminar-to-turbulent transition.",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Release language 'dramatically' is promotional.",
+   "potential_hook": "Tiny subsurface vibrations under airplane wings could delay turbulence and cut drag",
+   "target_audience": "global technology audience",
+   "uncertainty": "Release language 'dramatically' is promotional.",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "PRELIMINARY",
+   "latest_development": "'Super-resonance' and 'scatterless interference' phononic subsurfaces delay laminar-to-turbulent transition.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "'Super-resonance' and 'scatterless interference' phononic subsurfaces delay laminar-to-turbulent transition.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://doi.org/10.1103/766t-tqsy"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 5,
+    "surprise": 7,
+    "usefulness": 3,
+    "social_momentum": 2,
+    "visual": 6,
+    "consequence": 6,
+    "discussion": 4,
+    "timeliness": 5
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Black hole mergers may follow a simple maximum-entropy law",
+   "category": "SCIENCE",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T11:03:00+00:00",
+   "original_source": "https://doi.org/10.1103/hvp6-ydbq",
+   "main_claim": "Maximising entropy predicts remnant mass and spin.",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Maximising entropy predicts remnant mass and spin.",
+   "potential_hook": "Black hole mergers may follow a simple maximum-entropy law",
+   "target_audience": "global technology audience",
+   "uncertainty": "see research_pool.json",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "PRELIMINARY",
+   "latest_development": "Maximising entropy predicts remnant mass and spin.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Maximising entropy predicts remnant mass and spin.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://doi.org/10.1103/hvp6-ydbq"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 3,
+    "surprise": 6,
+    "usefulness": 1,
+    "social_momentum": 2,
+    "visual": 6,
+    "consequence": 2,
+    "discussion": 3,
+    "timeliness": 5
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Optical 'fingerprints' could identify atomic defects in h-BN for quantum light",
+   "category": "EMERGING TECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T11:26:00+00:00",
+   "original_source": "https://doi.org/10.1021/acs.nanolett.6c03684",
+   "main_claim": "Simulations predict fingerprints for 10 defects.",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Paper is from October.",
+   "potential_hook": "Optical 'fingerprints' could identify atomic defects in h-BN for quantum light",
+   "target_audience": "global technology audience",
+   "uncertainty": "Paper is from October.",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "PRELIMINARY",
+   "latest_development": "Simulations predict fingerprints for 10 defects.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Simulations predict fingerprints for 10 defects.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://doi.org/10.1021/acs.nanolett.6c03684"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 2,
+    "surprise": 3,
+    "usefulness": 1,
+    "social_momentum": 1,
+    "visual": 4,
+    "consequence": 2,
+    "discussion": 2,
+    "timeliness": 3
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Graph 'sandwich' conjecture (2004) solved",
+   "category": "SCIENCE",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T11:30:00+00:00",
+   "original_source": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+   "main_claim": "Long-standing graph sandwich conjecture proved.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "'Famous problem solved' class: would need paper + independent confirmation.",
+   "potential_hook": "Graph 'sandwich' conjecture (2004) solved",
+   "target_audience": "global technology audience",
+   "uncertainty": "'Famous problem solved' class: would need paper + independent confirmation.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Long-standing graph sandwich conjecture proved.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Long-standing graph sandwich conjecture proved.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 2,
+    "surprise": 5,
+    "usefulness": 1,
+    "social_momentum": 1,
+    "visual": 4,
+    "consequence": 2,
+    "discussion": 3,
+    "timeliness": 5
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Setting up Apple's new iOS 27 parental controls was 'an absolute bloody nightmare' (WIRED hands-on)",
+   "category": "CONSUMER TECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T10:30:00+00:00",
+   "original_source": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+   "main_claim": "Two months trying to set up iOS 27 kid controls with Apple's help.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Two months trying to set up iOS 27 kid controls with Apple's help.",
+   "potential_hook": "Setting up Apple's new iOS 27 parental controls was 'an absolute bloody nightmare' (WIRED hands-on)",
+   "target_audience": "global technology audience",
+   "uncertainty": "see research_pool.json",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Two months trying to set up iOS 27 kid controls with Apple's help.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Two months trying to set up iOS 27 kid controls with Apple's help.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 6,
+    "surprise": 4,
+    "usefulness": 6,
+    "social_momentum": 2,
+    "visual": 5,
+    "consequence": 3,
+    "discussion": 6,
+    "timeliness": 7
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "BMW says it skips CarPlay Ultra to keep user data in-house",
+   "category": "TRANSPORT & EVS",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-28T23:42:00+00:00",
+   "original_source": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+   "main_claim": "BMW's Claudia Maier (to Carsales): 'We want to keep the data [in-house]'; basic CarPlay/Android Auto stay.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "BMW's Claudia Maier (to Carsales): 'We want to keep the data [in-house]'; basic CarPlay/Android Auto stay.",
+   "potential_hook": "BMW says it skips CarPlay Ultra to keep user data in-house",
+   "target_audience": "global technology audience",
+   "uncertainty": "see research_pool.json",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "BMW's Claudia Maier (to Carsales): 'We want to keep the data [in-house]'; basic CarPlay/Android Auto stay.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "BMW's Claudia Maier (to Carsales): 'We want to keep the data [in-house]'; basic CarPlay/Android Auto stay.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 4,
+    "surprise": 3,
+    "usefulness": 3,
+    "social_momentum": 2,
+    "visual": 5,
+    "consequence": 3,
+    "discussion": 5,
+    "timeliness": 7
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": ">50% of WordPress sites run PHP that is end-of-life by January",
+   "category": "EMERGING TECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-29T01:14:32+00:00",
+   "original_source": "https://adamgreenough.net/blog/wordpress-php-versions/",
+   "main_claim": "Blog analysis of WordPress PHP version stats.",
+   "verification_status": "UNVERIFIED",
+   "why_it_matters": "Blog analysis of WordPress PHP version stats.",
+   "potential_hook": ">50% of WordPress sites run PHP that is end-of-life by January",
+   "target_audience": "global technology audience",
+   "uncertainty": "see research_pool.json",
+   "evidence_confidence": "LOW",
+   "already_covered": false,
+   "claim_status": "PRELIMINARY",
+   "latest_development": "Blog analysis of WordPress PHP version stats.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Blog analysis of WordPress PHP version stats.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://adamgreenough.net/blog/wordpress-php-versions/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 3,
+    "surprise": 4,
+    "usefulness": 3,
+    "social_momentum": 4,
+    "visual": 1,
+    "consequence": 4,
+    "discussion": 4,
+    "timeliness": 8
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50683972",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 206,
+      "comments": 97
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "PocketBase moves off GitHub",
+   "category": "EMERGING TECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-28T22:12:15+00:00",
+   "original_source": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "main_claim": "Open-source project leaves GitHub.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Niche.",
+   "potential_hook": "PocketBase moves off GitHub",
+   "target_audience": "global technology audience",
+   "uncertainty": "Niche.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "COMPANY-CLAIMED",
+   "latest_development": "Open-source project leaves GitHub.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Open-source project leaves GitHub.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://github.com/pocketbase/pocketbase/issues/7872"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 1,
+    "surprise": 3,
+    "usefulness": 1,
+    "social_momentum": 4,
+    "visual": 1,
+    "consequence": 1,
+    "discussion": 4,
+    "timeliness": 8
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50682659",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 371,
+      "comments": 190
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Q-Dir and DesktopOK Windows utilities compromised to push a Python RAT",
+   "category": "CYBERSECURITY",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-28T15:32:00+00:00",
+   "original_source": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-pytho",
+   "main_claim": "Supply-chain compromise of freeware utilities.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Supply-chain compromise of freeware utilities.",
+   "potential_hook": "Q-Dir and DesktopOK Windows utilities compromised to push a Python RAT",
+   "target_audience": "global technology audience",
+   "uncertainty": "see research_pool.json",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "INDEPENDENTLY REPORTED",
+   "latest_development": "Supply-chain compromise of freeware utilities.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Supply-chain compromise of freeware utilities.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-pytho"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 3,
+    "surprise": 4,
+    "usefulness": 4,
+    "social_momentum": 2,
+    "visual": 2,
+    "consequence": 4,
+    "discussion": 3,
+    "timeliness": 6
+   },
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Google Research DeepCrossAttention: comparable model quality up to 3x faster",
+   "category": "AI",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-27T23:06:29+00:00",
+   "original_source": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "main_claim": "Residual-connection change speeds training.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Before window; technical.",
+   "potential_hook": "Google Research DeepCrossAttention: comparable model quality up to 3x faster",
+   "target_audience": "global technology audience",
+   "uncertainty": "Before window; technical.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "COMPANY-CLAIMED",
+   "latest_development": "Residual-connection change speeds training.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Residual-connection change speeds training.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://research.google/blog/supercharging-transformer-residual-connections/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 3,
+    "surprise": 5,
+    "usefulness": 2,
+    "social_momentum": 5,
+    "visual": 3,
+    "consequence": 4,
+    "discussion": 4,
+    "timeliness": 3
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50672565",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 617,
+      "comments": 216
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  },
+  {
+   "headline": "Show HN: a tiny live replica of SFO airport",
+   "category": "CREATOR TECH",
+   "topic_type": "BREAKING",
+   "published_at": "2026-11-28T20:19:37+00:00",
+   "original_source": "https://tinysfo.com/",
+   "main_claim": "Live miniature visualisation of SFO traffic.",
+   "verification_status": "PARTLY VERIFIED",
+   "why_it_matters": "Could be a visual B-story; not verified.",
+   "potential_hook": "Show HN: a tiny live replica of SFO airport",
+   "target_audience": "global technology audience",
+   "uncertainty": "Could be a visual B-story; not verified.",
+   "evidence_confidence": "MEDIUM",
+   "already_covered": false,
+   "claim_status": "COMPANY-CLAIMED",
+   "latest_development": "Live miniature visualisation of SFO traffic.",
+   "audience_relevance": "global technology audience",
+   "practical_usefulness": "Live miniature visualisation of SFO traffic.",
+   "visual_potential": "headline/screenshot graphics",
+   "potential_controversy": "none noted",
+   "x_signal": {
+    "status": "NOT VERIFIED",
+    "posts": [],
+    "discussion_evidence": [
+     "https://tinysfo.com/"
+    ]
+   },
+   "scores": {
+    "broad_relevance": 4,
+    "surprise": 6,
+    "usefulness": 2,
+    "social_momentum": 5,
+    "visual": 9,
+    "consequence": 1,
+    "discussion": 4,
+    "timeliness": 8
+   },
+   "signals": [
+    {
+     "platform": "news",
+     "url": "https://news.ycombinator.com/item?id=50681616",
+     "title": "Hacker News thread",
+     "retrieved_at": "2026-11-29T15:50:00+00:00",
+     "access": "DIRECTLY OBSERVED",
+     "engagement": {
+      "basis": "observed",
+      "points": 520,
+      "comments": 156
+     }
+    }
+   ],
+   "hold_reason": "not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)"
+  }
+ ],
+ "candidate_shortfall_reason": "30 candidates in the 24-hour window (US Thanksgiving weekend); Black Friday deals, war and military items were excluded, and many are press-release reposts or previews (LOW).",
+ "factcheck": {
+  "story": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+  "date": "2026-11-29",
+  "claims": [
+   {
+    "id": "c1",
+    "text": "Cygnus XL is not designed to return: NASA says it will stay at the station until May 2027, then depart with several thousand pounds of disposal items and burn up during re-entry",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "2027-05",
+    "risk": "high",
+    "evidence": [
+     {
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-18",
+      "outlet": "NASA news release, 18 Nov 2026: NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch"
+     },
+     {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "kind": "news",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "Space.com (Mike Wall), 29 Nov 2026, updated 11 a.m. ET with the successful launch"
+     }
+    ],
+    "supporting_evidence": "NASA (18 Nov): 'The spacecraft is scheduled to remain at the orbiting laboratory until May 2027, then depart with several thousand pounds of disposal items and other unneeded cargo, burning up harmlessly during re-entry.' Space.com (29 Nov): 'will stay docked to the ISS until May 2027, when it will be loaded up with thousands of pounds of trash and sent to burn up in Earth's atmosphere ... Only Dragon is reusable.'",
+    "primary_source": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+    "source_title": "NASA news release, 18 Nov 2026: NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch",
+    "supporting_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "source_date": "2026-11-18",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "announcement",
+    "corroboration": "Space.com's independent launch report (29 Nov 2026) gives the same May 2027 departure and burn-up plan.",
+    "limitations": "A plan, not an outcome: the departure date can move; 'May 2027' is NASA's schedule as of 18-29 Nov 2026."
+   },
+   {
+    "id": "c2",
+    "text": "Northrop Grumman's Cygnus XL, the larger, more cargo-capable Cygnus, launched on Sunday 29 Nov 2026 carrying about 11,000 pounds of science and cargo",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "2026-11-29",
+    "risk": "high",
+    "evidence": [
+     {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "NASA Space Station blog, 29 Nov 2026 11:19 a.m. EST: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew"
+     },
+     {
+      "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-24",
+      "outlet": "NASA, 24 Nov 2026: NASA's Northrop Grumman CRS-25 Mission Overview"
+     },
+     {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "kind": "news",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "Space.com (Mike Wall), 29 Nov 2026, updated 11 a.m. ET with the successful launch"
+     }
+    ],
+    "supporting_evidence": "NASA (29 Nov): 'At 10:47 a.m. EST, approximately 11,000 pounds of scientific investigations and cargo launched to the International Space Station aboard Northrop Grumman's Cygnus XL spacecraft'. NASA overview (24 Nov): 'the third flight of the company's Cygnus XL, the larger, more cargo-capable version of the company's solar-powered spacecraft.' Space.com: 'launched more than 5 tons of cargo ... Everything went well.'",
+    "primary_source": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+    "source_title": "NASA Space Station blog, 29 Nov 2026 11:19 a.m. EST: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+    "supporting_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "source_date": "2026-11-29",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "demonstrated achievement",
+    "corroboration": "Space.com (29 Nov) independently reports the 10:47 a.m. EST liftoff and 'more than 5 tons of cargo'; Northrop Grumman's NG-25 page gives the same 11,000 pounds.",
+    "limitations": "Cargo mass is NASA's approximate figure; Space.com says Cygnus XL carries 'about 30%' more than the previous version, NASA only 'more cargo-capable', so no percentage is used on air."
+   },
+   {
+    "id": "c3",
+    "text": "The spacecraft is named the S.S. James 'Jim' A. Lovell, after the Apollo 13 commander",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "2026-11-29",
+    "risk": "low",
+    "evidence": [
+     {
+      "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-10",
+      "outlet": "Northrop Grumman: NASA Commercial Resupply Mission NG-25 (page dated 10 Nov 2026)"
+     },
+     {
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-18",
+      "outlet": "NASA news release, 18 Nov 2026: NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch"
+     },
+     {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "kind": "news",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "Space.com (Mike Wall), 29 Nov 2026, updated 11 a.m. ET with the successful launch"
+     }
+    ],
+    "supporting_evidence": "NASA (18 Nov): 'Northrop Grumman named the spacecraft the S.S. James “Jim” A. Lovell in honor of the former NASA astronaut. Lovell flew four missions, including ... the Apollo 13 mission around the Moon.' Northrop Grumman: 'Meet NG-25: The S.S. James “Jim” A. Lovell'. Space.com: 'It's called the S.S. James \"Jim\" A. Lovell'.",
+    "primary_source": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+    "source_title": "Northrop Grumman: NASA Commercial Resupply Mission NG-25 (page dated 10 Nov 2026)",
+    "supporting_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "source_date": "2026-11-10",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "announcement",
+    "corroboration": "NASA's release and Space.com's 29 Nov report independently confirm the name.",
+    "limitations": "None material; naming is the company's own decision."
+   },
+   {
+    "id": "c4",
+    "text": "On Apollo 13 (April 1970), after an oxygen tank exploded, the crew survived using the lunar module Aquarius as a lifeboat; the lunar module was built by Grumman",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "1970-04-13",
+    "risk": "low",
+    "evidence": [
+     {
+      "url": "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/",
+      "kind": "reference",
+      "access": "opened",
+      "date": "2020-04-06",
+      "outlet": "NASA history: Apollo 13, The Successful Failure (6 Apr 2020)"
+     },
+     {
+      "url": "https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/",
+      "kind": "reference",
+      "access": "opened",
+      "date": "2018-01-22",
+      "outlet": "NASA history: 50 Years Ago, The Apollo Lunar Module (22 Jan 2018)"
+     },
+     {
+      "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-10",
+      "outlet": "Northrop Grumman: NASA Commercial Resupply Mission NG-25 (page dated 10 Nov 2026)"
+     }
+    ],
+    "supporting_evidence": "NASA (Apollo 13, The Successful Failure): 'the explosion of oxygen tank number two ... The immediate response plan was to enter what was known as “lifeboat mode.” Here, the lunar module, Aquarius became central ... Aquarius' full oxygen tank and descent engine both proved critical in keeping the crew alive and returning them to Earth.' NASA (Apollo Lunar Module): 'Lunar Module (LM), built by the Grumman Corporation in Bethpage, NY'. Northrop Grumman: 'the crew used the Northrop Grumman-built lunar module as a lifeboat'.",
+    "primary_source": "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/",
+    "source_title": "NASA history: Apollo 13, The Successful Failure (6 Apr 2020)",
+    "supporting_source": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+    "source_date": "2020-04-06",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "historical fact",
+    "corroboration": "Two NASA history pages (independent of the company) confirm the lifeboat role and that Grumman built the lunar module; Northrop Grumman's page says the same.",
+    "limitations": "Historical; 'Grumman' was Grumman Aircraft Engineering Corporation, which later became part of Northrop Grumman (company page wording 'Northrop Grumman-built')."
+   },
+   {
+    "id": "c5",
+    "text": "Cygnus is uncrewed and flies an autonomous rendezvous to a station that travels at about five miles per second",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "2026-11-29",
+    "risk": "low",
+    "evidence": [
+     {
+      "url": "https://www.northropgrumman.com/what-we-do/space/spacecraft/cygnus",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-10",
+      "outlet": "Northrop Grumman: Cygnus Spacecraft (page dated 10 Nov 2026)"
+     },
+     {
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "kind": "reference",
+      "access": "opened",
+      "date": "2024-07-16",
+      "outlet": "NASA: Space Station Facts and Figures (updated 16 Jul 2024)"
+     },
+     {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "kind": "news",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "Space.com (Mike Wall), 29 Nov 2026, updated 11 a.m. ET with the successful launch"
+     }
+    ],
+    "supporting_evidence": "Northrop Grumman (Cygnus): 'guidance and navigation components that allow for fully autonomous rendezvous operations'. Space.com: 'Northrop Grumman's robotic Cygnus XL freighter'. NASA facts: 'traveling at a speed of five miles per second, orbiting Earth about every 90 minutes.'",
+    "primary_source": "https://www.northropgrumman.com/what-we-do/space/spacecraft/cygnus",
+    "source_title": "Northrop Grumman: Cygnus Spacecraft (page dated 10 Nov 2026)",
+    "supporting_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "source_date": "2026-11-10",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "demonstrated achievement",
+    "corroboration": "NASA's station facts (speed) and Space.com (robotic freighter) independently support the two halves; autonomy is Northrop Grumman's description of its own avionics.",
+    "limitations": "'Five miles a second' is NASA's rounded figure; the final metres are flown under crew and ground oversight before capture."
+   },
+   {
+    "id": "c6",
+    "text": "After it arrives, astronauts capture Cygnus with the station's Canadarm2 robotic arm, then ground controllers install it on the Unity module",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "2026-12-01",
+    "risk": "high",
+    "evidence": [
+     {
+      "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-24",
+      "outlet": "NASA, 24 Nov 2026: NASA's Northrop Grumman CRS-25 Mission Overview"
+     },
+     {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "kind": "news",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "Space.com (Mike Wall), 29 Nov 2026, updated 11 a.m. ET with the successful launch"
+     }
+    ],
+    "supporting_evidence": "NASA overview: 'astronauts aboard the space station will use the Canadarm2 to grapple the spacecraft before ground controllers robotically install it to the Unity module's Earth-facing port'. Space.com: 'will capture Cygnus using the station's Canadarm2 robotic arm'.",
+    "primary_source": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+    "source_title": "NASA, 24 Nov 2026: NASA's Northrop Grumman CRS-25 Mission Overview",
+    "supporting_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "source_date": "2026-11-24",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "announcement",
+    "corroboration": "Space.com (29 Nov) describes the same capture plan independently.",
+    "limitations": "The capture has not happened yet; it is the planned procedure."
+   },
+   {
+    "id": "c7",
+    "text": "The 29 Nov launch went to plan and Cygnus XL was deployed into orbit on schedule",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "2026-11-29",
+    "risk": "high",
+    "evidence": [
+     {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "NASA Space Station blog, 29 Nov 2026 11:19 a.m. EST: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew"
+     },
+     {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "kind": "news",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "Space.com (Mike Wall), 29 Nov 2026, updated 11 a.m. ET with the successful launch"
+     }
+    ],
+    "supporting_evidence": "NASA (29 Nov): 'approximately 11,000 pounds of scientific investigations and cargo launched ... aboard Northrop Grumman's Cygnus XL'. Space.com (29 Nov): 'Everything went well ... the rocket's upper stage deployed Cygnus XL into low Earth orbit a little less than 15 minutes after liftoff, also on schedule.'",
+    "primary_source": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+    "source_title": "NASA Space Station blog, 29 Nov 2026 11:19 a.m. EST: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+    "supporting_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "source_date": "2026-11-29",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "demonstrated achievement",
+    "corroboration": "NASA's launch post and Space.com's independent report agree.",
+    "limitations": "Solar-array deployment and later engine burns were not confirmed in the sources read at 16:55 UTC; the script claims only orbit."
+   },
+   {
+    "id": "c8",
+    "text": "If all goes to plan, astronauts Jessica Watkins and Luke Delaney will capture Cygnus on Tuesday 1 Dec 2026",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "2026-12-01",
+    "risk": "high",
+    "evidence": [
+     {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "NASA Space Station blog, 29 Nov 2026 11:19 a.m. EST: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew"
+     },
+     {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "kind": "news",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "Space.com (Mike Wall), 29 Nov 2026, updated 11 a.m. ET with the successful launch"
+     }
+    ],
+    "supporting_evidence": "NASA (29 Nov): 'NASA astronauts Jessica Watkins and Luke Delaney will capture Cygnus using the station's Canadarm2 robotic arm at approximately 2:35 a.m.' (Tuesday, Dec. 1). Space.com: 'The Cygnus will arrive at the ISS on Tuesday (Dec. 1), if all goes according to plan.'",
+    "primary_source": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+    "source_title": "NASA Space Station blog, 29 Nov 2026 11:19 a.m. EST: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+    "supporting_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "source_date": "2026-11-29",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "forecast",
+    "corroboration": "NASA's schedule and Space.com's report agree on Tuesday 1 Dec.",
+    "limitations": "A schedule: rendezvous problems or station priorities can delay capture; re-check before recording."
+   },
+   {
+    "id": "c9",
+    "text": "The station has a crew of seven (Expedition 75), whom Cygnus helps supply alongside other cargo ships",
+    "status": "CONFIRMED",
+    "in_script": true,
+    "central": true,
+    "retrieved_at": "2026-11-29T16:50:00+00:00",
+    "event_date": "2026-11-24",
+    "risk": "high",
+    "evidence": [
+     {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/",
+      "kind": "primary",
+      "access": "opened",
+      "date": "2026-11-24",
+      "outlet": "NASA Space Station blog, 24 Nov 2026: Crew Awaits Thanksgiving Day Delivery as Another Cargo Craft Nears Launch"
+     },
+     {
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "kind": "reference",
+      "access": "opened",
+      "date": "2024-07-16",
+      "outlet": "NASA: Space Station Facts and Figures (updated 16 Jul 2024)"
+     },
+     {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "kind": "news",
+      "access": "opened",
+      "date": "2026-11-29",
+      "outlet": "Space.com (Mike Wall), 29 Nov 2026, updated 11 a.m. ET with the successful launch"
+     }
+    ],
+    "supporting_evidence": "NASA (24 Nov): 'the seven Expedition 75 crew members stayed busy on Tuesday'. NASA facts: 'An international crew of seven people live and work'. Space.com: 'Cygnus XL is one of four robotic resupply vehicles that currently service the ISS'. NASA overview: 'In addition to food, supplies, and equipment for the crew'.",
+    "primary_source": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/",
+    "source_title": "NASA Space Station blog, 24 Nov 2026: Crew Awaits Thanksgiving Day Delivery as Another Cargo Craft Nears Launch",
+    "supporting_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "source_date": "2026-11-24",
+    "confidence": "HIGH",
+    "access": "opened",
+    "quote": false,
+    "wording_verified": true,
+    "classification": "official statistic",
+    "corroboration": "Space.com (29 Nov) confirms Cygnus is one of four resupply vehicles; crew size from two NASA pages.",
+    "limitations": "Crew size changes with handovers; the script says 'helps supply' because Progress, HTV-X and Dragon also resupply the station."
+   }
+  ]
+ },
+ "access_limits": [
+  "NASA, Northrop Grumman and Space.com pages opened directly; NASASpaceflight.com and Spaceflight Now 403; x.com not read."
+ ],
+ "verification": "tiered",
+ "content_format": "E",
+ "visual_suggestions": [
+  "NASA photo or video of the 29 Nov Falcon 9 / Cygnus XL launch (NASA media usage guidelines; credit NASA)",
+  "NASA archive image of Apollo 13's Aquarius lunar module (credit NASA)",
+  "NASA imagery of an earlier Cygnus being captured by Canadarm2 (credit NASA; label as an earlier mission)",
+  "Own graphic: '5 MILES / SECOND' with a moving station dot",
+  "Own graphic: calendar 'TUE 1 DEC: CAPTURE' and 'MAY 2027: BURN-UP'"
+ ],
+ "storyboard": [
+  {
+   "line": "This spaceship is built never to come home.",
+   "start_s": 0.0,
+   "end_s": 3.6,
+   "treatment": "talking-head",
+   "footage": "Creator to camera, chest-up, slight head tilt",
+   "on_screen_text": "BUILT NEVER TO COME HOME",
+   "motion_graphics": "Text punches in",
+   "transition": "Cut",
+   "sfx": "Low hit",
+   "source_licensing": "Creator footage (own)"
+  },
+  {
+   "line": "Northrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies.",
+   "start_s": 3.6,
+   "end_s": 9.0,
+   "treatment": "b-roll",
+   "footage": "NASA imagery of the 29 Nov 2026 Falcon 9 / Cygnus XL (NG-25) launch from Cape Canaveral",
+   "on_screen_text": "CYGNUS XL · ~11,000 LB",
+   "motion_graphics": "Slow push-in; label",
+   "transition": "Cut",
+   "sfx": "Rumble swell",
+   "source_licensing": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)"
+  },
+  {
+   "line": "It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module.",
+   "start_s": 9.0,
+   "end_s": 15.4,
+   "treatment": "split",
+   "footage": "Left: creator; right: NASA archive photo of Apollo 13's lunar module Aquarius",
+   "on_screen_text": "S.S. JIM LOVELL",
+   "motion_graphics": "Name card slides in",
+   "transition": "Slide",
+   "sfx": "Soft whoosh",
+   "source_licensing": "Creator footage (own) + NASA archive image, credited (public-record)"
+  },
+  {
+   "line": "Unpiloted, it must reach a station moving five miles a second.",
+   "start_s": 15.4,
+   "end_s": 20.4,
+   "treatment": "graphic",
+   "footage": "Own graphic: station dot circling Earth with a speed counter",
+   "on_screen_text": "5 MILES / SECOND",
+   "motion_graphics": "Counter ticks up",
+   "transition": "Cut",
+   "sfx": "Tick",
+   "source_licensing": "Own graphics (data: NASA)"
+  },
+  {
+   "line": "It flies itself close; then a robotic arm grabs it.",
+   "start_s": 20.4,
+   "end_s": 25.0,
+   "treatment": "b-roll",
+   "footage": "NASA imagery of an earlier Cygnus being grappled by Canadarm2, labelled 'earlier mission'",
+   "on_screen_text": "THE ARM CATCHES IT",
+   "motion_graphics": "Highlight circle on the arm",
+   "transition": "Cut",
+   "sfx": "Mechanical click",
+   "source_licensing": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)"
+  },
+  {
+   "line": "It reached orbit on time; if all goes well, the catch is Tuesday.",
+   "start_s": 25.0,
+   "end_s": 31.0,
+   "treatment": "graphic",
+   "footage": "Own graphic: 'IN ORBIT ✓' then 'TUE 1 DEC: CAPTURE?'",
+   "on_screen_text": "IN ORBIT · TUESDAY",
+   "motion_graphics": "Check mark, then question mark",
+   "transition": "Cut",
+   "sfx": "Soft ping",
+   "source_licensing": "Own graphics (data: NASA, Space.com)"
+  },
+  {
+   "line": "Next May, it leaves full of trash and burns up.",
+   "start_s": 31.0,
+   "end_s": 35.6,
+   "treatment": "b-roll",
+   "footage": "NASA imagery of a Cygnus departing the station (earlier mission, labelled)",
+   "on_screen_text": "MAY 2027: BURNS UP",
+   "motion_graphics": "Slow drift out",
+   "transition": "Cross-dissolve",
+   "sfx": "Low whoosh",
+   "source_licensing": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)"
+  },
+  {
+   "line": "Lovell's lifeboat brought three home; this one helps supply seven crew.",
+   "start_s": 35.6,
+   "end_s": 40.6,
+   "treatment": "talking-head",
+   "footage": "Creator to camera, slower, warm",
+   "on_screen_text": "3 HOME · 7 SUPPLIED",
+   "motion_graphics": "Music dips",
+   "transition": "Cut",
+   "sfx": "None",
+   "source_licensing": "Creator footage (own)"
+  },
+  {
+   "line": "I break down launch engineering; I'm tracking Tuesday's catch.",
+   "start_s": 40.6,
+   "end_s": 44.8,
+   "treatment": "talking-head",
+   "footage": "Creator to camera, small smile",
+   "on_screen_text": "TUESDAY: THE CATCH",
+   "motion_graphics": "End card hold 1 s",
+   "transition": "Cut to end card",
+   "sfx": "Soft resolve",
+   "source_licensing": "Creator footage (own)"
+  }
+ ],
+ "recording_v9": {
+  "opening_expression": "Slight head tilt and a small frown on 'never', as if it makes no sense.",
+  "emphasis": [
+   "never",
+   "bigger",
+   "Jim Lovell",
+   "five miles a second",
+   "robotic arm",
+   "burns up",
+   "three home"
+  ],
+  "pauses": [
+   "after 'Unpiloted'",
+   "before 'Next May'",
+   "before the last line"
+  ],
+  "pronunciation": [
+   "Cygnus: SIG-nus",
+   "Lovell: luh-VELL",
+   "Grumman: GRUM-un",
+   "11,000: eleven thousand"
+  ],
+  "framing": "Vertical 9:16, chest-up medium close-up, eyes on the upper third; headroom for text; plain background.",
+  "pace": "Natural and clear (about 140 words per minute); slow down on the lifeboat line.",
+  "gestures": "Open palm pushing away on 'never'; hand sweep on 'five miles a second'; closing hand on 'grabs it'; soft nod on 'three home'."
+ },
+ "music": {
+  "style": "Warm, spacious ambient electronic bed, about 80-90 BPM, no lyrics",
+  "track_suggestion": "Search your licensed library for 'calm space ambient pulse' (YouTube Audio Library free, or Epidemic Sound / Artlist if subscribed). No specific track is claimed as licensed.",
+  "licensing": "Use only a track your account is licensed to use on Instagram; keep the licence record",
+  "opening_cue": "Bed starts under the first word, low",
+  "beat_changes": [
+   "Lift on the launch line",
+   "Drop to near-silence on 'Unpiloted'",
+   "Swell on 'burns up'"
+  ],
+  "sfx": [
+   "Low hit on the hook",
+   "Rumble on the launch",
+   "Mechanical click on the arm",
+   "Soft resolve at the end"
+  ],
+  "dialogue_music_balance": "Dialogue normalised to about -14 LUFS; music around -27 dB under speech, up to about -20 dB in gaps",
+  "ending_cue": "Clean resolve on 'catch', 1 s tail"
+ },
+ "distribution": {
+  "cover_headline": "Built never to come home",
+  "thumbnail_concept": "Creator beside a Cygnus image with a small Apollo 13 patch; bold 'NEVER COMING HOME'",
+  "posting_angle": "A routine cargo launch told through Apollo 13's commander and the ship's planned burn-up",
+  "engagement_question": "Would you name a spaceship that burns up after a hero who made it home?"
+ },
+ "production_handoff": {
+  "pipeline": [
+   "GitHub editing tools",
+   "saved references",
+   "creative analysis",
+   "transcript-based storyboard",
+   "editing",
+   "audio restoration",
+   "music",
+   "color grading",
+   "4K rendering",
+   "QC"
+  ],
+  "output_resolution": "2160x3840",
+  "audio": "Denoise and de-reverb dialogue, gentle compression, normalise to -14 LUFS with -1.5 dB true peak; tighten pauses over 0.45 s without clipping words",
+  "captions": "Word-level burned-in captions from captions.txt, 2-5 words per line; highlight 'never', 'Lovell' and 'burns up'; keep clear of the bottom UI",
+  "broll_list": [
+   "NASA NG-25 launch imagery (credited)",
+   "NASA Apollo 13 Aquarius archive (credited)",
+   "NASA earlier-Cygnus Canadarm2 capture and departure imagery (credited, labelled 'earlier mission')",
+   "Own graphics: speed counter, calendar"
+  ],
+  "notes": "Use NASA imagery only (no SpaceX or Northrop Grumman logos implying endorsement); label any earlier-mission footage; no invented renders."
+ },
+ "editorial": {
+  "kind": "short",
+  "payoff": "Some of spaceflight's most important machines are built to disappear: Lovell's lifeboat brought three people home, and the ship carrying his name keeps a crew of seven supplied, then burns up with their trash.",
+  "hook_promise": "Why a brand-new spaceship is deliberately built never to come home, and what that has to do with Apollo 13.",
+  "payoff_decided_before_hook": true,
+  "layers": {
+   "pattern_interruption": {
+    "sentences": [
+     1
+    ],
+    "how": "Opens on a contradiction: a spaceship deliberately built not to return."
+   },
+   "bold_claim": {
+    "sentences": [
+     1
+    ],
+    "how": "States outright that the ship is designed never to come home; NASA's disposal plan backs it.",
+    "claims": [
+     "c1"
+    ]
+   },
+   "credibility": {
+    "sentences": [
+     2,
+     3
+    ],
+    "how": "Names the builder and the mission's NASA-confirmed cargo, then the Apollo 13 record from NASA history.",
+    "claims": [
+     "c2",
+     "c4"
+    ]
+   },
+   "numerical_specificity": {
+    "sentences": [
+     2,
+     4
+    ],
+    "how": "About 11,000 pounds of supplies; a station moving five miles a second.",
+    "claims": [
+     "c2",
+     "c5"
+    ]
+   },
+   "curiosity_gap": {
+    "sentences": [
+     1,
+     3
+    ],
+    "how": "Why build a ship never to return, and why name it after Lovell? Both open loops resolve in sentences 7-8."
+   },
+   "protagonist": {
+    "sentences": [
+     2
+    ],
+    "how": "Northrop Grumman's Cygnus XL team and the ship itself carry the story; Lovell is the human thread."
+   },
+   "ambition": {
+    "sentences": [
+     2
+    ],
+    "how": "A bigger, more cargo-capable Cygnus built to haul more to the station per flight."
+   },
+   "impossible_challenge": {
+    "sentences": [
+     4
+    ],
+    "how": "No pilot aboard, yet it must meet a target moving five miles every second."
+   },
+   "conflict_stakes": {
+    "sentences": [
+     3,
+     4
+    ],
+    "how": "Survival stakes from Apollo 13, and the hard physics of catching a fast-moving station."
+   },
+   "mechanism": {
+    "sentences": [
+     5
+    ],
+    "how": "How it works: autonomous approach, then capture by the station's robotic arm."
+   },
+   "unexpected_revelation": {
+    "sentences": [
+     3,
+     7
+    ],
+    "how": "The Apollo 13 lifeboat came from the same company line; and the ship leaves full of trash to burn up."
+   },
+   "verified_result": {
+    "sentences": [
+     6
+    ],
+    "how": "It reached orbit on schedule (NASA and Space.com).",
+    "claims": [
+     "c7"
+    ]
+   },
+   "future_prediction": {
+    "sentences": [
+     6
+    ],
+    "how": "Conditional: 'if all goes well', capture on Tuesday."
+   },
+   "payoff": {
+    "sentences": [
+     8
+    ],
+    "how": "Lovell's lifeboat brought three people home; his namesake's job is to keep seven people supplied, then disappear."
+   },
+   "follower_conversion": {
+    "sentences": [
+     9
+    ],
+    "how": "A distinctive promise (launch engineering explained) plus a tracked follow-up on Tuesday's capture."
+   }
+  },
+  "curiosity_renewals": [
+   {
+    "sentence": 3,
+    "type": "turning point"
+   },
+   {
+    "sentence": 4,
+    "type": "unexpected obstacle"
+   },
+   {
+    "sentence": 7,
+    "type": "result that challenges expectations"
+   }
+  ],
+  "future": {
+   "proven": "Cygnus XL launched on 29 Nov 2026 and reached orbit on schedule (NASA, Space.com).",
+   "unsolved": "The rendezvous and capture have not happened yet; solar-array deployment was not confirmed in the sources read.",
+   "next_milestone": "Canadarm2 capture by Jessica Watkins and Luke Delaney, about 2:35 a.m. EST Tuesday 1 Dec 2026 (13:05 IST).",
+   "success_looks_like": "Capture and installation on Unity's Earth-facing port, then about 11,000 pounds unloaded for the crew.",
+   "could_prevent": "A rendezvous or engine problem, a station scheduling conflict, or weather-free but orbital-traffic delays could push the capture."
+  },
+  "series": "How They Actually Did It",
+  "return_reason": "I explain the engineering behind launches and technology headlines in under a minute, then come back with what actually happened.",
+  "next_loop": {
+   "opens": "Did Tuesday's robotic-arm capture of Cygnus XL go to plan?",
+   "tracked": true
+  },
+  "gates": {
+   "uniqueness": {
+    "pass": true,
+    "evidence": "Most launch coverage reports liftoff; sentences 3, 7 and 8 connect the Apollo 13 lifeboat and the ship's planned burn-up into one insight about disposable machines."
+   },
+   "curiosity_continuity": {
+    "pass": true,
+    "evidence": "The loop opened in sentence 1 is renewed by the name twist (3), the no-pilot obstacle (4) and the trash revelation (7) before closing in 8."
+   },
+   "proof_before_prediction": {
+    "pass": true,
+    "evidence": "Sentence 6 states the verified orbit result first and only then the conditional 'if all goes well' Tuesday capture; every fact maps to claims c1-c9."
+   },
+   "hook_payoff_alignment": {
+    "pass": true,
+    "evidence": "The hook promises a ship built never to come home; sentences 7-8 explain it burns up with trash and why that matters, contrasting Lovell's lifeboat."
+   },
+   "audience_loyalty": {
+    "pass": true,
+    "evidence": "Sentence 9 gives a specific identity (launch engineering explained) and a tracked follow-up on Tuesday's capture, registered with next_loop.tracked true."
+   },
+   "professional_storytelling": {
+    "pass": true,
+    "evidence": "Short spoken sentences, a human thread (Lovell), a controlled reveal order (name, challenge, mechanism, result, twist) and closure in sentence 8."
+   }
+  },
+  "revision_log": [
+   {
+    "weakness": "First draft ran 153 words and about 69 seconds, far over the 45-second limit, with the oxygen-tank backstory and crew names spelled out.",
+    "change": "Cut to 98 words and 44.8 seconds: merged the name and Apollo 13 lines, moved crew names to the caption, kept every attribution."
+   },
+   {
+    "weakness": "Draft said 'this ship keeps seven crew supplied', implying Cygnus alone sustains the station.",
+    "change": "Rewrote to 'helps supply seven crew', since Progress, HTV-X and Dragon also resupply the station (Space.com)."
+   },
+   {
+    "weakness": "Ambition layer was only implied by the name 'XL'.",
+    "change": "Added 'bigger' in sentence 2, backed by NASA's 'larger, more cargo-capable version', and dropped an unsupported '30% more' figure."
+   }
+  ],
+  "spoken_review": "Read aloud twice at a natural pace: sentence 3 needs a breath before 'whose'; 'Unpiloted' lands better with a short pause after it; the semicolons in 5, 6 and 8 work as half-second beats; nothing trips.",
+  "limitations": [
+   "Capture is scheduled for 1 Dec 2026 and has not happened; re-check NASA's station blog before recording.",
+   "NASASpaceflight.com and Spaceflight Now returned HTTP 403, so the independent launch confirmation is Space.com alone.",
+   "x.com was not read; X signal NOT VERIFIED and engagement metrics UNKNOWN.",
+   "Northrop Grumman's 'autonomous rendezvous' is the company's description of its own avionics."
+  ],
+  "window_mode": "last_24h"
+ }
+}

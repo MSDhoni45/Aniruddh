@@ -1,0 +1,439 @@
+{
+  "schema_version": "v10",
+  "date": "2026-11-29",
+  "slug": "cygnus-xl-jim-lovell-launch",
+  "topic": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+  "verification_status": "VERIFIED",
+  "verification_report": null,
+  "recording_status": "AWAITING ORIGINAL RECORDING",
+  "approved_script": "This spaceship is built never to come home.\n\nNorthrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies.\n\nIt's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module.\n\nUnpiloted, it must reach a station moving five miles a second.\n\nIt flies itself close; then a robotic arm grabs it.\n\nIt reached orbit on time; if all goes well, the catch is Tuesday.\n\nNext May, it leaves full of trash and burns up.\n\nLovell's lifeboat brought three home; this one helps supply seven crew.\n\nI break down launch engineering; I'm tracking Tuesday's catch.",
+  "transcript": [
+    {
+      "line": "This spaceship is built never to come home.",
+      "start_s": 0.0,
+      "end_s": 3.6
+    },
+    {
+      "line": "Northrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies.",
+      "start_s": 3.6,
+      "end_s": 9.0
+    },
+    {
+      "line": "It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module.",
+      "start_s": 9.0,
+      "end_s": 15.4
+    },
+    {
+      "line": "Unpiloted, it must reach a station moving five miles a second.",
+      "start_s": 15.4,
+      "end_s": 20.4
+    },
+    {
+      "line": "It flies itself close; then a robotic arm grabs it.",
+      "start_s": 20.4,
+      "end_s": 25.0
+    },
+    {
+      "line": "It reached orbit on time; if all goes well, the catch is Tuesday.",
+      "start_s": 25.0,
+      "end_s": 31.0
+    },
+    {
+      "line": "Next May, it leaves full of trash and burns up.",
+      "start_s": 31.0,
+      "end_s": 35.6
+    },
+    {
+      "line": "Lovell's lifeboat brought three home; this one helps supply seven crew.",
+      "start_s": 35.6,
+      "end_s": 40.6
+    },
+    {
+      "line": "I break down launch engineering; I'm tracking Tuesday's catch.",
+      "start_s": 40.6,
+      "end_s": 44.8
+    }
+  ],
+  "storyboard": [
+    {
+      "line": "This spaceship is built never to come home.",
+      "start_s": 0.0,
+      "end_s": 3.6,
+      "treatment": "talking-head",
+      "footage": "Creator to camera, chest-up, slight head tilt",
+      "on_screen_text": "BUILT NEVER TO COME HOME",
+      "motion_graphics": "Text punches in",
+      "transition": "Cut",
+      "sfx": "Low hit",
+      "source_licensing": "Creator footage (own)",
+      "rights": "own"
+    },
+    {
+      "line": "Northrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies.",
+      "start_s": 3.6,
+      "end_s": 9.0,
+      "treatment": "b-roll",
+      "footage": "NASA imagery of the 29 Nov 2026 Falcon 9 / Cygnus XL (NG-25) launch from Cape Canaveral",
+      "on_screen_text": "CYGNUS XL · ~11,000 LB",
+      "motion_graphics": "Slow push-in; label",
+      "transition": "Cut",
+      "sfx": "Rumble swell",
+      "source_licensing": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)",
+      "rights": "editorial-press"
+    },
+    {
+      "line": "It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module.",
+      "start_s": 9.0,
+      "end_s": 15.4,
+      "treatment": "split",
+      "footage": "Left: creator; right: NASA archive photo of Apollo 13's lunar module Aquarius",
+      "on_screen_text": "S.S. JIM LOVELL",
+      "motion_graphics": "Name card slides in",
+      "transition": "Slide",
+      "sfx": "Soft whoosh",
+      "source_licensing": "Creator footage (own) + NASA archive image, credited (public-record)",
+      "rights": "own"
+    },
+    {
+      "line": "Unpiloted, it must reach a station moving five miles a second.",
+      "start_s": 15.4,
+      "end_s": 20.4,
+      "treatment": "graphic",
+      "footage": "Own graphic: station dot circling Earth with a speed counter",
+      "on_screen_text": "5 MILES / SECOND",
+      "motion_graphics": "Counter ticks up",
+      "transition": "Cut",
+      "sfx": "Tick",
+      "source_licensing": "Own graphics (data: NASA)",
+      "rights": "own-graphics"
+    },
+    {
+      "line": "It flies itself close; then a robotic arm grabs it.",
+      "start_s": 20.4,
+      "end_s": 25.0,
+      "treatment": "b-roll",
+      "footage": "NASA imagery of an earlier Cygnus being grappled by Canadarm2, labelled 'earlier mission'",
+      "on_screen_text": "THE ARM CATCHES IT",
+      "motion_graphics": "Highlight circle on the arm",
+      "transition": "Cut",
+      "sfx": "Mechanical click",
+      "source_licensing": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)",
+      "rights": "editorial-press"
+    },
+    {
+      "line": "It reached orbit on time; if all goes well, the catch is Tuesday.",
+      "start_s": 25.0,
+      "end_s": 31.0,
+      "treatment": "graphic",
+      "footage": "Own graphic: 'IN ORBIT ✓' then 'TUE 1 DEC: CAPTURE?'",
+      "on_screen_text": "IN ORBIT · TUESDAY",
+      "motion_graphics": "Check mark, then question mark",
+      "transition": "Cut",
+      "sfx": "Soft ping",
+      "source_licensing": "Own graphics (data: NASA, Space.com)",
+      "rights": "own-graphics"
+    },
+    {
+      "line": "Next May, it leaves full of trash and burns up.",
+      "start_s": 31.0,
+      "end_s": 35.6,
+      "treatment": "b-roll",
+      "footage": "NASA imagery of a Cygnus departing the station (earlier mission, labelled)",
+      "on_screen_text": "MAY 2027: BURNS UP",
+      "motion_graphics": "Slow drift out",
+      "transition": "Cross-dissolve",
+      "sfx": "Low whoosh",
+      "source_licensing": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)",
+      "rights": "editorial-press"
+    },
+    {
+      "line": "Lovell's lifeboat brought three home; this one helps supply seven crew.",
+      "start_s": 35.6,
+      "end_s": 40.6,
+      "treatment": "talking-head",
+      "footage": "Creator to camera, slower, warm",
+      "on_screen_text": "3 HOME · 7 SUPPLIED",
+      "motion_graphics": "Music dips",
+      "transition": "Cut",
+      "sfx": "None",
+      "source_licensing": "Creator footage (own)",
+      "rights": "own"
+    },
+    {
+      "line": "I break down launch engineering; I'm tracking Tuesday's catch.",
+      "start_s": 40.6,
+      "end_s": 44.8,
+      "treatment": "talking-head",
+      "footage": "Creator to camera, small smile",
+      "on_screen_text": "TUESDAY: THE CATCH",
+      "motion_graphics": "End card hold 1 s",
+      "transition": "Cut to end card",
+      "sfx": "Soft resolve",
+      "source_licensing": "Creator footage (own)",
+      "rights": "own"
+    }
+  ],
+  "source_urls": [
+    "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+    "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+    "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+    "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+    "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/",
+    "https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/",
+    "https://www.northropgrumman.com/what-we-do/space/spacecraft/cygnus",
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/"
+  ],
+  "visual_asset_requirements": [
+    {
+      "asset": "NASA imagery of the 29 Nov 2026 Falcon 9 / Cygnus XL (NG-25) launch from Cape Canaveral",
+      "rights": "editorial-press",
+      "status": "to-capture",
+      "licensing_note": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)"
+    },
+    {
+      "asset": "Own graphic: station dot circling Earth with a speed counter",
+      "rights": "own-graphics",
+      "status": "to-create",
+      "licensing_note": "Own graphics (data: NASA)"
+    },
+    {
+      "asset": "NASA imagery of an earlier Cygnus being grappled by Canadarm2, labelled 'earlier mission'",
+      "rights": "editorial-press",
+      "status": "to-capture",
+      "licensing_note": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)"
+    },
+    {
+      "asset": "Own graphic: 'IN ORBIT ✓' then 'TUE 1 DEC: CAPTURE?'",
+      "rights": "own-graphics",
+      "status": "to-create",
+      "licensing_note": "Own graphics (data: NASA, Space.com)"
+    },
+    {
+      "asset": "NASA imagery of a Cygnus departing the station (earlier mission, labelled)",
+      "rights": "editorial-press",
+      "status": "to-capture",
+      "licensing_note": "NASA imagery, credited on screen (public-record; NASA media usage guidelines)"
+    }
+  ],
+  "music": {
+    "style": "Warm, spacious ambient electronic bed, about 80-90 BPM, no lyrics",
+    "track_suggestion": "Search your licensed library for 'calm space ambient pulse' (YouTube Audio Library free, or Epidemic Sound / Artlist if subscribed). No specific track is claimed as licensed.",
+    "licensing": "Use only a track your account is licensed to use on Instagram; keep the licence record",
+    "opening_cue": "Bed starts under the first word, low",
+    "ending_cue": "Clean resolve on 'catch', 1 s tail",
+    "dialogue_music_balance": "Dialogue normalised to about -14 LUFS; music around -27 dB under speech, up to about -20 dB in gaps",
+    "beat_changes": [
+      "Lift on the launch line",
+      "Drop to near-silence on 'Unpiloted'",
+      "Swell on 'burns up'"
+    ]
+  },
+  "sound_design": [
+    "Low hit on the hook",
+    "Rumble on the launch",
+    "Mechanical click on the arm",
+    "Soft resolve at the end"
+  ],
+  "caption_timing": [
+    {
+      "text": "This spaceship is built",
+      "start_s": 0.0,
+      "end_s": 1.8
+    },
+    {
+      "text": "never to come home.",
+      "start_s": 1.8,
+      "end_s": 3.6
+    },
+    {
+      "text": "Northrop Grumman's bigger Cygnus",
+      "start_s": 3.6,
+      "end_s": 5.4
+    },
+    {
+      "text": "XL launched with about",
+      "start_s": 5.4,
+      "end_s": 7.2
+    },
+    {
+      "text": "11,000 pounds of supplies.",
+      "start_s": 7.2,
+      "end_s": 9.0
+    },
+    {
+      "text": "It's named after Jim",
+      "start_s": 9.0,
+      "end_s": 10.6
+    },
+    {
+      "text": "Lovell, whose Apollo 13",
+      "start_s": 10.6,
+      "end_s": 12.2
+    },
+    {
+      "text": "crew survived in Grumman's",
+      "start_s": 12.2,
+      "end_s": 13.8
+    },
+    {
+      "text": "lunar module.",
+      "start_s": 13.8,
+      "end_s": 15.4
+    },
+    {
+      "text": "Unpiloted, it must reach",
+      "start_s": 15.4,
+      "end_s": 17.07
+    },
+    {
+      "text": "a station moving five",
+      "start_s": 17.07,
+      "end_s": 18.73
+    },
+    {
+      "text": "miles a second.",
+      "start_s": 18.73,
+      "end_s": 20.4
+    },
+    {
+      "text": "It flies itself close;",
+      "start_s": 20.4,
+      "end_s": 21.93
+    },
+    {
+      "text": "then a robotic arm",
+      "start_s": 21.93,
+      "end_s": 23.47
+    },
+    {
+      "text": "grabs it.",
+      "start_s": 23.47,
+      "end_s": 25.0
+    },
+    {
+      "text": "It reached orbit on",
+      "start_s": 25.0,
+      "end_s": 26.5
+    },
+    {
+      "text": "time; if all goes",
+      "start_s": 26.5,
+      "end_s": 28.0
+    },
+    {
+      "text": "well, the catch is",
+      "start_s": 28.0,
+      "end_s": 29.5
+    },
+    {
+      "text": "Tuesday.",
+      "start_s": 29.5,
+      "end_s": 31.0
+    },
+    {
+      "text": "Next May, it leaves",
+      "start_s": 31.0,
+      "end_s": 32.53
+    },
+    {
+      "text": "full of trash and",
+      "start_s": 32.53,
+      "end_s": 34.07
+    },
+    {
+      "text": "burns up.",
+      "start_s": 34.07,
+      "end_s": 35.6
+    },
+    {
+      "text": "Lovell's lifeboat brought three",
+      "start_s": 35.6,
+      "end_s": 37.27
+    },
+    {
+      "text": "home; this one helps",
+      "start_s": 37.27,
+      "end_s": 38.93
+    },
+    {
+      "text": "supply seven crew.",
+      "start_s": 38.93,
+      "end_s": 40.6
+    },
+    {
+      "text": "I break down launch",
+      "start_s": 40.6,
+      "end_s": 42.0
+    },
+    {
+      "text": "engineering; I'm tracking Tuesday's",
+      "start_s": 42.0,
+      "end_s": 43.4
+    },
+    {
+      "text": "catch.",
+      "start_s": 43.4,
+      "end_s": 44.8
+    }
+  ],
+  "thumbnail": {
+    "cover_headline": "Built never to come home",
+    "concept": "Creator beside a Cygnus image with a small Apollo 13 patch; bold 'NEVER COMING HOME'"
+  },
+  "output_settings": {
+    "resolution": "2160x3840",
+    "fps": 30,
+    "color": "Rec.709 SDR, full-range flagged correctly",
+    "codec": "H.264 High or HEVC Main, 4:2:0",
+    "loudness_lufs": -14,
+    "true_peak_db": -1.5
+  },
+  "editing_hierarchy": [
+    "GitHub editing tools",
+    "saved references",
+    "creative analysis",
+    "transcript-based storyboard",
+    "editing",
+    "audio restoration",
+    "music",
+    "color grading",
+    "4K rendering",
+    "QC"
+  ],
+  "recording_directions": {
+    "opening_expression": "Slight head tilt and a small frown on 'never', as if it makes no sense.",
+    "emphasis": [
+      "never",
+      "bigger",
+      "Jim Lovell",
+      "five miles a second",
+      "robotic arm",
+      "burns up",
+      "three home"
+    ],
+    "pauses": [
+      "after 'Unpiloted'",
+      "before 'Next May'",
+      "before the last line"
+    ],
+    "pronunciation": [
+      "Cygnus: SIG-nus",
+      "Lovell: luh-VELL",
+      "Grumman: GRUM-un",
+      "11,000: eleven thousand"
+    ],
+    "framing": "Vertical 9:16, chest-up medium close-up, eyes on the upper third; headroom for text; plain background.",
+    "pace": "Natural and clear (about 140 words per minute); slow down on the lifeboat line.",
+    "gestures": "Open palm pushing away on 'never'; hand sweep on 'five miles a second'; closing hand on 'grabs it'; soft nod on 'three home'."
+  },
+  "audio": "Denoise and de-reverb dialogue, gentle compression, normalise to -14 LUFS with -1.5 dB true peak; tighten pauses over 0.45 s without clipping words",
+  "captions_style": "Word-level burned-in captions from captions.txt, 2-5 words per line; highlight 'never', 'Lovell' and 'burns up'; keep clear of the bottom UI",
+  "notes": "Use NASA imagery only (no SpaceX or Northrop Grumman logos implying endorsement); label any earlier-mission footage; no invented renders.",
+  "editing_environment": {
+    "influnexus_video_production_skill": "NOT INSTALLED in this environment",
+    "ffmpeg": "available",
+    "davinci_resolve": "NOT AVAILABLE (no authorized integration)"
+  }
+}

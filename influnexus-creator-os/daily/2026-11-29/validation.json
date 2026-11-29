@@ -1,0 +1,378 @@
+{
+  "framework": "GCI-8",
+  "kind": "short",
+  "approved": true,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "This spaceship is built never to come home."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "This spaceship is built never to come home."
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        2,
+        3
+      ],
+      "text": [
+        "Northrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies.",
+        "It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        2,
+        4
+      ],
+      "text": [
+        "Northrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies.",
+        "Unpiloted, it must reach a station moving five miles a second."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        1,
+        3
+      ],
+      "text": [
+        "This spaceship is built never to come home.",
+        "It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module."
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "Northrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "Northrop Grumman's bigger Cygnus XL launched with about 11,000 pounds of supplies."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "Unpiloted, it must reach a station moving five miles a second."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        3,
+        4
+      ],
+      "text": [
+        "It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module.",
+        "Unpiloted, it must reach a station moving five miles a second."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        5
+      ],
+      "text": [
+        "It flies itself close; then a robotic arm grabs it."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        3,
+        7
+      ],
+      "text": [
+        "It's named after Jim Lovell, whose Apollo 13 crew survived in Grumman's lunar module.",
+        "Next May, it leaves full of trash and burns up."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        6
+      ],
+      "text": [
+        "It reached orbit on time; if all goes well, the catch is Tuesday."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        6
+      ],
+      "text": [
+        "It reached orbit on time; if all goes well, the catch is Tuesday."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "Lovell's lifeboat brought three home; this one helps supply seven crew."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        9
+      ],
+      "text": [
+        "I break down launch engineering; I'm tracking Tuesday's catch."
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 16,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "This spaceship is built never to come home.",
+  "payoff": "Some of spaceflight's most important machines are built to disappear: Lovell's lifeboat brought three people home, and the ship carrying his name keeps a crew of seven supplied, then burns up with their trash.",
+  "words": 98,
+  "seconds": 44.8,
+  "evidence": [
+    {
+      "claim": "c1",
+      "classification": "announcement",
+      "event_date": "2027-05",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+          "date": "2026-11-18",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "date": "2026-11-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c2",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+          "date": "2026-11-29",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+          "date": "2026-11-24",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "date": "2026-11-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c3",
+      "classification": "announcement",
+      "event_date": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+          "date": "2026-11-10",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
+          "date": "2026-11-18",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "date": "2026-11-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c4",
+      "classification": "historical fact",
+      "event_date": "1970-04-13",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/",
+          "date": "2020-04-06",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.nasa.gov/history/50-years-ago-the-apollo-lunar-module/",
+          "date": "2018-01-22",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25",
+          "date": "2026-11-10",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c5",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://www.northropgrumman.com/what-we-do/space/spacecraft/cygnus",
+          "date": "2026-11-10",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+          "date": "2024-07-16",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "date": "2026-11-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c6",
+      "classification": "announcement",
+      "event_date": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
+          "date": "2026-11-24",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "date": "2026-11-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c7",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-11-29",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+          "date": "2026-11-29",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "date": "2026-11-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c8",
+      "classification": "forecast",
+      "event_date": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+          "date": "2026-11-29",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "date": "2026-11-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c9",
+      "classification": "official statistic",
+      "event_date": "2026-11-24",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch/",
+          "date": "2026-11-24",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+          "date": "2024-07-16",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "date": "2026-11-29",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "How They Actually Did It",
+  "future": {
+    "proven": "Cygnus XL launched on 29 Nov 2026 and reached orbit on schedule (NASA, Space.com).",
+    "unsolved": "The rendezvous and capture have not happened yet; solar-array deployment was not confirmed in the sources read.",
+    "next_milestone": "Canadarm2 capture by Jessica Watkins and Luke Delaney, about 2:35 a.m. EST Tuesday 1 Dec 2026 (13:05 IST).",
+    "success_looks_like": "Capture and installation on Unity's Earth-facing port, then about 11,000 pounds unloaded for the crew.",
+    "could_prevent": "A rendezvous or engine problem, a station scheduling conflict, or weather-free but orbital-traffic delays could push the capture."
+  },
+  "revision_log": [
+    {
+      "weakness": "First draft ran 153 words and about 69 seconds, far over the 45-second limit, with the oxygen-tank backstory and crew names spelled out.",
+      "change": "Cut to 98 words and 44.8 seconds: merged the name and Apollo 13 lines, moved crew names to the caption, kept every attribution."
+    },
+    {
+      "weakness": "Draft said 'this ship keeps seven crew supplied', implying Cygnus alone sustains the station.",
+      "change": "Rewrote to 'helps supply seven crew', since Progress, HTV-X and Dragon also resupply the station (Space.com)."
+    },
+    {
+      "weakness": "Ambition layer was only implied by the name 'XL'.",
+      "change": "Added 'bigger' in sentence 2, backed by NASA's 'larger, more cargo-capable version', and dropped an unsupported '30% more' figure."
+    }
+  ],
+  "limitations": [
+    "Capture is scheduled for 1 Dec 2026 and has not happened; re-check NASA's station blog before recording.",
+    "NASASpaceflight.com and Spaceflight Now returned HTTP 403, so the independent launch confirmation is Space.com alone.",
+    "x.com was not read; X signal NOT VERIFIED and engagement metrics UNKNOWN.",
+    "Northrop Grumman's 'autonomous rendezvous' is the company's description of its own avionics."
+  ],
+  "problems": []
+}

@@ -42,6 +42,48 @@
       "quality_gate": "PASS",
       "quality_total": 100,
       "validation_problems": []
+    },
+    "2026-11-29-manual-221740": {
+      "run_id": "2026-11-29-manual-221740",
+      "trigger": "manual",
+      "start_ist": "2026-11-29T22:17:40+05:30",
+      "end_ist": "2026-11-29T22:28:55+05:30",
+      "environment": {
+        "CLAUDE_CODE_REMOTE": "true",
+        "CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE": "cloud_default",
+        "CLAUDE_CODE_REMOTE_SESSION_ID": "cse_01D5do3PP3XJnXqwcV8hAYH8",
+        "CLAUDE_CODE_CONTAINER_ID": "container_01TwuzHFrXeRSSJiMMp6zv78",
+        "cloud": true
+      },
+      "git_commit": "0c0d0b7",
+      "research_window": {
+        "start_utc": "2026-11-28T16:47:40+00:00",
+        "end_utc": "2026-11-29T16:47:40+00:00",
+        "start_ist": "2026-11-28T22:17:40+05:30",
+        "end_ist": "2026-11-29T22:17:40+05:30",
+        "hours": 24
+      },
+      "status": "READY",
+      "delivery": {
+        "status": "not attempted",
+        "channel": "",
+        "receipt": "none available",
+        "at_ist": null
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "GCI-8: Cygnus XL S.S. Jim Lovell launch",
+      "package_status": "VALID",
+      "readiness": "RECORDING READY",
+      "selected_story": "Northrop Grumman's Cygnus XL cargo ship, named the S.S. Jim Lovell after Apollo 13's commander, launched on a Falcon 9 with about 11,000 pounds for the space station; capture planned for Tuesday 1 Dec",
+      "candidates": 30,
+      "source_access": "Evidence levels: 9 HIGH. Claims with a source opened directly: 9 of 9.",
+      "fact_check": "PASS",
+      "word_count": 98,
+      "estimated_seconds": 44.8,
+      "quality_gate": "PASS",
+      "quality_total": 100,
+      "validation_problems": []
     }
   }
 }
