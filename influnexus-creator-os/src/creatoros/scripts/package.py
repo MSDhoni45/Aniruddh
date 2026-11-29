@@ -11,6 +11,7 @@ from ..research import candidates as candmod
 from ..research import content_db
 from ..util import write_json
 from . import lint
+from . import storytelling as sv
 
 REQUIRED = ["date", "language", "slug", "keys", "topic", "category", "topic_type", "announced_at", "why_selected", "evidence_confidence",
             "research_summary", "primary_sources", "supporting_sources", "key_facts", "uncertainties", "context",
@@ -314,6 +315,11 @@ def is_v9(p: dict) -> bool:
     return is_v7(p) and (str(p.get("date", "")) >= V9_FROM or "storyboard" in p)
 
 
+def is_v11(p: dict) -> bool:
+    """Storytelling V5.0 (Master System Prompt, 29 Nov 2026): layered on V9/V10 packages from 2026-11-29."""
+    return is_v9(p) and (str(p.get("date", "")) >= sv.V11_FROM or "story_engine" in p)
+
+
 def _norm(t: str) -> str:
     import re as _re
     return _re.sub(r"[^a-z0-9]+", " ", str(t).lower()).strip()
@@ -379,7 +385,7 @@ def quality_v8(p: dict) -> dict:
     return {"total": total, "problems": probs}
 
 
-def v8_problems(p: dict) -> list[str]:
+def v8_problems(p: dict, skip_quality: bool = False) -> list[str]:
     probs = []
     if p.get("content_format") not in FORMATS_V8:
         probs.append(f"content_format must be one of {FORMATS_V8}")
@@ -388,7 +394,8 @@ def v8_problems(p: dict) -> list[str]:
     vs = p.get("visual_suggestions")
     if not isinstance(vs, list) or not 3 <= len([v for v in vs if str(v).strip()]) <= 5:
         probs.append("visual_suggestions: three to five useful visuals (real footage or creator-recorded; never invented demos)")
-    probs += quality_v8(p)["problems"]
+    if not skip_quality:
+        probs += quality_v8(p)["problems"]
     return probs
 
 
@@ -544,7 +551,7 @@ def validate(p: dict) -> tuple[list[str], dict]:
     problems = [f"missing: {k}" for k in base + extra if k not in p]
     if problems:
         return problems, {}
-    scheme = "v9" if is_v9(p) else "v7" if is_v7(p) else "v6" if is_v6(p) else "v5" if is_v5(p) else ("v3" if is_v3(p) else None)   # length: v5 85-105 words / 35-45 s; v3 and v4 90-105 / 40-45
+    scheme = "v11" if is_v11(p) else "v9" if is_v9(p) else "v7" if is_v7(p) else "v6" if is_v6(p) else "v5" if is_v5(p) else ("v3" if is_v3(p) else None)   # length: v5 85-105 words / 35-45 s; v3 and v4 90-105 / 40-45
     window = p.get("research_window") if is_v3(p) else None
     if is_v3(p):
         problems += window_problems(window, (24, 48, 72) if is_v5(p) else (WINDOW_HOURS,))
@@ -657,7 +664,9 @@ def validate(p: dict) -> tuple[list[str], dict]:
     if is_v7(p):
         problems += v7_problems(p, ready, tiers)
     if is_v8(p):
-        problems += v8_problems(p)
+        problems += v8_problems(p, skip_quality=is_v11(p))       # V11: quality_v11 replaces the V8 rubric
+    if is_v11(p):
+        problems += sv.problems(p, chk)
     if is_v9(p):
         problems += v9_problems(p, chk)
         if str(p.get("date", "")) >= V10_FROM:
@@ -1006,8 +1015,44 @@ def render_today_v9(p: dict, info: dict) -> str:
     return "\n".join(L) + "\n"
 
 
+def render_today_v11(p: dict, info: dict) -> str:
+    """Storytelling V5.0 final daily output: story, why, script, Instagram, LinkedIn, cover headline, verified sources."""
+    chk, rd, ig, li = info["lint"], info["ready"], p["instagram"], p["linkedin"]
+    se, t = p["story_engine"], info.get("tiers") or {}
+    used = [c for c in p["factcheck"]["claims"] if c.get("in_script")]
+    L = [f"# Today's reel: {p['date']}", "", f"**STATUS: {rd['status']}**" + ("  |  **FALLBACK STORY**" if t.get("fallback") else ""), ""]
+    if rd["reasons"]:
+        L += ["Do not record. Unresolved:"] + [f"- {x}" for x in rd["reasons"]] + [""]
+    L += ["## TODAY'S STORY", "", f"**{p['topic']}**", "", f"Series: {se['series']}", "",
+          "## WHY THIS STORY", "", p["why_this_story"], "", f"Angle: {se['insight']}", ""] + _tier_lines(p, info) + ["",
+          "## FINAL RECORDING SCRIPT", "", "```", p["script"].strip(), "```", "",
+          f"{chk['words']} words, about {chk['seconds']} s at a natural pace. Storytelling score {sv.quality(p)['total']}/100 "
+          "(an editorial judgement, not a view or follower prediction).", "",
+          "## INSTAGRAM CAPTION", "", ig["caption"], "", " ".join(ig["hashtags"]), "",
+          "## LINKEDIN CAPTION", "", li["caption"], "",
+          "## COVER HEADLINE", "", f"**{p['distribution']['cover_headline']}**", "",
+          "## VERIFIED SOURCES", ""]
+    seen = set()
+    for c in used:
+        for it in c.get("evidence") or []:
+            if isinstance(it, dict) and it["url"] not in seen:
+                seen.add(it["url"])
+                kind = "primary source" if it.get("kind") == "primary" else "independent reporting" if it.get("kind") == "news" else it.get("kind", "source")
+                L.append(f"- [{ev.outlet(it)}]({it['url']}) ({kind}; {it.get('date') or 'date unknown'}; "
+                         + ("opened directly" if it.get("access") == "opened" else "search excerpt only, not verified") + ")")
+    lims = list(p.get("uncertainties") or []) + [a for a in (p.get("access_limits") or []) if isinstance(a, str)]
+    if lims:
+        L += ["", "Verification limits:"] + [f"- {u}" for u in lims]
+    L += ["", "---", "", "Recording directions, storyboard, music and the editing handoff: `recording.md`, `package.md`, "
+          "`production_handoff.json` (video stays AWAITING ORIGINAL RECORDING; this project never edits or publishes).",
+          "", f"RUN STATUS: {run_status_line(p['date'])}"]
+    return "\n".join(L) + "\n"
+
+
 def render_today(p: dict, info: dict) -> str:
     """The daily deliverable, in the order the creator asked for. Concise; full detail stays in package.md."""
+    if is_v11(p):
+        return render_today_v11(p, info)
     if is_v9(p):
         return render_today_v9(p, info)
     if is_v8(p):
@@ -1199,6 +1244,17 @@ def research_record(p: dict, info: dict) -> dict:
     return rec
 
 
+def _append_unique(path: Path, row: dict) -> None:
+    """Append one JSON line, replacing an earlier line for the same date and slug (re-packaging stays idempotent)."""
+    import json as _json
+    rows = []
+    if path.exists():
+        rows = [_json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()]
+    rows = [r for r in rows if (r.get("date"), r.get("slug")) != (row["date"], row["slug"])] + [row]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("".join(_json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+
+
 def save(p: dict, out: Path | None = None, record: bool = True) -> dict:
     """Validate, render and record. record=False (a trial) writes the files but leaves the content and memory databases
     untouched, so a production-equivalent test never pollutes the real history."""
@@ -1241,6 +1297,14 @@ def save(p: dict, out: Path | None = None, record: bool = True) -> dict:
     if is_v3(p):
         content_db.update(p["date"], p["slug"], pillar=p["pillar"], format=p["format"])
         write_json(out / "research.json", research_record(p, info))
+    if is_v11(p):                                    # Storytelling V5.0 records: series, hook experiments, milestones
+        r = sv.record(p)
+        content_db.update(p["date"], p["slug"], series=r["series"], hook_structure=r["hook_structure"],
+                          experiment=r["experiment"], next_milestone=r["next_milestone"])
+        _append_unique(config.path("research", "story_log.jsonl"), r)
+        _append_unique(config.path("research", "milestones.jsonl"),
+                       {"date": p["date"], "slug": p["slug"], "topic": p["topic"], "milestone": r["next_milestone"],
+                        "watch_for": r["next_loop"].get("opens"), "status": "open"})
     if is_v7(p):                                     # V7 story history: ID, company, event and publication dates
         content_db.update(p["date"], p["slug"], story_id=p["story_id"], company=p["company"], event_date=p["event_date"],
                           published_at=p["announced_at"], selected_on=p["date"])

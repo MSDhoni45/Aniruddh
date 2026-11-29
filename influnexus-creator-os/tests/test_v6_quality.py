@@ -173,9 +173,10 @@ def test_learning_compares_groups_with_the_account_median_and_needs_three_reels(
                for x in d["lessons"])
 
 
-def test_growth_goal_is_100k_in_60_days_from_22_nov():
+def test_growth_goal_is_150k_in_four_months_from_29_nov():
+    # The creator's goal changed on 29 Nov 2026 (Storytelling V5.0); it replaced V7's 100K in 60 days.
     s = growth.settings()
-    assert (s["target_followers"], s["days"], s["start_date"]) == (100000, 60, "2026-11-22")
+    assert (s["target_followers"], s["days"], s["start_date"]) == (150000, 121, "2026-11-29")
 
 
 # --- the real production-equivalent trial (22 Nov 2026, fresh-context subagent, v6 rules) -----------------------------

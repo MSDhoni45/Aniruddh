@@ -11,9 +11,13 @@ from .. import config
 FIELDS = ["date", "video_id", "platform", "checkpoint", "views", "reach", "watch_time_s", "avg_view_duration_s",
           "completion_rate", "shares", "saves", "comments", "likes", "profile_visits", "new_followers",
           "business_inquiries", "topic", "hook_type", "language", "format", "duration_s", "source", "collected_at",
-          "viewed_rate", "top_countries", "pillar", "posted_at", "plays"]
+          "viewed_rate", "top_countries", "pillar", "posted_at", "plays",
+          # Storytelling V5.0 (29 Nov 2026): more audience numbers, and the editorial variables compared in the weekly review.
+          "non_follower_reach", "retention_3s", "rewatches", "returning_viewers",
+          "hook_structure", "story_format", "payoff_style", "ending_style", "series"]
 # viewed_rate: Instagram's "viewed vs swiped away" share (0-1). top_countries: as reported, e.g. "IN 41%; US 12%".
-NUMERIC = FIELDS[4:16] + ["duration_s", "viewed_rate", "plays"]
+NUMERIC = FIELDS[4:16] + ["duration_s", "viewed_rate", "plays", "non_follower_reach", "retention_3s", "rewatches",
+                           "returning_viewers"]
 CHECKPOINTS = ["2h", "24h", "48h", "72h", "7d"]
 CSV = "analytics/performance.csv"
 
@@ -86,6 +90,9 @@ def derive(r: dict) -> dict:
             "follower_conversion": per_reach(r, "new_followers"),
             "follows_per_1k_reach": round(1000 * per_reach(r, "new_followers"), 2) if per_reach(r, "new_followers") is not None else None,
             "profile_visit_rate": per_reach(r, "profile_visits"),
+            "non_follower_reach_share": per_reach(r, "non_follower_reach"), "retention_3s": _f(r, "retention_3s"),
+            "rewatches_per_1k_views": per_k("rewatches"), "returning_viewers_per_1k_views": per_k("returning_viewers"),
+            "avg_watch_pct": round(100 * avd / dur, 1) if avd is not None and dur else None,
             "top_countries": r.get("top_countries") or None}
 
 

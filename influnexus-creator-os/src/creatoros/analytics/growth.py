@@ -1,4 +1,4 @@
-"""Growth dashboard (V7: 100K followers in 60 days from 22 Nov 2026): follower snapshots, the target trajectory, observed conversion and the content mix.
+"""Growth dashboard (Storytelling V5.0, 29 Nov 2026: 150K followers in four months from 29 Nov 2026; settings-driven): follower snapshots, the target trajectory, observed conversion and the content mix.
 
 Only numbers the creator recorded (or a connected analytics source returned) are used. Anything missing is UNKNOWN, and
 no projection is shown as a prediction. A target is not a guarantee.
@@ -81,10 +81,12 @@ def _earliest(rows: list[dict]) -> dict[str, dict]:
 
 
 def phase(day: int) -> tuple[str, str]:
-    for lo, hi, name, focus in PHASES:
-        if lo <= day <= hi:
-            return name, focus
+    """PHASES are written for a 60-day plan; a longer plan (e.g. four months) stretches them proportionally."""
     last = settings()["days"]
+    scaled = -(-day * 60 // last) if 1 <= day <= last else day if day < 1 else 61
+    for lo, hi, name, focus in PHASES:
+        if lo <= scaled <= hi:
+            return name, focus
     return ("Before day 1", "The plan has not started.") if day < 1 else (f"After day {last}", "The plan window has ended.")
 
 

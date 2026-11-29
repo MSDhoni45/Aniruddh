@@ -24,7 +24,7 @@ from 2026-11-20. Always pass the `run_id` from `creatoros runlog start` to `crea
 
 | They type | Do this |
 |---|---|
-| **TODAY'S REEL SCRIPT** | Same as "Script for today" below, delivered in the V10 format (`today.md`: nine sections, plus `verification_report.json`, `production_handoff.json` and `qc_report.json`). Do not ask the creator to pick a topic. |
+| **TODAY'S REEL SCRIPT**, **Today's script**, **Today's reel**, **Find today's trending topic**, **What should I record?**, **Give me a viral script** | Same as "Script for today" below, written to the Storytelling V5.0 rules and delivered in its format (`today.md`: TODAY'S STORY, WHY THIS STORY, FINAL RECORDING SCRIPT, INSTAGRAM CAPTION, LINKEDIN CAPTION, COVER HEADLINE, VERIFIED SOURCES; plus `verification_report.json`, `production_handoff.json` and `qc_report.json`). Do not ask the creator to pick a topic or repeat the instructions; one final script unless alternatives are requested. |
 | **REEL SCRIPT: [TOPIC]** | Research that exact topic (why now, what happened, what people discuss, what is surprising, what viewers may misunderstand, why share), verify it to RUNBOOK step 2, `creatoros switch` if today already has a package, write a V7 package (`scoring: v7`; required from 2026-11-23), `creatoros package`, return `creatoros today`. Gaming: label the release type (original release, re-release, remaster, remake, mod, rumour, official announcement, launch). |
 | **IMPROVE THIS SCRIPT: [SCRIPT]** | Critique and rewrite the opening, pacing, clarity, storytelling, retention and ending; keep every fact; return one improved script with the six-part quality score. If it is today's package, re-run `creatoros package`. |
 | **Script for today** | First run `creatoros runlog status`; if `problem` is true, open the reply with one line saying the 08:41 scheduled run was MISSED/FAILED/LATE/HOLD. Then: if `daily/TODAY/today.md` exists and says RECORDING READY: re-check any time-sensitive claim (prices, "no confirmed attacks", "first", etc.), then return the contents of `creatoros today`. Otherwise run the full daily workflow in `RUNBOOK.md`, then return `creatoros today`. |
@@ -41,6 +41,16 @@ from 2026-11-20. Always pass the `run_id` from `creatoros runlog start` to `crea
 After any change, commit `daily/DATE/`, the `research/*.jsonl` databases and `logs/runs.jsonl` and push to the production branch.
 
 ## Non-negotiables
+- STORYTELLING V5.0 (the creator's Master System Prompt, 29 Nov 2026; RUNBOOK "Storytelling V5.0"; package scheme v11 from
+  2026-11-29, layered on V10/V9/V8/V7 and winning where older scriptwriting rules conflict): turn an important development
+  into a credible human story, not a news summary. Global scope across every industry (not just OpenAI/NVIDIA/Musk); a
+  12-question verification brief with every statement classified (fact, company claim, finding, target, demonstrated result,
+  availability, prediction, speculation); the 15 storytelling layers as tools; payoff written before the hook; 15+ internal
+  hooks across the 15 hook structures, opening phrase of 8 words or fewer; micro-hooks without artificial transitions;
+  close one loop, open another (no promised episode unless tracked); one editorial series and one audience promise; about
+  90-105 words, 45 s maximum; `quality_v11` /100 (target 85) and the nine-question ending gate; one experiment variable per
+  reel; milestones and experiments logged to `research/milestones.jsonl` and `research/story_log.jsonl`. Goal: an
+  aspirational 150,000 followers within four months from 29 Nov 2026 (replaces V7's 100K in 60 days); never promised.
 - LANGUAGE (creator's instruction, repeated 21 Nov 2026): every script and all platform copy are in 100% natural conversational
   English for a global audience (`config/settings.yaml` `language: english`). Hinglish only when the creator asks for it for a
   specific script. The creator keeps their natural Indian accent. The V7 rules below otherwise apply.
@@ -85,8 +95,8 @@ After any change, commit `daily/DATE/`, the `research/*.jsonl` databases and `lo
 - Never invent quotes, benchmarks, specs, prices, dates, URLs, engagement numbers, creator rankings or analytics. Unobserved = UNKNOWN.
 - If a source or platform cannot be opened, say so; never claim to have watched a video or opened a blocked page.
 - Viral potential scores are editorial judgements, not view predictions. Never promise growth.
-- Goal (V7, 22 Nov 2026): 100,000 followers within 60 days from 2026-11-22, one reel a day; a stretch goal, never promised
-  (it replaced the same day's 150,000-in-four-months plan). `creatoros growth` shows weekly checkpoints. Instagram analytics are not connected: performance comes only from
+- Goal (Storytelling V5.0, 29 Nov 2026): 150,000 followers within four months from 2026-11-29, one reel a day; aspirational, never promised
+  (it replaced V7's 100,000 in 60 days from 2026-11-22). `creatoros growth` shows weekly checkpoints. Instagram analytics are not connected: performance comes only from
   numbers the creator gives (`creatoros metrics-add`), and `creatoros learn` says so. Packages use the RUNBOOK's V7 rules from 2026-11-23. Never fabricate engagement, follower counts or analytics; label evidence
   DIRECTLY OBSERVED, SEARCH-INDEX, SECONDARY or NOT VERIFIED. Delivery is reported in stages (`creatoros runlog stages`):
   generated, saved, pushed, notification requested, accepted by the provider, received by the creator; accepted and received

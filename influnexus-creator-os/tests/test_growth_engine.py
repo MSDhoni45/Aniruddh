@@ -129,8 +129,8 @@ def test_v3_hook_scoring_uses_seven_criteria():
 # --- growth dashboard ------------------------------------------------------------------------------------------------
 
 def test_dashboard_is_unknown_without_data(tmp_path):
-    d = growth.dashboard("2026-11-25", tmp_path / "f.csv", tmp_path / "p.csv", tmp_path / "db.jsonl")
-    assert d["day"] == 4 and d["phase"].startswith("Phase 1")
+    d = growth.dashboard("2026-12-02", tmp_path / "f.csv", tmp_path / "p.csv", tmp_path / "db.jsonl")
+    assert d["day"] == 4 and d["phase"].startswith("Phase 1")        # plan from 29 Nov 2026 (Storytelling V5.0 goal)
     assert d["current_followers"] == "UNKNOWN" and d["daily_net_growth_required"] == "UNKNOWN"
     assert d["conversion"]["followers_per_1k_views"] == "UNKNOWN"
     assert "UNKNOWN" in growth.render(d)

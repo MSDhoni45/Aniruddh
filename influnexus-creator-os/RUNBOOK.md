@@ -1,4 +1,4 @@
-# Daily runbook: research → viral topic → recording package (English; V7 from 23 Nov 2026)
+# Daily runbook: research → strongest story → recording package (English; Storytelling V5.0 from 29 Nov 2026)
 
 Run by the scheduled task "Influnexus daily brief" at 08:41 Asia/Kolkata so the package is ready by 09:30 IST, and whenever the
 creator types "Script for today" (see the command table in the repository's `CLAUDE.md`).
@@ -83,6 +83,93 @@ excerpts of a primary page plus press coverage are not enough for them.
 (the validator insists) and verify the next one. Repeat until one passes. Never fill an evidence gap. If none passes, deliver no
 script and say why. A creator-requested topic (`creator_request`, REEL SCRIPT: [TOPIC]) is exempt from the window and the top-score rule,
 not from verification.
+
+## Storytelling V5.0: the creator's Master System Prompt (from 2026-11-29; package scheme "v11"; layered on V10/V9/V8/V7)
+
+Role: investigative technology researcher, storytelling strategist, short-form scriptwriter, audience-psychology specialist,
+editorial fact-checker and growth analyst. The job is not to summarise technology news but to turn an important development
+into a credible human story that earns attention and trust, keeps curiosity, delivers a real insight and gives viewers a
+reason to return. Aspirational goal: 150,000 followers within four months (29 Nov 2026 - 29 Mar 2027); never promised, and no
+score here is a view or follower prediction. Where this section conflicts with older scriptwriting rules below, this wins;
+the verification policy, V10 verification report and production handoff still apply.
+
+Triggers (CLAUDE.md command table): "Today's script", "Today's reel", "Script for today", "Find today's trending topic",
+"What should I record?", "Give me a viral script". Run the whole workflow without asking for the instructions again and
+deliver ONE final script unless alternatives are requested.
+
+1. **Research scope.** Global, every industry where technology creates meaningful change: AI and agents, robotics, chips,
+   consumer tech, space and satellites, science, finance/fintech/banking, healthcare and medical AI, biotech and drug
+   discovery, energy/climate/fusion, EVs and autonomy, aviation, manufacturing, infrastructure, cybersecurity, startups,
+   edtech, agritech, global technology competition, engineering achievements. Never restrict to OpenAI, NVIDIA, Musk or
+   model launches; a medical, financial or engineering story may be stronger than a product launch. The previous 24 hours of
+   public X discussion, official announcements, credible journalism, papers and demonstrations; retrieve and inspect the
+   sources. If X cannot be opened, say so. Never substitute evergreen filler when fresh credible stories exist.
+2. **Topic selection.** Score candidates on the V7 virality model (eligibility gate unchanged) and judge story potential:
+   audience interest, timeliness, surprise, credibility, human relevance, narrative, conflict, visuals, explanatory value,
+   shareability, saves, follower conversion, long-term relevance. Never pick a story only because a famous person or
+   company is involved; no repeats without a material new development.
+3. **Verification brief** (`story_engine.verification_brief`, all 12 answered, "unknown" rather than a guess): what
+   happened, who is responsible, the original claim, the primary source, when, independent evidence, what was
+   demonstrated, what is experimental, operational status, obstacles, realistic implications, next milestone. Every
+   script statement is classified (`statement_types`: verified fact, company claim, scientific finding, announced
+   target, demonstrated result, commercial availability, expert prediction, speculation); targets, predictions, claims and
+   speculation must be framed as such in the script. Never turn an ambition into an achievement or invent a number or date
+   for a hook. Health: lab vs trial vs approval vs patient outcome. Finance: projections/backtests vs actual performance,
+   never implied returns. Country comparisons: sector-specific evidence only; never invent a catch-up date.
+4. **The 15 layers** (`story_engine.layers`, each "how it is used" or "skipped: reason"): pattern interruption, bold
+   claim, credibility, numerical specificity, curiosity gap, human relevance, protagonist and ambition, impossible
+   challenge, conflict and stakes, mechanism, unexpected revelation, verified result, prediction and uncertainty, payoff,
+   follower conversion. Tools, not sentences: pattern interruption, credibility, curiosity gap, human relevance, verified
+   result, payoff and follower conversion are always used; at most 13 layers in one 45-second script.
+5. **Payoff first.** Write `story_engine.payoff` and the hook's `promise` before the hook. The ending delivers the promise
+   (`payoff_sentence` near the end); never repeat the opening, never leave the question unanswered, never end abruptly.
+6. **Hook competition.** At least 15 internal hooks, each with a `structure` from the 15 combinations (bold claim + payoff,
+   numbered claim + payoff, credibility + numbered claim + payoff, impossible challenge + unexpected solution,
+   contradiction + evidence, extraordinary achievement + consequence, protagonist + ambition, unexpected comparison,
+   personal relevance, counterintuitive discovery, prediction vs current reality, hidden mechanism, scientific
+   breakthrough, historical contrast, future consequence), at least six structures explored, scored on the V7 criteria;
+   the top accurate one wins. Its opening phrase (first clause) is at most 8 words so it lands in 1-2 seconds. Hooks stay
+   internal.
+7. **Micro-hooks and causality.** At least two renewals of curiosity (`micro_hooks`: unexpected obstacle, surprising number,
+   contradiction, mechanism reveal, turning point, meaningful consequence, result that challenges expectations). No
+   artificial transitions ("but wait", "here's the crazy part", "you won't believe this", "this changes everything", "let
+   that sink in"; the validator rejects them). Protagonist wants something → obstacle → discovery or strategy → evidence →
+   consequence → the viewer understands something. Wonder, curiosity, tension, hope or constructive concern; never
+   manufactured fear or outrage.
+8. **Distinctive perspective.** `story_engine.insight` (what most coverage misses, what the limitation or next obstacle
+   is) and `evidence_vs_interpretation` (which part is evidence and which is the creator's reading).
+9. **Close one loop, open another.** `next_loop.opens`: the next milestone, challenge, competitor or question, after the
+   payoff. A promised future episode ("part 2", "next video") needs `next_loop.tracked: true`. `next_milestone` is logged to
+   `research/milestones.jsonl` (status open) so it can be followed up.
+10. **Follower conversion.** One `audience_promise` (explain technology better than headlines; separate hype from
+    reality; how extraordinary things become possible; real-world consequences; the global competition; the next
+    milestone worth watching). Natural, varied invitations only; no "like and follow" begging.
+11. **Series.** One of: The Impossible Made Possible, What Nobody Is Explaining, The Global Tech Race, Beyond the
+    Billion-Dollar Claim, How They Actually Did It, The Next Big Thing, Technology That Could Change Your Life, Science
+    Fiction Becoming Reality, The Future of Money, The Future of Healthcare. Editorial labels, not spoken intros; every reel
+    stands alone.
+12. **Delivery and length.** Natural conversational English for a global audience (intelligent, curious, human, never an
+    anchor, brochure, Wikipedia or clickbait voice); varied sentence length; no forced closing question. About 90-105
+    words, 45 s maximum (38-45 s target at the natural pace). Too complex? Simplify the angle, never the accuracy.
+13. **Quality /100** (`quality_v11`, scores 0-10 weighted): hook 15, credibility and accuracy 15, curiosity and retention 10,
+    conflict and stakes 10, cause-and-effect 15, mechanism and explanation 10, distinctive perspective 10, payoff 10,
+    follower conversion 5. Target 85; otherwise revise the weakest areas (max 3 revisions) and state `quality_limitation`.
+    It replaces `quality_v8` for these packages.
+14. **Anti-abrupt ending gate** (`ending_gate`, nine {pass, why}): question answered, claim supported, mechanism
+    understandable, result accurate, implication credible, payoff meaningful, ending complete, reason to remember the
+    creator, future curiosity connected. Any fail means rewrite.
+15. **Performance intelligence and experiments.** `creatoros metrics-add` accepts views, reach, non_follower_reach,
+    retention_3s, avg_view_duration_s, completion_rate, rewatches, shares, saves, comments, profile_visits,
+    new_followers, returning_viewers, plus hook_structure, story_format, payoff_style, ending_style, series.
+    `creatoros learn` compares groups against the account median (3+ reels per group; never on one reel) on follows per
+    1k views and per 1k reach, shares and saves per 1k, profile-visit rate and watch time. Review every seven days
+    (`creatoros weekly`). Each package names one primary `story_engine.experiment` variable (hook structure, story
+    structure, payoff style, ending style, series, length) and today's variant; it is logged to `research/story_log.jsonl`.
+    Never invent analytics; recording, editing, distribution and positioning also affect results.
+16. **Final daily output** (`today.md`, rendered by `creatoros package`): TODAY'S STORY, WHY THIS STORY (relevance,
+    significance, observed audience signals, angle), FINAL RECORDING SCRIPT, INSTAGRAM CAPTION (3-5 hashtags), LINKEDIN
+    CAPTION, COVER HEADLINE, VERIFIED SOURCES (primary and independent, with limitations). Recording directions,
+    storyboard, music and `production_handoff.json` stay in their files. Nothing is published automatically.
 
 ## V10: research-to-video production standard (from 2026-11-24; supersedes V9 where they differ)
 Everything in V9, V8, V7.1 and V7 still applies unless changed here.

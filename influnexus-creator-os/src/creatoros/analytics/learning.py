@@ -18,8 +18,10 @@ from . import store
 MIN_N = 3
 CHECKPOINT_PREFERENCE = ["7d", "72h", "48h", "24h", "2h"]
 METRICS = ["views", "avg_retention", "completion_rate", "shares_per_1k_views", "saves_per_1k_views",
-           "comments_per_1k_views", "profile_visit_rate", "follows_per_1k_views"]
-DIMENSIONS = ["hook_type", "topic", "pillar", "format", "length_band", "posting_hour_ist"]
+           "comments_per_1k_views", "profile_visit_rate", "follows_per_1k_views", "follows_per_1k_reach",
+           "retention_3s", "rewatches_per_1k_views", "non_follower_reach_share"]
+DIMENSIONS = ["hook_type", "hook_structure", "story_format", "payoff_style", "ending_style", "series", "topic", "pillar",
+              "format", "length_band", "posting_hour_ist"]
 CONNECTION_NOTE = ("Instagram analytics: NOT CONNECTED. This environment has no authorized Instagram Graph API access, so "
                    "only numbers the creator enters with `creatoros metrics-add` are used.")
 
@@ -101,7 +103,7 @@ def learn(perf_path: Path | None = None, platform: str = "instagram", connected:
 def summary_line(d: dict) -> str:
     """One sentence for a package's learning_applied field."""
     if d["status"] == "NO DATA":
-        return ("No Instagram performance data is connected or recorded yet, so today's choice uses the documented v6 rubric "
+        return ("No Instagram performance data is connected or recorded yet, so today's choice uses the documented rubric "
                 "unchanged.")
     return f"{d['reels_with_data']} reels with data ({d['status']}): " + "; ".join(d["lessons"])
 
