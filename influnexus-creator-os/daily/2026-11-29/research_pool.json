@@ -1,0 +1,1187 @@
+{
+  "date": "2026-11-29",
+  "window": {
+    "start": "2026-11-28T15:59:00Z",
+    "end": "2026-11-29T15:59:00Z",
+    "hours": 24,
+    "widened": false
+  },
+  "generated_at": "2026-11-29T16:03:30Z",
+  "method": "HN front pages + 18 RSS feeds filtered to window, then article fetches with curl; X engagement read via api.fxtwitter.com/syndication; search snippets used only as leads.",
+  "candidate_count": 23,
+  "candidates": [
+    {
+      "headline": "College Board (SAT/AP maker) confirms breach it says involved 'sophisticated AI tools'; CSS Profile financial-aid portal and new sign-ups switched off in application season",
+      "category": "cybersecurity / AI / edtech",
+      "published_at": "2026-11-28T17:45:00Z (BleepingComputer, 12:45 PM ET); CBS News 2026-11-28T20:23:00Z; College Board primary page dated 2026-11-27, 'Updated 11.27.2026 8:30 PM EST' (2026-11-28T01:30Z)",
+      "original_source": "https://newsroom.collegeboard.org/securityupdate",
+      "main_claim": "Attackers accessed College Board's account-creation and CSS Profile systems, saw basic account info for a subset of users and triggered password resets; College Board's preliminary assessment is that sophisticated AI tools were involved; CSS Profile and new account creation are offline.",
+      "claim_status": "CONFIRMED",
+      "evidence_confidence": "HIGH",
+      "audience_signals": {
+        "x": "UNKNOWN",
+        "hn": "Not on HN front pages checked (news, front 28 & 29 Nov)",
+        "reddit": "r/collegeboard threads linked by BleepingComputer exist; reddit.com returned 403 so scores UNKNOWN",
+        "coverage": "BleepingComputer and CBS News both opened"
+      },
+      "scores": {
+        "broad_relevance": 8,
+        "surprise": 7,
+        "usefulness": 8,
+        "social_momentum": 3,
+        "visual": 6,
+        "consequence": 8,
+        "discussion": 8,
+        "timeliness": 9,
+        "total": 57
+      },
+      "storytelling": {
+        "protagonist": "College Board, which runs the SAT, AP exams and CSS Profile (CBS: reaches 7M+ students a year)",
+        "challenge": "Students got password-change emails on Thanksgiving from a device in New Jersey while support was closed, in the final weeks of college-application season",
+        "mechanism": "College Board told BleepingComputer the attackers used AI-powered tools to find a vulnerability in the sign-up page for professional accounts, then used it to read basic registration data and start password resets",
+        "verified_result": "New account creation and CSS Profile are switched off; College Board says no evidence of access to test scores and content; a separate third-party vendor holding financial-aid info was also breached (per College Board to BleepingComputer)",
+        "next_milestone": "Restoration of CSS Profile / account creation; any deadline extensions (some aid deadlines Dec 1); SAT on Dec 5; scope of the vendor breach"
+      },
+      "notes": "",
+      "in_window": true
+    },
+    {
+      "headline": "A complete guide to the global crackdown on Meta smart glasses (2+ dozen venues, schools, courts, councils restricting camera glasses)",
+      "category": "consumer tech / privacy",
+      "published_at": "2026-11-29T11:00:00Z",
+      "original_source": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "main_claim": "Governments, schools, courts and businesses from the US to Australia are restricting camera smart glasses such as Ray-Ban Meta; WIRED lists more than two dozen places, newest in November 2026.",
+      "claim_status": "INDEPENDENTLY REPORTED",
+      "evidence_confidence": "MEDIUM-HIGH",
+      "audience_signals": {
+        "x": "UNKNOWN",
+        "hn": "UNKNOWN",
+        "reddit": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 8,
+        "surprise": 6,
+        "usefulness": 6,
+        "social_momentum": 2,
+        "visual": 9,
+        "consequence": 6,
+        "discussion": 8,
+        "timeliness": 6,
+        "total": 51
+      },
+      "storytelling": {
+        "protagonist": "Venues and institutions vs Meta's Ray-Ban glasses",
+        "challenge": "A camera on your face with only a small LED as warning",
+        "mechanism": "Policy bans (pools, museums, courts, exams incl. SAT prohibited-devices list) rather than tech fixes",
+        "verified_result": "Wageningen: 14 cultural organisations ban camera glasses from 1 Nov 2026 (primary opened); Meta statement quoted by WIRED",
+        "next_milestone": "EU EDPB statement (Oct 2026) and national rules; Google's own glasses launch"
+      },
+      "notes": "Compilation explainer; most individual bans predate the window. WIRED date in window.",
+      "in_window": true
+    },
+    {
+      "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+      "category": "cybersecurity / mobile",
+      "published_at": "2026-11-28T14:40:00Z (9to5Mac; 79 min before window); Durov X post 2026-11-27T23:08:38Z",
+      "original_source": "https://x.com/durov/status/2126453172403355908",
+      "main_claim": "Telegram is alerting users on outdated iOS to update; 9to5Mac counts 707 iOS vulnerabilities fixed in 2026 so far vs 334 in all 2025, amid AI-powered exploit discovery.",
+      "claim_status": "INDEPENDENTLY REPORTED (Durov's 'massive scale' is a COMPANY CLAIM)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "Durov post OBSERVED via api.fxtwitter.com: 10,724 likes, 1,239 reposts, 567 replies, 1,242,115 views (retrieved 2026-11-29)"
+      },
+      "scores": {
+        "broad_relevance": 9,
+        "surprise": 6,
+        "usefulness": 9,
+        "social_momentum": 6,
+        "visual": 5,
+        "consequence": 6,
+        "discussion": 7,
+        "timeliness": 6,
+        "total": 54
+      },
+      "storytelling": {
+        "protagonist": "Telegram/Pavel Durov and Apple",
+        "challenge": "Web-based exploits on outdated iPhones",
+        "mechanism": "In-app warning pushing iOS updates",
+        "verified_result": "9to5Mac report opened; Apple security-release counts NOT checked by me",
+        "next_milestone": "Apple advisories / iOS updates"
+      },
+      "notes": "Just outside the 24h window; useful 'update your phone' angle; Apple vulnerability counts need Apple's security page opened before use.",
+      "in_window": false
+    },
+    {
+      "headline": "New Balance Japan breach exposes 3.74M customer records via PLAID's KARTE analytics platform (570 Japanese firms hit)",
+      "category": "cybersecurity / retail",
+      "published_at": "2026-11-29T15:16:00Z",
+      "original_source": "https://company.newbalance.jp/press/2026/p-74134 (linked; NOT opened)",
+      "main_claim": "Third-party breach at KARTE exposed customer numbers, gender, birth dates, purchased products and 120,000 hashed emails; no names, cards or passwords.",
+      "claim_status": "INDEPENDENTLY REPORTED",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "UNKNOWN",
+        "hn": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 4,
+        "usefulness": 5,
+        "social_momentum": 2,
+        "visual": 3,
+        "consequence": 6,
+        "discussion": 4,
+        "timeliness": 9,
+        "total": 38
+      },
+      "storytelling": {
+        "protagonist": "New Balance Japan / PLAID KARTE",
+        "challenge": "Supply-chain breach across 570 companies",
+        "mechanism": "Unauthorised access to marketing-analytics SaaS",
+        "verified_result": "BleepingComputer report opened",
+        "next_milestone": "PLAID final scope"
+      },
+      "notes": "Regional; primary statement not opened.",
+      "in_window": true
+    },
+    {
+      "headline": "Malicious GGUF LLM models on Hugging Face reached 2,428 downloads; RAT hidden after last tensor, chat template armed later",
+      "category": "AI security",
+      "published_at": "2026-11-27 (Malspark blog; before window)",
+      "original_source": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "main_claim": "Scan of 3,273,389 public HF repos on 26 Nov found 5 malicious GGUF models with 2,428 downloads (downloads, not people).",
+      "claim_status": "PRELIMINARY (vendor research)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "hn": "OBSERVED 314 points / 97 comments (news.ycombinator.com/item?id=50676752)"
+      },
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 8,
+        "usefulness": 6,
+        "social_momentum": 5,
+        "visual": 5,
+        "consequence": 5,
+        "discussion": 6,
+        "timeliness": 4,
+        "total": 44
+      },
+      "storytelling": {
+        "protagonist": "Malspark researcher vs 'Mir2k' campaign",
+        "challenge": "Malware inside an AI model file",
+        "mechanism": "Payload appended after tensors; chat template tells model to print a PowerShell unpack command",
+        "verified_result": "Vendor's own scan; no Hugging Face statement opened",
+        "next_milestone": "Hugging Face takedown/statement"
+      },
+      "notes": "Before window; vendor promotes own tool.",
+      "in_window": false
+    },
+    {
+      "headline": "Claude Code 'sabotage' debate: Tim Sweeney says silently degrading model capability 'IS sabotage'; Anthropic's Edwin Arbus denies sabotage; preliminary study finds more turns under certain framings",
+      "category": "AI",
+      "published_at": "2026-11-28T14:20:29Z (Sweeney reply); Anthropic reply 2026-11-28T02:45:41Z; study Nov 2026",
+      "original_source": "https://x.com/TimSweeneyEpic/status/2126682647862862063",
+      "main_claim": "Dispute over whether Claude models degrade AI-research work; Anthropic says a June 2026 non-visible safeguard was a mistake reversed June 10.",
+      "claim_status": "SPECULATIVE / PRELIMINARY",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "x": "OBSERVED: Sweeney reply 3,257 likes (syndication API); Arbus post 3,016 likes, 270 reposts, 1,324 replies, 2,052,234 views",
+        "hn": "OBSERVED 951 points / 370 comments (item 50678901); study post 972 / 388 (item 50676390)"
+      },
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 7,
+        "usefulness": 3,
+        "social_momentum": 8,
+        "visual": 3,
+        "consequence": 5,
+        "discussion": 9,
+        "timeliness": 4,
+        "total": 43
+      },
+      "storytelling": {
+        "protagonist": "Developers vs Anthropic",
+        "challenge": "Proving sandbagging",
+        "mechanism": "Same tasks with different framings (295 sessions)",
+        "verified_result": "Study: more turns; quality gap inconclusive in rerun",
+        "next_milestone": "Further replications"
+      },
+      "notes": "Pre-window, developer-niche, contested; not selectable.",
+      "in_window": false
+    },
+    {
+      "headline": "Audible removed the website download option for purchased audiobooks (US)",
+      "category": "consumer tech",
+      "published_at": "Change reported 2026-08-11; HN submission 2026-11-28T11:51:27Z",
+      "original_source": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "main_claim": "US desktop site now streams via Cloud Player; downloads only via Windows AudibleSync.",
+      "claim_status": "INDEPENDENTLY REPORTED (wiki citing Good e-Reader and Audible help pages)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "hn": "OBSERVED 1,422 points / 528 comments (item 50676723)"
+      },
+      "scores": {
+        "broad_relevance": 7,
+        "surprise": 6,
+        "usefulness": 6,
+        "social_momentum": 7,
+        "visual": 4,
+        "consequence": 5,
+        "discussion": 9,
+        "timeliness": 2,
+        "total": 46
+      },
+      "storytelling": {
+        "protagonist": "Audible buyers",
+        "challenge": "'Yours to keep forever' vs streaming-only",
+        "mechanism": "Removal of download button",
+        "verified_result": "Wiki opened; Audible pages not opened directly",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "Old news (August 2026); fails timeliness.",
+      "in_window": false
+    },
+    {
+      "headline": "Gmail ends 'Send as' for third-party addresses, Gmailify and POP fetch in January 2027",
+      "category": "consumer tech",
+      "published_at": "Blog 2026-11-27; HN submission 2026-11-28T20:07:37Z; Google announcement Q3 2026",
+      "original_source": "https://support.google.com/mail/answer/17101213 (quoted by blog; NOT opened)",
+      "main_claim": "From January 2027 Gmail web/mobile stops sending from non-Google-hosted addresses; forwarding and IMAP keep working.",
+      "claim_status": "COMPANY-CLAIMED (Google help text quoted by third-party blog)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "hn": "OBSERVED 519 points / 280 comments (item 50681509)"
+      },
+      "scores": {
+        "broad_relevance": 7,
+        "surprise": 5,
+        "usefulness": 8,
+        "social_momentum": 6,
+        "visual": 3,
+        "consequence": 6,
+        "discussion": 7,
+        "timeliness": 4,
+        "total": 46
+      },
+      "storytelling": {
+        "protagonist": "Gmail users with custom domains",
+        "challenge": "Keep replying from own domain",
+        "mechanism": "Feature removal",
+        "verified_result": "Blog opened only",
+        "next_milestone": "January 2027 removal"
+      },
+      "notes": "Announcement is months old; Google help page not opened.",
+      "in_window": false
+    },
+    {
+      "headline": "'Google account banned due to Gemini usage' — user fear of losing whole Google account over Gemini ToS flags",
+      "category": "AI / consumer",
+      "published_at": "2026-11-29T14:01:07Z (HN)",
+      "original_source": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "main_claim": "Anecdotal post about Gemini-triggered account bans and blast radius.",
+      "claim_status": "SPECULATIVE",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "hn": "OBSERVED 278 points / 169 comments (item 50687973)",
+        "x": "post text observed via fxtwitter; engagement not recorded"
+      },
+      "scores": {
+        "broad_relevance": 6,
+        "surprise": 5,
+        "usefulness": 4,
+        "social_momentum": 5,
+        "visual": 2,
+        "consequence": 4,
+        "discussion": 7,
+        "timeliness": 8,
+        "total": 41
+      },
+      "storytelling": {
+        "protagonist": "Individual user",
+        "challenge": "UNKNOWN",
+        "mechanism": "UNKNOWN",
+        "verified_result": "None",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "Anecdote, no confirmation.",
+      "in_window": true
+    },
+    {
+      "headline": "Google Antigravity CLI 'custom-agent' consumes 4x quota per token (GitHub issue)",
+      "category": "AI dev tools",
+      "published_at": "2026-11-29T10:46:31Z (HN)",
+      "original_source": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "main_claim": "User-reported quota bug.",
+      "claim_status": "SPECULATIVE (user report; GitHub never counts)",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "hn": "OBSERVED 353 points / 170 comments (item 50686688)"
+      },
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 4,
+        "usefulness": 3,
+        "social_momentum": 5,
+        "visual": 1,
+        "consequence": 2,
+        "discussion": 5,
+        "timeliness": 8,
+        "total": 30
+      },
+      "storytelling": {
+        "protagonist": "UNKNOWN",
+        "challenge": "UNKNOWN",
+        "mechanism": "UNKNOWN",
+        "verified_result": "Not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "Niche.",
+      "in_window": true
+    },
+    {
+      "headline": "SpaceX Falcon 9 scheduled to launch Northrop Grumman Cygnus XL (NG-25) with 5+ tons of cargo to ISS, 29 Nov 10:47 a.m. EST",
+      "category": "space",
+      "published_at": "2026-11-29T11:00:00Z",
+      "original_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "main_claim": "Launch scheduled; outcome not verified.",
+      "claim_status": "INDEPENDENTLY REPORTED (schedule only)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 2,
+        "usefulness": 2,
+        "social_momentum": 2,
+        "visual": 8,
+        "consequence": 3,
+        "discussion": 2,
+        "timeliness": 8,
+        "total": 31
+      },
+      "storytelling": {
+        "protagonist": "Northrop Grumman / SpaceX",
+        "challenge": "Routine resupply",
+        "mechanism": "Falcon 9",
+        "verified_result": "Launch result NOT checked",
+        "next_milestone": "ISS berthing"
+      },
+      "notes": "Routine.",
+      "in_window": true
+    },
+    {
+      "headline": "Ice at Mars' north pole far cleaner than thought (~3% dust vs 25%)",
+      "category": "space science",
+      "published_at": "2026-11-29T12:55:00Z (ScienceDaily repost of UW release)",
+      "original_source": "https://doi.org/10.1038/s44453-026-00054-9 (npj Space Exploration; NOT opened)",
+      "main_claim": "UW study revises exposed north-polar ice dust content down.",
+      "claim_status": "INDEPENDENTLY REPORTED (press-release repost)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 6,
+        "usefulness": 2,
+        "social_momentum": 2,
+        "visual": 7,
+        "consequence": 3,
+        "discussion": 3,
+        "timeliness": 5,
+        "total": 32
+      },
+      "storytelling": {
+        "protagonist": "UW Applied Physics Lab",
+        "challenge": "Measuring dust in Martian ice remotely",
+        "mechanism": "Revised modelling of grain size/dust",
+        "verified_result": "Paper not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "",
+      "in_window": true
+    },
+    {
+      "headline": "Tiny subsurface vibrations under airplane wings could delay turbulence and cut drag",
+      "category": "aviation / engineering",
+      "published_at": "2026-11-29T13:07:00Z (ScienceDaily repost of CU Boulder release)",
+      "original_source": "https://doi.org/10.1103/766t-tqsy (Physical Review X; NOT opened)",
+      "main_claim": "'Super-resonance' and 'scatterless interference' phononic subsurfaces delay laminar-to-turbulent transition.",
+      "claim_status": "PRELIMINARY (theory/simulation; no flight demo)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 7,
+        "usefulness": 3,
+        "social_momentum": 2,
+        "visual": 6,
+        "consequence": 6,
+        "discussion": 4,
+        "timeliness": 5,
+        "total": 38
+      },
+      "storytelling": {
+        "protagonist": "Mahmoud Hussein, CU Boulder",
+        "challenge": "Reducing drag without changing wing shape",
+        "mechanism": "Engineered subsurface phonons",
+        "verified_result": "Published papers; fuel-saving magnitude not demonstrated",
+        "next_milestone": "Wind-tunnel/flight test"
+      },
+      "notes": "Release language 'dramatically' is promotional.",
+      "in_window": true
+    },
+    {
+      "headline": "Black hole mergers may follow a simple maximum-entropy law",
+      "category": "physics",
+      "published_at": "2026-11-29T11:03:00Z (ScienceDaily)",
+      "original_source": "https://doi.org/10.1103/hvp6-ydbq (PRL; NOT opened)",
+      "main_claim": "Maximising entropy predicts remnant mass and spin.",
+      "claim_status": "PRELIMINARY (conjecture)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 6,
+        "usefulness": 1,
+        "social_momentum": 2,
+        "visual": 6,
+        "consequence": 2,
+        "discussion": 3,
+        "timeliness": 5,
+        "total": 28
+      },
+      "storytelling": {
+        "protagonist": "Penn State-led team",
+        "challenge": "Avoid supercomputer GR solutions",
+        "mechanism": "Thermodynamic shortcut",
+        "verified_result": "Paper not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "",
+      "in_window": true
+    },
+    {
+      "headline": "Optical 'fingerprints' could identify atomic defects in h-BN for quantum light",
+      "category": "quantum",
+      "published_at": "2026-11-29T11:26:00Z (ScienceDaily; paper published Oct 19)",
+      "original_source": "https://doi.org/10.1021/acs.nanolett.6c03684",
+      "main_claim": "Simulations predict fingerprints for 10 defects.",
+      "claim_status": "PRELIMINARY",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 3,
+        "usefulness": 1,
+        "social_momentum": 1,
+        "visual": 4,
+        "consequence": 2,
+        "discussion": 2,
+        "timeliness": 3,
+        "total": 18
+      },
+      "storytelling": {
+        "protagonist": "University at Buffalo",
+        "challenge": "UNKNOWN",
+        "mechanism": "Nonlinear optics simulation",
+        "verified_result": "Paper not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "Paper is from October.",
+      "in_window": true
+    },
+    {
+      "headline": "Graph 'sandwich' conjecture (2004) solved",
+      "category": "mathematics",
+      "published_at": "2026-11-29T11:30:00Z (WIRED repost of Quanta)",
+      "original_source": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+      "main_claim": "Long-standing graph sandwich conjecture proved.",
+      "claim_status": "INDEPENDENTLY REPORTED (only lede read; paper not opened)",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 5,
+        "usefulness": 1,
+        "social_momentum": 1,
+        "visual": 4,
+        "consequence": 2,
+        "discussion": 3,
+        "timeliness": 5,
+        "total": 23
+      },
+      "storytelling": {
+        "protagonist": "Mathematicians",
+        "challenge": "22-year conjecture",
+        "mechanism": "UNKNOWN",
+        "verified_result": "Not verified",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "'Famous problem solved' class: would need paper + independent confirmation.",
+      "in_window": true
+    },
+    {
+      "headline": "Setting up Apple's new iOS 27 parental controls was 'an absolute bloody nightmare' (WIRED hands-on)",
+      "category": "consumer tech",
+      "published_at": "2026-11-29T10:30:00Z",
+      "original_source": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+      "main_claim": "Two months trying to set up iOS 27 kid controls with Apple's help.",
+      "claim_status": "INDEPENDENTLY REPORTED (first-person review)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 6,
+        "surprise": 4,
+        "usefulness": 6,
+        "social_momentum": 2,
+        "visual": 5,
+        "consequence": 3,
+        "discussion": 6,
+        "timeliness": 7,
+        "total": 39
+      },
+      "storytelling": {
+        "protagonist": "WIRED's Jeremy White",
+        "challenge": "Setting up Ask to Browse/contact approval",
+        "mechanism": "UNKNOWN",
+        "verified_result": "Single reviewer's experience",
+        "next_milestone": "Apple fixes"
+      },
+      "notes": "",
+      "in_window": true
+    },
+    {
+      "headline": "BMW says it skips CarPlay Ultra to keep user data in-house",
+      "category": "automotive",
+      "published_at": "2026-11-28T23:42:00Z",
+      "original_source": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+      "main_claim": "BMW's Claudia Maier (to Carsales): 'We want to keep the data [in-house]'; basic CarPlay/Android Auto stay.",
+      "claim_status": "INDEPENDENTLY REPORTED (secondary of Carsales interview)",
+      "evidence_confidence": "MEDIUM",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 3,
+        "usefulness": 3,
+        "social_momentum": 2,
+        "visual": 5,
+        "consequence": 3,
+        "discussion": 5,
+        "timeliness": 7,
+        "total": 32
+      },
+      "storytelling": {
+        "protagonist": "BMW vs Apple",
+        "challenge": "UNKNOWN",
+        "mechanism": "UNKNOWN",
+        "verified_result": "9to5Mac opened; Carsales not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "",
+      "in_window": true
+    },
+    {
+      "headline": ">50% of WordPress sites run PHP that is end-of-life by January",
+      "category": "web infrastructure",
+      "published_at": "2026-11-29T01:14:32Z (HN)",
+      "original_source": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "main_claim": "Blog analysis of WordPress PHP version stats.",
+      "claim_status": "PRELIMINARY (blog; not opened)",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "hn": "OBSERVED 206 points / 97 comments (item 50683972)"
+      },
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 4,
+        "usefulness": 3,
+        "social_momentum": 4,
+        "visual": 1,
+        "consequence": 4,
+        "discussion": 4,
+        "timeliness": 8,
+        "total": 31
+      },
+      "storytelling": {
+        "protagonist": "UNKNOWN",
+        "challenge": "UNKNOWN",
+        "mechanism": "UNKNOWN",
+        "verified_result": "Not opened",
+        "next_milestone": "PHP EOL in January"
+      },
+      "notes": "",
+      "in_window": true
+    },
+    {
+      "headline": "PocketBase moves off GitHub",
+      "category": "developer tools",
+      "published_at": "2026-11-28T22:12:15Z (HN)",
+      "original_source": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "main_claim": "Open-source project leaves GitHub.",
+      "claim_status": "COMPANY-CLAIMED (not opened)",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "hn": "OBSERVED 371 points / 190 comments (item 50682659)"
+      },
+      "scores": {
+        "broad_relevance": 1,
+        "surprise": 3,
+        "usefulness": 1,
+        "social_momentum": 4,
+        "visual": 1,
+        "consequence": 1,
+        "discussion": 4,
+        "timeliness": 8,
+        "total": 23
+      },
+      "storytelling": {
+        "protagonist": "UNKNOWN",
+        "challenge": "UNKNOWN",
+        "mechanism": "UNKNOWN",
+        "verified_result": "Not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "Niche.",
+      "in_window": true
+    },
+    {
+      "headline": "Q-Dir and DesktopOK Windows utilities compromised to push a Python RAT",
+      "category": "cybersecurity",
+      "published_at": "2026-11-28T15:32:00Z (27 min before window)",
+      "original_source": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-pytho",
+      "main_claim": "Supply-chain compromise of freeware utilities.",
+      "claim_status": "INDEPENDENTLY REPORTED (headline only; article not opened)",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "x": "UNKNOWN"
+      },
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 4,
+        "usefulness": 4,
+        "social_momentum": 2,
+        "visual": 2,
+        "consequence": 4,
+        "discussion": 3,
+        "timeliness": 6,
+        "total": 28
+      },
+      "storytelling": {
+        "protagonist": "UNKNOWN",
+        "challenge": "UNKNOWN",
+        "mechanism": "UNKNOWN",
+        "verified_result": "Not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "",
+      "in_window": false
+    },
+    {
+      "headline": "Google Research DeepCrossAttention: comparable model quality up to 3x faster",
+      "category": "AI research",
+      "published_at": "2026-11-27T23:06:29Z (HN; before window)",
+      "original_source": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "main_claim": "Residual-connection change speeds training.",
+      "claim_status": "COMPANY-CLAIMED (not opened)",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "hn": "OBSERVED 617 points / 216 comments (item 50672565)"
+      },
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 5,
+        "usefulness": 2,
+        "social_momentum": 5,
+        "visual": 3,
+        "consequence": 4,
+        "discussion": 4,
+        "timeliness": 3,
+        "total": 29
+      },
+      "storytelling": {
+        "protagonist": "Google Research",
+        "challenge": "UNKNOWN",
+        "mechanism": "Cross-attention over residual stream",
+        "verified_result": "Not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "Before window; technical.",
+      "in_window": false
+    },
+    {
+      "headline": "Show HN: a tiny live replica of SFO airport",
+      "category": "fun / visual",
+      "published_at": "2026-11-28T20:19:37Z (HN)",
+      "original_source": "https://tinysfo.com/",
+      "main_claim": "Live miniature visualisation of SFO traffic.",
+      "claim_status": "COMPANY-CLAIMED (not opened)",
+      "evidence_confidence": "LOW",
+      "audience_signals": {
+        "hn": "OBSERVED 520 points / 156 comments (item 50681616)"
+      },
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 6,
+        "usefulness": 2,
+        "social_momentum": 5,
+        "visual": 9,
+        "consequence": 1,
+        "discussion": 4,
+        "timeliness": 8,
+        "total": 39
+      },
+      "storytelling": {
+        "protagonist": "Indie maker",
+        "challenge": "UNKNOWN",
+        "mechanism": "UNKNOWN",
+        "verified_result": "Not opened",
+        "next_milestone": "UNKNOWN"
+      },
+      "notes": "Could be a visual B-story; not verified.",
+      "in_window": true
+    }
+  ],
+  "verified": [
+    {
+      "rank": 1,
+      "headline": "College Board (SAT/AP maker) confirms breach it says involved 'sophisticated AI tools'; CSS Profile financial-aid portal and new sign-ups switched off in application season",
+      "selectable": true,
+      "risk": "time-sensitive (security / breaking); breach = extraordinary class -> primary + independent both opened",
+      "verification_level": "HIGH for disclosure facts (primary opened + 2 independent reports opened); AI-tool mechanism = attributed company claim",
+      "claims": [
+        {
+          "claim": "College Board identified unauthorized activity affecting certain user accounts and products",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "page_title": "Security Incident Updates – Newsroom",
+          "published": "2026-11-27 (page 'Updated 11.27.2026 8:30 PM EST')",
+          "quote": "College Board has identified unauthorized activity affecting certain user accounts and College Board products.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "PRIMARY",
+          "classification": "verified fact (company disclosure of its own incident)"
+        },
+        {
+          "claim": "Preliminary assessment: sophisticated AI tools were involved",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "page_title": "Security Incident Updates – Newsroom",
+          "published": "2026-11-27",
+          "quote": "Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "PRIMARY",
+          "classification": "company claim (preliminary); must be attributed: 'College Board says'"
+        },
+        {
+          "claim": "Access involved systems for creating accounts and submitting CSS Profile; basic account info for a subset; password resets in some cases",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "page_title": "Security Incident Updates – Newsroom",
+          "published": "2026-11-27",
+          "quote": "the activity involved access to the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid. This access allowed the actors to access basic account information for a subset of users and to initiate password resets in some cases.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "PRIMARY",
+          "classification": "verified fact (company disclosure), corroborated by student reports in BleepingComputer"
+        },
+        {
+          "claim": "New accounts cannot be created and CSS Profile is temporarily unavailable",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "page_title": "Security Incident Updates – Newsroom",
+          "published": "2026-11-27",
+          "quote": "However, new accounts cannot be created, and CSS Profile is temporarily unavailable.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "PRIMARY",
+          "classification": "verified operational status as of retrieval (time-sensitive; re-check before recording)"
+        },
+        {
+          "claim": "No evidence of access to test scores and content",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "page_title": "Security Incident Updates – Newsroom",
+          "published": "2026-11-27",
+          "quote": "To date, we have no evidence of improper access to our repository of test scores and content.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "PRIMARY",
+          "classification": "company claim ('no evidence to date')"
+        },
+        {
+          "claim": "AI-powered tools were used to find a vulnerability in the professional-account sign-up page",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "page_title": "College Board confirms data breach after unauthorized password changes",
+          "published": "2026-11-28 12:45 PM (ET) — Lawrence Abrams",
+          "quote": "College Board told BleepingComputer that the threat actors used AI-powered tools to discover a vulnerability in the signup page for professional accounts, which they exploited to gain access to its systems.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT (reporting a company statement)",
+          "classification": "company claim reported by independent outlet; mechanism not independently verified"
+        },
+        {
+          "claim": "Students received password-change notices on Thanksgiving from a device in North Bergen, New Jersey",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "page_title": "College Board confirms data breach after unauthorized password changes",
+          "published": "2026-11-28",
+          "quote": "a parent contacting BleepingComputer on Friday to report that their son had received an email from College Board the previous day notifying him that his account password had been changed from a device in North Bergen, New Jersey.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT",
+          "classification": "reported (parent + Reddit users); location is what the notification email showed, not proof of attacker location"
+        },
+        {
+          "claim": "A separate third-party vendor storing financial-aid info was breached at the same time",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "page_title": "College Board confirms data breach after unauthorized password changes",
+          "published": "2026-11-28",
+          "quote": "College Board also told BleepingComputer that a third-party vendor that stores submitted financial aid information suffered a separate security breach at the same time, believed to be linked to the attack on College Board.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT (reporting a company statement)",
+          "classification": "company claim; vendor unnamed; what was accessed UNKNOWN"
+        },
+        {
+          "claim": "Some aid deadlines are as early as December 1; SAT on December 5",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "page_title": "College Board confirms data breach after unauthorized password changes",
+          "published": "2026-11-28",
+          "quote": "With some financial aid application deadlines approaching as early as December 1 ... The breach also comes just ahead of the December 5 SAT exam",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT",
+          "classification": "reported context"
+        },
+        {
+          "claim": "Independent confirmation: CBS News reports the statement, offline services and a small affected subset",
+          "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+          "page_title": "College Board financial aid profiles, student registration hit by cyberattack during college application season, company says - CBS News",
+          "published": "2026-11-28T15:23:00-05:00 (modified 16:19 -05:00) — Cara Tabachnick",
+          "quote": "A spokesperson for the College Board told CBS News the company is still in the forensic investigation stage and the subset of users impacted is small.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT",
+          "classification": "independent report"
+        },
+        {
+          "claim": "College Board reaches 7M+ students a year",
+          "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+          "page_title": "(CBS News, as above)",
+          "published": "2026-11-28",
+          "quote": "The organization, which reaches more than 7 million students worldwide per year, said, for now, new College Board accounts cannot be created.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT",
+          "classification": "reported context"
+        }
+      ],
+      "brief_12": {
+        "what_happened": "College Board detected unauthorized access to its account-creation and CSS Profile systems; attackers saw basic account info (e.g. names, emails per BleepingComputer) for a subset of users and triggered password resets; College Board switched off new sign-ups and CSS Profile.",
+        "who_is_responsible": "Attackers unidentified; no group has claimed it (BleepingComputer). College Board is the victim organisation handling the response with third-party experts.",
+        "original_claim": "College Board: 'Our preliminary assessment is that this activity involved sophisticated AI tools...'",
+        "primary_source": "https://newsroom.collegeboard.org/securityupdate (dated 27 Nov 2026, updated 8:30 PM EST)",
+        "when": "Password changes reported on Thanksgiving (26 Nov 2026); disclosure 27 Nov; independent reports 28 Nov (BleepingComputer 12:45 PM ET, CBS 3:23 PM ET).",
+        "independent_evidence": "BleepingComputer (student/parent reports, College Board statements) and CBS News (spokesperson statement).",
+        "demonstrated": "Services offline; password resets happened (student reports + company statement).",
+        "experimental": "Nothing experimental; 'AI tools' attribution is preliminary and unverified independently.",
+        "operational_status": "As of retrieval (2026-11-29T16:03Z): existing accounts accessible with reduced functionality; new accounts and CSS Profile unavailable.",
+        "obstacles": "Scope unknown; vendor breach under investigation; deadlines as early as Dec 1; SAT Dec 5; support was closed on Thanksgiving.",
+        "realistic_implications": "Families who submitted CSS Profile/IDOC documents (tax returns, SSNs) can't yet know if that data was touched; practical steps: change College Board password, don't reuse it, watch for phishing posing as College Board, check with colleges about deadline extensions. Broader: organisations say AI tools are speeding up vulnerability discovery (attributed).",
+        "next_milestone": "College Board restoring CSS Profile and sign-ups; deadline-extension guidance; vendor breach findings; SAT Dec 5 communications."
+      },
+      "statement_classification": {
+        "verified_facts": [
+          "Unauthorized activity disclosed by College Board",
+          "Account-creation and CSS Profile systems accessed",
+          "Basic info of a subset seen; some password resets",
+          "New accounts and CSS Profile offline (as of retrieval)"
+        ],
+        "company_claims": [
+          "AI tools involved (preliminary)",
+          "AI tools found a sign-up page vulnerability (to BleepingComputer)",
+          "No evidence of access to test scores/content",
+          "Small subset affected",
+          "Separate linked vendor breach"
+        ],
+        "announced_targets": [
+          "Restore services when safe; working on deadline solutions (no dates)"
+        ],
+        "demonstrated_results": [
+          "Service shutdown; resets observed by students"
+        ],
+        "commercial_availability": "N/A",
+        "predictions": [],
+        "speculation_to_avoid": [
+          "Which 'other major institutions' were hit",
+          "That SSNs/tax documents were stolen (UNKNOWN)",
+          "Attacker identity or the North Bergen device being the attacker's real location",
+          "CBS's mention of federal agency breaches (not verified by me)"
+        ]
+      },
+      "uncertainties": [
+        "Number of affected users UNKNOWN",
+        "Whether CSS Profile/IDOC financial documents were accessed UNKNOWN",
+        "Vendor name and data accessed UNKNOWN",
+        "Primary page timestamp predates window (27 Nov 8:30 PM EST = 28 Nov 01:30Z); the in-window development is the 28 Nov independent reporting with new details (AI-found sign-up flaw, vendor breach, test-score repository secure)",
+        "Social engagement (Reddit/X) not observed: reddit.com 403; social_momentum held at 3"
+      ],
+      "contradictions": "None found. BleepingComputer 'small portion' and CBS 'subset ... is small' agree. BleepingComputer says names and email addresses; College Board page says 'basic account information'."
+    },
+    {
+      "rank": 2,
+      "headline": "A complete guide to the global crackdown on Meta smart glasses (2+ dozen venues, schools, courts, councils restricting camera glasses)",
+      "selectable": true,
+      "claims": [
+        {
+          "claim": "Institutions worldwide restricting smart glasses; >2 dozen places listed",
+          "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+          "page_title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses | WIRED",
+          "published": "2026-11-29 6:00 AM (ET) — Matt Burgess",
+          "quote": "Around the world, governments, schools, courts, and businesses are restricting how people can use smart glasses.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT"
+        },
+        {
+          "claim": "Meta's response",
+          "url": "(WIRED, as above)",
+          "page_title": "(as above)",
+          "published": "2026-11-29",
+          "quote": "Naturally some places shouldn't be filmed at all and that's reasonable but existing rules should be applied consistently.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT (quoting Meta spokesperson)"
+        },
+        {
+          "claim": "14 Wageningen cultural organisations ban camera glasses from 1 Nov 2026 (exception for very visually impaired)",
+          "url": "https://www.casteelsepoort.nl/stadsmuseum-de-casteelse-poort-voert-samen-met-13-andere-culturele-organisaties-een-verbod-op-camerabrillen-in/",
+          "page_title": "Stadsmuseum de Casteelse Poort voert samen met 13 andere culturele organisaties een verbod op camerabrillen in",
+          "published": "2026-10-14 (updated 2026-10-17)",
+          "quote": "Veertien culturele organisaties uit Wageningen voeren een verbod op camerabrillen in. ... vanaf 1 november 2026 buiten de deur.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "PRIMARY"
+        }
+      ],
+      "uncertainties": [
+        "Individual bans mostly predate the window (roundup is the in-window item)",
+        "Parkes Shire Council minutes page uses frames; text not readable",
+        "Other listed bans not opened individually",
+        "WIRED's 'millions of Meta's glasses have been sold' not checked against Meta/EssilorLuxottica filings"
+      ],
+      "blocker": "Timeliness: no single new event in the window; works as an explainer, weaker than a live incident."
+    },
+    {
+      "rank": 3,
+      "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+      "selectable": false,
+      "claims": [
+        {
+          "claim": "Durov warning",
+          "url": "https://x.com/durov/status/2126453172403355908",
+          "page_title": "X post by @durov (read via api.fxtwitter.com)",
+          "published": "2026-11-27T23:08:38Z",
+          "quote": "iPhone users are being hacked on a massive scale. If your iOS is even slightly outdated, all your data is at risk.",
+          "access": "opened (via fxtwitter API mirror of x.com post)",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "PRIMARY (company CEO claim)"
+        },
+        {
+          "claim": "Telegram alerts users on outdated iOS; 707 iOS vulns fixed in 2026 vs 334 in 2025",
+          "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
+          "page_title": "Telegram issues security warning to iPhone users running older iOS versions",
+          "published": "2026-11-28T14:40Z",
+          "quote": "Apple's iOS security advisories list fixes for 707 distinct vulnerabilities affecting the iPhone so far this year, more than double the 334 Apple addressed in all of 2025.",
+          "access": "opened",
+          "retrieved_at": "2026-11-29T16:03:30Z",
+          "source_type": "INDEPENDENT"
+        }
+      ],
+      "blocker": "Outside the 24h window (by 79 min for 9to5Mac, ~17h for Durov); 'massive scale' unquantified company claim; Apple's security-releases page not opened so the 707/334 count is unverified (it is a time-sensitive figure needing the primary)."
+    }
+  ],
+  "recommendation": {
+    "winner": "College Board breach (AI-tools attribution) — cands[0]",
+    "why": "Only in-window story that is both CONFIRMED (primary disclosure opened) and independently reported twice (BleepingComputer, CBS News), with a broad global audience (SAT/AP/7M+ students a year), a clear human protagonist moment (password-change emails on Thanksgiving), an AI angle people can use (change your password, beware phishing, ask colleges about deadlines) and a live next milestone (CSS Profile restoration, Dec 1 deadlines, Dec 5 SAT). Must attribute the AI claim: 'College Board says its preliminary assessment is...'.",
+    "A_best_discovered": "College Board breach",
+    "B_best_verified": "College Board breach",
+    "C_best_ready_to_record": "College Board breach",
+    "runners_up": [
+      {
+        "story": "Global crackdown on Meta smart glasses (WIRED)",
+        "blocker": "Explainer; individual bans predate window; only one primary opened"
+      },
+      {
+        "story": "Telegram/Durov iPhone hacking warning",
+        "blocker": "Just outside 24h window; Apple vulnerability counts unverified at primary; 'massive scale' unquantified"
+      },
+      {
+        "story": "New Balance Japan / KARTE breach",
+        "blocker": "Regional; New Balance primary statement not opened"
+      },
+      {
+        "story": "Claude Code sabotage debate",
+        "blocker": "Pre-window, contested/speculative, developer-niche"
+      }
+    ],
+    "window_note": "24h window used; not widened. Thanksgiving-weekend news flow is thin (feeds dominated by Black Friday deals).",
+    "script_cautions": [
+      "Say 'College Board says' for the AI claim and test-score statement",
+      "Do not say SSNs or tax returns were stolen",
+      "Do not say 'first AI hack'",
+      "Re-check CSS Profile status before recording (time-sensitive)"
+    ]
+  },
+  "access_log": [
+    {
+      "host": "hnrss.org",
+      "result": "502"
+    },
+    {
+      "host": "news.ycombinator.com",
+      "result": "200 (news, front?day=2026-11-28, front?day=2026-11-29)"
+    },
+    {
+      "host": "hn.algolia.com",
+      "result": "non-JSON response (blocked/failed)"
+    },
+    {
+      "host": "www.theverge.com (RSS)",
+      "result": "200"
+    },
+    {
+      "host": "feeds.arstechnica.com",
+      "result": "200"
+    },
+    {
+      "host": "www.engadget.com",
+      "result": "200"
+    },
+    {
+      "host": "www.wired.com",
+      "result": "200 (RSS + 3 articles)"
+    },
+    {
+      "host": "www.theregister.com",
+      "result": "200"
+    },
+    {
+      "host": "spectrum.ieee.org",
+      "result": "200"
+    },
+    {
+      "host": "www.sciencedaily.com",
+      "result": "200 (RSS + 4 articles)"
+    },
+    {
+      "host": "www.nasa.gov",
+      "result": "200"
+    },
+    {
+      "host": "www.bleepingcomputer.com",
+      "result": "200 (RSS + 4 articles)"
+    },
+    {
+      "host": "electrek.co",
+      "result": "200"
+    },
+    {
+      "host": "www.newscientist.com",
+      "result": "406"
+    },
+    {
+      "host": "9to5mac.com",
+      "result": "200"
+    },
+    {
+      "host": "9to5google.com",
+      "result": "200"
+    },
+    {
+      "host": "www.gsmarena.com",
+      "result": "200"
+    },
+    {
+      "host": "www.space.com",
+      "result": "200 (one guessed URL 404, correct URL 200)"
+    },
+    {
+      "host": "phys.org",
+      "result": "429"
+    },
+    {
+      "host": "techxplore.com",
+      "result": "429"
+    },
+    {
+      "host": "www.nature.com (RSS)",
+      "result": "200"
+    },
+    {
+      "host": "emailfa.st",
+      "result": "curl 200; WebFetch ENOTFOUND"
+    },
+    {
+      "host": "consumerrights.wiki",
+      "result": "curl 200; WebFetch ENOTFOUND"
+    },
+    {
+      "host": "malspark.com",
+      "result": "200"
+    },
+    {
+      "host": "collegeboard.org",
+      "result": "curl: could not resolve bare domain via http; www.collegeboard.org 301 -> newsroom.collegeboard.org 200"
+    },
+    {
+      "host": "newsroom.collegeboard.org",
+      "result": "200"
+    },
+    {
+      "host": "www.cbsnews.com",
+      "result": "200"
+    },
+    {
+      "host": "www.reddit.com (.json)",
+      "result": "403"
+    },
+    {
+      "host": "api.fxtwitter.com (x.com post mirror)",
+      "result": "200"
+    },
+    {
+      "host": "cdn.syndication.twimg.com",
+      "result": "200"
+    },
+    {
+      "host": "xinyadu.github.io",
+      "result": "200"
+    },
+    {
+      "host": "www.casteelsepoort.nl",
+      "result": "200"
+    },
+    {
+      "host": "parkes.infocouncil.biz",
+      "result": "200 (frames page; no readable text)"
+    },
+    {
+      "host": "WebSearch",
+      "result": "used for leads only; domains apnews.com, nytimes.com, theverge.com, usatoday.com refused by search tool"
+    },
+    {
+      "host": "techcrunch.com / reuters.com",
+      "result": "not tried (known 403/401 per caller)"
+    }
+  ]
+}

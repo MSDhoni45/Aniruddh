@@ -1,0 +1,26 @@
+{
+  "primary": [
+    {
+      "label": "College Board Newsroom: Security Incident Updates (27 Nov 2026)",
+      "url": "https://newsroom.collegeboard.org/securityupdate"
+    },
+    {
+      "label": "College Board SAT Suite: SAT dates and deadlines",
+      "url": "https://satsuite.collegeboard.org/sat/dates-deadlines"
+    }
+  ],
+  "supporting": [
+    {
+      "label": "BleepingComputer, 28 Nov 2026: College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+    },
+    {
+      "label": "CBS News, 28 Nov 2026: College Board hit by cyberattack during college application season",
+      "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+    }
+  ],
+  "x_signals": [],
+  "access_limits": [
+    "College Board pages, BleepingComputer and CBS News opened directly; X metrics not read; Reddit 403."
+  ]
+}

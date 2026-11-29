@@ -171,3 +171,34 @@ def test_record_keeps_series_hook_structure_experiment_and_milestone():
     r = sv.record(good())
     assert r["series"] == "How They Actually Did It" and r["hook_structure"] == sv.HOOK_STRUCTURES[0]
     assert r["next_milestone"] and r["experiment"]["variable"] == "hook structure"
+
+
+# --- the real 29 Nov 2026 package (first Storytelling V5.0 run) ------------------------------------------------------
+
+def real():
+    d = Path(__file__).parent / "fixtures" / "v11_2026-11-29"
+    return json.loads((d / "package.json").read_text(encoding="utf-8")), d
+
+
+def test_real_package_is_recording_ready_and_renders_the_seven_sections(tmp_path, monkeypatch):
+    p, d = real()
+    monkeypatch.setattr(package, "holds_for", lambda date: [])
+    probs, info = package.validate(p)
+    assert probs == [] and info["ready"]["status"] == "RECORDING READY" and package.is_v11(p)
+    today = package.render_today(p, info)
+    heads = ["## TODAY'S STORY", "## WHY THIS STORY", "## FINAL RECORDING SCRIPT", "## INSTAGRAM CAPTION", "## LINKEDIN CAPTION",
+             "## COVER HEADLINE", "## VERIFIED SOURCES"]
+    pos = [today.index(h) for h in heads]
+    assert pos == sorted(pos) and "hooks" not in today.lower().split("## final recording script")[0]
+    assert "College Board says" in p["script"] and "stolen" not in p["script"].lower()
+
+
+def test_real_package_mutations_are_refused(monkeypatch):
+    p, d = real()
+    monkeypatch.setattr(package, "holds_for", lambda date: [])
+    q = copy.deepcopy(p)
+    q["script"] = q["script"].replace("Bad timing:", "But wait,")
+    assert any("artificial transition" in x for x in package.validate(q)[0])
+    q = copy.deepcopy(p)
+    q.pop("story_engine")
+    assert any("story_engine" in x for x in package.validate(q)[0])

@@ -1,0 +1,431 @@
+{
+  "schema_version": "v10",
+  "date": "2026-11-29",
+  "slug": "college-board-ai-breach-css-profile",
+  "topic": "College Board (SAT maker) says attackers used AI tools to find a weak signup page; new accounts and the CSS Profile financial-aid form switched off days before aid deadlines and the 5 Dec SAT",
+  "verification_status": "VERIFIED",
+  "verification_report": null,
+  "recording_status": "AWAITING ORIGINAL RECORDING",
+  "approved_script": "The SAT's maker says AI found the hole.\n\nCollege Board says attackers used AI tools to find a weak signup page.\n\nOn Thanksgiving, students got emails saying their passwords had changed.\n\nSo it switched off new accounts and CSS Profile, a financial aid form.\n\nBad timing: some aid deadlines start December 1, and the SAT is December 5.\n\nIt says only a small group was affected, with no evidence test scores were accessed.\n\nMy read: AI doesn't break the front door.\n\nIt finds the one weak side door.\n\nSo change your password, and watch for CSS Profile's return.",
+  "transcript": [
+    {
+      "line": "The SAT's maker says AI found the hole.",
+      "start_s": 0.0,
+      "end_s": 3.6
+    },
+    {
+      "line": "College Board says attackers used AI tools to find a weak signup page.",
+      "start_s": 3.6,
+      "end_s": 9.6
+    },
+    {
+      "line": "On Thanksgiving, students got emails saying their passwords had changed.",
+      "start_s": 9.6,
+      "end_s": 14.2
+    },
+    {
+      "line": "So it switched off new accounts and CSS Profile, a financial aid form.",
+      "start_s": 14.2,
+      "end_s": 20.2
+    },
+    {
+      "line": "Bad timing: some aid deadlines start December 1, and the SAT is December 5.",
+      "start_s": 20.2,
+      "end_s": 26.6
+    },
+    {
+      "line": "It says only a small group was affected, with no evidence test scores were accessed.",
+      "start_s": 26.6,
+      "end_s": 33.4
+    },
+    {
+      "line": "My read: AI doesn't break the front door.",
+      "start_s": 33.4,
+      "end_s": 37.0
+    },
+    {
+      "line": "It finds the one weak side door.",
+      "start_s": 37.0,
+      "end_s": 40.2
+    },
+    {
+      "line": "So change your password, and watch for CSS Profile's return.",
+      "start_s": 40.2,
+      "end_s": 44.8
+    }
+  ],
+  "storyboard": [
+    {
+      "line": "The SAT's maker says AI found the hole.",
+      "start_s": 0.0,
+      "end_s": 3.6,
+      "treatment": "talking-head",
+      "footage": "Creator to camera, chest-up, raised eyebrows",
+      "on_screen_text": "AI FOUND THE HOLE",
+      "motion_graphics": "Text punches in word by word",
+      "transition": "Cut",
+      "sfx": "Soft hit",
+      "source_licensing": "Creator footage (own)",
+      "rights": "own"
+    },
+    {
+      "line": "College Board says attackers used AI tools to find a weak signup page.",
+      "start_s": 3.6,
+      "end_s": 9.6,
+      "treatment": "screen",
+      "footage": "Screenshot of College Board's 'Security Incident Updates' page, dated 27 Nov 2026, 'sophisticated AI tools' highlighted",
+      "on_screen_text": "COLLEGE BOARD SAYS: AI TOOLS",
+      "motion_graphics": "Slow push-in; highlight box",
+      "transition": "Slide left",
+      "sfx": "Click",
+      "source_licensing": "College Board website screenshot, credited on screen (editorial-press)",
+      "rights": "editorial-press"
+    },
+    {
+      "line": "On Thanksgiving, students got emails saying their passwords had changed.",
+      "start_s": 9.6,
+      "end_s": 14.2,
+      "treatment": "b-roll",
+      "footage": "Screenshot of BleepingComputer's 28 Nov headline about unauthorized password changes",
+      "on_screen_text": "PASSWORD CHANGED EMAILS · THANKSGIVING",
+      "motion_graphics": "Notification-style card",
+      "transition": "Cut",
+      "sfx": "Notification ping",
+      "source_licensing": "BleepingComputer screenshot, credited on screen (editorial-press)",
+      "rights": "editorial-press"
+    },
+    {
+      "line": "So it switched off new accounts and CSS Profile, a financial aid form.",
+      "start_s": 14.2,
+      "end_s": 20.2,
+      "treatment": "graphic",
+      "footage": "Own graphic: two switches, 'NEW ACCOUNTS' and 'CSS PROFILE', flip to OFF",
+      "on_screen_text": "CSS PROFILE: OFFLINE",
+      "motion_graphics": "Switches flip off",
+      "transition": "Cut",
+      "sfx": "Switch click",
+      "source_licensing": "Own graphics (data: College Board)",
+      "rights": "own-graphics"
+    },
+    {
+      "line": "Bad timing: some aid deadlines start December 1, and the SAT is December 5.",
+      "start_s": 20.2,
+      "end_s": 26.6,
+      "treatment": "graphic",
+      "footage": "Own calendar graphic: Dec 1 (some aid deadlines) and Dec 5 (SAT) circled",
+      "on_screen_text": "DEC 1 · DEC 5",
+      "motion_graphics": "Calendar dates circle in",
+      "transition": "Cut",
+      "sfx": "Tick",
+      "source_licensing": "Own graphics (data: BleepingComputer, College Board)",
+      "rights": "own-graphics"
+    },
+    {
+      "line": "It says only a small group was affected, with no evidence test scores were accessed.",
+      "start_s": 26.6,
+      "end_s": 33.4,
+      "treatment": "split",
+      "footage": "Left: creator; right: CBS News quote card 'the subset of users impacted is small' (credited)",
+      "on_screen_text": "SMALL GROUP · NO EVIDENCE ON SCORES",
+      "motion_graphics": "Quote card slides in",
+      "transition": "Cross-dissolve",
+      "sfx": "Soft whoosh",
+      "source_licensing": "Creator footage (own) + CBS quote card, credited (editorial-press)",
+      "rights": "own"
+    },
+    {
+      "line": "My read: AI doesn't break the front door.",
+      "start_s": 33.4,
+      "end_s": 37.0,
+      "treatment": "talking-head",
+      "footage": "Creator to camera, slower, lean in",
+      "on_screen_text": "MY READ",
+      "motion_graphics": "Music dips",
+      "transition": "Cut",
+      "sfx": "None",
+      "source_licensing": "Creator footage (own)",
+      "rights": "own"
+    },
+    {
+      "line": "It finds the one weak side door.",
+      "start_s": 37.0,
+      "end_s": 40.2,
+      "treatment": "graphic",
+      "footage": "Own simple animation: a locked front door, then a small side door opening (clearly illustrative)",
+      "on_screen_text": "THE WEAK SIDE DOOR",
+      "motion_graphics": "Door animation",
+      "transition": "Cut",
+      "sfx": "Door creak (licensed library)",
+      "source_licensing": "Own graphics",
+      "rights": "own-graphics"
+    },
+    {
+      "line": "So change your password, and watch for CSS Profile's return.",
+      "start_s": 40.2,
+      "end_s": 44.8,
+      "treatment": "talking-head",
+      "footage": "Creator to camera, small smile, direct",
+      "on_screen_text": "CHANGE YOUR PASSWORD",
+      "motion_graphics": "End card hold 1 s",
+      "transition": "Cut to end card",
+      "sfx": "Soft resolve",
+      "source_licensing": "Creator footage (own)",
+      "rights": "own"
+    }
+  ],
+  "source_urls": [
+    "https://newsroom.collegeboard.org/securityupdate",
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+    "https://satsuite.collegeboard.org/sat/dates-deadlines"
+  ],
+  "visual_asset_requirements": [
+    {
+      "asset": "Screenshot of College Board's 'Security Incident Updates' page, dated 27 Nov 2026, 'sophisticated AI tools' highlighted",
+      "rights": "editorial-press",
+      "status": "to-capture",
+      "licensing_note": "College Board website screenshot, credited on screen (editorial-press)"
+    },
+    {
+      "asset": "Screenshot of BleepingComputer's 28 Nov headline about unauthorized password changes",
+      "rights": "editorial-press",
+      "status": "to-capture",
+      "licensing_note": "BleepingComputer screenshot, credited on screen (editorial-press)"
+    },
+    {
+      "asset": "Own graphic: two switches, 'NEW ACCOUNTS' and 'CSS PROFILE', flip to OFF",
+      "rights": "own-graphics",
+      "status": "to-create",
+      "licensing_note": "Own graphics (data: College Board)"
+    },
+    {
+      "asset": "Own calendar graphic: Dec 1 (some aid deadlines) and Dec 5 (SAT) circled",
+      "rights": "own-graphics",
+      "status": "to-create",
+      "licensing_note": "Own graphics (data: BleepingComputer, College Board)"
+    },
+    {
+      "asset": "Own simple animation: a locked front door, then a small side door opening (clearly illustrative)",
+      "rights": "own-graphics",
+      "status": "to-create",
+      "licensing_note": "Own graphics"
+    }
+  ],
+  "music": {
+    "style": "Low, curious-tense electronic bed, about 90-100 BPM, no lyrics",
+    "track_suggestion": "Search your licensed library for 'minimal tense tech pulse' (YouTube Audio Library free, or Epidemic Sound / Artlist if subscribed). No specific track is claimed as licensed.",
+    "licensing": "Use only a track your account is licensed to use on Instagram; keep the licence record",
+    "opening_cue": "Bed starts under the first word, low",
+    "ending_cue": "Clean resolve on 'return', 1 s tail",
+    "dialogue_music_balance": "Dialogue normalised to about -14 LUFS; music around -27 dB under speech, up to about -20 dB in gaps",
+    "beat_changes": [
+      "Small lift on 'Thanksgiving'",
+      "Hit on the dates",
+      "Near-silence on 'My read'"
+    ]
+  },
+  "sound_design": [
+    "Soft hit on the hook",
+    "Notification ping on the email line",
+    "Switch clicks",
+    "Soft resolve at the end"
+  ],
+  "caption_timing": [
+    {
+      "text": "The SAT's maker says",
+      "start_s": 0.0,
+      "end_s": 1.8
+    },
+    {
+      "text": "AI found the hole.",
+      "start_s": 1.8,
+      "end_s": 3.6
+    },
+    {
+      "text": "College Board says attackers",
+      "start_s": 3.6,
+      "end_s": 5.1
+    },
+    {
+      "text": "used AI tools to",
+      "start_s": 5.1,
+      "end_s": 6.6
+    },
+    {
+      "text": "find a weak signup",
+      "start_s": 6.6,
+      "end_s": 8.1
+    },
+    {
+      "text": "page.",
+      "start_s": 8.1,
+      "end_s": 9.6
+    },
+    {
+      "text": "On Thanksgiving, students got",
+      "start_s": 9.6,
+      "end_s": 11.13
+    },
+    {
+      "text": "emails saying their passwords",
+      "start_s": 11.13,
+      "end_s": 12.67
+    },
+    {
+      "text": "had changed.",
+      "start_s": 12.67,
+      "end_s": 14.2
+    },
+    {
+      "text": "So it switched off",
+      "start_s": 14.2,
+      "end_s": 15.7
+    },
+    {
+      "text": "new accounts and CSS",
+      "start_s": 15.7,
+      "end_s": 17.2
+    },
+    {
+      "text": "Profile, a financial aid",
+      "start_s": 17.2,
+      "end_s": 18.7
+    },
+    {
+      "text": "form.",
+      "start_s": 18.7,
+      "end_s": 20.2
+    },
+    {
+      "text": "Bad timing: some aid",
+      "start_s": 20.2,
+      "end_s": 21.8
+    },
+    {
+      "text": "deadlines start December 1,",
+      "start_s": 21.8,
+      "end_s": 23.4
+    },
+    {
+      "text": "and the SAT is",
+      "start_s": 23.4,
+      "end_s": 25.0
+    },
+    {
+      "text": "December 5.",
+      "start_s": 25.0,
+      "end_s": 26.6
+    },
+    {
+      "text": "It says only a",
+      "start_s": 26.6,
+      "end_s": 28.3
+    },
+    {
+      "text": "small group was affected,",
+      "start_s": 28.3,
+      "end_s": 30.0
+    },
+    {
+      "text": "with no evidence test",
+      "start_s": 30.0,
+      "end_s": 31.7
+    },
+    {
+      "text": "scores were accessed.",
+      "start_s": 31.7,
+      "end_s": 33.4
+    },
+    {
+      "text": "My read: AI doesn't",
+      "start_s": 33.4,
+      "end_s": 35.2
+    },
+    {
+      "text": "break the front door.",
+      "start_s": 35.2,
+      "end_s": 37.0
+    },
+    {
+      "text": "It finds the one",
+      "start_s": 37.0,
+      "end_s": 38.6
+    },
+    {
+      "text": "weak side door.",
+      "start_s": 38.6,
+      "end_s": 40.2
+    },
+    {
+      "text": "So change your password,",
+      "start_s": 40.2,
+      "end_s": 41.73
+    },
+    {
+      "text": "and watch for CSS",
+      "start_s": 41.73,
+      "end_s": 43.27
+    },
+    {
+      "text": "Profile's return.",
+      "start_s": 43.27,
+      "end_s": 44.8
+    }
+  ],
+  "thumbnail": {
+    "cover_headline": "AI found the hole in the SAT's maker",
+    "concept": "Creator beside a locked door graphic with a small open side door; bold 'AI FOUND THE HOLE'"
+  },
+  "output_settings": {
+    "resolution": "2160x3840",
+    "fps": 30,
+    "color": "Rec.709 SDR, full-range flagged correctly",
+    "codec": "H.264 High or HEVC Main, 4:2:0",
+    "loudness_lufs": -14,
+    "true_peak_db": -1.5
+  },
+  "editing_hierarchy": [
+    "GitHub editing tools",
+    "saved references",
+    "creative analysis",
+    "transcript-based storyboard",
+    "editing",
+    "audio restoration",
+    "music",
+    "color grading",
+    "4K rendering",
+    "QC"
+  ],
+  "recording_directions": {
+    "opening_expression": "Raised eyebrows and a slight lean in on 'AI found the hole'.",
+    "emphasis": [
+      "AI found the hole",
+      "weak signup page",
+      "Thanksgiving",
+      "December 1",
+      "December 5",
+      "side door"
+    ],
+    "pauses": [
+      "after 'Bad timing'",
+      "before 'My read'",
+      "before the last line"
+    ],
+    "pronunciation": [
+      "SAT: S-A-T",
+      "CSS Profile: C-S-S Profile",
+      "College Board: two words, even stress"
+    ],
+    "framing": "Vertical 9:16, chest-up medium close-up, eyes on the upper third; headroom for text; plain background.",
+    "pace": "Natural and clear (about 140 words per minute); slow down on 'My read'.",
+    "gestures": "Point to temple on 'AI found'; open palms on 'switched off'; count two fingers on the dates; mime a door on 'side door'."
+  },
+  "audio": "Denoise and de-reverb dialogue, gentle compression, normalise to -14 LUFS with -1.5 dB true peak; tighten pauses over 0.45 s without clipping words",
+  "captions_style": "Word-level burned-in captions from captions.txt, 2-5 words per line; highlight 'AI', the dates and 'side door'; keep clear of the bottom UI",
+  "notes": "No stock hacker footage, no invented demos; credit every screenshot on screen.",
+  "editing_environment": {
+    "influnexus_video_production_skill": "NOT INSTALLED in this environment",
+    "ffmpeg": "available",
+    "davinci_resolve": "NOT AVAILABLE (no authorized integration)"
+  }
+}

@@ -1,0 +1,122 @@
+{
+ "date": "2026-11-29",
+ "story": "College Board says AI tools were used to find a weak signup page; new accounts and CSS Profile offline",
+ "verified_at_utc": "2026-11-29T16:20:00+00:00",
+ "method": "Research subagent opened all sources (16:03 UTC); the main session re-fetched each page independently (16:10-16:20 UTC), matched every script statement to quoted text, and recorded sha256 of the fetched HTML. No correction or withdrawal notice seen.",
+ "sources": {
+  "college_board_update": {
+   "url": "https://newsroom.collegeboard.org/securityupdate",
+   "host_owner": "College Board (collegeboard.org)",
+   "opened": true,
+   "http": 200,
+   "sha256": "02a1f937cc961e5290df20caf16863476e390dad70ad558b2912be9b51360977",
+   "publication_date": "2026-11-27 ('Updated 11.27.2026 8:30 PM EST')"
+  },
+  "college_board_sat_dates": {
+   "url": "https://satsuite.collegeboard.org/sat/dates-deadlines",
+   "opened": true,
+   "http": 200,
+   "sha256": "fcf102a80852b96ebd9d1bb073537ed5e70f1cacce5edc6384cafe87c86cf28d",
+   "note": "lists SAT test date 'Dec. 5, 2026'"
+  },
+  "bleepingcomputer": {
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "host_owner": "BleepingComputer (independent)",
+   "opened": true,
+   "http": 200,
+   "sha256": "955472c0a44250801ebffb96d6e3e258ac18f3e8ebf9801ea6b2ab070ec52ced",
+   "publication_date": "2026-11-28T12:45:59-05:00"
+  },
+  "cbs_news": {
+   "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+   "host_owner": "CBS News (independent)",
+   "opened": true,
+   "http": 200,
+   "sha256": "15f1360d65dd4418ec10600ae6727e2b362957f18e591f18710063afdbd24ba1",
+   "publication_date": "2026-11-28T15:23:00-05:00"
+  }
+ },
+ "claims": [
+  {
+   "claim": "College Board says attackers used sophisticated AI tools; told BleepingComputer the tools found a vulnerability in a professional-account signup page",
+   "evidence": [
+    "College Board: 'Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.'",
+    "BleepingComputer: 'College Board told BleepingComputer that the threat actors used AI-powered tools to discover a vulnerability in the signup page for professional accounts'"
+   ],
+   "urls": [
+    "https://newsroom.collegeboard.org/securityupdate",
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+   ],
+   "event_date": "2026-11-27",
+   "announced": "2026-11-27 / 2026-11-28",
+   "status": "VERIFIED (as College Board's attributed, preliminary claim)",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Students got emails around Thanksgiving saying their passwords had changed",
+   "evidence": [
+    "BleepingComputer: 'students reported unexpected password changes on Thanksgiving'",
+    "College Board: 'to initiate password resets in some cases.'"
+   ],
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://newsroom.collegeboard.org/securityupdate"
+   ],
+   "event_date": "2026-11-26",
+   "status": "VERIFIED",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "New accounts and CSS Profile switched off",
+   "evidence": [
+    "College Board: 'new accounts cannot be created, and CSS Profile is temporarily unavailable.'",
+    "CBS News: 'The CSS Profile ... is also temporarily unavailable'"
+   ],
+   "urls": [
+    "https://newsroom.collegeboard.org/securityupdate",
+    "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+   ],
+   "event_date": "2026-11-27",
+   "status": "VERIFIED",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Some aid deadlines from December 1; SAT on December 5",
+   "evidence": [
+    "BleepingComputer: 'some financial aid application deadlines approaching as early as December 1'",
+    "College Board SAT dates page: 'Dec. 5, 2026'"
+   ],
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://satsuite.collegeboard.org/sat/dates-deadlines"
+   ],
+   "status": "VERIFIED",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Small group affected; no evidence test scores accessed (College Board's statement)",
+   "evidence": [
+    "CBS News: 'the subset of users impacted is small.'",
+    "College Board: 'we have no evidence of improper access to our repository of test scores and content.'"
+   ],
+   "urls": [
+    "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+    "https://newsroom.collegeboard.org/securityupdate"
+   ],
+   "status": "VERIFIED (attributed)",
+   "confidence": "HIGH"
+  }
+ ],
+ "excluded": [
+  "Number of affected users (not disclosed)",
+  "Whether financial/tax data was accessed (not established)",
+  "Attacker identity and specific AI tools (unknown)",
+  "Third-party vendor identity (not named)",
+  "'Other major institutions' (not named)"
+ ],
+ "contradictions": "None between sources. BleepingComputer says 'a small portion of its total user base'; CBS says 'the subset of users impacted is small' - consistent.",
+ "window_note": "College Board's own page is dated 27 Nov 8:30 PM EST (01:30 UTC 28 Nov), before the window start (15:59 UTC 28 Nov); the new details (AI tools found a signup-page vulnerability; spokesperson on scope) were published inside the window by BleepingComputer (17:45 UTC) and CBS (20:23 UTC).",
+ "recheck_before_recording": "Service status (new accounts, CSS Profile) last checked 29 Nov 16:20 UTC.",
+ "corrections": [],
+ "final_decision": "VERIFIED — SAFE TO PUBLISH (with attribution: 'College Board says'; do not claim data was stolen)"
+}

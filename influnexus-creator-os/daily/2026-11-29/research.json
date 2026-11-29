@@ -1,0 +1,1380 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:20:00+00:00",
+  "research_window": {
+    "start_utc": "2026-11-28T15:59:25+00:00",
+    "end_utc": "2026-11-29T15:59:25+00:00",
+    "start_ist": "2026-11-28T21:29:25+05:30",
+    "end_ist": "2026-11-29T21:29:25+05:30",
+    "hours": 24
+  },
+  "candidates": [
+    {
+      "headline": "College Board (SAT maker) says attackers used AI tools to find a weak signup page; new accounts and the CSS Profile financial-aid form switched off days before aid deadlines and the 5 Dec SAT",
+      "published_at": "2026-11-28T17:45:59+00:00",
+      "original_source": "https://newsroom.collegeboard.org/securityupdate",
+      "trend_score": 69.5,
+      "eligible": true,
+      "ineligible_reason": null,
+      "scores": {
+        "broad_relevance": 8,
+        "surprise": 7,
+        "usefulness": 8,
+        "social_momentum": 3,
+        "visual": 6,
+        "consequence": 8,
+        "discussion": 8,
+        "timeliness": 9
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "primary",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "title": "College Board: Security Incident Updates",
+          "retrieved_at": "2026-11-29T16:20:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "unknown"
+          }
+        },
+        {
+          "platform": "news",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "title": "BleepingComputer: College Board confirms data breach after unauthorized password changes",
+          "retrieved_at": "2026-11-29T16:20:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "unknown"
+          }
+        }
+      ],
+      "verification_status": "VERIFIED",
+      "evidence_confidence": "HIGH",
+      "new_development": "28 Nov 2026 12:45 ET (inside the window): College Board told BleepingComputer the attackers used AI-powered tools to find a vulnerability in the signup page for professional accounts; CBS News (28 Nov, 15:23 ET) quoted a spokesperson that the affected subset is small. College Board's own update page is dated 27 Nov 8:30 PM EST, just before the window.",
+      "claim_status": "CONFIRMED"
+    },
+    {
+      "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+      "published_at": "2026-11-28T14:40:00+00:00",
+      "original_source": "https://x.com/durov/status/2126453172403355908",
+      "trend_score": 70.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: published 79 minutes before the window; Durov's 'massive scale' is a company claim; 9to5Mac's vulnerability counts not checked on Apple's pages",
+      "scores": {
+        "broad_relevance": 9,
+        "surprise": 6,
+        "usefulness": 9,
+        "social_momentum": 6,
+        "visual": 5,
+        "consequence": 6,
+        "discussion": 7,
+        "timeliness": 6
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://x.com/durov/status/2126453172403355908"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "A complete guide to the global crackdown on Meta smart glasses (2+ dozen venues, schools, courts, councils restricting camera glasses)",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "original_source": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "trend_score": 63.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: explainer roundup; most bans predate the window; only one primary source (Wageningen) opened",
+      "scores": {
+        "broad_relevance": 8,
+        "surprise": 6,
+        "usefulness": 6,
+        "social_momentum": 2,
+        "visual": 9,
+        "consequence": 6,
+        "discussion": 8,
+        "timeliness": 6
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Audible removed the website download option for purchased audiobooks (US)",
+      "published_at": "2026-08-11",
+      "original_source": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "trend_score": 61.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 7,
+        "surprise": 6,
+        "usefulness": 6,
+        "social_momentum": 7,
+        "visual": 4,
+        "consequence": 5,
+        "discussion": 9,
+        "timeliness": 2
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50676723",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 1422,
+            "comments": 528
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Gmail ends 'Send as' for third-party addresses, Gmailify and POP fetch in January 2027",
+      "published_at": "2026-11-27",
+      "original_source": "https://support.google.com/mail/answer/17101213",
+      "trend_score": 60.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 7,
+        "surprise": 5,
+        "usefulness": 8,
+        "social_momentum": 6,
+        "visual": 3,
+        "consequence": 6,
+        "discussion": 7,
+        "timeliness": 4
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://support.google.com/mail/answer/17101213"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50681509",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 519,
+            "comments": 280
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": "Malicious GGUF LLM models on Hugging Face reached 2,428 downloads; RAT hidden after last tensor, chat template armed later",
+      "published_at": "2026-11-27",
+      "original_source": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "trend_score": 56.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 8,
+        "usefulness": 6,
+        "social_momentum": 5,
+        "visual": 5,
+        "consequence": 5,
+        "discussion": 6,
+        "timeliness": 4
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "Claude Code 'sabotage' debate: Tim Sweeney says silently degrading model capability 'IS sabotage'; Anthropic's Edwin Arbus denies sabotage; preliminary study finds more turns under certain framings",
+      "published_at": "2026-11-28T14:20:29+00:00",
+      "original_source": "https://x.com/TimSweeneyEpic/status/2126682647862862063",
+      "trend_score": 54.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 7,
+        "usefulness": 3,
+        "social_momentum": 8,
+        "visual": 3,
+        "consequence": 5,
+        "discussion": 9,
+        "timeliness": 4
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://x.com/TimSweeneyEpic/status/2126682647862862063"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50678901",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 951,
+            "comments": 370
+          }
+        }
+      ],
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "SPECULATIVE"
+    },
+    {
+      "headline": "'Google account banned due to Gemini usage' — user fear of losing whole Google account over Gemini ToS flags",
+      "published_at": "2026-11-29T14:01:07+00:00",
+      "original_source": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "trend_score": 50.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 6,
+        "surprise": 5,
+        "usefulness": 4,
+        "social_momentum": 5,
+        "visual": 2,
+        "consequence": 4,
+        "discussion": 7,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://twitter.com/complex_maths/status/2126864616538165581"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50687973",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 278,
+            "comments": 169
+          }
+        }
+      ],
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "SPECULATIVE"
+    },
+    {
+      "headline": "Setting up Apple's new iOS 27 parental controls was 'an absolute bloody nightmare' (WIRED hands-on)",
+      "published_at": "2026-11-29T10:30:00+00:00",
+      "original_source": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+      "trend_score": 47.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 6,
+        "surprise": 4,
+        "usefulness": 6,
+        "social_momentum": 2,
+        "visual": 5,
+        "consequence": 3,
+        "discussion": 6,
+        "timeliness": 7
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Tiny subsurface vibrations under airplane wings could delay turbulence and cut drag",
+      "published_at": "2026-11-29T13:07:00+00:00",
+      "original_source": "https://doi.org/10.1103/766t-tqsy",
+      "trend_score": 46.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 7,
+        "usefulness": 3,
+        "social_momentum": 2,
+        "visual": 6,
+        "consequence": 6,
+        "discussion": 4,
+        "timeliness": 5
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://doi.org/10.1103/766t-tqsy"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "Show HN: a tiny live replica of SFO airport",
+      "published_at": "2026-11-28T20:19:37+00:00",
+      "original_source": "https://tinysfo.com/",
+      "trend_score": 45.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 6,
+        "usefulness": 2,
+        "social_momentum": 5,
+        "visual": 9,
+        "consequence": 1,
+        "discussion": 4,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://tinysfo.com/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50681616",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 520,
+            "comments": 156
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": "New Balance Japan breach exposes 3.74M customer records via PLAID's KARTE analytics platform (570 Japanese firms hit)",
+      "published_at": "2026-11-29T15:16:00+00:00",
+      "original_source": "https://company.newbalance.jp/press/2026/p-74134",
+      "trend_score": 44.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: regional (Japan); the company statement was linked but not opened",
+      "scores": {
+        "broad_relevance": 5,
+        "surprise": 4,
+        "usefulness": 5,
+        "social_momentum": 2,
+        "visual": 3,
+        "consequence": 6,
+        "discussion": 4,
+        "timeliness": 9
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://company.newbalance.jp/press/2026/p-74134"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Ice at Mars' north pole far cleaner than thought (~3% dust vs 25%)",
+      "published_at": "2026-11-29T12:55:00+00:00",
+      "original_source": "https://doi.org/10.1038/s44453-026-00054-9",
+      "trend_score": 38.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 6,
+        "usefulness": 2,
+        "social_momentum": 2,
+        "visual": 7,
+        "consequence": 3,
+        "discussion": 3,
+        "timeliness": 5
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://doi.org/10.1038/s44453-026-00054-9"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "BMW says it skips CarPlay Ultra to keep user data in-house",
+      "published_at": "2026-11-28T23:42:00+00:00",
+      "original_source": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+      "trend_score": 36.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 3,
+        "usefulness": 3,
+        "social_momentum": 2,
+        "visual": 5,
+        "consequence": 3,
+        "discussion": 5,
+        "timeliness": 7
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Google Research DeepCrossAttention: comparable model quality up to 3x faster",
+      "published_at": "2026-11-27T23:06:29+00:00",
+      "original_source": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "trend_score": 36.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 5,
+        "usefulness": 2,
+        "social_momentum": 5,
+        "visual": 3,
+        "consequence": 4,
+        "discussion": 4,
+        "timeliness": 3
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://research.google/blog/supercharging-transformer-residual-connections/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50672565",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 617,
+            "comments": 216
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": ">50% of WordPress sites run PHP that is end-of-life by January",
+      "published_at": "2026-11-29T01:14:32+00:00",
+      "original_source": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "trend_score": 35.5,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 4,
+        "usefulness": 3,
+        "social_momentum": 4,
+        "visual": 1,
+        "consequence": 4,
+        "discussion": 4,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://adamgreenough.net/blog/wordpress-php-versions/"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50683972",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 206,
+            "comments": 97
+          }
+        }
+      ],
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "Google Antigravity CLI 'custom-agent' consumes 4x quota per token (GitHub issue)",
+      "published_at": "2026-11-29T10:46:31+00:00",
+      "original_source": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "trend_score": 34.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 4,
+        "usefulness": 3,
+        "social_momentum": 5,
+        "visual": 1,
+        "consequence": 2,
+        "discussion": 5,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50686688",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 353,
+            "comments": 170
+          }
+        }
+      ],
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "SPECULATIVE"
+    },
+    {
+      "headline": "SpaceX Falcon 9 scheduled to launch Northrop Grumman Cygnus XL (NG-25) with 5+ tons of cargo to ISS, 29 Nov 10:47 a.m. EST",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "original_source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "trend_score": 34.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 4,
+        "surprise": 2,
+        "usefulness": 2,
+        "social_momentum": 2,
+        "visual": 8,
+        "consequence": 3,
+        "discussion": 2,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Black hole mergers may follow a simple maximum-entropy law",
+      "published_at": "2026-11-29T11:03:00+00:00",
+      "original_source": "https://doi.org/10.1103/hvp6-ydbq",
+      "trend_score": 33.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 6,
+        "usefulness": 1,
+        "social_momentum": 2,
+        "visual": 6,
+        "consequence": 2,
+        "discussion": 3,
+        "timeliness": 5
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://doi.org/10.1103/hvp6-ydbq"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    },
+    {
+      "headline": "Q-Dir and DesktopOK Windows utilities compromised to push a Python RAT",
+      "published_at": "2026-11-28T15:32:00+00:00",
+      "original_source": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-pytho",
+      "trend_score": 33.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 3,
+        "surprise": 4,
+        "usefulness": 4,
+        "social_momentum": 2,
+        "visual": 2,
+        "consequence": 4,
+        "discussion": 3,
+        "timeliness": 6
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-pytho"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "Graph 'sandwich' conjecture (2004) solved",
+      "published_at": "2026-11-29T11:30:00+00:00",
+      "original_source": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+      "trend_score": 26.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 5,
+        "usefulness": 1,
+        "social_momentum": 1,
+        "visual": 4,
+        "consequence": 2,
+        "discussion": 3,
+        "timeliness": 5
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/"
+        ]
+      },
+      "signals": null,
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "INDEPENDENTLY REPORTED"
+    },
+    {
+      "headline": "PocketBase moves off GitHub",
+      "published_at": "2026-11-28T22:12:15+00:00",
+      "original_source": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "trend_score": 24.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 1,
+        "surprise": 3,
+        "usefulness": 1,
+        "social_momentum": 4,
+        "visual": 1,
+        "consequence": 1,
+        "discussion": 4,
+        "timeliness": 8
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://github.com/pocketbase/pocketbase/issues/7872"
+        ]
+      },
+      "signals": [
+        {
+          "platform": "news",
+          "url": "https://news.ycombinator.com/item?id=50682659",
+          "title": "Hacker News thread",
+          "retrieved_at": "2026-11-29T15:50:00+00:00",
+          "access": "DIRECTLY OBSERVED",
+          "engagement": {
+            "basis": "observed",
+            "points": 371,
+            "comments": 190
+          }
+        }
+      ],
+      "verification_status": "PARTLY VERIFIED",
+      "evidence_confidence": "MEDIUM",
+      "new_development": null,
+      "claim_status": "COMPANY-CLAIMED"
+    },
+    {
+      "headline": "Optical 'fingerprints' could identify atomic defects in h-BN for quantum light",
+      "published_at": "2026-11-29T11:26:00+00:00",
+      "original_source": "https://doi.org/10.1021/acs.nanolett.6c03684",
+      "trend_score": 21.0,
+      "eligible": false,
+      "ineligible_reason": "on hold: not verified to RUNBOOK step 2 in this run (ranked below the verified leader; read from feeds/front pages only)",
+      "scores": {
+        "broad_relevance": 2,
+        "surprise": 3,
+        "usefulness": 1,
+        "social_momentum": 1,
+        "visual": 4,
+        "consequence": 2,
+        "discussion": 2,
+        "timeliness": 3
+      },
+      "x_signal": {
+        "status": "NOT VERIFIED",
+        "posts": [],
+        "discussion_evidence": [
+          "https://doi.org/10.1021/acs.nanolett.6c03684"
+        ]
+      },
+      "signals": null,
+      "verification_status": "UNVERIFIED",
+      "evidence_confidence": "LOW",
+      "new_development": null,
+      "claim_status": "PRELIMINARY"
+    }
+  ],
+  "hooks": [
+    {
+      "text": "The SAT's maker says AI found the hole.",
+      "structure": "bold claim + payoff",
+      "approach": "surprising capability",
+      "accuracy": 10,
+      "clarity": 9,
+      "curiosity": 9,
+      "specificity": 8,
+      "emotional": 8,
+      "comprehension": 9,
+      "total": 53,
+      "eligible": true
+    },
+    {
+      "text": "The company behind the SAT shut down its aid form.",
+      "structure": "extraordinary achievement + consequence",
+      "approach": "unexpected consequence",
+      "accuracy": 9,
+      "clarity": 9,
+      "curiosity": 7,
+      "specificity": 8,
+      "emotional": 7,
+      "comprehension": 9,
+      "total": 49,
+      "eligible": true
+    },
+    {
+      "text": "Applying for college aid this week? Read this first.",
+      "structure": "personal relevance",
+      "approach": "important warning",
+      "accuracy": 9,
+      "clarity": 9,
+      "curiosity": 8,
+      "specificity": 5,
+      "emotional": 8,
+      "comprehension": 9,
+      "total": 48,
+      "eligible": true
+    },
+    {
+      "text": "Days before the SAT, its maker turned off sign-ups.",
+      "structure": "historical contrast",
+      "approach": "unexpected consequence",
+      "accuracy": 9,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 8,
+      "emotional": 7,
+      "comprehension": 8,
+      "total": 48,
+      "eligible": true
+    },
+    {
+      "text": "AI tools found one weak page at the SAT's maker.",
+      "structure": "hidden mechanism",
+      "approach": "surprising capability",
+      "accuracy": 9,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 8,
+      "emotional": 6,
+      "comprehension": 8,
+      "total": 47,
+      "eligible": true
+    },
+    {
+      "text": "Hackers didn't break in. AI found the side door.",
+      "structure": "contradiction + evidence",
+      "approach": "contradiction",
+      "accuracy": 7,
+      "clarity": 8,
+      "curiosity": 9,
+      "specificity": 6,
+      "emotional": 8,
+      "comprehension": 8,
+      "total": 46,
+      "eligible": true
+    },
+    {
+      "text": "Your password email on Thanksgiving may not be spam.",
+      "structure": "personal relevance",
+      "approach": "important warning",
+      "accuracy": 7,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 6,
+      "emotional": 8,
+      "comprehension": 8,
+      "total": 45,
+      "eligible": true
+    },
+    {
+      "text": "A signup page just became a financial aid problem.",
+      "structure": "unexpected comparison",
+      "approach": "unexpected consequence",
+      "accuracy": 8,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 6,
+      "emotional": 7,
+      "comprehension": 8,
+      "total": 45,
+      "eligible": true
+    },
+    {
+      "text": "Millions of students use it. AI found a gap.",
+      "structure": "numbered claim + payoff",
+      "approach": "unexpected consequence",
+      "accuracy": 7,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 6,
+      "emotional": 7,
+      "comprehension": 8,
+      "total": 44,
+      "eligible": true
+    },
+    {
+      "text": "Attackers wanted in. A signup page let them.",
+      "structure": "protagonist + ambition",
+      "approach": "contradiction",
+      "accuracy": 8,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 5,
+      "emotional": 6,
+      "comprehension": 8,
+      "total": 43,
+      "eligible": true
+    },
+    {
+      "text": "Per College Board, AI tools did the searching here.",
+      "structure": "credibility + numbered claim + payoff",
+      "approach": "surprising capability",
+      "accuracy": 9,
+      "clarity": 7,
+      "curiosity": 7,
+      "specificity": 7,
+      "emotional": 5,
+      "comprehension": 7,
+      "total": 42,
+      "eligible": true
+    },
+    {
+      "text": "We expected AI to protect logins. Here it probed one.",
+      "structure": "prediction vs current reality",
+      "approach": "contradiction",
+      "accuracy": 7,
+      "clarity": 7,
+      "curiosity": 8,
+      "specificity": 5,
+      "emotional": 6,
+      "comprehension": 7,
+      "total": 40,
+      "eligible": true
+    },
+    {
+      "text": "AI security tools cut both ways.",
+      "structure": "counterintuitive discovery",
+      "approach": "contradiction",
+      "accuracy": 8,
+      "clarity": 7,
+      "curiosity": 6,
+      "specificity": 3,
+      "emotional": 5,
+      "comprehension": 7,
+      "total": 36,
+      "eligible": true
+    },
+    {
+      "text": "The next big breach may start on a signup page.",
+      "structure": "future consequence",
+      "approach": "important warning",
+      "accuracy": 6,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 5,
+      "emotional": 7,
+      "comprehension": 8,
+      "total": 42,
+      "eligible": false
+    },
+    {
+      "text": "Finding weak pages used to take time. Not anymore.",
+      "structure": "impossible challenge + unexpected solution",
+      "approach": "surprising capability",
+      "accuracy": 6,
+      "clarity": 8,
+      "curiosity": 8,
+      "specificity": 4,
+      "emotional": 6,
+      "comprehension": 8,
+      "total": 40,
+      "eligible": false
+    },
+    {
+      "text": "Scientists warned AI would speed up hacking.",
+      "structure": "scientific breakthrough",
+      "approach": "important warning",
+      "accuracy": 5,
+      "clarity": 8,
+      "curiosity": 6,
+      "specificity": 4,
+      "emotional": 5,
+      "comprehension": 8,
+      "total": 36,
+      "eligible": false
+    }
+  ],
+  "backups": [],
+  "limitations": [
+    "X post metrics were not read for this story; X signal NOT VERIFIED.",
+    "Reddit 403; hnrss 502; phys.org 429; newscientist 406 (research subagent access log).",
+    "Only the leader was verified to RUNBOOK step 2; other candidates are from feeds and front pages."
+  ],
+  "source_audit": {
+    "checked_at_utc": "2026-11-29T15:59:26+00:00",
+    "groups": {
+      "x": {
+        "status": "WORKING",
+        "reachable": [
+          "x.com",
+          "api.twitter.com"
+        ],
+        "blocked": [],
+        "needs_credentials": [
+          "api.twitter.com: needs X API bearer token"
+        ]
+      },
+      "reddit": {
+        "status": "WORKING",
+        "reachable": [
+          "www.reddit.com",
+          "oauth.reddit.com"
+        ],
+        "blocked": [],
+        "needs_credentials": [
+          "oauth.reddit.com: needs Reddit API app credentials"
+        ]
+      },
+      "youtube": {
+        "status": "WORKING",
+        "reachable": [
+          "www.youtube.com",
+          "www.googleapis.com"
+        ],
+        "blocked": [],
+        "needs_credentials": [
+          "www.googleapis.com: needs YouTube Data API key"
+        ]
+      },
+      "instagram": {
+        "status": "WORKING",
+        "reachable": [
+          "www.instagram.com",
+          "graph.instagram.com"
+        ],
+        "blocked": [],
+        "needs_credentials": [
+          "graph.instagram.com: needs Instagram Graph API token"
+        ]
+      },
+      "linkedin": {
+        "status": "WORKING",
+        "reachable": [
+          "www.linkedin.com"
+        ],
+        "blocked": [],
+        "needs_credentials": []
+      },
+      "google_trends": {
+        "status": "WORKING",
+        "reachable": [
+          "trends.google.com"
+        ],
+        "blocked": [],
+        "needs_credentials": []
+      },
+      "primary": {
+        "status": "WORKING",
+        "reachable": [
+          "openai.com",
+          "www.anthropic.com",
+          "blog.google",
+          "nvidianews.nvidia.com",
+          "arxiv.org",
+          "www.nature.com",
+          "huggingface.co",
+          "github.com"
+        ],
+        "blocked": [],
+        "needs_credentials": []
+      },
+      "news": {
+        "status": "WORKING",
+        "reachable": [
+          "www.reuters.com",
+          "apnews.com",
+          "www.theverge.com",
+          "techcrunch.com",
+          "arstechnica.com",
+          "www.wired.com",
+          "www.technologyreview.com",
+          "spectrum.ieee.org"
+        ],
+        "blocked": [],
+        "needs_credentials": []
+      }
+    },
+    "hosts": {
+      "api.twitter.com": {
+        "host": "api.twitter.com",
+        "reachable": true,
+        "http": 404
+      },
+      "apnews.com": {
+        "host": "apnews.com",
+        "reachable": true,
+        "http": 403
+      },
+      "arstechnica.com": {
+        "host": "arstechnica.com",
+        "reachable": true,
+        "http": 200
+      },
+      "arxiv.org": {
+        "host": "arxiv.org",
+        "reachable": true,
+        "http": 200
+      },
+      "blog.google": {
+        "host": "blog.google",
+        "reachable": true,
+        "http": 200
+      },
+      "github.com": {
+        "host": "github.com",
+        "reachable": true,
+        "http": 400
+      },
+      "graph.instagram.com": {
+        "host": "graph.instagram.com",
+        "reachable": true,
+        "http": 400
+      },
+      "huggingface.co": {
+        "host": "huggingface.co",
+        "reachable": true,
+        "http": 200
+      },
+      "nvidianews.nvidia.com": {
+        "host": "nvidianews.nvidia.com",
+        "reachable": true,
+        "http": 200
+      },
+      "oauth.reddit.com": {
+        "host": "oauth.reddit.com",
+        "reachable": true,
+        "http": 403
+      },
+      "openai.com": {
+        "host": "openai.com",
+        "reachable": true,
+        "http": 200
+      },
+      "spectrum.ieee.org": {
+        "host": "spectrum.ieee.org",
+        "reachable": true,
+        "http": 200
+      },
+      "techcrunch.com": {
+        "host": "techcrunch.com",
+        "reachable": true,
+        "http": 200
+      },
+      "trends.google.com": {
+        "host": "trends.google.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.anthropic.com": {
+        "host": "www.anthropic.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.googleapis.com": {
+        "host": "www.googleapis.com",
+        "reachable": true,
+        "http": 404
+      },
+      "www.instagram.com": {
+        "host": "www.instagram.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.linkedin.com": {
+        "host": "www.linkedin.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.nature.com": {
+        "host": "www.nature.com",
+        "reachable": true,
+        "http": 429
+      },
+      "www.reddit.com": {
+        "host": "www.reddit.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.reuters.com": {
+        "host": "www.reuters.com",
+        "reachable": true,
+        "http": 401
+      },
+      "www.technologyreview.com": {
+        "host": "www.technologyreview.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.theverge.com": {
+        "host": "www.theverge.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.wired.com": {
+        "host": "www.wired.com",
+        "reachable": true,
+        "http": 200
+      },
+      "www.youtube.com": {
+        "host": "www.youtube.com",
+        "reachable": true,
+        "http": 200
+      },
+      "x.com": {
+        "host": "x.com",
+        "reachable": true,
+        "http": 200
+      }
+    },
+    "note": "Reachability from this cloud environment. BLOCKED groups can only be researched through web-search excerpts (SEARCH-INDEX) or secondary reporting; their engagement numbers are UNKNOWN."
+  },
+  "selection_tiers": {
+    "best_discovered": {
+      "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+      "score": 70.5,
+      "broad_relevance": 9
+    },
+    "best_verified": {
+      "headline": "College Board (SAT maker) says attackers used AI tools to find a weak signup page; new accounts and the CSS Profile financial-aid form switched off days before aid deadlines and the 5 Dec SAT",
+      "score": 69.5,
+      "broad_relevance": 8
+    },
+    "best_ready": {
+      "headline": "College Board (SAT maker) says attackers used AI tools to find a weak signup page; new accounts and the CSS Profile financial-aid form switched off days before aid deadlines and the 5 Dec SAT",
+      "score": 69.5,
+      "broad_relevance": 8
+    },
+    "blockers": [
+      {
+        "headline": "Telegram warns iPhone users on older iOS; Durov: 'iPhone users are being hacked on a massive scale'",
+        "score": 70.5,
+        "blocker": "published 79 minutes before the window; Durov's 'massive scale' is a company claim; 9to5Mac's vulnerability counts not checked on Apple's pages"
+      }
+    ],
+    "fallback": false
+  },
+  "script_checks": {
+    "hook_clarity": {
+      "pass": true,
+      "why": "Eight words; the SAT is globally known and 'AI found the hole' is instantly clear."
+    },
+    "factual_accuracy": {
+      "pass": true,
+      "why": "Every sentence maps to c1-c5; the AI claim is attributed; sentences 7-8 are framed as my read."
+    },
+    "natural_delivery": {
+      "pass": true,
+      "why": "Short spoken sentences, dates said plainly."
+    },
+    "narrative_coherence": {
+      "pass": true,
+      "why": "One story: an AI-found weak page shuts a student service at the worst time."
+    },
+    "audience_relevance": {
+      "pass": true,
+      "why": "Students and families everywhere know the SAT."
+    },
+    "practical_takeaway": {
+      "pass": true,
+      "why": "Change the password and watch for CSS Profile's return."
+    },
+    "ending_quality": {
+      "pass": true,
+      "why": "Ends on a concrete action after the insight, not a forced question."
+    },
+    "no_redundancy": {
+      "pass": true,
+      "why": "Each sentence adds a fact, the stakes, the reassurance or the insight."
+    },
+    "no_jargon": {
+      "pass": true,
+      "why": "CSS Profile is explained as a financial aid form."
+    },
+    "no_unsupported_implications": {
+      "pass": true,
+      "why": "Does not say data was stolen; the scope and AI claim are attributed."
+    }
+  },
+  "audience_check": {
+    "why_care_today": "The services are offline right now, days before deadlines.",
+    "affects_life_or_work": "Millions of students apply for aid and take the SAT through College Board.",
+    "can_they_use_it": "Yes: change the password, beware phishing, check deadlines with colleges.",
+    "surprising": "The organisation itself says AI tools were used to find the weak point.",
+    "demonstrable": "The update page and a simple deadline calendar show it.",
+    "clear_consequence": "Students cannot create accounts or submit CSS Profile for now.",
+    "would_share": "Parents and students will send it to friends applying this year.",
+    "right_audience": "Students, parents and anyone curious how AI changes hacking."
+  },
+  "practical_takeaway": {
+    "who_can_use": "Students, families and counsellors with College Board accounts",
+    "what_it_does": "Explains the incident and what is offline",
+    "availability": "New accounts and CSS Profile offline as of 29 Nov",
+    "price": "not applicable",
+    "difference": "Organisation's own statement plus two independent reports",
+    "limitations": "Scope unknown; AI attribution preliminary",
+    "why_it_matters": "Aid deadlines and the SAT are days away"
+  },
+  "scrutiny": null,
+  "learning_applied": "No Instagram performance data is connected or recorded yet, so today's choice uses the documented Storytelling V5.0 rubric unchanged.",
+  "story": {
+    "story_id": "2026-11-29-college-board-ai-breach",
+    "company": "College Board",
+    "event_date": "2026-11-27",
+    "announced_at": "27 November 2026, 8:30 PM EST (College Board update); details 28 Nov 2026 (BleepingComputer, CBS News)"
+  }
+}

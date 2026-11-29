@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-29",
+  "runs": {
+    "2026-11-29-manual-212925": {
+      "run_id": "2026-11-29-manual-212925",
+      "trigger": "manual",
+      "start_ist": "2026-11-29T21:29:25+05:30",
+      "end_ist": "2026-11-29T21:41:14+05:30",
+      "environment": {
+        "CLAUDE_CODE_REMOTE": "true",
+        "CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE": "cloud_default",
+        "CLAUDE_CODE_REMOTE_SESSION_ID": "cse_01D5do3MxNBrZpiCGSeFtC5d",
+        "CLAUDE_CODE_CONTAINER_ID": "container_013GtHnUXEpkWEbg6bnk8xbQ",
+        "cloud": true
+      },
+      "git_commit": "dd64b1a",
+      "research_window": {
+        "start_utc": "2026-11-28T15:59:25+00:00",
+        "end_utc": "2026-11-29T15:59:25+00:00",
+        "start_ist": "2026-11-28T21:29:25+05:30",
+        "end_ist": "2026-11-29T21:29:25+05:30",
+        "hours": 24
+      },
+      "status": "READY",
+      "delivery": {
+        "status": "not attempted",
+        "channel": "",
+        "receipt": "none available",
+        "at_ist": null
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "Storytelling V5.0 (v11) package: College Board AI-assisted intrusion; handoff-check ok; video AWAITING ORIGINAL RECORDING",
+      "package_status": "VALID",
+      "readiness": "RECORDING READY",
+      "selected_story": "College Board (SAT maker) says attackers used AI tools to find a weak signup page; new accounts and the CSS Profile financial-aid form switched off days before aid deadlines and the 5 Dec SAT",
+      "candidates": 23,
+      "source_access": "Evidence levels: 5 HIGH. Claims with a source opened directly: 5 of 5.",
+      "fact_check": "PASS",
+      "word_count": 98,
+      "estimated_seconds": 44.8,
+      "quality_gate": "PASS",
+      "quality_total": 100,
+      "validation_problems": []
+    }
+  }
+}
