@@ -243,11 +243,10 @@ def test_yesterday_window_is_the_previous_ist_calendar_day():
     assert any("3-5" in x for x in gci.package_problems(p, chk))
 
 
-def test_scheme_v12_is_mandatory_from_30_november():
+def test_scheme_v12_is_mandatory_from_29_november():
     v7 = {"scoring": "v7"}
     assert package.is_v12({**v7, "date": "2026-11-30"})
-    assert not package.is_v12({**v7, "date": "2026-11-29"})
-    assert package.is_v12({**v7, "date": "2026-11-29", "editorial": {}})
+    assert package.is_v12({**v7, "date": "2026-11-29"})
     assert not package.is_v12({**v7, "date": "2026-11-28", "editorial": {}})
 
 

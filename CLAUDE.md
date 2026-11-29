@@ -47,7 +47,7 @@ After any change, commit `daily/DATE/`, the `research/*.jsonl` databases and `lo
 
 ## Non-negotiables
 - GCI-8, GLOBAL CREATOR INTELLIGENCE V8.0 (the creator's permanent, owner-locked editorial standard, 29 Nov 2026; RUNBOOK
-  "GCI-8"; package scheme v12, mandatory from 2026-11-30; `src/creatoros/scripts/editorial.py`). It wins over every older
+  "GCI-8"; package scheme v12, mandatory from 2026-11-29; `src/creatoros/scripts/editorial.py`). It wins over every older
   scriptwriting rule and may only be changed on the creator's explicit instruction. Never weaken, bypass or silently drop it.
   - Position the creator as a global technology storyteller, not a news presenter.
   - All 15 storytelling layers in every script, each mapped to real sentences:

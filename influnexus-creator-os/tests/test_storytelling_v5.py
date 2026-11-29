@@ -180,25 +180,12 @@ def real():
     return json.loads((d / "package.json").read_text(encoding="utf-8")), d
 
 
-def test_real_package_is_recording_ready_and_renders_the_seven_sections(tmp_path, monkeypatch):
+def test_real_v5_package_is_rejected_once_gci8_is_mandatory(monkeypatch):
+    """The creator made GCI-8 mandatory from 29 Nov ("follow it from right now"): the V5.0 College Board package,
+    written earlier that day, is no longer deliverable. It lacks the editorial block, and its sources do not support the
+    ambition or impossible-challenge layers."""
     p, d = real()
     monkeypatch.setattr(package, "holds_for", lambda date: [])
-    probs, info = package.validate(p)
-    assert probs == [] and info["ready"]["status"] == "RECORDING READY" and package.is_v11(p)
-    today = package.render_today(p, info)
-    heads = ["## TODAY'S STORY", "## WHY THIS STORY", "## FINAL RECORDING SCRIPT", "## INSTAGRAM CAPTION", "## LINKEDIN CAPTION",
-             "## COVER HEADLINE", "## VERIFIED SOURCES"]
-    pos = [today.index(h) for h in heads]
-    assert pos == sorted(pos) and "hooks" not in today.lower().split("## final recording script")[0]
-    assert "College Board says" in p["script"] and "stolen" not in p["script"].lower()
-
-
-def test_real_package_mutations_are_refused(monkeypatch):
-    p, d = real()
-    monkeypatch.setattr(package, "holds_for", lambda date: [])
-    q = copy.deepcopy(p)
-    q["script"] = q["script"].replace("Bad timing:", "But wait,")
-    assert any("artificial transition" in x for x in package.validate(q)[0])
-    q = copy.deepcopy(p)
-    q.pop("story_engine")
-    assert any("story_engine" in x for x in package.validate(q)[0])
+    assert package.is_v12(p)
+    probs = package.validate(p)[0]
+    assert any("editorial: missing" in x for x in probs)

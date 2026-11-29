@@ -26,7 +26,7 @@ from . import lint
 from . import storytelling as sv
 
 FRAMEWORK = "GCI-8"
-GCI8_FROM = "2026-11-30"          # mandatory from this IST date; accepted on 2026-11-29 when `editorial` is present
+GCI8_FROM = "2026-11-29"          # mandatory from this IST date (the creator: "follow it from right now", 29 Nov 22:2x IST)
 ACCEPTED_FROM = "2026-11-29"
 
 LAYERS = ["pattern_interruption", "bold_claim", "credibility", "numerical_specificity", "curiosity_gap", "protagonist",

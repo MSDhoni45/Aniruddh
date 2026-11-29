@@ -87,8 +87,8 @@ not from verification.
 ## GCI-8: Global Creator Intelligence V8.0 (owner-locked editorial standard; package scheme "v12")
 
 The creator's permanent editorial standard (29 Nov 2026). Accepted on 2026-11-29, **mandatory for every package from
-2026-11-30**, and for every long-form script and revision. It replaces Storytelling V5.0 as the scriptwriting standard
-(V5.0 rules now apply only to packages dated 29 Nov 2026 that lack an `editorial` block). The tiered Verification policy,
+2026-11-29** (the creator: "follow it from right now"), and for every long-form script and revision. It replaces Storytelling V5.0 as the scriptwriting standard
+(V5.0 now applies only to the archived 29 Nov package written before the switch). The tiered Verification policy,
 V10/V9 production pieces (recording directions, storyboard, music, handoff, QC) and V7.1 discovery still apply. Never weaken,
 bypass or drop any part of it without the creator's explicit instruction. Code: `src/creatoros/scripts/editorial.py`.
 
