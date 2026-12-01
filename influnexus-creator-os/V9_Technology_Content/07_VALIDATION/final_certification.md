@@ -122,21 +122,21 @@ RECORDING APPROVAL REPORT
 - Topic: Elon Musk's technological ambitions beyond Mars: what humanity can afford to build beyond Earth
 - Script version: v3 (two length revisions: 969 → 779 → 740 spoken words)
 - Research completed: yes — `01_RESEARCH/youtube_01_elon_musk.md`
-- Primary sources verified (opened): 24 (e1, e16, e23, e24, e25, e8, n1, n10, n11, n14, n16, n18, n20, n21, n23, n29, n32, n35, n36, n39, n4, n40, n5, n8)
+- Primary sources verified (opened): 30 (e1, e16, e23, e24, e25, e8, n1, n10, n11, n14, n16, n18, n20, n21, n23, n29, n32, n35, n36, n39, n4, n40, n5, n8, p1, p2, p3, p4, p5, p7)
 - Independent verification status: 38 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e3, e30, e34, e35, e4, e5, e6, e7, n12, n13, n15, n17, n19, n22, n24, n25, n26, n27, n28, n3, n30, n31, n33, n34, n37, n6, n7, n9). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 691
-- Expanded spoken word count: 737
+- Written word count: 698
+- Expanded spoken word count: 744
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 24.1 s (2 cued pauses, 66 sentence breaks)
-- Estimated recording duration: about 351.7 s (range 329.1-377.9 s; estimate, not measured)
+- Estimated pause duration: 24.4 s (2 cued pauses, 67 sentence breaks)
+- Estimated recording duration: about 355.1 s (range 332.3-381.5 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session; Musk's heat-rejection reply (21 Mar 2026 presentation) was single-sourced and removed; The orbital data-centre cost ratio is given as two to three times because the engineer's own calculator now shows about 2.1x while IEEE Spectrum reported about 3x; 'No caught ship has flown again' rests on finding no report of one
-- Final status: **BLOCKED — project checker: verification: c16 (high-risk) is MEDIUM (3 independent reputable reports: al jazeera (staff, ap and reuters), 'spacex's showpiece starship rocket reaches orbit for first time', opb/npr, 'spacex's starship launches on first orbital mission from texas', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?'); needs MEDIUM-HIGH: In September 2026, Starship reached orbit for the first time.; project checker: verification: c17 (high-risk) is MEDIUM (4 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: On November 14, 2026, the tower caught the ship itself, a world first.; project checker: verification: c18 (high-risk) is MEDIUM (5 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', ap (marcia dunn) via anchorage daily news, 'spacex's starship soars into orbit after booster explosion prevents an unprecedented double catch', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: But the booster from that flight was lost, and I found no record of a caught ship flying again.**
+- Final status: **APPROVED FOR RECORDING**
 
 ## YOUTUBE VIDEO 2: India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race
 

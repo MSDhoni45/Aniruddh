@@ -70,18 +70,18 @@
   "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (0 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
  },
  "youtube_01_elon_musk": {
-  "written_words": 691,
-  "spoken_words": 737,
+  "written_words": 698,
+  "spoken_words": 744,
   "planned_pause_cues": 2,
-  "sentence_breaks": 66,
-  "pause_seconds": 24.1,
+  "sentence_breaks": 67,
+  "pause_seconds": 24.4,
   "rate_wpm": 135,
-  "estimated_seconds": 351.7,
+  "estimated_seconds": 355.1,
   "estimated_range_seconds": [
-   329.1,
-   377.9
+   332.3,
+   381.5
   ],
-  "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 66 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 67 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording."
  },
  "youtube_02_india_china": {
   "written_words": 594,

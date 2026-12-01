@@ -15,9 +15,9 @@ Chapters:
 01:17 The mechanism: bringing the booster back
 02:07 The verified result: twenty times cheaper
 02:37 Starship: full reuse, so far
-03:26 The invisible obstacle: refuelling, the Moon and Mars
-04:11 Data centres in orbit: the heat problem
-04:52 The answer, and the three numbers to watch
+03:29 The invisible obstacle: refuelling, the Moon and Mars
+04:14 Data centres in orbit: the heat problem
+04:55 The answer, and the three numbers to watch
 
 ## YOUTUBE VIDEO 2: India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race
 

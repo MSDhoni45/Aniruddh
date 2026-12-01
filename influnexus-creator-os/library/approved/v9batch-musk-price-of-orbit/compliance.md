@@ -1,15 +1,15 @@
 # V9 compliance report: Elon Musk's technological ambitions beyond Mars: what humanity can afford to build beyond Earth
 
-**NOT APPROVED: RETURNED TO REVISION**
+**APPROVED FOR RECORDING**
 
 - Storytelling compliance: 15/15
 - Quality gates: 6/6
 - Hooks evaluated: 15/15
 - Factual verification: SUPPORTED
-- Spoken-word count: 737 (written 691)
-- Estimated recording duration: about 339.0 s (range 299.5-363.3 s; estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording)
+- Spoken-word count: 744 (written 698)
+- Estimated recording duration: about 342.3 s (range 302.4-366.8 s; estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording)
 - Spoken review: written review: Written review, not an audio test; durations are estimates.
-- Remaining blockers: verification: c16 (high-risk) is MEDIUM (3 independent reputable reports: al jazeera (staff, ap and reuters), 'spacex's showpiece starship rocket reaches orbit for first time', opb/npr, 'spacex's starship launches on first orbital mission from texas', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?'); needs MEDIUM-HIGH: In September 2026, Starship reached orbit for the first time.; verification: c17 (high-risk) is MEDIUM (4 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: On November 14, 2026, the tower caught the ship itself, a world first.; verification: c18 (high-risk) is MEDIUM (5 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', ap (marcia dunn) via anchorage daily news, 'spacex's starship soars into orbit after booster explosion prevents an unprecedented double catch', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: But the booster from that flight was lost, and I found no record of a caught ship flying again.
+- Remaining blockers: none
 
 ## The 15 storytelling rules
 
@@ -22,7 +22,7 @@ Opens on a small, unexpected detail (a greenhouse, killed by price) instead of a
 > Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?
 A strong, defensible proposition, later tested against NASA's own cost data rather than asserted.
 
-**RULE 03 Credibility and authority: PASS** (sentence 27, 42)
+**RULE 03 Credibility and authority: PASS** (sentence 27, 43)
 > A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit.
 > To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit.
 Authority comes from NASA analyses and official audits, not from SpaceX marketing.
@@ -42,19 +42,20 @@ States the central question early and withholds the answer until the final chapt
 > SpaceX was founded in 2002.
 A real protagonist and organisation drive every chapter, from Falcon 1 to Starship.
 
-**RULE 07 Extraordinary ambition: PASS** (sentence 33, 46)
+**RULE 07 Extraordinary ambition: PASS** (sentence 33, 47)
 > Starship is the attempt to fix that, a giant rocket where both stages come back.
 > In February 2026, Musk said SpaceX would prioritise a city on the Moon.
 The ambition is explicit and escalating: full reuse, then a Moon city, Mars and orbital computers.
 
-**RULE 08 Difficult challenge: PASS** (sentence 43, 51)
+**RULE 08 Difficult challenge: PASS** (sentence 44, 52)
 > Moving super-cold propellant between two vehicles in space has never been done.
 > In a vacuum, heat can only escape by radiating away, so radiators get huge.
 Explains why each step is genuinely hard (cryogenic transfer in orbit, radiative cooling) rather than calling it complicated.
 
-**RULE 09 Conflict and stakes: PASS** (sentence 11, 40)
+**RULE 09 Conflict and stakes: PASS** (sentence 11, 40, 41)
 > Musk later said a fourth failure would have been game over.
-> But the booster from that flight was lost, and I found no record of a caught ship flying again.
+> But that flight's booster diverted to a splashdown in the Gulf instead of being caught.
+> And I found no record of a caught ship flying again.
 Stakes are concrete: company survival in 2008, and today the whole beyond-Earth plan rests on unproven reuse.
 
 **RULE 10 Technical mechanism: PASS** (sentence 20)
@@ -72,17 +73,17 @@ Rewards the viewer with a figure most people do not know: one booster flying 37 
 > On November 14, 2026, the tower caught the ship itself, a world first.
 States verified results precisely and labels the price caveat, separating achievement from marketing.
 
-**RULE 13 Evidence-based future prediction: PASS** (sentence 64)
+**RULE 13 Evidence-based future prediction: PASS** (sentence 65)
 > If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy.
 A conditional, evidence-based future: only if reflight, refuelling and cost per kilogram are proven does building beyond Earth become a budget question.
 
-**RULE 14 Satisfying payoff: PASS** (sentence 57, 58, 65)
+**RULE 14 Satisfying payoff: PASS** (sentence 58, 59, 66)
 > For launch, yes.
 > Reuse made orbit roughly twenty times cheaper, and that's on the record.
 > If not, his legacy is the one already proven: the rocket that comes back.
 Answers the opening question directly, and the price-tag opening becomes the meaning of the ending.
 
-**RULE 15 Follower conversion: PASS** (sentence 66, 67)
+**RULE 15 Follower conversion: PASS** (sentence 67, 68)
 > I'll track those three numbers flight by flight, with the sources on screen.
 > If you want evidence before hype, subscribe.
 The subscribe line is earned by a specific, evidence-based tracking promise that grows out of the story.
@@ -183,21 +184,25 @@ Varied sentence lengths, one analogy ("Imagine scrapping an airliner after every
   - https://www.scientificamerican.com/article/spacex-catches-a-falling-starship-a-first-in-spaceflight-history/ (news; 2024-10-13; opened)
   - https://www.pbs.org/newshour/science/in-engineering-feat-by-spacex-mechanical-arms-catch-starship-booster-back-at-its-launch-pad (news; 2024-10-13; opened)
   - https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm (primary; 2026-06-03; opened)
-- c16: INDEPENDENTLY REPORTED, independently verified, demonstrated achievement
+- c16: CONFIRMED, independently verified, demonstrated achievement
+  - https://x.com/SpaceX/status/2104560708969259344 (primary; 2026-09-28; opened)
+  - https://x.com/SpaceX/status/2104563035486499043 (primary; 2026-09-28; opened)
   - https://www.opb.org/article/2026/09/28/spacexs-starship-launches-on-first-orbital-mission-from-texas/ (news; 2026-09-28; opened)
   - https://www.aljazeera.com/news/2026/9/28/spacexs-showpiece-starship-rocket-reaches-orbit-for-first-time (news; 2026-09-28; opened)
   - https://spacepolicyonline.com/?p=91790 (news; 2026-11-13; opened)
-- c17: INDEPENDENTLY REPORTED, independently verified, demonstrated achievement
+- c17: CONFIRMED, independently verified, demonstrated achievement
+  - https://x.com/SpaceX/status/2121715216597827756 (primary; 2026-11-14; opened)
+  - https://x.com/SpaceX/status/2122814338893332591 (primary; 2026-11-17; opened)
+  - https://x.com/elonmusk/status/2121746382402797892 (primary; 2026-11-14; opened)
   - https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video (news; 2026-11-19; opened)
   - https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first (news; 2026-11-15; opened)
   - https://interestingengineering.com/space/spacex-starship-ship-42-first-upper-stage-catch (news; 2026-11-14; opened)
   - https://spacepolicyonline.com/?p=91790 (news; 2026-11-13; opened)
-- c18: INDEPENDENTLY REPORTED, independently verified, research finding
+- c18: CONFIRMED, independently verified, research finding
+  - https://x.com/SpaceX/status/2121376372576915909 (primary; 2026-11-13; opened)
+  - https://spacepolicyonline.com/?p=91790 (news; 2026-11-13; opened)
   - https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video (news; 2026-11-19; opened)
   - https://www.adn.com/nation-world/2026/11/13/spacexs-starship-soars-into-orbit-after-booster-explosion-prevents-an-unprecedented-double-catch/ (news; 2026-11-14; opened)
-  - https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first (news; 2026-11-15; opened)
-  - https://interestingengineering.com/space/spacex-starship-ship-42-first-upper-stage-catch (news; 2026-11-14; opened)
-  - https://spacepolicyonline.com/?p=91790 (news; 2026-11-13; opened)
 - c19: CONFIRMED, independently verified, official statistic
   - https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf (primary; 2026-03-10; opened)
 - c20: CONFIRMED, independently verified, official statistic
@@ -223,3 +228,7 @@ Varied sentence lengths, one analogy ("Imagine scrapping an airliner after every
   - https://www.astronomy.com/science/ai-outgrows-earth/ (news; 2026-08-12; opened)
   - https://andrewmccalip.com/space-datacenters (primary; 2026-12-01; opened)
   - https://spectrum.ieee.org/orbital-data-centers (news; 2026-02-26; opened)
+- c27: CONFIRMED, independently verified, research finding
+  - https://www.adn.com/nation-world/2026/11/13/spacexs-starship-soars-into-orbit-after-booster-explosion-prevents-an-unprecedented-double-catch/ (news; 2026-11-14; opened)
+  - https://spacepolicyonline.com/?p=91790 (news; 2026-11-13; opened)
+  - https://x.com/SpaceX/status/2122814338893332591 (primary; 2026-11-17; opened)

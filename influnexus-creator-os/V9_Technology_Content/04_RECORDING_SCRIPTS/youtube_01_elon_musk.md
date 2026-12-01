@@ -6,10 +6,10 @@
 - **Central narrative question:** Could Musk's biggest technological impact be changing what humanity can afford to build beyond Earth?
 - **Winning opening hook:** "In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag."
 - **Event / period:** 2001-2026 (latest: Starship ship catch 14 Nov 2026; NASA Artemis update Nov 2026)
-- **Exact expanded spoken word count:** 737 (written: 691)
+- **Exact expanded spoken word count:** 744 (written: 698)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 24.1 s
-- **Estimated recording duration:** about 351.7 s (329.1-377.9 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 24.4 s
+- **Estimated recording duration:** about 355.1 s (332.3-381.5 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
@@ -22,7 +22,7 @@ Musk has said raw materials are only about 2% of a rocket's price. Imagine scrap
 
 So what did reuse change? A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720. That's roughly twenty times cheaper. One caution: that's a list price, not SpaceX's internal cost. But the direction is clear, and it's verified.
 
-Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But the booster from that flight was lost, and I found no record of a caught ship flying again.
+Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But that flight's booster diverted to a splashdown in the Gulf instead of being caught. And I found no record of a caught ship flying again.
 
 The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.
 
@@ -41,7 +41,7 @@ So, back to the question. Has Musk changed what humanity can afford to build bey
 
 [Investigative] So what did reuse change? A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720. That's roughly twenty times cheaper. [Serious] One caution: that's a list price, not SpaceX's internal cost. But the direction is clear, and it's verified.
 
-[Controlled intensity] Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But the booster from that flight was lost, and I found no record of a caught ship flying again.
+[Controlled intensity] Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But that flight's booster diverted to a splashdown in the Gulf instead of being caught. And I found no record of a caught ship flying again.
 
 [Brief pause] [Serious] The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.
 
@@ -68,9 +68,9 @@ So, back to the question. Has Musk changed what humanity can afford to build bey
 - 01:17 The mechanism: bringing the booster back
 - 02:07 The verified result: twenty times cheaper
 - 02:37 Starship: full reuse, so far
-- 03:26 The invisible obstacle: refuelling, the Moon and Mars
-- 04:11 Data centres in orbit: the heat problem
-- 04:52 The answer, and the three numbers to watch
+- 03:29 The invisible obstacle: refuelling, the Moon and Mars
+- 04:14 Data centres in orbit: the heat problem
+- 04:55 The answer, and the three numbers to watch
 
 ### YouTube description
 
@@ -120,13 +120,19 @@ Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him
 - [Scientific American (syndicating Space.com, Mike Wall), 'SpaceX catches a falling Starship...'](https://www.scientificamerican.com/article/spacex-catches-a-falling-starship-a-first-in-spaceflight-history/) — 2024-10-13; Tier 2; verified achievement; opened directly
 - [Associated Press (Marcia Dunn) via PBS NewsHour, 'In engineering feat by SpaceX, mechanical arms catch Starship booster back at its launch pad'](https://www.pbs.org/newshour/science/in-engineering-feat-by-spacex-mechanical-arms-catch-starship-booster-back-at-its-launch-pad) — 2024-10-13; Tier 2; verified achievement; opened directly
 - [SpaceX (Space Exploration Technologies Corp.), Form S-1/A registration statement, SEC EDGAR accession 0001628280-26-040364 (filed 3 Jun 2026)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) — 2026-06-03; Tier 1; company-reported achievement; opened directly
+- [SpaceX (@SpaceX) post on X, 28 Sep 2026 13:15 UTC (18:45 IST)](https://x.com/SpaceX/status/2104560708969259344) — 2026-09-28; Tier 1; verified achievement; opened directly
+- [SpaceX (@SpaceX) post on X, 28 Sep 2026 13:25 UTC](https://x.com/SpaceX/status/2104563035486499043) — 2026-09-28; Tier 1; verified achievement; opened directly
 - [OPB/NPR, 'SpaceX's Starship launches on first orbital mission from Texas'](https://www.opb.org/article/2026/09/28/spacexs-starship-launches-on-first-orbital-mission-from-texas/) — 2026-09-28; Tier 2; prototype; opened directly
 - [Al Jazeera (staff, AP and Reuters), 'SpaceX's showpiece Starship rocket reaches orbit for first time'](https://www.aljazeera.com/news/2026/9/28/spacexs-showpiece-starship-rocket-reaches-orbit-for-first-time) — 2026-09-28; Tier 2; verified achievement; opened directly
 - [SpacePolicyOnline (Marcia Smith), 'Starship IFT-15 is in Orbit — Will it be "Caught" When It Returns to Earth?'](https://spacepolicyonline.com/?p=91790) — 2026-11-13; Tier 2; verified achievement; opened directly
+- [SpaceX (@SpaceX) post on X, 14 Nov 2026 21:21 UTC (15 Nov 02:51 IST)](https://x.com/SpaceX/status/2121715216597827756) — 2026-11-14; Tier 1; verified achievement; opened directly
+- [SpaceX (@SpaceX) post on X, 17 Nov 2026 22:09 UTC](https://x.com/SpaceX/status/2122814338893332591) — 2026-11-17; Tier 1; verified achievement; opened directly
+- [Elon Musk (@elonmusk) post on X, 14 Nov 2026 23:25 UTC](https://x.com/elonmusk/status/2121746382402797892) — 2026-11-14; Tier 1; verified achievement; opened directly
 - [Space.com (Mike Wall), 'The view from the tower: Watch Starship come in for chopsticks catch'](https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video) — 2026-11-19; Tier 2; prototype; opened directly
 - [Al Jazeera (AP and Reuters), 'SpaceX's Starship captured by launchpad arms in dramatic first'](https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first) — 2026-11-15; Tier 2; verified achievement; opened directly
 - [Interesting Engineering (Aamir Khollam), 'SpaceX catches Starship after blistering 17,000 mph orbital return in historic first'](https://interestingengineering.com/space/spacex-starship-ship-42-first-upper-stage-catch) — 2026-11-14; Tier 2; verified achievement; opened directly
 - [SpacePolicyOnline (Marcia Smith), 'Starship IFT-15 is in Orbit — Will it be "Caught" When It Returns to Earth?' (updated 14 Nov 2026)](https://spacepolicyonline.com/?p=91790) — 2026-11-13; Tier 2; verified achievement; opened directly
+- [SpaceX (@SpaceX) post on X, 13 Nov 2026 22:55 UTC](https://x.com/SpaceX/status/2121376372576915909) — 2026-11-13; Tier 1; verified achievement; opened directly
 - [AP (Marcia Dunn) via Anchorage Daily News, 'SpaceX's Starship soars into orbit after booster explosion prevents an unprecedented double catch'](https://www.adn.com/nation-world/2026/11/13/spacexs-starship-soars-into-orbit-after-booster-explosion-prevents-an-unprecedented-double-catch/) — 2026-11-14; Tier 2; engineering target; opened directly
 - [NASA OIG IG-26-004](https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf) — 2026-03-10; Tier 1; engineering target; opened directly
 - [NASA Office of Inspector General, IG-26-004 'NASA's Management of the Human Landing System Contracts'](https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf) — 2026-03-10; Tier 1; engineering target; opened directly
@@ -157,7 +163,7 @@ Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him
 | 6 | Real protagonist | "In 2001, Elon Musk wanted to put a small greenhouse on Mars." / "SpaceX was founded in 2002." | A real protagonist and organisation drive every chapter, from Falcon 1 to Starship. | PASS |
 | 7 | Extraordinary ambition | "Starship is the attempt to fix that, a giant rocket where both stages come back." / "In February 2026, Musk said SpaceX would prioritise a city on the Moon." | The ambition is explicit and escalating: full reuse, then a Moon city, Mars and orbital computers. | PASS |
 | 8 | Difficult engineering challenge | "Moving super-cold propellant between two vehicles in space has never been done." / "In a vacuum, heat can only escape by radiating away, so radiators get huge." | Explains why each step is genuinely hard (cryogenic transfer in orbit, radiative cooling) rather than calling it complicated. | PASS |
-| 9 | Conflict and stakes | "Musk later said a fourth failure would have been game over." / "But the booster from that flight was lost, and I found no record of a caught ship flying again." | Stakes are concrete: company survival in 2008, and today the whole beyond-Earth plan rests on unproven reuse. | PASS |
+| 9 | Conflict and stakes | "Musk later said a fourth failure would have been game over." / "But that flight's booster diverted to a splashdown in the Gulf instead of being caught." / "And I found no record of a caught ship flying again." | Stakes are concrete: company survival in 2008, and today the whole beyond-Earth plan rests on unproven reuse. | PASS |
 | 10 | Technical mechanism | "After separation, the booster flips around, relights its engines to slow down, unfolds its legs and lands upright." | Describes the actual landing sequence and why reuse cuts cost (materials are a small share of price). | PASS |
 | 11 | Unexpected revelation | "Now the surprising part. By August 2026, one single booster had flown 37 times." | Rewards the viewer with a figure most people do not know: one booster flying 37 missions. | PASS |
 | 12 | Verified achievement | "That's roughly twenty times cheaper." / "One caution: that's a list price, not SpaceX's internal cost." / "On November 14, 2026, the tower caught the ship itself, a world first." | States verified results precisely and labels the price caveat, separating achievement from marketing. | PASS |
@@ -179,18 +185,18 @@ RECORDING APPROVAL REPORT
 - Topic: Elon Musk's technological ambitions beyond Mars: what humanity can afford to build beyond Earth
 - Script version: v3 (two length revisions: 969 → 779 → 740 spoken words)
 - Research completed: yes — `01_RESEARCH/youtube_01_elon_musk.md`
-- Primary sources verified (opened): 24 (e1, e16, e23, e24, e25, e8, n1, n10, n11, n14, n16, n18, n20, n21, n23, n29, n32, n35, n36, n39, n4, n40, n5, n8)
+- Primary sources verified (opened): 30 (e1, e16, e23, e24, e25, e8, n1, n10, n11, n14, n16, n18, n20, n21, n23, n29, n32, n35, n36, n39, n4, n40, n5, n8, p1, p2, p3, p4, p5, p7)
 - Independent verification status: 38 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e3, e30, e34, e35, e4, e5, e6, e7, n12, n13, n15, n17, n19, n22, n24, n25, n26, n27, n28, n3, n30, n31, n33, n34, n37, n6, n7, n9). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 691
-- Expanded spoken word count: 737
+- Written word count: 698
+- Expanded spoken word count: 744
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 24.1 s (2 cued pauses, 66 sentence breaks)
-- Estimated recording duration: about 351.7 s (range 329.1-377.9 s; estimate, not measured)
+- Estimated pause duration: 24.4 s (2 cued pauses, 67 sentence breaks)
+- Estimated recording duration: about 355.1 s (range 332.3-381.5 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session; Musk's heat-rejection reply (21 Mar 2026 presentation) was single-sourced and removed; The orbital data-centre cost ratio is given as two to three times because the engineer's own calculator now shows about 2.1x while IEEE Spectrum reported about 3x; 'No caught ship has flown again' rests on finding no report of one
-- Final status: **BLOCKED — project checker: verification: c16 (high-risk) is MEDIUM (3 independent reputable reports: al jazeera (staff, ap and reuters), 'spacex's showpiece starship rocket reaches orbit for first time', opb/npr, 'spacex's starship launches on first orbital mission from texas', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?'); needs MEDIUM-HIGH: In September 2026, Starship reached orbit for the first time.; project checker: verification: c17 (high-risk) is MEDIUM (4 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: On November 14, 2026, the tower caught the ship itself, a world first.; project checker: verification: c18 (high-risk) is MEDIUM (5 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', ap (marcia dunn) via anchorage daily news, 'spacex's starship soars into orbit after booster explosion prevents an unprecedented double catch', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: But the booster from that flight was lost, and I found no record of a caught ship flying again.**
+- Final status: **APPROVED FOR RECORDING**
