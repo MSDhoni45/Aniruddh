@@ -50,6 +50,14 @@ blocker), never delivered. Do not make the creator find the mistakes.
 After any change, commit `daily/DATE/`, the `research/*.jsonl` databases and `logs/runs.jsonl` and push to the production branch.
 
 ## Non-negotiables
+- V9 BATCH PRODUCTION (the creator's brief of 1 Dec 2026 for reels and YouTube documentaries; full text
+  `influnexus-creator-os/V9_Technology_Content/00_MASTER_RULES.md`, layered on the V9 contract below and winning for batch
+  scripts): research → verify → 13-dimension topic score → 15 hooks scored on 8 dimensions (misleading hooks rejected) →
+  15 rules → 6 gates → revise → revalidate. Two versions of every script (clean teleprompter; performance-annotated with the
+  identical words). Reels 90-105 expanded spoken words, 40-45 s estimated at 140-155 wpm (45 s maximum); YouTube 650-850
+  words, 5-6 min at 125-145 wpm with chapter timestamps. Sources of truth `V9_Technology_Content/08_TOOLS/content/*.json`
+  and `01_RESEARCH/*.evidence.json`; `python3 V9_Technology_Content/08_TOOLS/validate_scripts.py` validates and regenerates
+  every audit, caption, certification and teleprompter file (exit 0 only when all pass).
 - V9, GLOBAL AI & TECHNOLOGY CREATOR OPERATING SYSTEM (the creator's execution contract, 1 Dec 2026; owner-locked;
   `influnexus-creator-os/editorial/v9-policy.md` plus the JSON rules, gates, hook types, topic dimensions and research
   questions the validator loads; `src/creatoros/scripts/v9.py`). Mandatory from 2026-12-01 for daily packages and for every
