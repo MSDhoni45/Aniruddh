@@ -1,0 +1,858 @@
+{
+  "framework": "GCI-8",
+  "kind": "short",
+  "approved": true,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "DeepSeek's $5.6 million model carried a warning."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "DeepSeek's $5.6 million model carried a warning."
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "Its report says that's just the final training run."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "So what's China's real edge?"
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        1,
+        4
+      ],
+      "text": [
+        "DeepSeek's $5.6 million model carried a warning.",
+        "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        6
+      ],
+      "text": [
+        "But relative to GDP, China spends over triple India on research."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        2,
+        6
+      ],
+      "text": [
+        "Its report says that's just the final training run.",
+        "But relative to GDP, China spends over triple India on research."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        4,
+        5
+      ],
+      "text": [
+        "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token.",
+        "India's government offers over 38,000 GPUs at ₹65 an hour."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        7
+      ],
+      "text": [
+        "If that narrows, India's own DeepSeek could follow."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "Cheap AI is expensive research, paid years in advance."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        9
+      ],
+      "text": [
+        "I track the India-China race by the numbers."
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 15,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "DeepSeek's $5.6 million model carried a warning.",
+  "payoff": "Cheap AI is expensive research, paid years in advance: China's real edge is sustained research spending, not one cheap run.",
+  "words": 84,
+  "seconds": 38.8,
+  "evidence": [
+    {
+      "claim": "v3cost",
+      "classification": "company-reported result",
+      "event_date": "2024-12-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "access": "opened"
+        },
+        {
+          "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+          "date": "2024-12-26",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "moe",
+      "classification": "company-reported result",
+      "event_date": "2024-12-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "access": "opened"
+        },
+        {
+          "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+          "date": "2024-12-26",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "h800",
+      "classification": "historical fact",
+      "event_date": "2023-10-17",
+      "sources": [
+        {
+          "url": "https://scientificamerican.com/article/secrets-of-chinese-ai-model-deepseek-revealed-in-landmark-paper",
+          "date": "2025-09-17",
+          "access": "opened"
+        },
+        {
+          "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+          "date": "2024-12-26",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "indiaai",
+      "classification": "official statistic",
+      "event_date": "2026-02-17",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+          "date": "2026-02-17",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "china_rd",
+      "classification": "official statistic",
+      "event_date": "2023-12-31",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+          "date": "2024-10-02",
+          "access": "opened"
+        },
+        {
+          "url": "https://yicaiglobal.com/news/china-spends-over-cny33-trillion-on-science-technology-rd-in-2023-second-most-worldwide",
+          "date": "2024-10-02",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "india_rd",
+      "classification": "official statistic",
+      "event_date": "2024-03-31",
+      "sources": [
+        {
+          "url": "https://www.tribuneindia.com/news/business/private-sector-leads-indias-rd-spending-for-first-time-as-total-investment-reaches-rs-2-45-lakh-crore-in-fy24/",
+          "date": "2026-07-31",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+          "date": "2026-08-05",
+          "access": "opened"
+        },
+        {
+          "url": "https://dst.gov.in/sites/default/files/RD%20STATISTICS%20AT%20A%20GLANCE%202025-26.pdf",
+          "date": "2026-07-31",
+          "access": "secondary"
+        }
+      ]
+    },
+    {
+      "claim": "rd_compare",
+      "classification": "official statistic",
+      "event_date": "2024-03-31",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+          "date": "2024-10-02",
+          "access": "opened"
+        },
+        {
+          "url": "https://yicaiglobal.com/news/china-spends-over-cny33-trillion-on-science-technology-rd-in-2023-second-most-worldwide",
+          "date": "2024-10-02",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.tribuneindia.com/news/business/private-sector-leads-indias-rd-spending-for-first-time-as-total-investment-reaches-rs-2-45-lakh-crore-in-fy24/",
+          "date": "2026-07-31",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+          "date": "2026-08-05",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "The Global Technology Race",
+  "future": {
+    "proven": "DeepSeek documented efficient MoE training on H800s; India officially reports 38,000-plus public GPUs; China's 2023 R&D intensity was 2.65% versus India's 0.84% in 2023-24.",
+    "unsolved": "Whether India's R&D intensity keeps rising and whether public GPUs translate into frontier-class Indian models.",
+    "next_milestone": "India's next DST R&D statistics release and confirmation that the additional 20,000 IndiaAI GPUs are live.",
+    "success_looks_like": "An Indian lab publishing a technical report for a competitive open model trained largely on Indian public compute.",
+    "could_prevent": "Flat research budgets, GPU capacity that is onboarded but not used, and limited access to advanced chips."
+  },
+  "revision_log": [
+    {
+      "weakness": "First draft was 175 spoken words and about 79 seconds, far over the short-form limit",
+      "change": "Cut the GPU-hour line, the explicit year-by-year percentages and the series promise to reach 97 spoken words"
+    },
+    {
+      "weakness": "'hid a warning' implied DeepSeek concealed the caveat, which the report states openly",
+      "change": "Changed the hook to 'carried a warning' so it stays defensible"
+    },
+    {
+      "weakness": "'India's share of GDP' read as a finance claim and was clumsy aloud",
+      "change": "Rewrote as 'relative to GDP, China spends over triple India on research'"
+    },
+    {
+      "weakness": "An earlier draft promised more coverage without a tracked follow-up",
+      "change": "Ending now describes the series perspective instead of promising a next episode"
+    }
+  ],
+  "limitations": [
+    "R&D comparison uses different periods: China calendar 2023 (2.65%) versus India financial year April 2023-March 2024 (0.84%); they overlap by nine months. Disclosed here and in the captions because the 30-second format cannot carry it aloud.",
+    "India's 0.84% comes from two independent reports of DST data; the DST PDF and stats.gov.cn could not be opened from this session.",
+    "All DeepSeek cost and architecture figures are company-reported; the $5.6 million is a notional rental cost.",
+    "IndiaAI's 38,000-plus GPUs are a February 2026 government figure for capacity made available through providers, shared across many users; utilisation is unknown.",
+    "'Restricted chips' refers to US export controls on the H800 from 2023, reported by two outlets; the rule text was not opened.",
+    "X/Twitter discussion was not read; social metrics are UNKNOWN.",
+    "Duration is estimated from spoken words at 140 wpm, not measured."
+  ],
+  "problems": [],
+  "compliance": {
+    "framework": "V9",
+    "rules": [
+      {
+        "rule": "RULE 01",
+        "id": "pattern_interruption",
+        "title": "Pattern interruption",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "DeepSeek's $5.6 million model carried a warning."
+        ],
+        "contribution": "Opens on the most repeated AI number of the decade and immediately undercuts it with 'carried a warning'.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 02",
+        "id": "bold_claim",
+        "title": "Bold, defensible claim",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "DeepSeek's $5.6 million model carried a warning."
+        ],
+        "contribution": "Asserts that the famous figure came with a caveat, which the report's own section 1 confirms word for word.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 03",
+        "id": "credibility",
+        "title": "Credibility and authority",
+        "sentences": [
+          2
+        ],
+        "text": [
+          "Its report says that's just the final training run."
+        ],
+        "contribution": "Cites DeepSeek's own technical report as the authority, so the correction comes from the company itself.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 04",
+        "id": "numerical_specificity",
+        "title": "Meaningful numerical specificity",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+        ],
+        "contribution": "37 of 671 billion parameters gives the scale of the efficiency trick in one concrete ratio.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 05",
+        "id": "curiosity_gap",
+        "title": "Curiosity gap",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "So what's China's real edge?"
+        ],
+        "contribution": "Asks what China's real edge is, a question kept open until the research-spending line and the payoff.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 06",
+        "id": "protagonist",
+        "title": "Real protagonist",
+        "sentences": [
+          1,
+          4
+        ],
+        "text": [
+          "DeepSeek's $5.6 million model carried a warning.",
+          "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+        ],
+        "contribution": "DeepSeek, a real Chinese lab, is the named actor whose report and engineering drive the story.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 07",
+        "id": "ambition",
+        "title": "Extraordinary ambition",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+        ],
+        "contribution": "'To build top AI on restricted chips' states what DeepSeek set out to achieve before the mechanism.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 08",
+        "id": "impossible_challenge",
+        "title": "Difficult challenge",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+        ],
+        "contribution": "Restricted chips name the real hardware constraint DeepSeek had to engineer around, without calling it impossible.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 09",
+        "id": "conflict_stakes",
+        "title": "Conflict and stakes",
+        "sentences": [
+          6
+        ],
+        "text": [
+          "But relative to GDP, China spends over triple India on research."
+        ],
+        "contribution": "Sets India's GPU access against China's far larger research effort, showing what India risks if it counts only chips.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 10",
+        "id": "mechanism",
+        "title": "Technical mechanism",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token."
+        ],
+        "contribution": "Explains mixture of experts plainly: only a small slice of parameters wakes for each token, cutting compute.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 11",
+        "id": "unexpected_revelation",
+        "title": "Unexpected revelation",
+        "sentences": [
+          2,
+          6
+        ],
+        "text": [
+          "Its report says that's just the final training run.",
+          "But relative to GDP, China spends over triple India on research."
+        ],
+        "contribution": "The cost covers only the final run, and the real gap is research money rather than hardware, both reverse the usual headline.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 12",
+        "id": "verified_result",
+        "title": "Verified achievement",
+        "sentences": [
+          4,
+          5
+        ],
+        "text": [
+          "To build top AI on restricted chips, it woke only 37 of 671 billion parameters per token.",
+          "India's government offers over 38,000 GPUs at ₹65 an hour."
+        ],
+        "contribution": "States what is documented: DeepSeek's published architecture and India's officially reported 38,000-plus GPU pool at 65 rupees an hour.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 13",
+        "id": "future_prediction",
+        "title": "Evidence-based future prediction",
+        "sentences": [
+          7
+        ],
+        "text": [
+          "If that narrows, India's own DeepSeek could follow."
+        ],
+        "contribution": "A conditional forecast: only if the research-spending gap narrows could India produce its own DeepSeek.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 14",
+        "id": "payoff",
+        "title": "Satisfying payoff",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "Cheap AI is expensive research, paid years in advance."
+        ],
+        "contribution": "Resolves the warning from the hook: cheap AI rests on expensive research paid for years beforehand.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 15",
+        "id": "follower_conversion",
+        "title": "Follower conversion",
+        "sentences": [
+          9
+        ],
+        "text": [
+          "I track the India-China race by the numbers."
+        ],
+        "contribution": "Gives a specific reason to follow: an ongoing India-China race told with verified numbers, not slogans.",
+        "pass": true
+      }
+    ],
+    "storytelling": "15/15",
+    "gates": [
+      {
+        "gate": "GATE 01",
+        "id": "uniqueness",
+        "title": "Uniqueness",
+        "pass": true,
+        "evidence": "Most coverage repeats the $5.6 million figure; sentence 2 quotes the report's own exclusion and sentence 6 moves the comparison to research spending."
+      },
+      {
+        "gate": "GATE 02",
+        "id": "curiosity_continuity",
+        "title": "Curiosity continuity",
+        "pass": true,
+        "evidence": "Sentence 3 opens the edge question, sentence 4 reveals the mechanism, sentence 6 flips the expectation and sentence 8 resolves it; no idle sentence."
+      },
+      {
+        "gate": "GATE 03",
+        "id": "proof_before_prediction",
+        "title": "Proof before prediction",
+        "pass": true,
+        "evidence": "Documented figures in sentences 2, 4, 5 and 6 come before the only forecast in sentence 7, which is conditional ('If that narrows ... could')."
+      },
+      {
+        "gate": "GATE 04",
+        "id": "hook_payoff_alignment",
+        "title": "Hook-to-payoff alignment",
+        "pass": true,
+        "evidence": "The hook promises a warning behind the $5.6 million figure; the payoff in sentence 8 names it: the cheap run sits on expensive prior research."
+      },
+      {
+        "gate": "GATE 05",
+        "id": "audience_loyalty",
+        "title": "Audience loyalty",
+        "pass": true,
+        "evidence": "Sentence 9 offers a distinct reason to return: the India-China race tracked by sourced numbers, consistent with the Global Technology Race series."
+      },
+      {
+        "gate": "GATE 06",
+        "id": "professional_storytelling",
+        "title": "Professional storytelling",
+        "pass": true,
+        "evidence": "Written review: nine short spoken sentences, the longest 17 words, one analogy-free mechanism line, clear rise from warning to lesson; no audio test was made."
+      }
+    ],
+    "quality_gates": "6/6",
+    "hooks": [
+      {
+        "text": "DeepSeek's $5.6 million model carried a warning.",
+        "type": "bold claim + payoff",
+        "total": 71,
+        "misleading": false,
+        "chosen": true
+      },
+      {
+        "text": "37 of 671 billion: that is DeepSeek's real trick.",
+        "type": "numerical claim + payoff",
+        "total": 54,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "DeepSeek's own report says $5.6 million was never the full bill.",
+        "type": "credibility + numbers",
+        "total": 64,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "How do you build top AI on restricted chips?",
+        "type": "impossible challenge + solution",
+        "total": 61,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The cheapest AI model in history was not cheap.",
+        "type": "contradiction",
+        "total": 61,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "A Chinese lab trained a top model in 2.788 million GPU hours.",
+        "type": "achievement",
+        "total": 50,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "India rents GPUs at 65 rupees an hour. Why isn't that enough?",
+        "type": "personal relevance",
+        "total": 63,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "DeepSeek wanted top-tier AI at an economical training cost.",
+        "type": "ambition",
+        "total": 51,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "One line in DeepSeek's paper changes the India-China story.",
+        "type": "discovery",
+        "total": 62,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "DeepSeek's breakthrough started years before its famous training run.",
+        "type": "historical comparison",
+        "total": 58,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "India has more public GPUs than DeepSeek trained on, and that is not the gap.",
+        "type": "counterintuitive result",
+        "total": 57,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Everyone predicted India just needed chips. The data says otherwise.",
+        "type": "prediction versus reality",
+        "total": 57,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "DeepSeek's model switches off most of itself for every token.",
+        "type": "hidden mechanism",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "That $5.6 million figure leaves out the research.",
+        "type": "unexpected limitation",
+        "total": 66,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "India's own DeepSeek depends on one number, and it is not GPUs.",
+        "type": "future consequence",
+        "total": 64,
+        "misleading": false,
+        "chosen": false
+      }
+    ],
+    "hooks_evaluated": "15/15",
+    "factual_verification": "SUPPORTED",
+    "claims": [
+      {
+        "id": "v3cost",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2412.19437",
+            "date": "2024-12-27",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+            "date": "2024-12-26",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "moe",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2412.19437",
+            "date": "2024-12-27",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+            "date": "2024-12-26",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "h800",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "historical fact",
+        "sources": [
+          {
+            "url": "https://scientificamerican.com/article/secrets-of-chinese-ai-model-deepseek-revealed-in-landmark-paper",
+            "date": "2025-09-17",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+            "date": "2024-12-26",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "indiaai",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+            "date": "2026-02-17",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "china_rd",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+            "date": "2024-10-02",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://yicaiglobal.com/news/china-spends-over-cny33-trillion-on-science-technology-rd-in-2023-second-most-worldwide",
+            "date": "2024-10-02",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "india_rd",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://www.tribuneindia.com/news/business/private-sector-leads-indias-rd-spending-for-first-time-as-total-investment-reaches-rs-2-45-lakh-crore-in-fy24/",
+            "date": "2026-07-31",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+            "date": "2026-08-05",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://dst.gov.in/sites/default/files/RD%20STATISTICS%20AT%20A%20GLANCE%202025-26.pdf",
+            "date": "2026-07-31",
+            "type": "primary",
+            "access": "secondary"
+          }
+        ]
+      },
+      {
+        "id": "rd_compare",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+            "date": "2024-10-02",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://yicaiglobal.com/news/china-spends-over-cny33-trillion-on-science-technology-rd-in-2023-second-most-worldwide",
+            "date": "2024-10-02",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.tribuneindia.com/news/business/private-sector-leads-indias-rd-spending-for-first-time-as-total-investment-reaches-rs-2-45-lakh-crore-in-fy24/",
+            "date": "2026-07-31",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+            "date": "2026-08-05",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      }
+    ],
+    "spoken_words": 97,
+    "written_words": 84,
+    "estimated_seconds": 44.4,
+    "estimated_range": [
+      39.2,
+      47.6
+    ],
+    "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
+    "spoken_review": "written review: Written review only, no recording: sentences are short and stress-friendly; pause after 'warning' and after the question in sentence 3; '671 billion' and '38,000' should be said slowly; 'relative to GDP' needs a light comma pause.",
+    "blockers": [],
+    "approval": "APPROVED FOR RECORDING"
+  }
+}
