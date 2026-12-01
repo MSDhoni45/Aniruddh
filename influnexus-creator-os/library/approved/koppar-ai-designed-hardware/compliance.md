@@ -119,21 +119,21 @@ Written review: nine short sentences, longest fifteen spoken words, one clear ar
 ## Evidence register
 
 - c1: REPORTED, self-reported, company-reported result
-  - https://koppar.ai/blog/lte-modem-design-review/ (primary (company blog); 2026-11-06; opened)
-  - https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md (primary (design review file); 2026-11 (repository file, undated commit); opened (raw file))
-  - https://runtimewire.com/article/koppar-founder-says-ai-modem-review-caught-errors-beyond-cle-709c05 (independent journalism; 2026-10-31; opened; headline, standfirst and correction note only, body behind a sign-in wall)
-  - https://news.ycombinator.com/item?id=50317331 (public discussion (Show HN); 2026-10-31; item metadata opened via the HN API; comments not read)
+  - https://koppar.ai/blog/lte-modem-design-review/ (primary; 2026-11-06; opened)
+  - https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md (primary; 2026-11 (repository file, undated commit); opened)
+  - https://runtimewire.com/article/koppar-founder-says-ai-modem-review-caught-errors-beyond-cle-709c05 (news; 2026-10-31; search-index)
+  - https://news.ycombinator.com/item?id=50317331 (forum; 2026-10-31; opened)
 - c2: REPORTED, self-reported, company-reported result
-  - https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md (primary (design review file); 2026-11 (repository file); opened (raw file))
-  - https://koppar.ai/blog/lte-modem-design-review/ (primary (company blog); 2026-11-06; opened)
-  - https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review (secondary (rewrite of the company blog); 2026-11-28; opened)
+  - https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md (primary; 2026-11 (repository file); opened)
+  - https://koppar.ai/blog/lte-modem-design-review/ (primary; 2026-11-06; opened)
+  - https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review (blog; 2026-11-28; opened)
 - c3: CONFIRMED, independently verified, demonstrated achievement
-  - https://github.com/esunalabs/realpcb (independent benchmark repository; 2026-11 (repository README); opened (raw README))
-  - https://github.com/Koppar-AI/koppar-lte-modem (primary (design repository); 2026-11 (repository README); opened (raw README))
+  - https://github.com/esunalabs/realpcb (reference; 2026-11 (repository README); opened)
+  - https://github.com/Koppar-AI/koppar-lte-modem (primary; 2026-11 (repository README); opened)
 - c4: REPORTED, self-reported, announcement
-  - https://koppar.ai/ (primary (company homepage); 2026-12-01 (accessed); opened)
-  - https://koppar.ai/blog/hello-koppar/ (primary (company blog); 2026-10-17; opened)
+  - https://koppar.ai/ (primary; 2026-12-01 (accessed); opened)
+  - https://koppar.ai/blog/hello-koppar/ (primary; 2026-10-17; opened)
 - c5: REPORTED, self-reported, company-reported result
-  - https://koppar.ai/blog/lte-modem-bring-up/ (primary (company blog); 2026-11-28; opened)
-  - https://github.com/Koppar-AI/koppar-lte-modem (primary (design repository); 2026-11 (repository README); opened (raw README))
-  - https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review (secondary (rewrite of the company blog); 2026-11-28; opened)
+  - https://koppar.ai/blog/lte-modem-bring-up/ (primary; 2026-11-28; opened)
+  - https://github.com/Koppar-AI/koppar-lte-modem (primary; 2026-11 (repository README); opened)
+  - https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review (blog; 2026-11-28; opened)

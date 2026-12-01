@@ -181,3 +181,15 @@ def test_v9_is_mandatory_from_1_december_and_older_documents_keep_their_rules():
     assert v9.applies({"date": "2026-12-01"}) and v9.applies({"editorial": {"framework": "V9"}})
     assert not v9.applies({"date": "2026-11-29"})
     assert gci.check_document(gci8_doc())["problems"] == []
+
+
+def test_standalone_scripts_run_the_tiered_verification_gate():
+    """A reel resting on search excerpts alone is never approved (the Samsung backlog draft, 1 Dec 2026)."""
+    d = v9doc()
+    for c in d["claims"]:
+        for e in c["evidence"]:
+            e["access"] = "search-index"
+    assert any("search excerpts" in x for x in probs(d))
+    d = v9doc()
+    d["claims"][0]["evidence"][0]["kind"] = "primary (company blog)"
+    assert any("kind" in x for x in probs(d))

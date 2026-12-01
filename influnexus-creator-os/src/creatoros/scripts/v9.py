@@ -181,7 +181,15 @@ _DIGITS = re.compile(r"\d[\d,]*(?:\.\d+)?")
 
 
 def evidence_problems(doc: dict, claims: list[dict], text: str) -> list[str]:
+    """V9 register checks plus the repository's tiered verification gate (search excerpts never verify a claim; every
+    central claim needs a source opened directly; extraordinary claims need primary and independent confirmation)."""
+    from ..factcheck import evidence as ev
     probs = []
+    if not doc.get("_package"):                      # daily packages already run the gate in the readiness check
+        for c in claims:
+            for i, it in enumerate(c.get("evidence") or []):
+                probs += [f"claim {c.get('id')}: {x}" for x in ev.item_problems(it, i)]
+            probs += [f"verification: {r}" for r in ev.gate(c, str(doc.get("date") or V9_FROM), extraordinary_rule=True)]
     for c in claims:
         if c.get("independence") not in INDEPENDENCE:
             probs.append(f"claim {c.get('id')}: independence must be one of {INDEPENDENCE}")

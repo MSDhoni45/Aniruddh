@@ -248,26 +248,30 @@
         {
           "url": "https://koppar.ai/blog/lte-modem-design-review/",
           "date": "2026-11-06",
-          "kind": "primary (company blog)",
-          "access": "opened"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (company blog); opened"
         },
         {
           "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
           "date": "2026-11 (repository file, undated commit)",
-          "kind": "primary (design review file)",
-          "access": "opened (raw file)"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (design review file); opened (raw file)"
         },
         {
           "url": "https://runtimewire.com/article/koppar-founder-says-ai-modem-review-caught-errors-beyond-cle-709c05",
           "date": "2026-10-31",
-          "kind": "independent journalism",
-          "access": "opened; headline, standfirst and correction note only, body behind a sign-in wall"
+          "kind": "news",
+          "access": "search-index",
+          "label_note": "independent journalism; opened; headline, standfirst and correction note only, body behind a sign-in wall"
         },
         {
           "url": "https://news.ycombinator.com/item?id=50317331",
           "date": "2026-10-31",
-          "kind": "public discussion (Show HN)",
-          "access": "item metadata opened via the HN API; comments not read"
+          "kind": "forum",
+          "access": "opened",
+          "label_note": "public discussion (Show HN); item metadata opened via the HN API; comments not read"
         }
       ]
     },
@@ -285,20 +289,23 @@
         {
           "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
           "date": "2026-11 (repository file)",
-          "kind": "primary (design review file)",
-          "access": "opened (raw file)"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (design review file); opened (raw file)"
         },
         {
           "url": "https://koppar.ai/blog/lte-modem-design-review/",
           "date": "2026-11-06",
-          "kind": "primary (company blog)",
-          "access": "opened"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (company blog); opened"
         },
         {
           "url": "https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review",
           "date": "2026-11-28",
-          "kind": "secondary (rewrite of the company blog)",
-          "access": "opened"
+          "kind": "blog",
+          "access": "opened",
+          "label_note": "secondary (rewrite of the company blog); opened"
         }
       ]
     },
@@ -316,14 +323,16 @@
         {
           "url": "https://github.com/esunalabs/realpcb",
           "date": "2026-11 (repository README)",
-          "kind": "independent benchmark repository",
-          "access": "opened (raw README)"
+          "kind": "reference",
+          "access": "opened",
+          "label_note": "independent benchmark repository; opened (raw README)"
         },
         {
           "url": "https://github.com/Koppar-AI/koppar-lte-modem",
           "date": "2026-11 (repository README)",
-          "kind": "primary (design repository)",
-          "access": "opened (raw README)"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (design repository); opened (raw README)"
         }
       ]
     },
@@ -341,14 +350,16 @@
         {
           "url": "https://koppar.ai/",
           "date": "2026-12-01 (accessed)",
-          "kind": "primary (company homepage)",
-          "access": "opened"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (company homepage); opened"
         },
         {
           "url": "https://koppar.ai/blog/hello-koppar/",
           "date": "2026-10-17",
-          "kind": "primary (company blog)",
-          "access": "opened"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (company blog); opened"
         }
       ]
     },
@@ -366,20 +377,23 @@
         {
           "url": "https://koppar.ai/blog/lte-modem-bring-up/",
           "date": "2026-11-28",
-          "kind": "primary (company blog)",
-          "access": "opened"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (company blog); opened"
         },
         {
           "url": "https://github.com/Koppar-AI/koppar-lte-modem",
           "date": "2026-11 (repository README)",
-          "kind": "primary (design repository)",
-          "access": "opened (raw README)"
+          "kind": "primary",
+          "access": "opened",
+          "label_note": "primary (design repository); opened (raw README)"
         },
         {
           "url": "https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review",
           "date": "2026-11-28",
-          "kind": "secondary (rewrite of the company blog)",
-          "access": "opened"
+          "kind": "blog",
+          "access": "opened",
+          "label_note": "secondary (rewrite of the company blog); opened"
         }
       ]
     }

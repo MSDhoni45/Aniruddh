@@ -1,7 +1,7 @@
 {
   "framework": "GCI-8",
   "kind": "short",
-  "approved": true,
+  "approved": false,
   "layers_satisfied": 15,
   "layers": {
     "pattern_interruption": {
@@ -297,7 +297,18 @@
     "X/Twitter discussion was not checked; engagement is UNKNOWN.",
     "The closing line offers a lens rather than a tracked follow-up; no CES follow-up is promised (next_loop.tracked false)."
   ],
-  "problems": [],
+  "problems": [
+    "verification: c1 (high-risk) is LOW (syndicated or repeated copies of one report); needs MEDIUM-HIGH: Samsung Electronics reportedly showed a prototype of its first humanoid robot, aimed at factory work, to its board in Seoul, and plans a public reveal at CES in Las Vegas (6-9 January 2027).",
+    "verification: c1 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): Samsung Electronics reportedly showed a prototype of its first humanoid robot, aimed at factory work, to its board in Seoul, and plans a public reveal at CES in Las Vegas (6-9 January 2027).",
+    "verification: c2 (high-risk) is LOW (syndicated or repeated copies of one report); needs MEDIUM-HIGH: Samsung's robotics lab head Kris Hauser (Robotics eXperience unit) said at the Samsung AI Forum 2026 that even a 99% task success rate is insufficient for factories and production lines need at least 99.99%.",
+    "verification: c2 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): Samsung's robotics lab head Kris Hauser (Robotics eXperience unit) said at the Samsung AI Forum 2026 that even a 99% task success rate is insufficient for factories and production lines need at least 99.99%.",
+    "verification: c3 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Per-step errors compound: a 100-step task at 99% success per step completes without any error with probability 0.99^100, about 36.6%, roughly 37 percent; at 99.99% per step it is 0.9999^100, about 99.0%, roughly 99 runs in 100.",
+    "verification: c3 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): Per-step errors compound: a 100-step task at 99% success per step completes without any error with probability 0.99^100, about 36.6%, roughly 37 percent; at 99.99% per step it is 0.9999^100, about 99.0%, roughly 99 runs in 100.",
+    "verification: c4 (high-risk) is LOW (syndicated or repeated copies of one report); needs MEDIUM-HIGH: In the board demonstration the prototype reportedly balanced its body and used its arms and fingers to handle objects; no task success rate, name or specifications have been published.",
+    "verification: c4 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): In the board demonstration the prototype reportedly balanced its body and used its arms and fingers to handle objects; no task success rate, name or specifications have been published.",
+    "verification: c5 (low-risk) is LOW (syndicated or repeated copies of one report); needs MEDIUM: Samsung announced on 1 March 2026 a strategy to turn its global manufacturing into AI-driven factories by 2030, deploying humanoid robots in phases (operating, logistics and assembly robots); it became Rainbow Robotics' largest shareholder (35%) on 31 December 2024 and set up a Future Robotics Office.",
+    "verification: c5 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): Samsung announced on 1 March 2026 a strategy to turn its global manufacturing into AI-driven factories by 2030, deploying humanoid robots in phases (operating, logistics and assembly robots); it became Rainbow Robotics' largest shareholder (35%) on 31 December 2024 and set up a Future Robotics Office."
+  ],
   "compliance": {
     "framework": "V9",
     "rules": [
@@ -659,7 +670,7 @@
       }
     ],
     "hooks_evaluated": "15/15",
-    "factual_verification": "SUPPORTED",
+    "factual_verification": "NOT SUPPORTED",
     "claims": [
       {
         "id": "c1",
@@ -783,7 +794,18 @@
     ],
     "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
     "spoken_review": "written review: Written review only (no audio recorded): read through for rhythm; the colon in sentence five needs a short pause, 'ninety-nine point nine nine' needs a slower pace, and sentence eight's semicolon is a natural breath.",
-    "blockers": [],
-    "approval": "APPROVED FOR RECORDING"
+    "blockers": [
+      "verification: c1 (high-risk) is LOW (syndicated or repeated copies of one report); needs MEDIUM-HIGH: Samsung Electronics reportedly showed a prototype of its first humanoid robot, aimed at factory work, to its board in Seoul, and plans a public reveal at CES in Las Vegas (6-9 January 2027).",
+      "verification: c1 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): Samsung Electronics reportedly showed a prototype of its first humanoid robot, aimed at factory work, to its board in Seoul, and plans a public reveal at CES in Las Vegas (6-9 January 2027).",
+      "verification: c2 (high-risk) is LOW (syndicated or repeated copies of one report); needs MEDIUM-HIGH: Samsung's robotics lab head Kris Hauser (Robotics eXperience unit) said at the Samsung AI Forum 2026 that even a 99% task success rate is insufficient for factories and production lines need at least 99.99%.",
+      "verification: c2 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): Samsung's robotics lab head Kris Hauser (Robotics eXperience unit) said at the Samsung AI Forum 2026 that even a 99% task success rate is insufficient for factories and production lines need at least 99.99%.",
+      "verification: c3 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Per-step errors compound: a 100-step task at 99% success per step completes without any error with probability 0.99^100, about 36.6%, roughly 37 percent; at 99.99% per step it is 0.9999^100, about 99.0%, roughly 99 runs in 100.",
+      "verification: c3 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): Per-step errors compound: a 100-step task at 99% success per step completes without any error with probability 0.99^100, about 36.6%, roughly 37 percent; at 99.99% per step it is 0.9999^100, about 99.0%, roughly 99 runs in 100.",
+      "verification: c4 (high-risk) is LOW (syndicated or repeated copies of one report); needs MEDIUM-HIGH: In the board demonstration the prototype reportedly balanced its body and used its arms and fingers to handle objects; no task success rate, name or specifications have been published.",
+      "verification: c4 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): In the board demonstration the prototype reportedly balanced its body and used its arms and fingers to handle objects; no task success rate, name or specifications have been published.",
+      "verification: c5 (low-risk) is LOW (syndicated or repeated copies of one report); needs MEDIUM: Samsung announced on 1 March 2026 a strategy to turn its global manufacturing into AI-driven factories by 2030, deploying humanoid robots in phases (operating, logistics and assembly robots); it became Rainbow Robotics' largest shareholder (35%) on 31 December 2024 and set up a Future Robotics Office.",
+      "verification: c5 is a critical claim supported only by search excerpts; open at least one source directly (V7: never rely on snippets for critical claims): Samsung announced on 1 March 2026 a strategy to turn its global manufacturing into AI-driven factories by 2030, deploying humanoid robots in phases (operating, logistics and assembly robots); it became Rainbow Robotics' largest shareholder (35%) on 31 December 2024 and set up a Future Robotics Office."
+    ],
+    "approval": "NOT APPROVED: RETURNED TO REVISION"
   }
 }
