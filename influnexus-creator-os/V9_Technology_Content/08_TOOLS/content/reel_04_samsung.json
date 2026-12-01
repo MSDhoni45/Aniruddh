@@ -2,14 +2,14 @@
  "id": "reel_04_samsung",
  "kind": "reel",
  "number": 4,
- "version": "v3 (after two length revisions)",
- "topic": "Samsung's first in-house humanoid (reported) and the industrial reliability bar",
- "event_date": "Board demonstration reported 26 Nov 2026; reports 29-30 Nov 2026; CES 2027 reveal reported for 6-9 Jan 2027; Hauser talk 30 Sep 2026",
- "series": "Demo vs Deployment",
+ "version": "v4 (rebuilt on primary sources: Samsung's published plan; reported demo and the secondary-only 99.99% quote removed)",
+ "topic": "Samsung's humanoid factory plan and the reliability bar it must clear",
+ "event_date": "Samsung AI-Driven Factories strategy 1 Mar 2026; humanoid development leadership named 24 Nov 2026",
+ "series": "The Next Engineering Challenge",
  "cover_text": "99% is a FAIL for factory robots",
- "rate_wpm": 148,
- "clean": "Ninety-nine percent sounds perfect. On a factory line, it's failure. A job is a chain of steps. At 99% each, a hundred-step job finishes cleanly only about 37% of the time. That's why Samsung's robot lab head, Kris Hauser, says production needs 99.99%. He says success comes down to millimeters. Now Samsung has reportedly shown its board its first in-house humanoid, aimed at factory work. Samsung hasn't confirmed it or any success rate. A demo proves it once. A factory needs one failure in ten thousand. That's the number I'll check at CES.",
- "annotated": "[Controlled intensity] Ninety-nine percent sounds perfect. [Brief pause] On a factory line, it's failure. [Investigative] A job is a chain of steps. At 99% each, a hundred-step job finishes cleanly only about 37% of the time. [Authoritative] That's why Samsung's robot lab head, Kris Hauser, says production needs 99.99%. He says success comes down to millimeters. [Increase energy] Now Samsung has reportedly shown its board its first in-house humanoid, aimed at factory work. [Serious] Samsung hasn't confirmed it or any success rate. [Slow down] A demo proves it once. A factory needs one failure in ten thousand. [Hold eye contact] That's the number I'll check at CES.",
+ "rate_wpm": 140,
+ "clean": "Ninety-nine percent sounds perfect. On a factory line, it's failure. Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030. But a factory job is a chain of steps. At 99% per step, a hundred-step job finishes cleanly only about 37% of the time. At 99.99%, it finishes about 99% of the time. If Samsung's humanoids reach that, its 2030 plan looks realistic. A demo proves it once; factories need it every time. When Samsung shows its humanoid, I'll ask its success rate.",
+ "annotated": "[Controlled intensity] Ninety-nine percent sounds perfect. [Brief pause] On a factory line, it's failure. [Authoritative] Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030. [Investigative] But a factory job is a chain of steps. [Slow down] At 99% per step, a hundred-step job finishes cleanly only about 37% of the time. [Emphasize] At 99.99%, it finishes about 99% of the time. [Inspired] If Samsung's humanoids reach that, its 2030 plan looks realistic. [Serious] A demo proves it once; factories need it every time. [Hold eye contact] When Samsung shows its humanoid, I'll ask its success rate.",
  "topic_scores": {
   "Timeliness": [
    9,
@@ -317,8 +317,8 @@
   "closing_expression": "Composed, slightly raised brow.",
   "closing_delivery": "Firm and level; a promise to check, not a sales line."
  },
- "instagram": "99% sounds great. For a factory robot doing a 100-step job, it means finishing cleanly about 37% of the time. Samsung's robot lab head says production needs 99.99%. Samsung has reportedly shown its board its first in-house humanoid. The number to ask for at CES: its success rate.",
- "linkedin": "Reliability compounds. At 99% success per action, a 100-action workflow completes on the first attempt only about 37% of the time; at 99.99%, about 99%. That is why Kris Hauser, who heads Samsung's robotics lab, told the Samsung AI Forum in September that production lines need at least 99.99% task success, adding that success and failure come down to millimeters. Samsung has reportedly shown its board its first in-house humanoid, aimed at precision factory work, ahead of a reported CES 2027 debut; Samsung has not commented. For anyone evaluating humanoids for operations: ask for per-task success rates, mean time between failures and intervention counts, not demo videos.",
+ "instagram": "99% sounds great. For a robot doing a 100-step job, it means finishing cleanly only about 37% of the time. Samsung plans humanoids on its production lines and AI-driven factories by 2030. The number that matters when it shows its humanoid: the success rate.",
+ "linkedin": "Reliability compounds. At 99% success per action, a 100-action workflow completes on the first attempt only about 37% of the time; at 99.99%, about 99%. Samsung has published a strategy to make its manufacturing AI-driven by 2030 and to progressively introduce humanoid and task-specific robots across its production lines. For operations leaders evaluating humanoids, the question is not whether a robot can do a task in a demo, but its per-task success rate, mean time between failures and intervention count over thousands of cycles.",
  "hashtags": [
   "#Robotics",
   "#Humanoids",
@@ -327,60 +327,48 @@
  ],
  "claims": [
   {
-   "script_text": "At 99% each, a hundred-step job finishes cleanly only about 37% of the time.",
+   "script_text": "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030.",
    "evidence": [
+    "n8",
+    "e13"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-03-01"
+  },
+  {
+   "script_text": "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.",
+   "evidence": [
+    "e18",
+    "n6",
+    "n7"
+   ],
+   "classification": "research finding",
+   "event_date": "2025-11-01"
+  },
+  {
+   "script_text": "At 99.99%, it finishes about 99% of the time.",
+   "evidence": [
+    "e18",
+    "n6"
+   ],
+   "classification": "research finding",
+   "event_date": "2025-11-01"
+  },
+  {
+   "script_text": "If Samsung's humanoids reach that, its 2030 plan looks realistic.",
+   "evidence": [
+    "n8",
     "e18"
    ],
-   "classification": "verified calculation (0.99^100 = 36.6%)"
-  },
-  {
-   "script_text": "Samsung's robot lab head, Kris Hauser, says production needs 99.99%.",
-   "evidence": [
-    "e7",
-    "e8",
-    "e11"
-   ],
-   "classification": "engineering target (expert statement)"
-  },
-  {
-   "script_text": "He says success comes down to millimeters.",
-   "evidence": [
-    "e10"
-   ],
-   "classification": "expert statement"
-  },
-  {
-   "script_text": "Samsung has reportedly shown its board its first in-house humanoid, aimed at factory work.",
-   "evidence": [
-    "e1",
-    "e2",
-    "e3",
-    "e4",
-    "e6"
-   ],
-   "classification": "prototype (independently reported, unnamed sources)"
-  },
-  {
-   "script_text": "Samsung hasn't confirmed it or any success rate.",
-   "evidence": [
-    "e1",
-    "e6"
-   ],
-   "classification": "verified fact (Samsung declined to comment; no rate published)"
-  },
-  {
-   "script_text": "That's the number I'll check at CES.",
-   "evidence": [
-    "e1",
-    "e2"
-   ],
-   "classification": "future milestone (reported CES 2027 reveal)"
+   "classification": "forecast",
+   "event_date": "2026-03-01"
   }
  ],
  "rules": {
   "1": {
    "passages": [
-    "Ninety-nine percent sounds perfect. On a factory line, it's failure."
+    "Ninety-nine percent sounds perfect.",
+    "On a factory line, it's failure."
    ],
    "why": "Flips a number everyone reads as excellent into failure in two short sentences, interrupting the scroll.",
    "result": "PASS"
@@ -389,137 +377,156 @@
    "passages": [
     "On a factory line, it's failure."
    ],
-   "why": "Bold yet defensible: the 37 percent compounding figure and Hauser's 99.99 percent bar support it.",
+   "why": "Bold yet defensible: the compounding arithmetic in sentences five and six proves it.",
    "result": "PASS"
   },
   "3": {
    "passages": [
-    "Samsung's robot lab head, Kris Hauser, says production needs 99.99%."
+    "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
    ],
-   "why": "Authority from a named expert inside Samsung, who also directs a university robotics lab.",
+   "why": "Credibility comes from Samsung's own published manufacturing strategy, opened on its newsroom.",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "At 99% each, a hundred-step job finishes cleanly only about 37% of the time.",
-    "production needs 99.99%"
+    "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.",
+    "At 99.99%, it finishes about 99% of the time."
    ],
-   "why": "Numbers carry the argument: 99, 37 and 99.99 percent, each sourced or recomputed.",
+   "why": "Ninety-nine, 37, 99.99 and 99 percent carry the argument; each figure is sourced and recomputed.",
    "result": "PASS"
   },
   "5": {
    "passages": [
-    "Ninety-nine percent sounds perfect. On a factory line, it's failure."
+    "Ninety-nine percent sounds perfect.",
+    "On a factory line, it's failure."
    ],
-   "why": "Why would 99 percent be failure? The answer arrives in the chain-of-steps explanation.",
+   "why": "Why would 99 percent be failure? The chain-of-steps explanation answers it.",
    "result": "PASS"
   },
   "6": {
    "passages": [
-    "Samsung's robot lab head, Kris Hauser",
-    "Samsung has reportedly shown its board its first in-house humanoid"
+    "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
    ],
-   "why": "Real agents: Samsung, its RX robotics unit and a named lab head.",
+   "why": "Samsung, a named company with a published plan, is the protagonist.",
    "result": "PASS"
   },
   "7": {
    "passages": [
-    "its first in-house humanoid, aimed at factory work"
+    "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
    ],
-   "why": "The ambition is a humanoid doing factory work, which in Samsung's plan means near-perfect reliability.",
+   "why": "The ambition is concrete: humanoids on production lines inside AI-driven factories by 2030.",
    "result": "PASS"
   },
   "8": {
    "passages": [
-    "A job is a chain of steps.",
-    "He says success comes down to millimeters."
+    "But a factory job is a chain of steps.",
+    "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time."
    ],
-   "why": "Names the actual difficulty: compounding errors across many steps and millimetre-level manipulation.",
+   "why": "The real difficulty: a job is many steps, and small per-step error rates multiply.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "A demo proves it once. A factory needs one failure in ten thousand."
+    "If Samsung's humanoids reach that, its 2030 plan looks realistic.",
+    "A demo proves it once; factories need it every time."
    ],
-   "why": "Stakes: a robot that cannot reach the bar stays a demo; one that can becomes a worker.",
+   "why": "Stakes: below the reliability bar a humanoid stays a demo; above it, the 2030 plan becomes realistic.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "A job is a chain of steps. At 99% each, a hundred-step job finishes cleanly only about 37% of the time."
+    "But a factory job is a chain of steps.",
+    "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.",
+    "At 99.99%, it finishes about 99% of the time."
    ],
    "why": "Explains the mechanism of reliability: per-step success multiplies across a sequence of actions.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "a hundred-step job finishes cleanly only about 37% of the time"
+    "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time."
    ],
-   "why": "Most people assume 99 percent per step means 99 percent overall; the real figure is about 37 percent.",
+   "why": "Most people assume 99 percent per step means 99 percent overall; it means about 37 percent.",
    "result": "PASS"
   },
   "12": {
    "passages": [
-    "Samsung has reportedly shown its board its first in-house humanoid, aimed at factory work.",
-    "Samsung hasn't confirmed it or any success rate."
+    "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030.",
+    "At 99.99%, it finishes about 99% of the time."
    ],
-   "why": "States exactly what is known (a reported board demo) and what is not (confirmation, success rate).",
+   "why": "Verified facts only: Samsung's published plan and arithmetic confirmed by independent sources.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "That's the number I'll check at CES."
+    "If Samsung's humanoids reach that, its 2030 plan looks realistic."
    ],
-   "why": "The next measurable milestone is a published success rate at the reported CES reveal, with no invented outcome.",
+   "why": "Conditional, evidence-based milestone: reaching the reliability that makes the published 2030 plan realistic.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "A demo proves it once. A factory needs one failure in ten thousand."
+    "A demo proves it once; factories need it every time."
    ],
-   "why": "Resolves the opening: 99 percent is failure because factories need about one failure in ten thousand.",
+   "why": "Resolves the opening: 99 percent is failure because factories need success every time, not once.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "That's the number I'll check at CES."
+    "When Samsung shows its humanoid, I'll ask its success rate."
    ],
-   "why": "The follow reason is concrete and story-born: the creator will check the robot against this bar.",
+   "why": "The follow reason is concrete and story-born: the creator will ask Samsung for its success rate.",
    "result": "PASS"
   }
  },
  "gates": {
   "1": {
-   "evidence": "Instead of 'Samsung reveals a humanoid', the angle is reliability maths: \"a hundred-step job finishes cleanly only about 37% of the time\" turns a product rumour into an engineering lesson.",
+   "evidence": "Instead of 'Samsung reveals a humanoid', the angle is reliability maths: \"At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.\" turns a plan into an engineering test.",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The hook's paradox is explained by \"A job is a chain of steps.\", the Samsung news then raises a new question, and \"Samsung hasn't confirmed it or any success rate.\" carries curiosity to the close.",
+   "evidence": "The paradox opens the loop, \"But a factory job is a chain of steps.\" explains it, the 99.99 percent line raises the bar, and the closing lines resolve it.",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The compounding maths and Hauser's bar come before the robot; the prototype is labelled \"reportedly\" and the future is a check at CES, not a prediction of success.",
+   "evidence": "Samsung's published plan and the arithmetic come before the conditional \"If Samsung's humanoids reach that, its 2030 plan looks realistic.\"",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The opening \"Ninety-nine percent sounds perfect. On a factory line, it's failure.\" is answered by \"A factory needs one failure in ten thousand.\" directly closing the loop.",
+   "evidence": "The opening \"On a factory line, it's failure.\" is answered by \"A demo proves it once; factories need it every time.\" closing the loop.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "\"That's the number I'll check at CES.\" gives viewers a reason to return for an independent check rather than a generic request to follow.",
+   "evidence": "\"When Samsung shows its humanoid, I'll ask its success rate.\" gives viewers a concrete reason to return for an independent check.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Short sentences, one clear mechanism, numbers spoken naturally, varied rhythm (\"A demo proves it once.\"), and an estimated duration of about 44 seconds.",
+   "evidence": "Nine short sentences, one clear mechanism, numbers spoken naturally; 95 spoken words, estimated 43.5 seconds at 140 words per minute.",
    "result": "PASS"
   }
  },
  "limitations": [
-  "The humanoid demo is reported from unnamed sources (Reuters, Yonhap, Money Today); Samsung declined to comment",
-  "No name, specifications, success rate or price published",
-  "Hauser's 99.99% is a stated requirement, not a measured result of the prototype; one outlet quotes '80 percent' in his laugh line, so the script avoids it",
-  "The 37% figure is a simplified calculation that assumes independent steps",
-  "Reuters and Bloomberg were read only through TNW, Engadget and TechRepublic (blocked hosts)"
+  "Samsung has not confirmed the reported 26 Nov board demonstration or a CES 2027 humanoid reveal; both are left out of the script",
+  "The 99.99% figure attributed to Samsung's robot lab head appears only in news reports of his talk (Samsung's own pages confirm the session, not the wording); left out",
+  "The 37% and 99% figures assume independent steps (a simplification)",
+  "No Samsung humanoid success rate, specification or price has been published"
  ],
- "independence_note": "All opened reporting is Tier 2 (TNW, Korea Times, Money Today, Herald, TechRepublic, Engadget); Samsung's own newsroom covers only its 2030 factory plan and the Rainbow Robotics stake."
+ "independence_note": "All opened reporting is Tier 2 (TNW, Korea Times, Money Today, Herald, TechRepublic, Engadget); Samsung's own newsroom covers only its 2030 factory plan and the Rainbow Robotics stake.",
+ "future": {
+  "proven": "Samsung has published a strategy to make its manufacturing AI-driven by 2030, progressively introducing humanoid and task-specific robots; per-step reliability compounds over long tasks.",
+  "unsolved": "Whether Samsung's humanoids reach factory-grade per-task success; no success rate, specification or deployment has been published.",
+  "next_milestone": "A published per-task success rate or a documented deployment of a Samsung humanoid on a production line.",
+  "success_looks_like": "Humanoids completing long factory tasks with near-perfect first-attempt success, independently documented.",
+  "could_prevent": "Compounding errors in long tasks, millimetre-level manipulation limits and cost."
+ },
+ "renewals": [
+  {
+   "sentence": 4,
+   "type": "unexpected obstacle"
+  },
+  {
+   "sentence": 5,
+   "type": "surprising number"
+  }
+ ]
 }

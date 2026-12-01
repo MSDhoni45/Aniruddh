@@ -18,9 +18,9 @@ DeepSeek's famous $5.6M covered only its final training run, not the research be
 
 #DeepSeek #IndiaAI #AIResearch #TechRace
 
-## REEL 4: Samsung's first in-house humanoid (reported) and the industrial reliability bar
+## REEL 4: Samsung's humanoid factory plan and the reliability bar it must clear
 
-99% sounds great. For a factory robot doing a 100-step job, it means finishing cleanly about 37% of the time. Samsung's robot lab head says production needs 99.99%. Samsung has reportedly shown its board its first in-house humanoid. The number to ask for at CES: its success rate.
+99% sounds great. For a robot doing a 100-step job, it means finishing cleanly only about 37% of the time. Samsung plans humanoids on its production lines and AI-driven factories by 2030. The number that matters when it shows its humanoid: the success rate.
 
 #Robotics #Humanoids #Samsung #Manufacturing
 

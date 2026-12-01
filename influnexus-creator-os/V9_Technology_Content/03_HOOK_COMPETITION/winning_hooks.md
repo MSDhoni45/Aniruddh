@@ -41,7 +41,7 @@ Runner-up: "India bought the GPUs. Its researchers got 0.8% of the subsidy." (66
 Rejected despite their totals:
 - "In 2023, India spent 0.84% of GDP on research. China spent 2.65%." (50/80): India's 0.84% is fiscal 2023-24 from a revised series seen only in secondary copies; 'In 2023' overstates the match
 
-## REEL 4: Samsung's first in-house humanoid (reported) and the industrial reliability bar
+## REEL 4: Samsung's humanoid factory plan and the reliability bar it must clear
 
 **Winning hook (Bold defensible claim, 69/80):** "Ninety-nine percent sounds perfect. On a factory line, it's failure."
 

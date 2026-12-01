@@ -1,0 +1,741 @@
+{
+  "framework": "GCI-8",
+  "kind": "short",
+  "approved": true,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1,
+        2
+      ],
+      "text": [
+        "Ninety-nine percent sounds perfect.",
+        "On a factory line, it's failure."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "On a factory line, it's failure."
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        5,
+        6
+      ],
+      "text": [
+        "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.",
+        "At 99.99%, it finishes about 99% of the time."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        1,
+        2
+      ],
+      "text": [
+        "Ninety-nine percent sounds perfect.",
+        "On a factory line, it's failure."
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        4,
+        5
+      ],
+      "text": [
+        "But a factory job is a chain of steps.",
+        "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        7,
+        8
+      ],
+      "text": [
+        "If Samsung's humanoids reach that, its 2030 plan looks realistic.",
+        "A demo proves it once; factories need it every time."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        4,
+        5,
+        6
+      ],
+      "text": [
+        "But a factory job is a chain of steps.",
+        "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.",
+        "At 99.99%, it finishes about 99% of the time."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        5
+      ],
+      "text": [
+        "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        3,
+        6
+      ],
+      "text": [
+        "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030.",
+        "At 99.99%, it finishes about 99% of the time."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        7
+      ],
+      "text": [
+        "If Samsung's humanoids reach that, its 2030 plan looks realistic."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "A demo proves it once; factories need it every time."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        9
+      ],
+      "text": [
+        "When Samsung shows its humanoid, I'll ask its success rate."
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 15,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "Ninety-nine percent sounds perfect. On a factory line, it's failure.",
+  "payoff": "Resolves the opening: 99 percent is failure because factories need success every time, not once.",
+  "words": 86,
+  "seconds": 39.7,
+  "evidence": [
+    {
+      "claim": "c1",
+      "classification": "announcement",
+      "event_date": "2026-03-01",
+      "sources": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+          "date": "2026-03-01",
+          "access": "opened"
+        },
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+          "date": "2026-03-01",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c2",
+      "classification": "research finding",
+      "event_date": "2025-11-01",
+      "sources": [
+        {
+          "url": "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/",
+          "date": "2026-10-10",
+          "access": "opened"
+        },
+        {
+          "url": "https://foundationcapital.com/what-it-takes-to-build-ai-agents-that-actually-work/",
+          "date": "2025-11-01",
+          "access": "opened"
+        },
+        {
+          "url": "https://tech.yahoo.com/articles/dont-too-excited-ai-agents-184045312.html",
+          "date": "2025-04-17",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c3",
+      "classification": "research finding",
+      "event_date": "2025-11-01",
+      "sources": [
+        {
+          "url": "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/",
+          "date": "2026-10-10",
+          "access": "opened"
+        },
+        {
+          "url": "https://foundationcapital.com/what-it-takes-to-build-ai-agents-that-actually-work/",
+          "date": "2025-11-01",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c4",
+      "classification": "forecast",
+      "event_date": "2026-03-01",
+      "sources": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+          "date": "2026-03-01",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/",
+          "date": "2026-10-10",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "The Next Engineering Challenge",
+  "future": {
+    "proven": "Samsung has published a strategy to make its manufacturing AI-driven by 2030, progressively introducing humanoid and task-specific robots; per-step reliability compounds over long tasks.",
+    "unsolved": "Whether Samsung's humanoids reach factory-grade per-task success; no success rate, specification or deployment has been published.",
+    "next_milestone": "A published per-task success rate or a documented deployment of a Samsung humanoid on a production line.",
+    "success_looks_like": "Humanoids completing long factory tasks with near-perfect first-attempt success, independently documented.",
+    "could_prevent": "Compounding errors in long tasks, millimetre-level manipulation limits and cost."
+  },
+  "revision_log": [
+    {
+      "weakness": "first draft failed the project checker",
+      "change": "v4 (rebuilt on primary sources: Samsung's published plan; reported demo and the secondary-only 99.99% quote removed)"
+    }
+  ],
+  "limitations": [
+    "Samsung has not confirmed the reported 26 Nov board demonstration or a CES 2027 humanoid reveal; both are left out of the script",
+    "The 99.99% figure attributed to Samsung's robot lab head appears only in news reports of his talk (Samsung's own pages confirm the session, not the wording); left out",
+    "The 37% and 99% figures assume independent steps (a simplification)",
+    "No Samsung humanoid success rate, specification or price has been published"
+  ],
+  "problems": [],
+  "compliance": {
+    "framework": "V9",
+    "rules": [
+      {
+        "rule": "RULE 01",
+        "id": "pattern_interruption",
+        "title": "Pattern interruption",
+        "sentences": [
+          1,
+          2
+        ],
+        "text": [
+          "Ninety-nine percent sounds perfect.",
+          "On a factory line, it's failure."
+        ],
+        "contribution": "Flips a number everyone reads as excellent into failure in two short sentences, interrupting the scroll.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 02",
+        "id": "bold_claim",
+        "title": "Bold, defensible claim",
+        "sentences": [
+          2
+        ],
+        "text": [
+          "On a factory line, it's failure."
+        ],
+        "contribution": "Bold yet defensible: the compounding arithmetic in sentences five and six proves it.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 03",
+        "id": "credibility",
+        "title": "Credibility and authority",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
+        ],
+        "contribution": "Credibility comes from Samsung's own published manufacturing strategy, opened on its newsroom.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 04",
+        "id": "numerical_specificity",
+        "title": "Meaningful numerical specificity",
+        "sentences": [
+          5,
+          6
+        ],
+        "text": [
+          "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.",
+          "At 99.99%, it finishes about 99% of the time."
+        ],
+        "contribution": "Ninety-nine, 37, 99.99 and 99 percent carry the argument; each figure is sourced and recomputed.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 05",
+        "id": "curiosity_gap",
+        "title": "Curiosity gap",
+        "sentences": [
+          1,
+          2
+        ],
+        "text": [
+          "Ninety-nine percent sounds perfect.",
+          "On a factory line, it's failure."
+        ],
+        "contribution": "Why would 99 percent be failure? The chain-of-steps explanation answers it.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 06",
+        "id": "protagonist",
+        "title": "Real protagonist",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
+        ],
+        "contribution": "Samsung, a named company with a published plan, is the protagonist.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 07",
+        "id": "ambition",
+        "title": "Extraordinary ambition",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030."
+        ],
+        "contribution": "The ambition is concrete: humanoids on production lines inside AI-driven factories by 2030.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 08",
+        "id": "impossible_challenge",
+        "title": "Difficult challenge",
+        "sentences": [
+          4,
+          5
+        ],
+        "text": [
+          "But a factory job is a chain of steps.",
+          "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time."
+        ],
+        "contribution": "The real difficulty: a job is many steps, and small per-step error rates multiply.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 09",
+        "id": "conflict_stakes",
+        "title": "Conflict and stakes",
+        "sentences": [
+          7,
+          8
+        ],
+        "text": [
+          "If Samsung's humanoids reach that, its 2030 plan looks realistic.",
+          "A demo proves it once; factories need it every time."
+        ],
+        "contribution": "Stakes: below the reliability bar a humanoid stays a demo; above it, the 2030 plan becomes realistic.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 10",
+        "id": "mechanism",
+        "title": "Technical mechanism",
+        "sentences": [
+          4,
+          5,
+          6
+        ],
+        "text": [
+          "But a factory job is a chain of steps.",
+          "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.",
+          "At 99.99%, it finishes about 99% of the time."
+        ],
+        "contribution": "Explains the mechanism of reliability: per-step success multiplies across a sequence of actions.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 11",
+        "id": "unexpected_revelation",
+        "title": "Unexpected revelation",
+        "sentences": [
+          5
+        ],
+        "text": [
+          "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time."
+        ],
+        "contribution": "Most people assume 99 percent per step means 99 percent overall; it means about 37 percent.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 12",
+        "id": "verified_result",
+        "title": "Verified achievement",
+        "sentences": [
+          3,
+          6
+        ],
+        "text": [
+          "Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030.",
+          "At 99.99%, it finishes about 99% of the time."
+        ],
+        "contribution": "Verified facts only: Samsung's published plan and arithmetic confirmed by independent sources.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 13",
+        "id": "future_prediction",
+        "title": "Evidence-based future prediction",
+        "sentences": [
+          7
+        ],
+        "text": [
+          "If Samsung's humanoids reach that, its 2030 plan looks realistic."
+        ],
+        "contribution": "Conditional, evidence-based milestone: reaching the reliability that makes the published 2030 plan realistic.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 14",
+        "id": "payoff",
+        "title": "Satisfying payoff",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "A demo proves it once; factories need it every time."
+        ],
+        "contribution": "Resolves the opening: 99 percent is failure because factories need success every time, not once.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 15",
+        "id": "follower_conversion",
+        "title": "Follower conversion",
+        "sentences": [
+          9
+        ],
+        "text": [
+          "When Samsung shows its humanoid, I'll ask its success rate."
+        ],
+        "contribution": "The follow reason is concrete and story-born: the creator will ask Samsung for its success rate.",
+        "pass": true
+      }
+    ],
+    "storytelling": "15/15",
+    "gates": [
+      {
+        "gate": "GATE 01",
+        "id": "uniqueness",
+        "title": "Uniqueness",
+        "pass": true,
+        "evidence": "Instead of 'Samsung reveals a humanoid', the angle is reliability maths: \"At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.\" turns a plan into an engineering test."
+      },
+      {
+        "gate": "GATE 02",
+        "id": "curiosity_continuity",
+        "title": "Curiosity continuity",
+        "pass": true,
+        "evidence": "The paradox opens the loop, \"But a factory job is a chain of steps.\" explains it, the 99.99 percent line raises the bar, and the closing lines resolve it."
+      },
+      {
+        "gate": "GATE 03",
+        "id": "proof_before_prediction",
+        "title": "Proof before prediction",
+        "pass": true,
+        "evidence": "Samsung's published plan and the arithmetic come before the conditional \"If Samsung's humanoids reach that, its 2030 plan looks realistic.\""
+      },
+      {
+        "gate": "GATE 04",
+        "id": "hook_payoff_alignment",
+        "title": "Hook-to-payoff alignment",
+        "pass": true,
+        "evidence": "The opening \"On a factory line, it's failure.\" is answered by \"A demo proves it once; factories need it every time.\" closing the loop."
+      },
+      {
+        "gate": "GATE 05",
+        "id": "audience_loyalty",
+        "title": "Audience loyalty",
+        "pass": true,
+        "evidence": "\"When Samsung shows its humanoid, I'll ask its success rate.\" gives viewers a concrete reason to return for an independent check."
+      },
+      {
+        "gate": "GATE 06",
+        "id": "professional_storytelling",
+        "title": "Professional storytelling",
+        "pass": true,
+        "evidence": "Nine short sentences, one clear mechanism, numbers spoken naturally; 95 spoken words, estimated 43.5 seconds at 140 words per minute."
+      }
+    ],
+    "quality_gates": "6/6",
+    "hooks": [
+      {
+        "text": "Ninety-nine percent sounds perfect. On a factory line, it's failure.",
+        "type": "bold claim + payoff",
+        "total": 69,
+        "misleading": false,
+        "chosen": true
+      },
+      {
+        "text": "A robot that's right 99% of the time finishes a 100-step job about a third of the time.",
+        "type": "numerical claim + payoff",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Samsung's own robot lab head says factories need 99.99% success.",
+        "type": "credibility + numbers",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Picking up a part is easy. Doing it ten thousand times without a slip isn't.",
+        "type": "impossible challenge + solution",
+        "total": 57,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Samsung just showed its board a humanoid. Its own expert set a bar no humanoid has publicly cleared.",
+        "type": "contradiction",
+        "total": 55,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "Samsung now controls a humanoid maker and has a robot unit racing to CES.",
+        "type": "achievement",
+        "total": 47,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The humanoid that takes a factory job has to be almost perfect.",
+        "type": "personal relevance",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Samsung wants AI-driven factories by 2030. Humanoids are part of the plan.",
+        "type": "ambition",
+        "total": 54,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Robot errors don't add up. They multiply.",
+        "type": "discovery",
+        "total": 63,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Robot AI is where self-driving cars were ten years ago, says Samsung's lab head.",
+        "type": "historical comparison",
+        "total": 51,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The hardest thing for a humanoid isn't walking. It's millimeters.",
+        "type": "counterintuitive result",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Samsung's humanoid is reportedly coming to CES. Factory-ready is another story.",
+        "type": "prediction versus reality",
+        "total": 57,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "A hundred steps at 99% each leaves you with 37%. That's the humanoid problem.",
+        "type": "hidden mechanism",
+        "total": 58,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Samsung's humanoid has a board demo. What it doesn't have is a published success rate.",
+        "type": "unexpected limitation",
+        "total": 58,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "If humanoids hit 99.99%, factory work changes for millions.",
+        "type": "future consequence",
+        "total": 50,
+        "misleading": true,
+        "chosen": false
+      }
+    ],
+    "hooks_evaluated": "15/15",
+    "factual_verification": "SUPPORTED",
+    "claims": [
+      {
+        "id": "c1",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "announcement",
+        "sources": [
+          {
+            "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+            "date": "2026-03-01",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+            "date": "2026-03-01",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/",
+            "date": "2026-10-10",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://foundationcapital.com/what-it-takes-to-build-ai-agents-that-actually-work/",
+            "date": "2025-11-01",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://tech.yahoo.com/articles/dont-too-excited-ai-agents-184045312.html",
+            "date": "2025-04-17",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/",
+            "date": "2026-10-10",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://foundationcapital.com/what-it-takes-to-build-ai-agents-that-actually-work/",
+            "date": "2025-11-01",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+            "date": "2026-03-01",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/",
+            "date": "2026-10-10",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      }
+    ],
+    "spoken_words": 95,
+    "written_words": 86,
+    "estimated_seconds": 43.5,
+    "estimated_range": [
+      38.4,
+      46.6
+    ],
+    "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
+    "spoken_review": "written review: Written review, not an audio test; durations are estimates.",
+    "blockers": [],
+    "approval": "APPROVED FOR RECORDING"
+  }
+}

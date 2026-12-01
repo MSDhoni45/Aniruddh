@@ -42,18 +42,18 @@
   "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
  },
  "reel_04_samsung": {
-  "written_words": 93,
-  "spoken_words": 101,
+  "written_words": 86,
+  "spoken_words": 95,
   "planned_pause_cues": 1,
-  "sentence_breaks": 10,
-  "pause_seconds": 4.0,
-  "rate_wpm": 148,
-  "estimated_seconds": 44.9,
+  "sentence_breaks": 8,
+  "pause_seconds": 3.3,
+  "rate_wpm": 140,
+  "estimated_seconds": 44.0,
   "estimated_range_seconds": [
-   43.1,
-   47.3
+   40.1,
+   44.0
   ],
-  "basis": "ESTIMATE: spoken words / 148 wpm x 60 + pauses (1 cued pauses + 10 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
  },
  "reel_05_koppar": {
   "written_words": 94,

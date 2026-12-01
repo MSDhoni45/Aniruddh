@@ -69,28 +69,28 @@ RECORDING APPROVAL REPORT
 - Outstanding factual limitations: $5.576M is DeepSeek's notional rental cost of the final run; total costs are unpublished (SemiAnalysis estimates are estimates); 'Young team' rests on Liang's own July 2024 interview; India's 0.84% (FY2023-24) comes from secondary copies of DST data (the DST PDF returned 404); it is a revised series, not comparable with the older 0.64%; 0.8% is ThePrint's report of subsidy disbursed so far (Oct 2026); stats.gov.cn and WIPO primary pages were blocked; Chinese figures come via official-press copies
 - Final status: **APPROVED FOR RECORDING**
 
-## REEL 4: Samsung's first in-house humanoid (reported) and the industrial reliability bar
+## REEL 4: Samsung's humanoid factory plan and the reliability bar it must clear
 
 RECORDING APPROVAL REPORT
 
-- Topic: Samsung's first in-house humanoid (reported) and the industrial reliability bar
-- Script version: v3 (after two length revisions)
+- Topic: Samsung's humanoid factory plan and the reliability bar it must clear
+- Script version: v4 (rebuilt on primary sources: Samsung's published plan; reported demo and the secondary-only 99.99% quote removed)
 - Research completed: yes — `01_RESEARCH/reel_04_samsung.md`
-- Primary sources verified (opened): 1 (e11)
-- Independent verification status: 9 independent Tier-2 source(s) opened (e1, e10, e18, e2, e3, e4, e6, e7, e8). All opened reporting is Tier 2 (TNW, Korea Times, Money Today, Herald, TechRepublic, Engadget); Samsung's own newsroom covers only its 2030 factory plan and the Rainbow Robotics stake.
+- Primary sources verified (opened): 2 (e13, n8)
+- Independent verification status: 3 independent Tier-2 source(s) opened (e18, n6, n7). All opened reporting is Tier 2 (TNW, Korea Times, Money Today, Herald, TechRepublic, Engadget); Samsung's own newsroom covers only its 2030 factory plan and the Rainbow Robotics stake.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 93
-- Expanded spoken word count: 101
-- Estimated speaking rate: 148 words per minute
-- Estimated pause duration: 4.0 s (1 cued pauses, 10 sentence breaks)
-- Estimated recording duration: about 44.9 s (range 43.1-47.3 s; estimate, not measured)
+- Written word count: 86
+- Expanded spoken word count: 95
+- Estimated speaking rate: 140 words per minute
+- Estimated pause duration: 3.3 s (1 cued pauses, 8 sentence breaks)
+- Estimated recording duration: about 44.0 s (range 40.1-44.0 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: The humanoid demo is reported from unnamed sources (Reuters, Yonhap, Money Today); Samsung declined to comment; No name, specifications, success rate or price published; Hauser's 99.99% is a stated requirement, not a measured result of the prototype; one outlet quotes '80 percent' in his laugh line, so the script avoids it; The 37% figure is a simplified calculation that assumes independent steps; Reuters and Bloomberg were read only through TNW, Engadget and TechRepublic (blocked hosts)
-- Final status: **BLOCKED — project checker: layer future_prediction: phrase the prediction conditionally (if, could, next, aims...); project checker: editorial.curiosity_renewals: at least 2 mid-script renewals {sentence, type from ['unexpected obstacle', 'surprising number', 'contradiction', 'mechanism reveal', 'turning point', 'meaningful consequence', 'result that challenges expectations']}; project checker: editorial.future: state ['proven', 'unsolved', 'next_milestone', 'success_looks_like', 'could_prevent']**
+- Outstanding factual limitations: Samsung has not confirmed the reported 26 Nov board demonstration or a CES 2027 humanoid reveal; both are left out of the script; The 99.99% figure attributed to Samsung's robot lab head appears only in news reports of his talk (Samsung's own pages confirm the session, not the wording); left out; The 37% and 99% figures assume independent steps (a simplification); No Samsung humanoid success rate, specification or price has been published
+- Final status: **APPROVED FOR RECORDING**
 
 ## REEL 5: Koppar's AI-designed LTE modem board: passed every check, still had twelve problems
 

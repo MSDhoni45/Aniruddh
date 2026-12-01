@@ -17,12 +17,12 @@ reel_03_deepseek,3,Proof before prediction,"Evidence from the report, Nature, PI
 reel_03_deepseek,4,Hook and payoff alignment,"The hook's footnote is resolved by ""Cheap AI sits on expensive research."" which explains why the famous number misled.",PASS
 reel_03_deepseek,5,Audience loyalty,"""I track that race by the numbers."" builds a recurring franchise of evidence-based India-China comparison without nationalism.",PASS
 reel_03_deepseek,6,Professional spoken storytelling,"Short sentences, natural number phrasing, one mechanism line; 96 spoken words, estimated 44 seconds at 140 words per minute.",PASS
-reel_04_samsung,1,Originality,"Instead of 'Samsung reveals a humanoid', the angle is reliability maths: ""a hundred-step job finishes cleanly only about 37% of the time"" turns a product rumour into an engineering lesson.",PASS
-reel_04_samsung,2,Curiosity continuity,"The hook's paradox is explained by ""A job is a chain of steps."", the Samsung news then raises a new question, and ""Samsung hasn't confirmed it or any success rate."" carries curiosity to the close.",PASS
-reel_04_samsung,3,Proof before prediction,"The compounding maths and Hauser's bar come before the robot; the prototype is labelled ""reportedly"" and the future is a check at CES, not a prediction of success.",PASS
-reel_04_samsung,4,Hook and payoff alignment,"The opening ""Ninety-nine percent sounds perfect. On a factory line, it's failure."" is answered by ""A factory needs one failure in ten thousand."" directly closing the loop.",PASS
-reel_04_samsung,5,Audience loyalty,"""That's the number I'll check at CES."" gives viewers a reason to return for an independent check rather than a generic request to follow.",PASS
-reel_04_samsung,6,Professional spoken storytelling,"Short sentences, one clear mechanism, numbers spoken naturally, varied rhythm (""A demo proves it once.""), and an estimated duration of about 44 seconds.",PASS
+reel_04_samsung,1,Originality,"Instead of 'Samsung reveals a humanoid', the angle is reliability maths: ""At 99% per step, a hundred-step job finishes cleanly only about 37% of the time."" turns a plan into an engineering test.",PASS
+reel_04_samsung,2,Curiosity continuity,"The paradox opens the loop, ""But a factory job is a chain of steps."" explains it, the 99.99 percent line raises the bar, and the closing lines resolve it.",PASS
+reel_04_samsung,3,Proof before prediction,"Samsung's published plan and the arithmetic come before the conditional ""If Samsung's humanoids reach that, its 2030 plan looks realistic.""",PASS
+reel_04_samsung,4,Hook and payoff alignment,"The opening ""On a factory line, it's failure."" is answered by ""A demo proves it once; factories need it every time."" closing the loop.",PASS
+reel_04_samsung,5,Audience loyalty,"""When Samsung shows its humanoid, I'll ask its success rate."" gives viewers a concrete reason to return for an independent check.",PASS
+reel_04_samsung,6,Professional spoken storytelling,"Nine short sentences, one clear mechanism, numbers spoken naturally; 95 spoken words, estimated 43.5 seconds at 140 words per minute.",PASS
 reel_05_koppar,1,Originality,"Rather than 'AI builds hardware', the angle is the gap between checks and reality: ""Until then, rule checks make a board legal, not good.""",PASS
 reel_05_koppar,2,Curiosity continuity,"The paradox in ""It passed every automatic check, yet had twelve problems."" carries through the process, the review findings and the fix, then extends to the next revision.",PASS
 reel_05_koppar,3,Proof before prediction,"The documented review and ""One of two boards now makes calls."" come before the conditional ""Next, a third revision could test those lessons.""",PASS

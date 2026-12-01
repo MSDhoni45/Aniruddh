@@ -14,9 +14,9 @@ Google's AI may have cracked a 1950s puzzle. How many lights can illuminate ever
 
 DeepSeek's $5.6 million AI had a footnote. It covered only the final training run. Liang Wenfeng's young team trained it on export-restricted chips. Of 671 billion parameters, only 37 billion switch on per token. Its R1 model later passed peer review in Nature. India now offers 38,000 cheap government GPUs. Relative to GDP, China spends over triple India's share on research. If India funds research teams, its own DeepSeek could follow. Cheap AI sits on expensive research. I track that race by the numbers.
 
-## REEL 4: Samsung's first in-house humanoid (reported) and the industrial reliability bar
+## REEL 4: Samsung's humanoid factory plan and the reliability bar it must clear
 
-Ninety-nine percent sounds perfect. On a factory line, it's failure. A job is a chain of steps. At 99% each, a hundred-step job finishes cleanly only about 37% of the time. That's why Samsung's robot lab head, Kris Hauser, says production needs 99.99%. He says success comes down to millimeters. Now Samsung has reportedly shown its board its first in-house humanoid, aimed at factory work. Samsung hasn't confirmed it or any success rate. A demo proves it once. A factory needs one failure in ten thousand. That's the number I'll check at CES.
+Ninety-nine percent sounds perfect. On a factory line, it's failure. Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030. But a factory job is a chain of steps. At 99% per step, a hundred-step job finishes cleanly only about 37% of the time. At 99.99%, it finishes about 99% of the time. If Samsung's humanoids reach that, its 2030 plan looks realistic. A demo proves it once; factories need it every time. When Samsung shows its humanoid, I'll ask its success rate.
 
 ## REEL 5: Koppar's AI-designed LTE modem board: passed every check, still had twelve problems
 

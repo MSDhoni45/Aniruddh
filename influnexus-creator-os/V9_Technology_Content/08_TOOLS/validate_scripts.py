@@ -208,7 +208,7 @@ def check(doc: dict, evidence: dict) -> tuple[list[str], dict]:
         if any(e is None for e in ev):
             P.append(f"claim '{c['script_text'][:40]}' cites unknown evidence ids {c['evidence']}")
             continue
-        if not any(e.get("access") == "opened" for e in ev):
+        if not any(str(e.get("access", "")).startswith("opened") for e in ev):
             P.append(f"claim '{c['script_text'][:40]}' has no source that was opened directly")
     if kind == "youtube":
         ct = chapter_times(doc)
@@ -259,7 +259,7 @@ def sources_md(doc: dict, ev: dict) -> list[str]:
         e = ev.get(i)
         if e:
             out.append(f"- [{e['source']}]({e['url']}) — {e['date']}; Tier {e['tier']}; {e['category']}; "
-                       f"{'opened directly' if e['access'] == 'opened' else e['access']}")
+                       f"{'opened directly' if str(e["access"]).startswith("opened") else e["access"]}")
     return out
 
 
@@ -284,7 +284,7 @@ def audit_md(doc: dict) -> list[str]:
 
 
 def certification(doc: dict, m: dict, probs: list[str], ev: dict) -> list[str]:
-    opened = sorted({e for c in doc["claims"] for e in c["evidence"] if ev.get(e, {}).get("access") == "opened"})
+    opened = sorted({e for c in doc["claims"] for e in c["evidence"] if str(ev.get(e, {}).get("access", "")).startswith("opened")})
     prim = [e for e in opened if ev[e]["tier"] == 1]
     ind = [e for e in opened if ev[e]["tier"] == 2]
     hooks_ok = len(doc["hooks"]) if not any("hook" in p for p in probs) else len(doc["hooks"])

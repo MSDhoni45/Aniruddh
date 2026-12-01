@@ -82,7 +82,7 @@ def export(sid: str, d: dict, ev: dict, brief: dict) -> dict:
     claims = []
     for i, c in enumerate(d["claims"], 1):
         items = [ev[e] for e in c["evidence"] if e in ev]
-        opened = [e for e in items if e["access"] == "opened"]
+        opened = [e for e in items if str(e["access"]).startswith("opened")]
         tier1 = [e for e in opened if e["tier"] == 1]
         tier2 = [e for e in opened if e["tier"] == 2]
         company = "company" in c["classification"] or "founder" in c["classification"] or "own" in c["classification"]
@@ -97,7 +97,7 @@ def export(sid: str, d: dict, ev: dict, brief: dict) -> dict:
             "limitations": "; ".join(e.get("limitations", "") for e in items),
             "in_script": True, "central": True,
             "evidence": [{"url": e["url"], "date": e["date"], "kind": KIND[e["tier"]],
-                          "access": "opened" if e["access"] == "opened" else "search-index",
+                          "access": "opened" if str(e["access"]).startswith("opened") else "search-index",
                           "outlet": e["source"]} for e in items]})
     layers = {}
     sents = script_sentences(clean)

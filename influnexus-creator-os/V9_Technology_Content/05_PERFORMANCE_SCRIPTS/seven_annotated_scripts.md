@@ -14,9 +14,9 @@ Spoken words are identical to the clean teleprompter scripts; bracketed cues are
 
 [Investigative] DeepSeek's $5.6 million AI had a footnote. [Brief pause] It covered only the final training run. [Authoritative] Liang Wenfeng's young team trained it on export-restricted chips. [Slow down] Of 671 billion parameters, only 37 billion switch on per token. [Confident] Its R1 model later passed peer review in Nature. [Increase energy] India now offers 38,000 cheap government GPUs. [Serious] Relative to GDP, China spends over triple India's share on research. [Inspired] If India funds research teams, its own DeepSeek could follow. [Emphasize] Cheap AI sits on expensive research. [Hold eye contact] I track that race by the numbers.
 
-## REEL 4: Samsung's first in-house humanoid (reported) and the industrial reliability bar
+## REEL 4: Samsung's humanoid factory plan and the reliability bar it must clear
 
-[Controlled intensity] Ninety-nine percent sounds perfect. [Brief pause] On a factory line, it's failure. [Investigative] A job is a chain of steps. At 99% each, a hundred-step job finishes cleanly only about 37% of the time. [Authoritative] That's why Samsung's robot lab head, Kris Hauser, says production needs 99.99%. He says success comes down to millimeters. [Increase energy] Now Samsung has reportedly shown its board its first in-house humanoid, aimed at factory work. [Serious] Samsung hasn't confirmed it or any success rate. [Slow down] A demo proves it once. A factory needs one failure in ten thousand. [Hold eye contact] That's the number I'll check at CES.
+[Controlled intensity] Ninety-nine percent sounds perfect. [Brief pause] On a factory line, it's failure. [Authoritative] Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030. [Investigative] But a factory job is a chain of steps. [Slow down] At 99% per step, a hundred-step job finishes cleanly only about 37% of the time. [Emphasize] At 99.99%, it finishes about 99% of the time. [Inspired] If Samsung's humanoids reach that, its 2030 plan looks realistic. [Serious] A demo proves it once; factories need it every time. [Hold eye contact] When Samsung shows its humanoid, I'll ask its success rate.
 
 ## REEL 5: Koppar's AI-designed LTE modem board: passed every check, still had twelve problems
 
