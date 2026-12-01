@@ -1,0 +1,17 @@
+{
+  "version": "V9",
+  "questions": {
+    "what_happened": "What actually happened?",
+    "when": "When did it happen?",
+    "who": "Who is responsible?",
+    "why_matters": "Why does it matter?",
+    "surprising": "What makes it surprising?",
+    "mechanism": "What technical mechanism explains it?",
+    "numbers": "What numerical evidence supports it?",
+    "independently_verified": "What has been independently verified?",
+    "company_claims": "What remains a company claim?",
+    "next_milestone": "What is the next observable milestone?",
+    "why_share": "Why would someone share this story?",
+    "why_follow": "Why would someone follow the creator after watching it?"
+  }
+}

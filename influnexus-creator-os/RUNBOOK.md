@@ -1,4 +1,4 @@
-# Daily runbook: research → strongest story → recording package (English; GCI-8 editorial standard from 29 Nov 2026)
+# Daily runbook: research → strongest story → recording package (English; V9 execution contract from 1 Dec 2026, layered on GCI-8)
 
 Run by the scheduled task "Influnexus daily brief" at 08:41 Asia/Kolkata so the package is ready by 09:30 IST, and whenever the
 creator types "Script for today" (see the command table in the repository's `CLAUDE.md`).
@@ -83,6 +83,46 @@ excerpts of a primary page plus press coverage are not enough for them.
 (the validator insists) and verify the next one. Repeat until one passes. Never fill an evidence gap. If none passes, deliver no
 script and say why. A creator-requested topic (`creator_request`, REEL SCRIPT: [TOPIC]) is exempt from the window and the top-score rule,
 not from verification.
+
+## V9: Global AI & Technology Creator Operating System (the creator's execution contract; from 2026-12-01)
+
+Not to be confused with the 24 Nov "V9: permanent production standard" below (recording directions, storyboard, music, handoff), which still applies. Full text: `editorial/v9-policy.md`. The rules, gates, hook types, topic dimensions and research questions are JSON files in
+`editorial/` that the validator loads. Layered on GCI-8 below, and winning where they differ. Mandatory for daily packages
+dated 2026-12-01 or later, and for every standalone reel or YouTube script (`editorial.framework: "V9"`, `date`).
+
+**What V9 adds to a GCI-8 script** (`src/creatoros/scripts/v9.py`):
+
+- **Hook competition.** Write 15 hooks, one per type. Each has `scores` (scroll_stopping, clarity, factual_defensibility,
+  curiosity, originality, emotional_relevance, spoken_naturalness, payoff_compatibility; 0-10) and `misleading` (true or
+  false). The chosen hook is the highest total among non-misleading hooks with factual_defensibility of 8 or more.
+- **Spoken words.** Counted programmatically: 11,000 is "eleven thousand", 2026 is "twenty twenty-six", AI is "A I".
+  - Reels need 90-105 spoken words and about 35-45 s.
+  - YouTube (`kind: youtube`) needs 650-850 spoken words and about 280-400 s.
+  - Duration is spoken words ÷ 140 wpm × 60 plus 0.35 s per sentence break, reported with a 130-160 wpm range.
+  - Always label it as estimated.
+- **The `editorial` block also carries:**
+  - `research_brief`: what_happened, when, who, why_matters, surprising, mechanism, numbers, independently_verified,
+    company_claims, next_milestone, why_share, why_follow.
+  - `topic_scores`: the 13 dimensions, 0-10.
+  - `spoken_review_method`: "written review", or "audio test" with `audio_evidence`.
+  - Each layer's `how`: 6+ words on how that sentence contributes.
+- **Evidence register.** Each claim adds `independence` ("independently verified" or "self-reported"). Every source has a
+  `kind`. Every digit in the script must appear in a claim's text or supporting_evidence.
+- **Delivery.**
+  - Reels: `cover_headline`, `instagram_caption`, `linkedin_caption` (25+ words), `hashtags` (3-5), `vocal_guidance`,
+    `editorial.series`.
+  - YouTube: `youtube_title`, `thumbnail_headline`, `description`, `hashtags`, `vocal_guidance`, `chapters`.
+- **Compliance report.** Each rule with its sentences quoted and its contribution, and each gate with its evidence. Then:
+  Storytelling X/15, Gates X/6, Hooks X/15, factual verification, spoken words, estimated duration, blockers, and
+  "APPROVED FOR RECORDING" or "NOT APPROVED: RETURNED TO REVISION".
+  - Daily packages: `daily/DATE/compliance.md`, summarised in `today.md`.
+  - Standalone scripts: `library/approved/SLUG/compliance.md` or `library/drafts/SLUG/compliance.md`.
+- **Routing and retries.** Standalone scripts go in `library/inbox/SLUG.json`, then `creatoros editorial-check --file ...`.
+  - Approved scripts are copied to `library/approved/SLUG/`; failures go to `library/drafts/SLUG/`, and any stale approved
+    copy is removed.
+  - Every attempt is logged in `audits/SLUG.jsonl`.
+  - After 3 failed revalidations, change the angle (keeping the requested topic where evidence allows) or disclose the blocker.
+- **Evergreen and historical topics** use historical and technical sources instead of a forced 24-hour window.
 
 ## GCI-8: Global Creator Intelligence V8.0 (owner-locked editorial standard; package scheme "v12")
 

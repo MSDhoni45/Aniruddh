@@ -244,11 +244,16 @@ def main(argv=None) -> int:
     elif a.cmd == "editorial-check":
         from pathlib import Path
         from .scripts import editorial
+        from .scripts import v9
         f = Path(a.file)
-        r = editorial.check_document(read_json(f))
+        doc = read_json(f)
+        r = editorial.check_document(doc)
         write_json(f.with_name(f.stem + ".validation.json"), r["record"])
-        _print({"approved": r["approved"], "problems": r["problems"],
-                "record": str(f.with_name(f.stem + ".validation.json"))})
+        out = {"approved": r["approved"], "problems": r["problems"], "record": str(f.with_name(f.stem + ".validation.json"))}
+        if "compliance" in r["record"]:                 # V9: individual compliance report and approved/draft routing
+            md = v9.compliance_markdown(r["record"]["compliance"], doc.get("topic") or doc.get("youtube_title") or f.stem)
+            out.update(approval=r["record"]["compliance"]["approval"], **v9.route(doc, r, md))
+        _print(out)
         return 0 if r["approved"] else 3
     elif a.cmd == "window":
         from .scripts import editorial

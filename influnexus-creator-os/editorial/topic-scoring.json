@@ -1,0 +1,19 @@
+{
+  "version": "V9",
+  "dimensions": [
+    "timeliness",
+    "audience_relevance",
+    "novelty",
+    "emotional_impact",
+    "curiosity_potential",
+    "human_ambition",
+    "technical_depth",
+    "numerical_evidence",
+    "credibility",
+    "shareability",
+    "visual_storytelling",
+    "follower_conversion",
+    "creator_positioning"
+  ],
+  "scale": "0-10, editorial judgement, not a prediction of virality"
+}

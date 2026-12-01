@@ -1,0 +1,42 @@
+{
+  "version": "V9",
+  "gates": [
+    {
+      "id": "uniqueness",
+      "number": "GATE 01",
+      "title": "Uniqueness",
+      "requirement": "A distinctive angle rather than repeated headlines."
+    },
+    {
+      "id": "curiosity_continuity",
+      "number": "GATE 02",
+      "title": "Curiosity continuity",
+      "requirement": "Every major section creates interest in the next; no sentence interrupts without adding information."
+    },
+    {
+      "id": "proof_before_prediction",
+      "number": "GATE 03",
+      "title": "Proof before prediction",
+      "requirement": "Evidence before predictions; verified results clearly distinguished from speculation."
+    },
+    {
+      "id": "hook_payoff_alignment",
+      "number": "GATE 04",
+      "title": "Hook-to-payoff alignment",
+      "requirement": "The ending fulfils the opening promise and answers the question it raised."
+    },
+    {
+      "id": "audience_loyalty",
+      "number": "GATE 05",
+      "title": "Audience loyalty",
+      "requirement": "Enough value to justify returning; follower conversion earned through the story."
+    },
+    {
+      "id": "professional_storytelling",
+      "number": "GATE 06",
+      "title": "Professional storytelling",
+      "requirement": "Natural when spoken: pronunciation, transitions, sentence length, clarity, emotional progression, rhythm. Written review is labelled as such."
+    }
+  ],
+  "rule": "One failed gate blocks recording approval."
+}

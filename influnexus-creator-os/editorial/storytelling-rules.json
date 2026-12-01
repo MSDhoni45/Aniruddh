@@ -1,0 +1,96 @@
+{
+  "version": "V9",
+  "source": "V9 - Global AI & Technology Creator Operating System (creator, 1 Dec 2026)",
+  "rules": [
+    {
+      "id": "pattern_interruption",
+      "number": "RULE 01",
+      "title": "Pattern interruption",
+      "requirement": "Interrupt normal scrolling immediately with a surprising fact, contradiction, unusual question or extraordinary achievement; no generic introductions."
+    },
+    {
+      "id": "bold_claim",
+      "number": "RULE 02",
+      "title": "Bold, defensible claim",
+      "requirement": "A strong opening promise supported by credible evidence; never exaggerated or misleading clickbait."
+    },
+    {
+      "id": "credibility",
+      "number": "RULE 03",
+      "title": "Credibility and authority",
+      "requirement": "Why the story deserves attention: real researchers, engineers, institutions, companies, documented achievements or independent evidence."
+    },
+    {
+      "id": "numerical_specificity",
+      "number": "RULE 04",
+      "title": "Meaningful numerical specificity",
+      "requirement": "Verified numbers that show scale, difficulty or significance; no irrelevant statistics."
+    },
+    {
+      "id": "curiosity_gap",
+      "number": "RULE 05",
+      "title": "Curiosity gap",
+      "requirement": "A question the audience wants answered, kept alive and resolved before the ending."
+    },
+    {
+      "id": "protagonist",
+      "number": "RULE 06",
+      "title": "Real protagonist",
+      "requirement": "An identifiable founder, scientist, engineer, team or organisation; no invented thoughts, conversations, emotions or motives."
+    },
+    {
+      "id": "ambition",
+      "number": "RULE 07",
+      "title": "Extraordinary ambition",
+      "requirement": "What the protagonist is trying to achieve and why it matters, before the technical detail."
+    },
+    {
+      "id": "impossible_challenge",
+      "number": "RULE 08",
+      "title": "Difficult challenge",
+      "requirement": "What makes the ambition technically, economically or scientifically hard; ordinary challenges are not called impossible."
+    },
+    {
+      "id": "conflict_stakes",
+      "number": "RULE 09",
+      "title": "Conflict and stakes",
+      "requirement": "Consequences of success or failure (physics, compute, cost, manufacturing, competition, reliability, uncertainty); no manufactured conflict."
+    },
+    {
+      "id": "mechanism",
+      "number": "RULE 10",
+      "title": "Technical mechanism",
+      "requirement": "How the technology actually works; analogies clarify, never replace; unknown proprietary detail is disclosed, never invented."
+    },
+    {
+      "id": "unexpected_revelation",
+      "number": "RULE 11",
+      "title": "Unexpected revelation",
+      "requirement": "A discovery, contradiction or surprising limitation that changes or deepens understanding."
+    },
+    {
+      "id": "verified_result",
+      "number": "RULE 12",
+      "title": "Verified achievement",
+      "requirement": "What has actually been accomplished, distinguishing demonstrated, independently verified, company-reported, prototype, proposed and future."
+    },
+    {
+      "id": "future_prediction",
+      "number": "RULE 13",
+      "title": "Evidence-based future prediction",
+      "requirement": "What could happen next, conditional where needed, with a measurable milestone; no speculation as certainty."
+    },
+    {
+      "id": "payoff",
+      "number": "RULE 14",
+      "title": "Satisfying payoff",
+      "requirement": "Resolves the opening curiosity gap and delivers the insight the hook promised."
+    },
+    {
+      "id": "follower_conversion",
+      "number": "RULE 15",
+      "title": "Follower conversion",
+      "requirement": "A genuine reason to return (series, investigation, unresolved challenge, distinctive perspective); no generic calls to action."
+    }
+  ]
+}

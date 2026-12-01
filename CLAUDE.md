@@ -22,16 +22,20 @@ from 2026-11-20. Always pass the `run_id` from `creatoros runlog start` to `crea
 
 ## Commands the creator types
 
-Every script command below runs under **GCI-8** (the owner-locked editorial standard; RUNBOOK "GCI-8"): 15/15 storytelling
-layers mapped to real sentences, 6/6 quality gates, 15+ hooks across all 15 techniques, every central claim in the evidence
-register, payoff decided first, revision pass recorded. A script that fails any of these is revised or replaced, never delivered.
+Every script command below runs under **V9** (the creator's execution contract, `influnexus-creator-os/editorial/v9-policy.md`,
+layered on GCI-8; RUNBOOK "V9" and "GCI-8"): 15/15 storytelling rules mapped to real sentences, 6/6 quality gates, a scored
+15-hook competition (misleading hooks rejected), the 12-question research brief, every material claim and every number in the
+evidence register, spoken words counted with numbers expanded, an individual compliance report, and "APPROVED FOR RECORDING"
+only when everything passes. A failing script is revised (3 failed revalidations at most, then a new angle or a disclosed
+blocker), never delivered. Do not make the creator find the mistakes.
 
 | They type | Do this |
 |---|---|
 | **Script for today / TODAY'S REEL SCRIPT** | First run `creatoros runlog status`; if `problem` is true, open the reply with one line saying the 08:41 scheduled run was MISSED/FAILED/LATE/HOLD. If `daily/TODAY/today.md` exists and says RECORDING READY: re-check any time-sensitive claim, then return `creatoros today`. Otherwise run the full RUNBOOK workflow (GCI-8 first) and return `creatoros today`. Do not ask the creator to pick a topic. |
 | **Yesterday's script** | Same workflow with the previous IST calendar day as the research window (`creatoros window --yesterday`; `editorial.window_mode: "previous_calendar_day"`), packaged under today's date. |
 | **REEL SCRIPT: [TOPIC]** | Research that exact topic, verify it to RUNBOOK step 2, `creatoros switch` if today already has a package, write a GCI-8 package, `creatoros package`, return `creatoros today`. Gaming: label the release type. |
-| **YOUTUBE SCRIPT (5 or 10 min): [TOPIC]** | Long-form GCI-8 document (`kind: long_5` 600-750 words or `long_10` 1,200-1,450; chapters with recording guidance and loops; counterarguments; YouTube title, thumbnail headline, description) in `daily/DATE/longform-SLUG.json`; `creatoros editorial-check --file ...` must approve it. |
+| **YOUTUBE SCRIPT: [TOPIC]** | V9 long-form document (`kind: youtube`, 650-850 spoken words, about 5-6 min; `long_10` 1,200-1,450 only when 10 minutes is asked for): chapters with recording guidance and loops, counterarguments, YouTube title, thumbnail headline, description, hashtags, vocal guidance. Write `library/inbox/SLUG.json`, run `creatoros editorial-check --file ...`; approved scripts land in `library/approved/SLUG/` with `compliance.md`, failures in `library/drafts/SLUG/`. Deliver only approved scripts with their compliance report. |
+| **Backlog / standalone REEL: [TOPIC]** | Same as above with `kind: short` (cover headline, Instagram and LinkedIn captions, 3-5 hashtags, vocal guidance). |
 | **IMPROVE THIS SCRIPT: [SCRIPT]** | Critique the opening, pacing, clarity, storytelling, retention and ending; keep every fact; rewrite to GCI-8. Today's package: re-run `creatoros package`. A standalone script: `creatoros editorial-check --file` on a `kind: short` document. Return one improved script with its validation summary. |
 | **Give me 5 topics** | `creatoros topics -n 5` for today. If today has no research yet, run RUNBOOK steps 1-2 first. Show only verified (eligible) topics. |
 | **Different topic / DIFFERENT TOPIC** | `creatoros switch`, then take the next eligible candidate, verify it (RUNBOOK step 2), write a new package, `creatoros package`, return `creatoros today`. Never reuse a held or rejected topic. |
@@ -46,6 +50,22 @@ register, payoff decided first, revision pass recorded. A script that fails any 
 After any change, commit `daily/DATE/`, the `research/*.jsonl` databases and `logs/runs.jsonl` and push to the production branch.
 
 ## Non-negotiables
+- V9, GLOBAL AI & TECHNOLOGY CREATOR OPERATING SYSTEM (the creator's execution contract, 1 Dec 2026; owner-locked;
+  `influnexus-creator-os/editorial/v9-policy.md` plus the JSON rules, gates, hook types, topic dimensions and research
+  questions the validator loads; `src/creatoros/scripts/v9.py`). Mandatory from 2026-12-01 for daily packages and for every
+  standalone reel or YouTube script; layered on GCI-8 and winning where they differ.
+  - Execution contract: 15 rules, 6 gates, a scored 15-hook competition, complete verification, a programmatic spoken-word
+    count (numbers, years, currency and acronyms expanded) and an estimated duration (never presented as measured).
+  - Natural English, an individual compliance report per script, and automatic revision.
+  - Creator positioning: what happened, who, why, what made it hard, how it works, what was achieved, what is unsolved,
+    why care, what next.
+  - Evidence register: source type, independence (independently verified vs self-reported), limitations; every number traceable.
+  - Delivery:
+    - reels: topic and date, series, cover, clean script, spoken words, duration, vocal guidance, Instagram and LinkedIn
+      captions, hashtags, sources, compliance report, approval status;
+    - YouTube: title, thumbnail, script, words, duration, chapters, vocal guidance, description, hashtags, sources, compliance
+      report, approval status.
+  - Never fabricate compliance, sources, measurements or results; never claim an audio test that did not happen.
 - GCI-8, GLOBAL CREATOR INTELLIGENCE V8.0 (the creator's permanent, owner-locked editorial standard, 29 Nov 2026; RUNBOOK
   "GCI-8"; package scheme v12, mandatory from 2026-11-29; `src/creatoros/scripts/editorial.py`). It wins over every older
   scriptwriting rule and may only be changed on the creator's explicit instruction. Never weaken, bypass or silently drop it.

@@ -1,0 +1,77 @@
+{
+  "version": "V9",
+  "hook_types": [
+    {
+      "id": "bold claim + payoff",
+      "label": "Bold claim with a clear payoff"
+    },
+    {
+      "id": "numerical claim + payoff",
+      "label": "Surprising number with a clear payoff"
+    },
+    {
+      "id": "credibility + numbers",
+      "label": "Credibility combined with numerical evidence"
+    },
+    {
+      "id": "impossible challenge + solution",
+      "label": "Extraordinary challenge and potential solution"
+    },
+    {
+      "id": "contradiction",
+      "label": "Contradiction"
+    },
+    {
+      "id": "achievement",
+      "label": "Verified achievement"
+    },
+    {
+      "id": "personal relevance",
+      "label": "Personal or societal relevance"
+    },
+    {
+      "id": "ambition",
+      "label": "Extraordinary human ambition"
+    },
+    {
+      "id": "discovery",
+      "label": "Scientific discovery"
+    },
+    {
+      "id": "historical comparison",
+      "label": "Historical comparison"
+    },
+    {
+      "id": "counterintuitive result",
+      "label": "Counterintuitive result"
+    },
+    {
+      "id": "prediction versus reality",
+      "label": "Prediction versus demonstrated reality"
+    },
+    {
+      "id": "hidden mechanism",
+      "label": "Hidden technical mechanism"
+    },
+    {
+      "id": "unexpected limitation",
+      "label": "Unexpected limitation"
+    },
+    {
+      "id": "future consequence",
+      "label": "Future consequence"
+    }
+  ],
+  "criteria": [
+    "scroll_stopping",
+    "clarity",
+    "factual_defensibility",
+    "curiosity",
+    "originality",
+    "emotional_relevance",
+    "spoken_naturalness",
+    "payoff_compatibility"
+  ],
+  "scale": "0-10 each",
+  "selection": "highest total among non-misleading hooks with factual_defensibility >= 8; misleading hooks are rejected regardless of score"
+}

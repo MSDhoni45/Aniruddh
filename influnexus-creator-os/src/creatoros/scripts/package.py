@@ -1318,8 +1318,12 @@ def save(p: dict, out: Path | None = None, record: bool = True) -> dict:
     out = out or config.path("daily", p["date"])
     out.mkdir(parents=True, exist_ok=True)
     if is_v12(p):
-        info["editorial_record"] = gci.record({**p, "editorial": {"kind": "short", **p["editorial"]}}, info["lint"], [],
-                                              [c for c in p["factcheck"]["claims"] if c.get("in_script")])
+        _claims = [c for c in p["factcheck"]["claims"] if c.get("in_script")]
+        info["editorial_record"] = gci.record({**p, "editorial": {"kind": "short", **p["editorial"]}}, info["lint"], [], _claims)
+        if gci.v9.applies(p):                         # V9: the individual compliance report travels with the package
+            comp = gci.v9.compliance({**p, "_package": True}, _claims, p["script"], [])
+            info["editorial_record"]["compliance"] = comp
+            (out / "compliance.md").write_text(gci.v9.compliance_markdown(comp, p["topic"]), encoding="utf-8")
         write_json(out / "validation.json", info["editorial_record"])
     (out / "package.md").write_text(render(p, info), encoding="utf-8")
     (out / "script.txt").write_text(p["script"].strip() + "\n", encoding="utf-8")

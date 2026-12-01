@@ -24,6 +24,7 @@ import re
 
 from . import lint
 from . import storytelling as sv
+from . import v9
 
 FRAMEWORK = "GCI-8"
 GCI8_FROM = "2026-11-29"          # mandatory from this IST date (the creator: "follow it from right now", 29 Nov 22:2x IST)
@@ -60,6 +61,7 @@ KINDS = {  # spoken words, seconds (None = from the words at the measured pace),
     "short": {"words": (90, 105), "seconds": (35, 45), "chapters": 0},
     "long_5": {"words": (600, 750), "seconds": (270, 330), "chapters": 3},
     "long_10": {"words": (1200, 1450), "seconds": (540, 660), "chapters": 5},
+    "youtube": {"words": (650, 850), "seconds": (280, 400), "chapters": 3},      # V9 default long form: about 5-6 minutes
 }
 _NUM = re.compile(r"\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|"
                   r"hundred|thousand|million|billion|trillion|half|quarter|percent|twice|double|triple|dozen)\b", re.I)
@@ -156,12 +158,13 @@ def core_problems(doc: dict, claims: list[dict], chk: dict) -> list[str]:
     sents = sentences(text)
     n = len(sents)
     ids = {c.get("id") for c in claims}
-    # length and duration
+    # length and duration (V9: spoken words with numbers and acronyms expanded; checked in v9.problems)
+    strict = v9.applies(doc)
     lo, hi = KINDS[kind]["words"]
-    if not lo <= chk["words"] <= hi:
+    if not strict and not lo <= chk["words"] <= hi:
         probs.append(f"{chk['words']} spoken words; {kind} needs {lo}-{hi}")
     slo, shi = KINDS[kind]["seconds"]
-    if not slo <= chk["seconds"] <= shi:
+    if not strict and not slo <= chk["seconds"] <= shi:
         probs.append(f"about {chk['seconds']} s; {kind} needs {slo}-{shi} s at a natural pace")
     # payoff first, hook promise
     for k in ("payoff", "hook_promise"):
@@ -279,14 +282,16 @@ def core_problems(doc: dict, claims: list[dict], chk: dict) -> list[str]:
         if not ed.get("counterarguments"):
             probs.append("long form needs editorial.counterarguments (the strongest objection and the evidence on it)")
     probs += claim_problems(claims, text)
+    if strict:
+        probs += v9.problems(doc, claims, text, kind)
     return probs
 
 
 def package_problems(p: dict, chk: dict) -> list[str]:
     """GCI-8 on a daily package: the core checks plus the short-form delivery items."""
     claims = [c for c in p["factcheck"]["claims"] if c.get("in_script")]
-    probs = core_problems({**p, "editorial": {"kind": "short", **(p.get("editorial") or {})}} if p.get("editorial") else p,
-                          claims, chk)
+    probs = core_problems({**p, "_package": True, "editorial": {"kind": "short", **(p.get("editorial") or {})}}
+                          if p.get("editorial") else p, claims, chk)
     tags = (p.get("instagram") or {}).get("hashtags") or []
     if not 3 <= len(tags) <= 5:
         probs.append(f"instagram hashtags: 3-5 relevant ones ({len(tags)} given)")
@@ -307,8 +312,14 @@ def check_document(doc: dict) -> dict:
     kind = kind_of(doc)
     chk = lint.check(text, doc.get("language", "english"), "v12")
     probs = list(chk["problems"]) if kind == "short" else [x for x in chk["problems"] if "hard maximum" not in x]
-    probs += core_problems(doc, list(doc.get("claims") or []), chk)
-    return {"approved": not probs, "problems": probs, "record": record(doc, chk, probs, list(doc.get("claims") or []))}
+    if v9.applies(doc):
+        probs = [x for x in probs if "hard maximum" not in x]     # V9 times the expanded spoken words instead
+    claims = list(doc.get("claims") or [])
+    probs += core_problems(doc, claims, chk)
+    rec = record(doc, chk, probs, claims)
+    if v9.applies(doc):
+        rec["compliance"] = v9.compliance(doc, claims, text, probs)
+    return {"approved": not probs, "problems": probs, "record": rec}
 
 
 def record(doc: dict, chk: dict, probs: list[str], claims: list[dict]) -> dict:
@@ -335,6 +346,15 @@ def record(doc: dict, chk: dict, probs: list[str], claims: list[dict]) -> dict:
 
 
 def summary_lines(rec: dict) -> list[str]:
+    c = rec.get("compliance")
+    if c:                                             # V9 individual compliance summary (full report: compliance.md)
+        return [f"- **{c['approval']}**", f"- Storytelling compliance: {c['storytelling']}",
+                f"- Quality gates: {c['quality_gates']}", f"- Hooks evaluated: {c['hooks_evaluated']}",
+                f"- Factual verification: {c['factual_verification']}",
+                f"- Spoken-word count: {c['spoken_words']} (written {c['written_words']})",
+                f"- Estimated recording duration: about {c['estimated_seconds']} s ({c['estimated_range'][0]}-{c['estimated_range'][1]} s; estimated, not measured)",
+                f"- Remaining blockers: {'; '.join(c['blockers']) or 'none'}",
+                "- Rule-by-rule and gate-by-gate report with the sentences quoted: `compliance.md`"]
     g = ", ".join(f"{k.replace('_', ' ')} {'PASS' if v else 'FAIL'}" for k, v in rec["gates"].items())
     return [f"- Framework: {rec['framework']} ({'APPROVED' if rec['approved'] else 'NOT APPROVED'})",
             f"- Storytelling layers: {rec['layers_satisfied']}/15, each mapped to script sentences (validation.json)",
