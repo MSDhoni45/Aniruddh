@@ -1,0 +1,522 @@
+{
+ "id": "reel_02_gemini",
+ "kind": "reel",
+ "number": 2,
+ "version": "v3 (after two length revisions)",
+ "topic": "Google's Gemini-found proof of Hadwiger's covering (illumination) conjecture in three dimensions",
+ "event_date": "arXiv:2611.32334 v1 24 Nov 2026, v3 27 Nov 2026; Google Research post 30 Nov 2026",
+ "series": "Who Checked It? (AI breakthroughs versus evidence)",
+ "cover_text": "8 lights. 70 years. An AI found the proof?",
+ "rate_wpm": 145,
+ "clean": "A Google AI may have cracked a geometry puzzle from the 1950s. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight. The best proof needed fourteen. Now Google researchers say their Gemini system found a proof of eight. The trick: two opposite lights cover everything except a thin outline. That outline always splits into six pieces. Six more lights. Eight. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the answer is eight. Before I trust any AI breakthrough, I ask: who checked it?",
+ "annotated": "[Curious] A Google AI may have cracked a geometry puzzle from the 1950s. How many lights can illuminate every point of any solid shape? [Brief pause] Mathematicians guessed eight. [Emphasize] The best proof needed fourteen. [Increase energy] Now Google researchers say their Gemini system found a proof of eight. [Investigative] The trick: two opposite lights cover everything except a thin outline. That outline always splits into six pieces. Six more lights. [Subtle smile] Eight. [Serious] The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the answer is eight. [Hold eye contact] Before I trust any AI breakthrough, I ask: who checked it?",
+ "topic_scores": {
+  "Timeliness": [
+   9,
+   "Preprint posted 24-27 Nov and Google Research announced it on 30 Nov; it is days old."
+  ],
+  "Audience relevance": [
+   6,
+   "Pure geometry is abstract, but 'can AI do real maths?' matters to a broad tech audience."
+  ],
+  "Novelty": [
+   9,
+   "The optimal bound of eight in 3D had never been proved; the previous best was fourteen."
+  ],
+  "Emotional potential": [
+   6,
+   "Wonder at an old puzzle falling; little personal stake, so emotion rests on curiosity."
+  ],
+  "Curiosity potential": [
+   9,
+   "The lights framing is visual and the AI-found angle invites the question of trust."
+  ],
+  "Human ambition": [
+   7,
+   "Decades of mathematicians chasing eight, now a human-AI team claiming it."
+  ],
+  "Technical depth": [
+   8,
+   "The shadow-outline argument (two lights plus six arcs) can be explained in two sentences."
+  ],
+  "Numerical evidence": [
+   9,
+   "Eight versus fourteen, 1950s origin, Lean line counts, all from the paper and prior literature."
+  ],
+  "Source credibility": [
+   7,
+   "Primary arXiv paper and Lean files opened; not yet peer reviewed or confirmed by named geometers."
+  ],
+  "Shareability": [
+   7,
+   "A neat puzzle plus an AI milestone people will forward with 'is this real?'."
+  ],
+  "Visual storytelling potential": [
+   9,
+   "Lights around a lumpy shape, a glowing outline cut into six arcs: very drawable."
+  ],
+  "Follower conversion potential": [
+   8,
+   "The 'who checked it?' lens is a repeatable reason to follow the creator."
+  ],
+  "Creator positioning": [
+   9,
+   "Separating AI hype from verified results is exactly the creator's identity."
+  ]
+ },
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "A Google AI may have cracked a geometry puzzle from the 1950s.",
+   "scores": [
+    8,
+    9,
+    8,
+    8,
+    6,
+    6,
+    9,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "Eight lights. That's all any solid shape needs, if this proof holds.",
+   "scores": [
+    8,
+    7,
+    8,
+    9,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "Google researchers say Gemini cut a proven bound from fourteen to eight.",
+   "scores": [
+    6,
+    7,
+    9,
+    7,
+    5,
+    4,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "Prove something about every possible shape in the universe. That's the job.",
+   "scores": [
+    7,
+    6,
+    8,
+    8,
+    7,
+    6,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Contradiction",
+   "text": "Mathematicians knew the answer was eight. For decades, nobody could prove it.",
+   "scores": [
+    8,
+    8,
+    8,
+    8,
+    6,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "A machine checker says this AI-found proof has no gaps.",
+   "scores": [
+    6,
+    6,
+    7,
+    7,
+    6,
+    5,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Societal consequence",
+   "text": "If AI can prove theorems humans couldn't, what happens to mathematics?",
+   "scores": [
+    7,
+    7,
+    5,
+    8,
+    5,
+    7,
+    8,
+    5
+   ],
+   "rejected": "overstates: one claimed, unreviewed proof does not show AI out-proving humans in general"
+  },
+  {
+   "category": "Human ambition",
+   "text": "Since the 1950s, mathematicians have chased one number: eight.",
+   "scores": [
+    7,
+    8,
+    9,
+    7,
+    6,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "A thin shadow line may be the key to a seventy-year-old puzzle.",
+   "scores": [
+    7,
+    6,
+    6,
+    8,
+    7,
+    5,
+    7,
+    8
+   ],
+   "rejected": "'seventy-year-old' is not exact: 1957 to 2026 is sixty-nine years, and sources disagree"
+  },
+  {
+   "category": "Historical comparison",
+   "text": "In 2023, the best proof needed a computer and fourteen lights. Now, eight.",
+   "scores": [
+    6,
+    6,
+    9,
+    6,
+    6,
+    4,
+    6,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "The proof that stumped mathematicians fits in about six pages.",
+   "scores": [
+    7,
+    8,
+    6,
+    8,
+    7,
+    6,
+    8,
+    6
+   ],
+   "rejected": "Google says about six pages but the arXiv paper is twenty pages; the claim is contested"
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "Mathematicians predicted eight lights. Proving it took an AI.",
+   "scores": [
+    8,
+    8,
+    6,
+    8,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": "'took an AI' overstates: humans checked and rewrote the proof, and review is pending"
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "Two lights, one glowing outline, six cuts. That's the whole trick.",
+   "scores": [
+    7,
+    6,
+    8,
+    9,
+    8,
+    5,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "An AI may have proved it. No human expert has signed off yet.",
+   "scores": [
+    7,
+    8,
+    9,
+    8,
+    6,
+    6,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "The next big theorem might be proved by a machine and checked by another.",
+   "scores": [
+    6,
+    7,
+    6,
+    7,
+    6,
+    6,
+    8,
+    6
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Highest-scoring acceptable hook (63/80). It is defensible ('may have', 'from the 1950s' avoids the disputed exact age), clear in two seconds, and it sets up the payoff question 'who checked it?'. Two higher-curiosity hooks were rejected for overstating the evidence.",
+ "performance": {
+  "opening_expression": "Raised eyebrows, slight lean in, as if sharing a surprising find.",
+  "opening_energy": "Medium, curious, not hyped.",
+  "emotional_progression": "Curiosity → puzzle → intrigue at the trick → satisfaction at 'Eight' → measured caution → direct, trustworthy close.",
+  "emphasis": [
+   "1950s",
+   "eight",
+   "fourteen",
+   "Gemini",
+   "thin outline",
+   "six pieces",
+   "Eight",
+   "who checked it"
+  ],
+  "pauses": [
+   "after the puzzle question",
+   "before the final 'Eight'",
+   "before 'who checked it?'"
+  ],
+  "pace": "About 145 words per minute; slow down on the mechanism (two lights, outline, six pieces).",
+  "eye_contact": "Steady on lens; glance down briefly as if picturing the shape during the mechanism, back to lens for the close.",
+  "closing_expression": "Calm, slight knowing smile.",
+  "closing_delivery": "Lower, slower, a genuine question, not a slogan."
+ },
+ "instagram": "Since the 1950s, mathematicians suspected 8 lights can illuminate any solid shape. The best proof needed 14. Google researchers now say their Gemini system found a proof of 8, checked by the Lean proof assistant. It's a preprint, not yet peer reviewed. Who checked it matters.",
+ "linkedin": "A preprint by Dror Aiger, Sariel Har-Peled and Goran Žužić (arXiv:2611.32334) claims a proof of Hadwiger's covering conjecture in three dimensions: every convex body can be covered by eight smaller copies of itself, improving the previous proven bound of fourteen (Prymak, 2023). The paper states that an experimental Google harness on Gemini 4 Carbon discovered the proof with minimal human steering, and that a Lean 4 formalization accompanies it. The engineering lesson is about verification: a machine-checked proof plus human review is what turns an AI output into a result. Peer review and independent rebuilding of the Lean proof are the next milestones.",
+ "hashtags": [
+  "#Mathematics",
+  "#AI",
+  "#Gemini",
+  "#LeanProver"
+ ],
+ "claims": [
+  {
+   "script_text": "geometry puzzle from the 1950s",
+   "evidence": [
+    "e4",
+    "e7"
+   ],
+   "classification": "verified historical fact"
+  },
+  {
+   "script_text": "Mathematicians guessed eight. The best proof needed fourteen.",
+   "evidence": [
+    "e7",
+    "e4"
+   ],
+   "classification": "verified achievement (prior bound)"
+  },
+  {
+   "script_text": "Now Google researchers say their Gemini system found a proof of eight.",
+   "evidence": [
+    "e1",
+    "e3",
+    "e10"
+   ],
+   "classification": "research hypothesis (claimed proof, preprint) / company-reported AI role"
+  },
+  {
+   "script_text": "two opposite lights cover everything except a thin outline. That outline always splits into six pieces.",
+   "evidence": [
+    "e2"
+   ],
+   "classification": "research hypothesis (the paper's mechanism)"
+  },
+  {
+   "script_text": "The authors say the Lean proof checker verified every step.",
+   "evidence": [
+    "e5",
+    "e6",
+    "e13"
+   ],
+   "classification": "company-reported (authors' claim; files inspected, not compiled)"
+  },
+  {
+   "script_text": "If geometers confirm this preprint",
+   "evidence": [
+    "e1",
+    "e9"
+   ],
+   "classification": "future milestone"
+  }
+ ],
+ "rules": {
+  "1": {
+   "passages": [
+    "A Google AI may have cracked a geometry puzzle from the 1950s."
+   ],
+   "why": "Opens on an unexpected collision of AI and a decades-old puzzle, not a generic intro.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "A Google AI may have cracked a geometry puzzle from the 1950s."
+   ],
+   "why": "Bold but defensible: 'may have' matches a claimed, unreviewed proof, and 1950s matches Hadwiger 1957.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "Now Google researchers say their Gemini system found a proof of eight.",
+    "The authors say the Lean proof checker verified every step."
+   ],
+   "why": "Authority comes from named institutions and a formal proof checker, attributed rather than asserted.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "Mathematicians guessed eight. The best proof needed fourteen."
+   ],
+   "why": "Eight versus fourteen is the whole stakes of the story, both verified from the papers.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "How many lights can illuminate every point of any solid shape?"
+   ],
+   "why": "Poses the puzzle early and answers it only after the mechanism, keeping viewers watching.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "Now Google researchers say their Gemini system found a proof of eight."
+   ],
+   "why": "Identifiable agents: the Google research team and their Gemini system named in the paper.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "Mathematicians guessed eight. The best proof needed fourteen."
+   ],
+   "why": "The ambition is to close the gap from fourteen to the conjectured optimum of eight for every shape.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "How many lights can illuminate every point of any solid shape?",
+    "The best proof needed fourteen."
+   ],
+   "why": "The difficulty is generality: any solid shape at all, which is why decades of work stopped at fourteen.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "If geometers confirm this preprint, the answer is eight."
+   ],
+   "why": "Stakes: a decades-old question is either settled or not, and the claim hinges on outside confirmation.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "The trick: two opposite lights cover everything except a thin outline.",
+    "That outline always splits into six pieces. Six more lights."
+   ],
+   "why": "Explains the actual proof idea (shadow boundary split into six arcs) in plain words, accurate to the paper.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "Six more lights. Eight."
+   ],
+   "why": "The reveal that a famously hard problem yields to a simple two-plus-six idea rewards the viewer.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "The authors say the Lean proof checker verified every step."
+   ],
+   "why": "States what exists (a Lean formalization) and attributes the verification claim; it is not called peer reviewed.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "If geometers confirm this preprint, the answer is eight."
+   ],
+   "why": "Conditional, evidence-based milestone: expert confirmation of a preprint, with no invented date.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "If geometers confirm this preprint, the answer is eight."
+   ],
+   "why": "Answers the opening puzzle (how many lights) and the opening 'may have' with its condition.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "Before I trust any AI breakthrough, I ask: who checked it?"
+   ],
+   "why": "The follow reason arises from the story: the creator's repeatable verification lens, not a generic call to follow.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Most coverage says AI solves old math problem; this angle centres the trust question and the actual shadow-outline mechanism, ending on \"who checked it?\" rather than hype.",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "The puzzle question opens a loop, \"The best proof needed fourteen.\" raises tension, the mechanism builds to \"Eight.\", and the preprint condition keeps the final question open until the close.",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "The verified prior bound and the paper's mechanism come first; only then \"If geometers confirm this preprint, the answer is eight.\" frames the future as conditional.",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The hook's \"may have cracked\" is resolved by \"If geometers confirm this preprint, the answer is eight.\" and the trust lens \"who checked it?\" directly answers the \"may\".",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "The closing \"Before I trust any AI breakthrough, I ask: who checked it?\" gives viewers a recurring reason to follow an investigator who separates claims from checked results.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Short spoken sentences with varied rhythm (\"Six more lights. Eight.\"), one clear analogy (lights), no jargon beyond a named proof checker, estimated about 44 seconds aloud.",
+   "result": "PASS"
+  }
+ },
+ "limitations": [
+  "Preprint, not peer reviewed; no named independent geometer has confirmed it",
+  "Lean files inspected statically, not compiled; nobody has publicly reported rebuilding them",
+  "Amount of human steering not quantified; the Gemini harness is unpublished",
+  "'Gemini system' is the paper's own account of the AI's role",
+  "The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'"
+ ],
+ "independence_note": "Interesting Engineering (Tier 2) and John D. Cook (Tier 3) report the claim but did not check the proof; the Lean formalization is the authors' own."
+}

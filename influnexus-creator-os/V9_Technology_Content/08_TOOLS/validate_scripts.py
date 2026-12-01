@@ -195,7 +195,7 @@ def check(doc: dict, evidence: dict) -> tuple[list[str], dict]:
     if list(gates) != [str(i) for i in range(1, 7)]:
         P.append("gates must be numbered 1-6")
     for n, g in gates.items():
-        for q in re.findall(r"'([^']{12,})'", g["evidence"]):
+        for q in re.findall(r'"([^"]{12,})"', g["evidence"]):
             if norm(q) not in norm(doc["clean"]):
                 P.append(f"gate {n}: quoted passage not in the script: '{q[:50]}'")
         if len(g["evidence"].split()) < 15 or g.get("result") != "PASS":
