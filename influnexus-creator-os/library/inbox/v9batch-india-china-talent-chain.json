@@ -5,8 +5,8 @@
  "topic": "India versus China: the real engineering and technology race, and why talent alone doesn't produce leadership",
  "language": "english",
  "creator_request": true,
- "script": "India has the world's second-largest AI talent pool. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?\n\nStart with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.\n\nHere's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's science department reports 0.84% for 2023 to 2024. Even with China's 2023 figure, that's over three times India's share. People follow the money. China has about 2,107 researchers per million people. India has 354. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but a quarter of China.\n\nNow the surprising part. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941, while pending applications rose to about 362,000. Ideas are arriving faster than the system can process them.\n\nThen comes the factory floor, where research becomes power. In 2024, China made 28% of the world's manufacturing output. India made 3%. In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. In electric vehicle batteries, China's CATL and BYD together held over 55% of global usage in 2025. India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.\n\nChips tell the same story. China's SMIC produced a 7-nanometre chip without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology. Still, progress is real. Micron's packaging plant in Gujarat began commercial production in February 2026.\n\nSo is India simply behind? Not exactly. India's private companies now fund 45.2% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But here's the catch. Researchers and students received just 0.8% of that compute subsidy. The chips exist. The labs using them don't yet.\n\nChina has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.\n\nSo, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.\n\nThe milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has the strongest first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.",
- "hook": "India has the world's second-largest AI talent pool.",
+ "script": "Outside China, India's AI talent pool trails only America's. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025. It also recorded something else: one of the largest net outflows of AI talent it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?\n\nStart with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.\n\nHere's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's government reports 0.84% for 2023 to 2024. Even China's revised 2023 figure, 2.58%, is over three times India's share. The output follows the money. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but about a quarter of China.\n\nNow the surprising part. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941. Ideas are arriving faster than the system can approve them.\n\nThen comes the factory floor, where research becomes power. In 2024, China made 28% of the world's manufacturing output. India made 3%. In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. In electric vehicle batteries, China's CATL and BYD together held over 55% of global usage in 2025. India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.\n\nChips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.\n\nSo is India simply behind? Not exactly. In 2023 to 2024, India's private companies funded about 45% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But a pool of chips is not the same as research teams using them.\n\nChina has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.\n\nSo, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.\n\nThe milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent office clear its backlog? Do the GPUs reach research teams? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has a strong first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.",
+ "hook": "Outside China, India's AI talent pool trails only America's.",
  "hooks": [
   {
    "text": "If talent were enough, India would already lead in technology.",
@@ -69,7 +69,7 @@
    "misleading": false
   },
   {
-   "text": "India has the world's second-largest AI talent pool.",
+   "text": "Outside China, India's AI talent pool trails only America's.",
    "technique": "contradiction",
    "scores": {
     "scroll_stopping": 9,
@@ -237,64 +237,90 @@
  ],
  "claims": [
   {
-   "domain": "finance",
-   "finance_type": "historical result",
    "id": "c1",
-   "text": "The famous $5.6 million price tag? — [shared with reel_03 e4] Full training of DeepSeek-V3 took 2.788M H800 GPU hours (2,664K pre-training + 119K context extension + 5K post-training), costed at $5.576M assuming $2 per H800 GPU hour; the figure covers only the official training run and excludes prior research and ablation experiments.",
+   "text": "Outside China, India's AI talent pool trails only America's.",
    "status": "CONFIRMED",
-   "event_date": "2024-12-27",
-   "classification": "company-reported result",
-   "independence": "self-reported",
-   "supporting_evidence": "DeepSeek-V3 Technical Report, section 1 and Table 1: Combined with 119K GPU hours for the context length extension and 5K GPU hours for post-training, DeepSeek-V3 costs only 2.788M GPU hours for its full training. Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M. Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data.",
-   "corroboration": "TechCrunch 26 Dec 2024 (opened) reports the company's claim of $5.5 million / about two months on H800s; no independent audit exists",
-   "limitations": "A notional rental cost, not money actually spent; excludes hardware purchase, staff, research and ablations by the report's own words.",
+   "event_date": "2026-04-13",
+   "classification": "official statistic",
+   "independence": "independently verified",
+   "supporting_evidence": "Stanford HAI, AI Index Report 2026, Chapter 1 'Research and Development' (PDF), section 1.8 AI Authors and Inventors: Stanford AI Index 2026 (chapter 1, section 1.8, Zeki data): in 2025 the US had 220,520 identified AI authors and inventors, India 50,460 (second) and Germany 48,520; India had the largest net outflow, -16.9 in 2025. Quote: In 2025, the largest share of identified AI authors and inventors came from the United States (220,520), followed by India (50,460) and Germany (48,520) (Figure 1.8.1). ... Germany also showed negative net flow at -2.4, while India had the largest net outflows at -16.9 in 2025. | ThePrint (20 Oct 2026), citing Stanford AI Index 2026: Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked. Quote: India has the people. It had 50,460 AI authors and inventors in 2025, the second-highest number after the US, according to Stanford University's AI Index 2026, released in April. But it also recorded the largest net outflow of AI talent of any country the report tracked. | ETV Bharat Tech Team, 'India Holds World's 2nd Largest AI Talent Pool, But Much Of It Is Leaving For Better Opportunities': ETV Bharat reports Stanford AI Index 2026: India 50,460 top AI authors and inventors (second to US 220,520) and the largest net outflow (-16.9) in 2025. Quote: The report mentions that India has 50,460 top AI authors and inventors, which is only behind the United States (US) with 220,520 experts. ... Despite India’s overall AI talent depth, the country recorded the largest net outflow of this talent in 2025, standing at -16.9, according to the report.",
+   "corroboration": "ETV Bharat 17 Apr 2026 (opened, n2) reports the same 50,460 and -16.9 figures; ThePrint (y37) cites the same report; none (Stanford report not opened); Matches the Stanford chapter PDF opened directly (n1)",
+   "limitations": "Zeki dataset 'identifies talent outside of China' (report's own words), so China is NOT in this ranking: 'second after the US' must not be read as 'ahead of China'. Counts only researchers with observable AI outputs (papers, patents, models), not the AI workforce. Net flow is an index value, not a headcount. Release date 13 Apr 2026 from secondary reports; PDF itself undated in extracted text.; Secondary citation; open the AI Index chapter before using on screen.; Secondary report of the same Stanford source; does not mention that the dataset excludes China.",
    "in_script": true,
    "central": true,
    "evidence": [
     {
-     "url": "https://arxiv.org/abs/2412.19437",
-     "date": "2024-12-27",
+     "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf",
+     "date": "2026-04-13",
      "kind": "primary",
      "access": "opened",
-     "outlet": "DeepSeek-V3 Technical Report, section 1 and Table 1"
-    }
-   ]
-  },
-  {
-   "id": "c2",
-   "text": "Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.",
-   "status": "INDEPENDENTLY REPORTED",
-   "event_date": "2026-10-20",
-   "classification": "official statistic",
-   "independence": "independently verified",
-   "supporting_evidence": "ThePrint (20 Oct 2026), citing Stanford AI Index 2026: India has the people. It had 50,460 AI authors and inventors in 2025, the second-highest number after the US, according to Stanford University's AI Index 2026, released in April. But it also recorded the largest net outflow of AI talent of any country the report tracked.",
-   "corroboration": "none (Stanford report not opened)",
-   "limitations": "Secondary citation; open the AI Index chapter before using on screen.",
-   "in_script": true,
-   "central": true,
-   "evidence": [
+     "outlet": "Stanford HAI, AI Index Report 2026, Chapter 1 'Research and Development' (PDF), section 1.8 AI Authors and Inventors"
+    },
     {
      "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
      "date": "2026-10-20",
      "kind": "news",
      "access": "opened",
      "outlet": "ThePrint (20 Oct 2026), citing Stanford AI Index 2026"
+    },
+    {
+     "url": "https://www.etvbharat.com/en/technology/india-holds-worlds-2nd-largest-ai-talent-pool-but-much-of-it-is-leaving-for-better-opportunities-enn26041702530",
+     "date": "2026-04-17",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "ETV Bharat Tech Team, 'India Holds World's 2nd Largest AI Talent Pool, But Much Of It Is Leaving For Better Opportunities'"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025.",
+   "status": "CONFIRMED",
+   "event_date": "2026-04-13",
+   "classification": "official statistic",
+   "independence": "independently verified",
+   "supporting_evidence": "Stanford HAI, AI Index Report 2026, Chapter 1 'Research and Development' (PDF), section 1.8 AI Authors and Inventors: Stanford AI Index 2026 (chapter 1, section 1.8, Zeki data): in 2025 the US had 220,520 identified AI authors and inventors, India 50,460 (second) and Germany 48,520; India had the largest net outflow, -16.9 in 2025. Quote: In 2025, the largest share of identified AI authors and inventors came from the United States (220,520), followed by India (50,460) and Germany (48,520) (Figure 1.8.1). ... Germany also showed negative net flow at -2.4, while India had the largest net outflows at -16.9 in 2025. | ETV Bharat Tech Team, 'India Holds World's 2nd Largest AI Talent Pool, But Much Of It Is Leaving For Better Opportunities': ETV Bharat reports Stanford AI Index 2026: India 50,460 top AI authors and inventors (second to US 220,520) and the largest net outflow (-16.9) in 2025. Quote: The report mentions that India has 50,460 top AI authors and inventors, which is only behind the United States (US) with 220,520 experts. ... Despite India’s overall AI talent depth, the country recorded the largest net outflow of this talent in 2025, standing at -16.9, according to the report.",
+   "corroboration": "ETV Bharat 17 Apr 2026 (opened, n2) reports the same 50,460 and -16.9 figures; ThePrint (y37) cites the same report; Matches the Stanford chapter PDF opened directly (n1)",
+   "limitations": "Zeki dataset 'identifies talent outside of China' (report's own words), so China is NOT in this ranking: 'second after the US' must not be read as 'ahead of China'. Counts only researchers with observable AI outputs (papers, patents, models), not the AI workforce. Net flow is an index value, not a headcount. Release date 13 Apr 2026 from secondary reports; PDF itself undated in extracted text.; Secondary report of the same Stanford source; does not mention that the dataset excludes China.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf",
+     "date": "2026-04-13",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Stanford HAI, AI Index Report 2026, Chapter 1 'Research and Development' (PDF), section 1.8 AI Authors and Inventors"
+    },
+    {
+     "url": "https://www.etvbharat.com/en/technology/india-holds-worlds-2nd-largest-ai-talent-pool-but-much-of-it-is-leaving-for-better-opportunities-enn26041702530",
+     "date": "2026-04-17",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "ETV Bharat Tech Team, 'India Holds World's 2nd Largest AI Talent Pool, But Much Of It Is Leaving For Better Opportunities'"
     }
    ]
   },
   {
    "id": "c3",
-   "text": "the largest net outflow of AI talent of any country it tracked — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.",
-   "status": "INDEPENDENTLY REPORTED",
-   "event_date": "2026-10-20",
+   "text": "one of the largest net outflows of AI talent it tracked",
+   "status": "CONFIRMED",
+   "event_date": "2026-04-13",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "ThePrint (20 Oct 2026), citing Stanford AI Index 2026: India has the people. It had 50,460 AI authors and inventors in 2025, the second-highest number after the US, according to Stanford University's AI Index 2026, released in April. But it also recorded the largest net outflow of AI talent of any country the report tracked.",
-   "corroboration": "none (Stanford report not opened)",
-   "limitations": "Secondary citation; open the AI Index chapter before using on screen.",
+   "supporting_evidence": "Stanford HAI, AI Index Report 2026, Chapter 1 'Research and Development' (PDF), section 1.8 AI Authors and Inventors: Stanford AI Index 2026 (chapter 1, section 1.8, Zeki data): in 2025 the US had 220,520 identified AI authors and inventors, India 50,460 (second) and Germany 48,520; India had the largest net outflow, -16.9 in 2025. Quote: In 2025, the largest share of identified AI authors and inventors came from the United States (220,520), followed by India (50,460) and Germany (48,520) (Figure 1.8.1). ... Germany also showed negative net flow at -2.4, while India had the largest net outflows at -16.9 in 2025. | ThePrint (20 Oct 2026), citing Stanford AI Index 2026: Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked. Quote: India has the people. It had 50,460 AI authors and inventors in 2025, the second-highest number after the US, according to Stanford University's AI Index 2026, released in April. But it also recorded the largest net outflow of AI talent of any country the report tracked.",
+   "corroboration": "ETV Bharat 17 Apr 2026 (opened, n2) reports the same 50,460 and -16.9 figures; ThePrint (y37) cites the same report; none (Stanford report not opened)",
+   "limitations": "Zeki dataset 'identifies talent outside of China' (report's own words), so China is NOT in this ranking: 'second after the US' must not be read as 'ahead of China'. Counts only researchers with observable AI outputs (papers, patents, models), not the AI workforce. Net flow is an index value, not a headcount. Release date 13 Apr 2026 from secondary reports; PDF itself undated in extracted text.; Secondary citation; open the AI Index chapter before using on screen.",
    "in_script": true,
    "central": true,
    "evidence": [
+    {
+     "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf",
+     "date": "2026-04-13",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Stanford HAI, AI Index Report 2026, Chapter 1 'Research and Development' (PDF), section 1.8 AI Authors and Inventors"
+    },
     {
      "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
      "date": "2026-10-20",
@@ -306,12 +332,12 @@
   },
   {
    "id": "c4",
-   "text": "says his team was mostly fresh graduates, with no one returning from overseas. — [shared with reel_03 e11] Liang (36Kr/Waves interview, July 2024, ChinaTalk translation): the team is mostly fresh graduates from top universities, 4th/5th-year PhD candidates and people a few years out of school; the team behind V2 had no one returning from overseas.",
+   "text": "says his team was mostly fresh graduates, with no one returning from overseas.",
    "status": "CONFIRMED",
-   "event_date": "2024-11-27",
+   "event_date": "2024-07-17",
    "classification": "company-reported result",
    "independence": "self-reported",
-   "supporting_evidence": "ChinaTalk, 'Deepseek: The Quiet Giant Leading China's AI Race' (translation of 36Kr/An Yong interview): Liang Wenfeng: There are no wizards. We are mostly fresh graduates from top universities, PhD candidates in their fourth or fifth year, and some young people who graduated just a few years ago. ... Liang Wenfeng: The team behind the V2 model doesn't include anyone returning to China from overseas — they are all local.",
+   "supporting_evidence": "ChinaTalk, 'Deepseek: The Quiet Giant Leading China's AI Race' (translation of 36Kr/An Yong interview): [shared with reel_03 e11] Liang (36Kr/Waves interview, July 2024, ChinaTalk translation): the team is mostly fresh graduates from top universities, 4th/5th-year PhD candidates and people a few years out of school; the team behind V2 had no one returning from overseas. Quote: Liang Wenfeng: There are no wizards. We are mostly fresh graduates from top universities, PhD candidates in their fourth or fifth year, and some young people who graduated just a few years ago. ... Liang Wenfeng: The team behind the V2 model doesn't include anyone returning to China from overseas — they are all local.",
    "corroboration": "Korea Times 30 Jan 2025 (opened): 'DeepSeek's team of young scientists is made up almost exclusively of Chinese nationals from some of the top schools in the country, such as Tsinghua University and Peking University.'",
    "limitations": "Founder's self-description, in translation, about the V2 team (mid-2024); no headcount or roster published. Use 'its founder says'.",
    "in_script": true,
@@ -328,14 +354,14 @@
   },
   {
    "id": "c5",
-   "text": "Their model switches on only 37 billion of its 671 billion parameters for each token — [shared with reel_03 e1] DeepSeek-V3 is a Mixture-of-Experts model with 671B total parameters, 37B activated per token, using Multi-head Latent Attention (MLA) and DeepSeekMoE, an auxiliary-loss-free load-balancing strategy and a multi-token prediction objective; pre-trained on 14.8 trillion tokens.",
+   "text": "Their model switches on only 37 billion of its 671 billion parameters for each token",
    "status": "CONFIRMED",
    "event_date": "2024-12-27",
    "classification": "research finding",
    "independence": "independently verified",
-   "supporting_evidence": "DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437): We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-train DeepSeek-V3 on 14.8 trillion diverse and high-quality tokens",
-   "corroboration": "TechCrunch 26 Dec 2024 (opened) reports 671 billion parameters; open weights are public on Hugging Face",
-   "limitations": "Architecture figures are self-reported; TechCrunch notes 685B on Hugging Face (includes the MTP module weights).",
+   "supporting_evidence": "DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437): [shared with reel_03 e1] DeepSeek-V3 is a Mixture-of-Experts model with 671B total parameters, 37B activated per token, using Multi-head Latent Attention (MLA) and DeepSeekMoE, an auxiliary-loss-free load-balancing strategy and a multi-token prediction objective; pre-trained on 14.8 trillion tokens. Quote: We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-train DeepSeek-V3 on 14.8 trillion diverse and high-quality tokens | TechCrunch (Kyle Wiggers), 'DeepSeek's new AI model appears to be one of the best 'open' challengers yet': DeepSeek-V3 is a 671-billion-parameter model (685B on Hugging Face incl. MTP weights); the release post quoted lists 671B MoE parameters and 37B activated. Quote: DeepSeek V3 is enormous in size: 671 billion parameters, or 685 billion on AI dev platform Hugging Face. ... 671B MoE parameters 37B activated parameters Trained on 14.8T high-quality tokens | NVIDIA NeMo AutoModel docs, model coverage page 'DeepSeek-V3': NVIDIA's NeMo AutoModel documentation (which supports running/fine-tuning the open weights) describes DeepSeek-V3 as a MoE model with 671B total parameters and 37B activated per token. Quote: DeepSeek-V3 is a large-scale Mixture-of-Experts model with 671B total parameters and 37B activated per token.",
+   "corroboration": "TechCrunch 26 Dec 2024 (opened) reports 671 billion parameters; open weights are public on Hugging Face; NVIDIA NeMo AutoModel documentation (opened, n4) states 671B total / 37B activated; arXiv report (y2) is the primary; Third-party framework vendor that integrates the published weights; TechCrunch (n3) reports 671B",
+   "limitations": "Architecture figures are self-reported; TechCrunch notes 685B on Hugging Face (includes the MTP module weights).; The 37B figure appears in an embedded social-media post quoted by TechCrunch, not in TechCrunch's own sentence. Parameter counts are the developer's specification (open weights make them checkable, but TechCrunch did not audit them).; Technical documentation, not journalism; it restates the model card. Page is versioned (0.5.0 / 26.06) and shows no publication date; date given is the access date.",
    "in_script": true,
    "central": true,
    "evidence": [
@@ -345,17 +371,55 @@
      "kind": "primary",
      "access": "opened",
      "outlet": "DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437)"
+    },
+    {
+     "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+     "date": "2024-12-26",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "TechCrunch (Kyle Wiggers), 'DeepSeek's new AI model appears to be one of the best 'open' challengers yet'"
+    },
+    {
+     "url": "https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V3",
+     "date": "2026-12-01",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "NVIDIA NeMo AutoModel docs, model coverage page 'DeepSeek-V3'"
     }
    ]
   },
   {
+   "domain": "finance",
+   "finance_type": "historical result",
    "id": "c6",
-   "text": "DeepSeek's own report says it covers only the final training run, excluding the research before it. — [shared with reel_03 e4] Full training of DeepSeek-V3 took 2.788M H800 GPU hours (2,664K pre-training + 119K context extension + 5K post-training), costed at $5.576M assuming $2 per H800 GPU hour; the figure covers only the official training run and excludes prior research and ablation experiments.",
+   "text": "The famous $5.6 million price tag?",
    "status": "CONFIRMED",
    "event_date": "2024-12-27",
    "classification": "company-reported result",
    "independence": "self-reported",
-   "supporting_evidence": "DeepSeek-V3 Technical Report, section 1 and Table 1: Combined with 119K GPU hours for the context length extension and 5K GPU hours for post-training, DeepSeek-V3 costs only 2.788M GPU hours for its full training. Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M. Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data.",
+   "supporting_evidence": "DeepSeek-V3 Technical Report, section 1 and Table 1: [shared with reel_03 e4] Full training of DeepSeek-V3 took 2.788M H800 GPU hours (2,664K pre-training + 119K context extension + 5K post-training), costed at $5.576M assuming $2 per H800 GPU hour; the figure covers only the official training run and excludes prior research and ablation experiments. Quote: Combined with 119K GPU hours for the context length extension and 5K GPU hours for post-training, DeepSeek-V3 costs only 2.788M GPU hours for its full training. Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M. Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data.",
+   "corroboration": "TechCrunch 26 Dec 2024 (opened) reports the company's claim of $5.5 million / about two months on H800s; no independent audit exists",
+   "limitations": "A notional rental cost, not money actually spent; excludes hardware purchase, staff, research and ablations by the report's own words.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2412.19437",
+     "date": "2024-12-27",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "DeepSeek-V3 Technical Report, section 1 and Table 1"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "DeepSeek's own report says it covers only the final training run, excluding the research before it.",
+   "status": "CONFIRMED",
+   "event_date": "2024-12-27",
+   "classification": "company-reported result",
+   "independence": "self-reported",
+   "supporting_evidence": "DeepSeek-V3 Technical Report, section 1 and Table 1: [shared with reel_03 e4] Full training of DeepSeek-V3 took 2.788M H800 GPU hours (2,664K pre-training + 119K context extension + 5K post-training), costed at $5.576M assuming $2 per H800 GPU hour; the figure covers only the official training run and excludes prior research and ablation experiments. Quote: Combined with 119K GPU hours for the context length extension and 5K GPU hours for post-training, DeepSeek-V3 costs only 2.788M GPU hours for its full training. Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M. Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data.",
    "corroboration": "TechCrunch 26 Dec 2024 (opened) reports the company's claim of $5.5 million / about two months on H800s; no independent audit exists",
    "limitations": "A notional rental cost, not money actually spent; excludes hardware purchase, staff, research and ablations by the report's own words.",
    "in_script": true,
@@ -372,26 +436,55 @@
   },
   {
    "domain": "national_comparison",
-   "comparability": "Same metric from each country's official statistics: R&D spending as a share of GDP, and full-time-equivalent researchers per million people.",
-   "reporting_periods": "China CY2023/CY2025 (NBS; UNESCO/World Bank for researchers 2023); India FY2023-24 (DST)",
-   "id": "c7",
-   "text": "China spent 2.80% of its GDP on research and development in 2025. India's science department reports 0.84% for 2023 to 2024. — [shared with reel_03 e24] China's R&D (GERD) intensity: 2.65% of GDP in calendar 2023 (3,335.71 billion yuan); 2.80% in calendar 2025 (3,928.82 billion yuan, up 8.2%), per NBS/MOST/MOF communiques.; [shared with reel_03 e25] India's GERD in 2023-24 was Rs 2,44,767.81 crore (~Rs 2.45 lakh crore), 0.84% of GDP (DST R&D Statistics at a Glance 2025-26); private industry share rose to 45.2%; projected 0.90% for 2025-26 (estimate).",
+   "comparability": "Same metric from each country's official statistics: gross R&D expenditure as a share of GDP; China's revised CY2023 and CY2025 against India's FY2023-24.",
+   "reporting_periods": "China CY2023 revised 2.58% and CY2025 2.80% (NBS); India FY2023-24 0.84% (DST via Government of India reply)",
+   "id": "c8",
+   "text": "China spent 2.80% of its GDP on research and development in 2025.",
    "status": "CONFIRMED",
    "event_date": "2026-10-16",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release): 2025年，全国共投入研究与试验发展（R&D）经费39288.2亿元，比上年增加2961.3亿元，增长8.2%；研究与试验发展（R&D）经费投入强度（与国内生产总值之比）为2.80%，比上年提高0.11个百分点。 (2023 communique, gov.cn: 2023年，全国共投入研究与试验发展（R&D）经费33357.1亿元 ... 投入强度 ... 为2.65%) | The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply: R&D Expenditure ₹2,44,767.81 crore in 2023–24, up from ₹79,355.89 crore in 2013–14 ... Research Intensity 0.84% of GDP in 2023–24, compared with 0.64% in 2020–21",
-   "corroboration": "World Bank/UIS series (opened via API): China 2.577% for 2023 (different methodology basis); The Tribune/ANI 31 Jul 2026 (opened): 'R&D spending as a share of GDP increased marginally to 0.84 per cent'",
-   "limitations": "stats.gov.cn itself did not connect (HTTP 000); Xinhua reprint and gov.cn copy opened. NBS and UIS figures differ slightly.; DST PDF returned HTTP 404 (not opened). Tribune says 0.84% was up from 0.82% (2022-23) while Policy Edge compares with 0.64% (2020-21) - implies a revised series/new survey; old World Bank/UIS series shows 0.646% for 2020. Do not present 0.64%->0.84% as pure growth.",
+   "supporting_evidence": "National Bureau of Statistics of China (English), 'Statistical Communiqué on National Expenditures on Science and Technology in 2025': NBS/MOST/MOF 2025 communique: China invested 3,928.82 billion yuan in R&D in 2025 (+8.2%); R&D intensity 2.80% of GDP, up 0.11 points; enterprises 77.4% of GERD. Quote: In 2025, a total of 3,928.82 billion yuan was invested in R&D across the country, an increase of 296.13 billion yuan over the previous year, an increase of 8.2%; the investment intensity of R&D expenditures (as a share of GDP [2] ) was 2.80%, an increase of 0.11 percentage points over the previous year. | NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release): [shared with reel_03 e24] China's R&D (GERD) intensity: 2.65% of GDP in calendar 2023 (3,335.71 billion yuan); 2.80% in calendar 2025 (3,928.82 billion yuan, up 8.2%), per NBS/MOST/MOF communiques. Quote: 2025年，全国共投入研究与试验发展（R&D）经费39288.2亿元，比上年增加2961.3亿元，增长8.2%；研究与试验发展（R&D）经费投入强度（与国内生产总值之比）为2.80%，比上年提高0.11个百分点。 (2023 communique, gov.cn: 2023年，全国共投入研究与试验发展（R&D）经费33357.1亿元 ... 投入强度 ... 为2.65%)",
+   "corroboration": "Xinhua via The Star / China Daily HK (opened) report 2.8% and OECD-average comparison; these are one wire story (counts once, same carrier as y8); World Bank/UIS series (opened via API): China 2.577% for 2023 (different methodology basis)",
+   "limitations": "Official self-reported national statistics; 2025 GDP is preliminary (footnote 2), so the ratio may be revised. NBS English site, which failed earlier, opened this time.; stats.gov.cn itself did not connect (HTTP 000); Xinhua reprint and gov.cn copy opened. NBS and UIS figures differ slightly.",
    "in_script": true,
    "central": true,
    "evidence": [
+    {
+     "url": "https://www.stats.gov.cn/english/PressRelease/202610/t20261019_1965621.html",
+     "date": "2026-10-16",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "National Bureau of Statistics of China (English), 'Statistical Communiqué on National Expenditures on Science and Technology in 2025'"
+    },
     {
      "url": "https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html",
      "date": "2026-10-16",
      "kind": "primary",
      "access": "opened",
      "outlet": "NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "India's government reports 0.84% for 2023 to 2024.",
+   "status": "CONFIRMED",
+   "event_date": "2026-08-13",
+   "classification": "official statistic",
+   "independence": "independently verified",
+   "supporting_evidence": "PIB (Ministry of Science & Technology), 'Parliament Question: Innovation Ecosystem', Release ID 2298884: Government of India (Rajya Sabha written reply by Dr Jitendra Singh, via PIB): per DST 'Research & Development Statistics 2025-26', GERD rose from Rs 132,567.01 crore (0.66% of GDP) in 2019-20 to Rs 244,767.81 crore (0.84% of GDP) in 2023-24. Quote: As per “Research & Development Statistics 2025-26” report of the Department of Science and Technology (DST), the gross expenditure on research and development (GERD) in the country has increased from Rs. 132,567.01 Crore (0.66 % of GDP) in 2019-20 to Rs. 244,767.81Crore (0.84 % of GDP) in 2023-24. | The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply: [shared with reel_03 e25] India's GERD in 2023-24 was Rs 2,44,767.81 crore (~Rs 2.45 lakh crore), 0.84% of GDP (DST R&D Statistics at a Glance 2025-26); private industry share rose to 45.2%; projected 0.90% for 2025-26 (estimate). Quote: R&D Expenditure ₹2,44,767.81 crore in 2023–24, up from ₹79,355.89 crore in 2013–14 ... Research Intensity 0.84% of GDP in 2023–24, compared with 0.64% in 2020–21 | Business Standard, Ashish Dhawan and Anisha Grover, 'India's R&D inflection moment' (opinion column): Business Standard column: DST figures show India's R&D investment crossed 0.84% of GDP in 2023-24, an all-time high; private sector share rose from 32% (2020-21) to 45%. Quote: The Department of Science and Technology just released figures showing India’s research & development (R&D) investment crossed 0.84 per cent of gross domestic product (GDP) in 2023-24, an all-time high that’s projected to go up further. ... The private sector’s share rose from 32 per cent in 2020-21 to 45 per cent in just three years.",
+   "corroboration": "Business Standard column 30 Aug 2026 (opened, n6); The Policy Edge / ANI-Tribune (y9, y19); The Tribune/ANI 31 Jul 2026 (opened): 'R&D spending as a share of GDP increased marginally to 0.84 per cent'; PIB 13 Aug 2026 (opened, n5) for 0.84%; The Policy Edge / Tribune (y16, y19) for 45.2%",
+   "limitations": "Covers 0.84% only; the 354 researchers per million and 45.2% private-industry share are not in this release (DST PDF still 404). Other summaries give 51.8% for a broader 'private sector' definition (private industry plus other private), so state '45.2% private industry' precisely.; DST PDF returned HTTP 404 (not opened). Tribune says 0.84% was up from 0.82% (2022-23) while Policy Edge compares with 0.64% (2020-21) - implies a revised series/new survey; old World Bank/UIS series shows 0.646% for 2020. Do not present 0.64%->0.84% as pure growth.; Opinion column by advocates for higher R&D spending, not a news report; rounds 45.2% to 45%. Does not give the 354 researchers-per-million figure (no new source found for it; remains Policy Edge only, y16).",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2298884",
+     "date": "2026-08-13",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "PIB (Ministry of Science & Technology), 'Parliament Question: Innovation Ecosystem', Release ID 2298884"
     },
     {
      "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
@@ -399,71 +492,56 @@
      "kind": "news",
      "access": "opened",
      "outlet": "The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply"
-    }
-   ]
-  },
-  {
-   "id": "c8",
-   "text": "Even with China's 2023 figure, that's over three times India's share. — [shared with reel_03 e26] Like-for-like ratio: China 2.65% (CY2023) vs India 0.84% (FY2023-24) = 3.15x (computed here).",
-   "status": "CONFIRMED",
-   "event_date": "2026-08-05",
-   "classification": "official statistic",
-   "independence": "independently verified",
-   "supporting_evidence": "Computed from e24 and e25: 研究与试验发展（R&D）经费投入强度（与国内生产总值之比）为2.65% / 0.84% of GDP in 2023–24",
-   "corroboration": "Inputs from two independent publishers (NBS; DST via Tribune/Policy Edge)",
-   "limitations": "Periods overlap by 9 months (calendar vs fiscal year); different national survey methods.",
-   "in_script": true,
-   "central": true,
-   "evidence": [
+    },
     {
-     "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
-     "date": "2026-08-05",
-     "kind": "primary",
+     "url": "https://www.business-standard.com/opinion/columns/india-s-r-d-inflection-moment-126083000775_1.html",
+     "date": "2026-08-30",
+     "kind": "news",
      "access": "opened",
-     "outlet": "Computed from e24 and e25"
+     "outlet": "Business Standard, Ashish Dhawan and Anisha Grover, 'India's R&D inflection moment' (opinion column)"
     }
    ]
   },
   {
    "domain": "national_comparison",
-   "comparability": "Same metric from each country's official statistics: R&D spending as a share of GDP, and full-time-equivalent researchers per million people.",
-   "reporting_periods": "China CY2023/CY2025 (NBS; UNESCO/World Bank for researchers 2023); India FY2023-24 (DST)",
-   "id": "c9",
-   "text": "China has about 2,107 researchers per million people. India has 354. — Researchers per million people: China 2,107.27 (2023); India 259.26 (2020, latest in series); world 1,651.59 (2020). World Bank indicator SP.POP.SCIE.RD.P6 (UNESCO UIS source).; India had 5.07 lakh full-time-equivalent researchers in 2023-24, or 354 per million people (262 in 2020-21); women 29% of researchers.",
+   "comparability": "Same metric from each country's official statistics: gross R&D expenditure as a share of GDP; China's revised CY2023 and CY2025 against India's FY2023-24.",
+   "reporting_periods": "China CY2023 revised 2.58% and CY2025 2.80% (NBS); India FY2023-24 0.84% (DST via Government of India reply)",
+   "id": "c10",
+   "text": "Even China's revised 2023 figure, 2.58%, is over three times India's share.",
    "status": "CONFIRMED",
-   "event_date": "2023-12-31",
+   "event_date": "2025-09-29",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "World Bank Open Data API, 'Researchers in R&D (per million people)': SP.POP.SCIE.RD.P6 CHN: ('2023', 2107.27003); IND: ('2020', 259.26325); WLD: ('2020', 1651.58516904719) | The Policy Edge, summary of DST 'R&D Statistics at a Glance 2025-26': Researchers 5.07 lakh full-time-equivalent researchers , or 354 per million people Researcher density increased from 262 per million in 2020–21. Women Researchers Women represented 29% of researchers, up from 18.6% in 2020–21",
-   "corroboration": "DST 2025-26 via Policy Edge (opened): India '354 per million people' (2023-24), up from 262 in 2020-21; none (DST PDF HTTP 404)",
-   "limitations": "Different years; India's newer national figure (354, FTE, 2023-24) is from DST and not yet in the UIS series. Compare China 2023 vs India 2023-24 only with this caveat (~6x).; Secondary summary of a government publication I could not open.",
+   "supporting_evidence": "National Bureau of Statistics of China (English), 'Statistical Communiqué on National Expenditures on Science and Technology in 2024': CORRECTION SIGNAL for y8: NBS 2024 communique states China's 2023 R&D intensity was revised to 2.58% (from the originally published 2.65%) after final GDP verification; 2024 intensity 2.69%. Quote: the investment intensity of R&D expenditures (ratio to GDP [2] ) was at 2.69 percent, an increase of 0.11 percentage point s over the previous year [3] . ... [3] According to the final verification data on GDP for 2023, the investment intensity of R&D expenditures in 2023 has been revised to 2.58 percent. | PIB (Ministry of Science & Technology), 'Parliament Question: Innovation Ecosystem', Release ID 2298884: Government of India (Rajya Sabha written reply by Dr Jitendra Singh, via PIB): per DST 'Research & Development Statistics 2025-26', GERD rose from Rs 132,567.01 crore (0.66% of GDP) in 2019-20 to Rs 244,767.81 crore (0.84% of GDP) in 2023-24. Quote: As per “Research & Development Statistics 2025-26” report of the Department of Science and Technology (DST), the gross expenditure on research and development (GERD) in the country has increased from Rs. 132,567.01 Crore (0.66 % of GDP) in 2019-20 to Rs. 244,767.81Crore (0.84 % of GDP) in 2023-24.",
+   "corroboration": "Internally consistent with the 2025 communique (n7: 2.80%, +0.11 points from 2.69%); Business Standard column 30 Aug 2026 (opened, n6); The Policy Edge / ANI-Tribune (y9, y19)",
+   "limitations": "Means y8/y10's '2.65% (2023)' is the superseded first estimate; the like-for-like China 2023 vs India 2023-24 ratio becomes 2.58/0.84 = 3.07x (computed), not 3.15x. Use 2.58% (revised) or cite 2.80% (2025) instead.; Covers 0.84% only; the 354 researchers per million and 45.2% private-industry share are not in this release (DST PDF still 404). Other summaries give 51.8% for a broader 'private sector' definition (private industry plus other private), so state '45.2% private industry' precisely.",
    "in_script": true,
    "central": true,
    "evidence": [
     {
-     "url": "https://api.worldbank.org/v2/country/CHN;IND/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=4",
-     "date": "2023-12-31",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202510/t20251010_1961462.html",
+     "date": "2025-09-29",
      "kind": "primary",
      "access": "opened",
-     "outlet": "World Bank Open Data API, 'Researchers in R&D (per million people)'"
+     "outlet": "National Bureau of Statistics of China (English), 'Statistical Communiqué on National Expenditures on Science and Technology in 2024'"
     },
     {
-     "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
-     "date": "2026-08-05",
-     "kind": "news",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2298884",
+     "date": "2026-08-13",
+     "kind": "primary",
      "access": "opened",
-     "outlet": "The Policy Edge, summary of DST 'R&D Statistics at a Glance 2025-26'"
+     "outlet": "PIB (Ministry of Science & Technology), 'Parliament Question: Innovation Ecosystem', Release ID 2298884"
     }
    ]
   },
   {
-   "id": "c10",
-   "text": "In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world — S&E publications 2022 (fractional count, Scopus): China 898,949; United States 457,335; India 207,390 (3rd).",
+   "id": "c11",
+   "text": "In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world",
    "status": "CONFIRMED",
    "event_date": "2023-12-11",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "NSF NCSES, Science and Engineering Indicators 2024, 'Publication Output' Table PBS-1: China 898,949 United States 457,335 India 207,390",
+   "supporting_evidence": "NSF NCSES, Science and Engineering Indicators 2024, 'Publication Output' Table PBS-1: S&E publications 2022 (fractional count, Scopus): China 898,949; United States 457,335; India 207,390 (3rd). Quote: China 898,949 United States 457,335 India 207,390",
    "corroboration": "none found beyond the primary source",
    "limitations": "Counts, not citation impact; 2022 data.",
    "in_script": true,
@@ -479,18 +557,25 @@
    ]
   },
   {
-   "id": "c11",
-   "text": "Indian applicants filed 105,163 patent applications, up 37.5%. — WIPO WIPI 2026: innovators in China filed 1.9 million patent applications in 2025; global 3.9 million (+6%); Indian applicants filed 105,163 (+37.5%), first time over 100,000.",
-   "status": "INDEPENDENTLY REPORTED",
+   "id": "c12",
+   "text": "In 2025, Indian applicants filed 105,163 patent applications, up 37.5%.",
+   "status": "CONFIRMED",
    "event_date": "2026-11-18",
-   "classification": "research finding",
+   "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "Xinhua via People's Daily Online, 'Global patent filings hit record high in 2025, China leads: WIPO': innovators in China filed 1.9 million patent applications in 2025, followed by the United States with 489,766, Japan with 466,301 ... India also recorded strong growth in 2025, with patent applications surging 37.5 percent to 105,163, surpassing the 100,000 mark for the first time.",
-   "corroboration": "The Policy Edge 19 Nov 2026 (opened): 'Indian applicants filed 105,163 patent applications at home and abroad in 2025'; CGTN (opened) for China/global",
-   "limitations": "WIPO 2026 primary page returned HTTP 403 (curl) / blocked for WebFetch; Chinese state media is the carrier for the China figure.",
+   "supporting_evidence": "WIPO Media Center press release PR/2026/962, 'World Intellectual Property Indicators: Global Patent and Trademark Filings Hit Record High; India Crosses 100,000 Annual Patent Application Mark': WIPO press release PR/2026/962 (WIPI 2026): innovators residing in China filed 1.9 million patent applications in 2025; global record 3.9 million (+6%); India's filings grew 37.5% to 105,163, crossing 100,000 for the first time. Quote: Innovators around the world filed a record 3.9 million patent applications in 2025, marking 6% annual growth ... In 2025, innovators residing in China (1.9 million), the US (489,766), Japan (466,301), the Republic of Korea (319,210) and Germany (132,714) led global patent filing . ... India's filings grew 37.5%, to 105,163 applications, in a seventh straight year of double-digit growth. | Xinhua via People's Daily Online, 'Global patent filings hit record high in 2025, China leads: WIPO': WIPO WIPI 2026: innovators in China filed 1.9 million patent applications in 2025; global 3.9 million (+6%); Indian applicants filed 105,163 (+37.5%), first time over 100,000. Quote: innovators in China filed 1.9 million patent applications in 2025, followed by the United States with 489,766, Japan with 466,301 ... India also recorded strong growth in 2025, with patent applications surging 37.5 percent to 105,163, surpassing the 100,000 mark for the first time.",
+   "corroboration": "Xinhua/People's Daily (y21) and The Policy Edge report the same figures; The Policy Edge 19 Nov 2026 (opened): 'Indian applicants filed 105,163 patent applications at home and abroad in 2025'; CGTN (opened) for China/global",
+   "limitations": "Figures are by applicant origin (residents filing at home and abroad), not filings at the Indian office. WIPO's highlights page still returns 403, but the press room and full report PDF (n10) open.; WIPO 2026 primary page returned HTTP 403 (curl) / blocked for WebFetch; Chinese state media is the carrier for the China figure.",
    "in_script": true,
    "central": true,
    "evidence": [
+    {
+     "url": "https://www.wipo.int/pressroom/en/articles/2026/article_0017.html",
+     "date": "2026-11-18",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "WIPO Media Center press release PR/2026/962, 'World Intellectual Property Indicators: Global Patent and Trademark Filings Hit Record High; India Crosses 100,000 Annual Patent Application Mark'"
+    },
     {
      "url": "https://en.people.cn/n3/2026/1119/c90000-20520801.html",
      "date": "2026-11-18",
@@ -501,18 +586,32 @@
    ]
   },
   {
-   "id": "c12",
-   "text": "India's patent office granted only 19,872 patents that year, down from 64,941, while pending applications rose to about 362,000. — India's patent office granted 19,872 patents in 2025, down from 64,941 in 2024; potentially pending applications rose 26.9% to 362,430; resident share of filings 67.5%.",
-   "status": "INDEPENDENTLY REPORTED",
-   "event_date": "2026-11-19",
-   "classification": "research finding",
+   "id": "c13",
+   "text": "But India's patent office granted only 19,872 patents that year, down from 64,941.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-18",
+   "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "The Policy Edge, 'WIPO: More Indians Seek Patents, but India's Patent Office Grants Fewer as Applications Pile Up': Patents granted by India's patent office 19,872 , down from 64,941 in 2024 Potentially pending applications at India's patent office 362,430 , up 26.9%",
-   "corroboration": "none (WIPO primary blocked)",
-   "limitations": "Secondary summary of WIPO data.",
+   "supporting_evidence": "WIPO, World Intellectual Property Indicators 2026 (full report PDF, WIPO pub 941): WIPI 2026 full report: worldwide grants fell 4.4% in 2025, driven by the offices of China, India and Japan; India issued about 45,000 fewer patents than in 2024; India's office granted 19,872 patents in 2025 (procedural table A64); potentially pending applications at the top 20 offices table (A49) lists 362,430 with 26.9% growth. Quote: The overall contraction was driven by a substantial decrease in the number of patents issued by the IP offices of China, India and Japan. China issued around 72,800 fewer patents in 2025 than in the previous year, while India and Japan issued 45,000 and 15,500 fewer, respectively, over the same period. ... India 25,583 19,872 3,835 1,876 589 20.5 37.8 | WIPO, Intellectual property statistical country profile: India (PDF): WIPO India IP statistical country profile: India's IP office granted 19,872 patents in 2025, down 69.4%; total applications at the office 134,350 (+27.8%); grant delay 37.8 months. Quote: Patent Grants 19,872 ↓69.4% | The Policy Edge, 'WIPO: More Indians Seek Patents, but India's Patent Office Grants Fewer as Applications Pile Up': India's patent office granted 19,872 patents in 2025, down from 64,941 in 2024; potentially pending applications rose 26.9% to 362,430; resident share of filings 67.5%. Quote: Patents granted by India's patent office 19,872 , down from 64,941 in 2024 Potentially pending applications at India's patent office 362,430 , up 26.9%",
+   "corroboration": "WIPO India country profile (opened, n11): 'Patent Grants 19,872 ↓69.4%'; The Policy Edge (y22); WIPI 2026 report (n10): India issued about 45,000 fewer patents; The Policy Edge (y22); none (WIPO primary blocked)",
+   "limitations": "19,872 and 362,430 come from PDF tables whose text extraction loses column labels; the 19,872 row is confirmed by the country profile and 64,941 - 45,069 = 19,872 (table shows -45,069). The 362,430 pending figure appears in table A49 alongside a 26.9% growth value but the India label could not be matched unambiguously from extracted text; treat 362,430 as MEDIUM (Policy Edge + WIPO table) until read off the chart.; Profile header reads 'country profile 2025' (data year); publication date assumed to match WIPI 2026 release. -69.4% from 19,872 implies ~64,940 in 2024, consistent with 64,941.; Secondary summary of WIPO data.",
    "in_script": true,
    "central": true,
    "evidence": [
+    {
+     "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-941-2026-en-world-intellectual-property-indicators-2026.pdf",
+     "date": "2026-11-18",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "WIPO, World Intellectual Property Indicators 2026 (full report PDF, WIPO pub 941)"
+    },
+    {
+     "url": "https://www.wipo.int/edocs/statistics-country-profile/en/in.pdf",
+     "date": "2026-11-18",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "WIPO, Intellectual property statistical country profile: India (PDF)"
+    },
     {
      "url": "https://www.policyedge.in/p/wipo-more-indians-seek-patents-but-indias-patent-office-grants-fewer-as-applications-pile-up",
      "date": "2026-11-19",
@@ -523,15 +622,15 @@
    ]
   },
   {
-   "id": "c13",
-   "text": "In 2024, China made 28% of the world's manufacturing output. India made 3%. — Manufacturing value added (current US$, World Bank): 2024 China $4.653 trillion = 28.0% of world $16.622 trillion; India $494.1 billion = 3.0%. (2025 preliminary: China 27.4%, India 3.0%.)",
+   "id": "c14",
+   "text": "In 2024, China made 28% of the world's manufacturing output. India made 3%.",
    "status": "CONFIRMED",
    "event_date": "2024-12-31",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "World Bank Open Data API, NV.IND.MANF.CD (computed shares): NV.IND.MANF.CD CHN ('2024', 4652746352861.02); IND ('2024', 494141553765.715); WLD ('2024', 16622489847772.4)",
-   "corroboration": "none found beyond the primary source",
-   "limitations": "Shares computed here; market exchange rates; 2025 world aggregate may be incomplete.",
+   "supporting_evidence": "World Bank Open Data API, NV.IND.MANF.CD (computed shares): Manufacturing value added (current US$, World Bank): 2024 China $4.653 trillion = 28.0% of world $16.622 trillion; India $494.1 billion = 3.0%. (2025 preliminary: China 27.4%, India 3.0%.) Quote: NV.IND.MANF.CD CHN ('2024', 4652746352861.02); IND ('2024', 494141553765.715); WLD ('2024', 16622489847772.4) | International Business Times UK (Bernadette B. Tixon), 'China Tightens Its Grip on Global Manufacturing as US Share Slides to 17%': IBTimes UK, citing World Bank data: China accounts for roughly 28% of global manufacturing (value added). Quote: China's share of global manufacturing value added has climbed sharply since 2004, according to World Bank data. ... China now accounts for roughly 28 per cent of all manufacturing produced worldwide, a share that has more than tripled since 2004.",
+   "corroboration": "World Bank API computation (y33); CSIS ChinaPower (opened) gives 28% for 2023",
+   "limitations": "Shares computed here; market exchange rates; 2025 world aggregate may be incomplete.; Restates World Bank data; does not give India's share or name the year explicitly.",
    "in_script": true,
    "central": true,
    "evidence": [
@@ -541,19 +640,26 @@
      "kind": "primary",
      "access": "opened",
      "outlet": "World Bank Open Data API, NV.IND.MANF.CD (computed shares)"
+    },
+    {
+     "url": "https://www.ibtimes.co.uk/chinas-manufacturing-dominance-global-shift-1810921",
+     "date": "2026-07-27",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "International Business Times UK (Bernadette B. Tixon), 'China Tightens Its Grip on Global Manufacturing as US Share Slides to 17%'"
     }
    ]
   },
   {
-   "id": "c14",
-   "text": "In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. — IFR World Robotics 2026: China installed 354,000 industrial robots in 2025 (59% of global installations, +20%); Chinese suppliers 55% domestic share; India installed almost 10,500 (+15%), 6th worldwide, 27% CAGR 2020-2025.",
+   "id": "c15",
+   "text": "In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500.",
    "status": "CONFIRMED",
    "event_date": "2026-09-24",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "International Federation of Robotics press release, 'Five Million Robots now Operate in Factories Globally': Annual installations grew by 20% year-on-year and now account for 59% of global deployments. The latest figures show that 354,000 industrial robots have been installed in 2025 ... India installed almost 10,500 units in 2025 - up 15%, claiming sixth place worldwide, behind Germany. ... Between 2020-2025 annual installations grew by 27% on average per year (CAGR).",
-   "corroboration": "The Next Web (search-index only)",
-   "limitations": "IFR is an industry body; ratio ~34x is computed here.",
+   "supporting_evidence": "International Federation of Robotics press release, 'Five Million Robots now Operate in Factories Globally': IFR World Robotics 2026: China installed 354,000 industrial robots in 2025 (59% of global installations, +20%); Chinese suppliers 55% domestic share; India installed almost 10,500 (+15%), 6th worldwide, 27% CAGR 2020-2025. Quote: Annual installations grew by 20% year-on-year and now account for 59% of global deployments. The latest figures show that 354,000 industrial robots have been installed in 2025 ... India installed almost 10,500 units in 2025 - up 15%, claiming sixth place worldwide, behind Germany. ... Between 2020-2025 annual installations grew by 27% on average per year (CAGR). | The Robot Report staff, '5 million robots now working in factories worldwide, reports IFR': The Robot Report on IFR World Robotics 2026: China installed 354,000 industrial robots in 2025 (59% of global deployments); India installed almost 10,500 (+15%), sixth worldwide. Quote: Annual installations grew by 20% year over year and now account for 59% of global deployments, it said. The Frankfurt, Germany-based organization found that 354,000 industrial robots were installed in 2025 ... India installed almost 10,500 units in 2025 – up 15%, claiming sixth place worldwide, behind Germany.",
+   "corroboration": "The Next Web (search-index only); IFR press release (y32) re-opened 1 Dec 2026 and contains the identical India sentence; eWEEK (opened) reports the same",
+   "limitations": "IFR is an industry body; ratio ~34x is computed here.; Trade-press restatement of IFR's own release; IFR figures are association statistics, not audited.",
    "in_script": true,
    "central": true,
    "evidence": [
@@ -563,63 +669,98 @@
      "kind": "primary",
      "access": "opened",
      "outlet": "International Federation of Robotics press release, 'Five Million Robots now Operate in Factories Globally'"
+    },
+    {
+     "url": "https://www.therobotreport.com/5-million-robots-now-working-factories-worldwide-ifr-reports/",
+     "date": "2026-09-24",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "The Robot Report staff, '5 million robots now working in factories worldwide, reports IFR'"
     }
    ]
   },
   {
-   "id": "c15",
-   "text": "China's CATL and BYD together held over 55% of global usage in 2025. — SNE Research: 2025 global EV battery usage 1,187 GWh (+31.7%); CATL 39.2% (464.7 GWh), BYD 16.4% (194.8 GWh).",
-   "status": "INDEPENDENTLY REPORTED",
+   "id": "c16",
+   "text": "China's CATL and BYD together held over 55% of global usage in 2025.",
+   "status": "CONFIRMED",
    "event_date": "2026-02-04",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "CnEVPost, reporting SNE Research: The global EV battery usage in 2025 reached 1,187 GWh, representing a year-on-year increase of 31.7%. ... [CATL] 39.2% 464.7 ... [BYD] 16.4% 194.8",
-   "corroboration": "Electrive (403, search-index only) reports the same",
-   "limitations": "EV batteries only (excludes storage); SNE is a private research firm.",
+   "supporting_evidence": "SNE Research press release, 'From Jan to Dec 2025, Global EV Battery Usage Posted 1,187GWh, a 31.7% YoY Growth': SNE Research primary release: 2025 global EV battery usage 1,187 GWh (+31.7%); CATL 464.7 GWh (+35.7%), BYD 194.8 GWh (+27.7%), i.e. about 39.2% and 16.4% shares (computed). Quote: From Jan to Dec 2025, the amount of energy held by batteries for electric vehicles (EV, PHEV, HEV) registered worldwide was approximately 1,187GWh ... China's CATL firmly maintained its position as the global leader, recording a battery usage of 464.7 GWh, a 35.7% increase compared to the same period last year. ... BYD ranked second globally, recording a battery usage of 194.8 GWh, a 27.7% increase compared to the previous year. | CnEVPost, reporting SNE Research: SNE Research: 2025 global EV battery usage 1,187 GWh (+31.7%); CATL 39.2% (464.7 GWh), BYD 16.4% (194.8 GWh). Quote: The global EV battery usage in 2025 reached 1,187 GWh, representing a year-on-year increase of 31.7%. ... [CATL] 39.2% 464.7 ... [BYD] 16.4% 194.8 | Nikkei Asia, republished by KrASIA, 'China's EV battery makers widen lead to over 70% global share': Nikkei Asia (via KrASIA): CATL led the global EV and hybrid battery market in 2025 with a 39.2% share by installed capacity, per SNE Research; six of the top ten were Chinese with 70.4% combined. Quote: CATL led the global market for EV and hybrid batteries in 2025 with a 39.2% share based on installed capacity, up one percentage point from 2024, according to South Korea’s SNE Research.",
+   "corroboration": "Nikkei Asia via KrASIA (opened, n16): CATL 39.2%; CnEVPost (y30): 39.2% / 16.4%; Electrive (403, search-index only) reports the same; SNE Research release opened directly (n15)",
+   "limitations": "Share percentages are in a chart not captured as text; 464.7/1,187 = 39.1-39.2% and 194.8/1,187 = 16.4% (computed). Covers EV, PHEV and HEV. Market-research estimate, not audited.; EV batteries only (excludes storage); SNE is a private research firm.; Restates SNE Research; does not give BYD's 16.4% explicitly (BYD 16.4% rests on SNE GWh figures plus CnEVPost).",
    "in_script": true,
    "central": true,
    "evidence": [
+    {
+     "url": "https://www.sneresearch.com/en/insight/release_view/586/page/0",
+     "date": "2026-02-04",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "SNE Research press release, 'From Jan to Dec 2025, Global EV Battery Usage Posted 1,187GWh, a 31.7% YoY Growth'"
+    },
     {
      "url": "https://cnevpost.com/2026/02/04/global-ev-battery-market-share-2025/",
      "date": "2026-02-04",
      "kind": "news",
      "access": "opened",
      "outlet": "CnEVPost, reporting SNE Research"
+    },
+    {
+     "url": "https://kr-asia.com/chinas-ev-battery-makers-widen-lead-to-over-70-global-share",
+     "date": "2026-03-25",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "Nikkei Asia, republished by KrASIA, 'China's EV battery makers widen lead to over 70% global share'"
     }
    ]
   },
   {
-   "id": "c16",
-   "text": "India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed. — India's ACC battery PLI (approved May 2021, Rs 18,100 crore, 50 GWh target): 40 GWh awarded; only 1 GWh installed (Ola Cell Technologies) as of 27 Mar 2026; no incentives disbursed (IEEFA/JMK via Down To Earth).",
+   "id": "c17",
+   "text": "India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.",
    "status": "CONFIRMED",
-   "event_date": "2026-03-27",
+   "event_date": "2026-03-24",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "Ministry of Heavy Industries, Rajya Sabha Unstarred Q.3908 answered 27.03.2026: approved in May 2021 with a total outlay of ₹18,100 crore to establish 50 GWh of domestic Advanced Chemistry Cell manufacturing capacity. Out of the total targeted capacity of 50 GWh, 40 GWh has been awarded to four beneficiary firms. ... TOTAL 40 1",
-   "corroboration": "Down To Earth (opened) on IEEFA/JMK report: 'as of October 2025, only 1.4 GWh has been commissioned within the stipulated timeline — entirely by Ola Electric' and 'no incentives have been disbursed so far'",
-   "limitations": "1 GWh (govt) vs 1.4 GWh (IEEFA) differ by date/method.",
+   "supporting_evidence": "Ministry of Heavy Industries, Lok Sabha Unstarred Question No. 5077 answered 24.03.2026: Lok Sabha Unstarred Q.5077 (answered 24 Mar 2026): ACC PLI approved May 2021, Rs 18,100 crore, 50 GWh target; 40 GWh awarded to four firms; installed capacity 1 GWh (Ola Cell Technologies), others 0; domestic demand still met largely through imports. Quote: Out of the total targeted capacity of 50 GWh, 40 GWh has been awarded to four beneficiary firms. ... 2. Ola Cell Technologies Pvt. Ltd. Yes 20 1 ... TOTAL 40 1 ... However, at present, the domestic demand continues to be met largely through imports. | Ministry of Heavy Industries, Rajya Sabha Unstarred Q.3908 answered 27.03.2026: India's ACC battery PLI (approved May 2021, Rs 18,100 crore, 50 GWh target): 40 GWh awarded; only 1 GWh installed (Ola Cell Technologies) as of 27 Mar 2026; no incentives disbursed (IEEFA/JMK via Down To Earth). Quote: approved in May 2021 with a total outlay of ₹18,100 crore to establish 50 GWh of domestic Advanced Chemistry Cell manufacturing capacity. Out of the total targeted capacity of 50 GWh, 40 GWh has been awarded to four beneficiary firms. ... TOTAL 40 1 | pv magazine India (Uma Gupta), 'Land acquisition completed for 40 GWh capacity awarded under PLI ACC scheme': pv magazine India: land acquired for all 40 GWh awarded under the ACC PLI, but only 1 GWh commissioned so far, by Ola Electric (50 GWh target, Rs 18,100 crore). Quote: While land acquisition has been completed for the awarded capacity, only 1 GWh has been commissioned so far, by Ola Electric.",
+   "corroboration": "pv magazine India 25 Mar 2026 (opened, n18); Rajya Sabha Q.3908 (y31) gives the same table; Down To Earth (opened) on IEEFA/JMK report: 'as of October 2025, only 1.4 GWh has been commissioned within the stipulated timeline — entirely by Ola Electric' and 'no incentives have been disbursed so far'; Lok Sabha Q.5077 (n17) and Rajya Sabha Q.3908 (y31)",
+   "limitations": "Same ministry as y31 (a second official answer, not independent). 'Installed' is the ministry's term; IEEFA reports 1.4 GWh commissioned by Oct 2025.; 1 GWh (govt) vs 1.4 GWh (IEEFA) differ by date/method.; Reports the ministry's parliamentary disclosure; not an independent site check.",
    "in_script": true,
    "central": true,
    "evidence": [
+    {
+     "url": "https://www.heavyindustries.gov.in/sites/default/files/2026-03/lsauq_5077.pdf",
+     "date": "2026-03-24",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Ministry of Heavy Industries, Lok Sabha Unstarred Question No. 5077 answered 24.03.2026"
+    },
     {
      "url": "https://www.heavyindustries.gov.in/sites/default/files/2026-03/rsauq3908.pdf",
      "date": "2026-03-27",
      "kind": "primary",
      "access": "opened",
      "outlet": "Ministry of Heavy Industries, Rajya Sabha Unstarred Q.3908 answered 27.03.2026"
+    },
+    {
+     "url": "https://www.pv-magazine-india.com/2026/03/25/land-acquisition-completed-for-40-gwh-capacity-awarded-under-pli-acc-scheme",
+     "date": "2026-03-25",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "pv magazine India (Uma Gupta), 'Land acquisition completed for 40 GWh capacity awarded under PLI ACC scheme'"
     }
    ]
   },
   {
-   "id": "c17",
-   "text": "China's SMIC produced a 7-nanometre chip without the most advanced lithography machines. — TechInsights found SMIC 7nm (N+2) in Huawei's Mate 60 Pro Kirin 9000s (Sept 2023), achieved without EUV lithography.",
+   "id": "c18",
+   "text": "In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines.",
    "status": "INDEPENDENTLY REPORTED",
    "event_date": "2023-09-04",
    "classification": "research finding",
    "independence": "independently verified",
-   "supporting_evidence": "TechInsights, 'TechInsights Finds SMIC 7nm (N+2) in Huawei Mate 60 Pro': “Discovering a Kirin chip using SMIC's 7nm (N+2) foundry process in the new Huawei Mate 60 Pro smartphone demonstrates the technical progress China's semiconductor industry has been able to make without EUV lithography tools,” said Dan Hutcheson, Vice Chair of TechInsights.",
-   "corroboration": "Bloomberg feature 4 Sep 2023 (search-index only)",
-   "limitations": "Yield/volume not public.",
+   "supporting_evidence": "TechInsights, 'TechInsights Finds SMIC 7nm (N+2) in Huawei Mate 60 Pro': TechInsights found SMIC 7nm (N+2) in Huawei's Mate 60 Pro Kirin 9000s (Sept 2023), achieved without EUV lithography. Quote: “Discovering a Kirin chip using SMIC's 7nm (N+2) foundry process in the new Huawei Mate 60 Pro smartphone demonstrates the technical progress China's semiconductor industry has been able to make without EUV lithography tools,” said Dan Hutcheson, Vice Chair of TechInsights. | PC Watch (Impress Watch), 'Huawei新スマホ「Mate 60 Pro」は中国製7nmプロセスのチップ。TechInsights分析': PC Watch (Impress, Japan) on TechInsights: the Kirin 9000s in Huawei's Mate 60 Pro is made by SMIC on its 7nm (N+2) process; die 107 mm2. Quote: 半導体分析専業の TechInsights は、カナダのオタワ研究所でHuaweiが中国国内で発売したスマートフォン「Mate 60 Pro」に搭載されているプロセッサ「Kirin 9000s」を分析したところ、中国のファウンドリSMICで製造された7nmプロセス(N+2)を採用していることが分かったという。",
+   "corroboration": "Bloomberg feature 4 Sep 2023 (search-index only); Translation: 'TechInsights analysed the Kirin 9000s ... and found it uses a 7nm process (N+2) manufactured by Chinese foundry SMIC.' The no-EUV point is TechInsights' own: its process-flow blog (opened, undated) says 'The SMIC 7nm (N+2) process is the first commercial use TechInsights has identified of the most-advanced logic process node without extreme ultraviolet (EUV)'. Bloomberg (403) commissioned the teardown.",
+   "limitations": "Yield/volume not public.; Second outlet reporting TechInsights' finding, not an independent teardown. PC Watch does not mention EUV; 'without EUV' rests on TechInsights alone (and on the fact that ASML EUV exports to China are banned).",
    "in_script": true,
    "central": true,
    "evidence": [
@@ -629,19 +770,26 @@
      "kind": "news",
      "access": "opened",
      "outlet": "TechInsights, 'TechInsights Finds SMIC 7nm (N+2) in Huawei Mate 60 Pro'"
+    },
+    {
+     "url": "https://pc.watch.impress.co.jp/docs/news/1528837.html",
+     "date": "2023-09-05",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "PC Watch (Impress Watch), 'Huawei新スマホ「Mate 60 Pro」は中国製7nmプロセスのチップ。TechInsights分析'"
     }
    ]
   },
   {
-   "id": "c18",
-   "text": "Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology. — India Semiconductor Mission: Tata Electronics-PSMC fab at Dholera approved 29 Feb 2024 (India's first commercial fab), 50,000 wafers/month planned.; Tata Dholera fab: commercial operations now expected mid-2028 (minister Vaishnaw, per Bloomberg), starting at 90nm rather than 28nm; Tata says plan is 55nm/90nm first, nodes 28-110nm.",
+   "id": "c19",
+   "text": "India approved its first commercial fab, Tata's plant in Dholera, in 2024.",
    "status": "INDEPENDENTLY REPORTED",
    "event_date": "2024-02-29",
-   "classification": "forecast",
+   "classification": "historical fact",
    "independence": "independently verified",
-   "supporting_evidence": "TechCrunch, 'India approves $15.2 billion in semiconductor investments...': the Indian cabinet approved the country's first semiconductor fab facility set up by the salt-to-software conglomerate Tata Group and Taiwan's Power Chip, which will be established in the Dholera region of Gujarat. The fab facility expects to have the capacity to produce 50,000 wafers per month | TrendForce, citing Bloomberg: While Tata had previously targeted commercial production by the end of 2026, India's Technology Minister Ashwini Vaishnaw said the Dholera fab is now expected to begin commercial operations in mid-2028, the report notes.",
-   "corroboration": "TelecomTalk/Lok Sabha 25 Mar 2026 (opened): Tata fab 'investment of Rs 91,526 crore'; Outlook Business (opened): 'Tata Electronics is expected to begin chip production at its Dholera fabrication plant with 90nm process technology before expanding to 28nm.'",
-   "limitations": "Capacity is a plan.; Bloomberg original not opened; target dates can move.",
+   "supporting_evidence": "TechCrunch, 'India approves $15.2 billion in semiconductor investments...': India Semiconductor Mission: Tata Electronics-PSMC fab at Dholera approved 29 Feb 2024 (India's first commercial fab), 50,000 wafers/month planned. Quote: the Indian cabinet approved the country's first semiconductor fab facility set up by the salt-to-software conglomerate Tata Group and Taiwan's Power Chip, which will be established in the Dholera region of Gujarat. The fab facility expects to have the capacity to produce 50,000 wafers per month | TrendForce, citing Bloomberg: Tata Dholera fab: commercial operations now expected mid-2028 (minister Vaishnaw, per Bloomberg), starting at 90nm rather than 28nm; Tata says plan is 55nm/90nm first, nodes 28-110nm. Quote: While Tata had previously targeted commercial production by the end of 2026, India's Technology Minister Ashwini Vaishnaw said the Dholera fab is now expected to begin commercial operations in mid-2028, the report notes. | Outlook Business Desk (curated by Anjali Pal), 'Tata Electronics to Start India's First Chip Fab With 90nm Technology': Outlook Business: Tata Electronics will start Dholera fab production with 90nm before expanding to 28nm; minister Ashwini Vaishnaw said the plant is expected to begin commercial production by mid-2028. Quote: Tata Electronics is preparing to begin semiconductor manufacturing at its upcoming fabrication plant in Dholera, Gujarat, using 90-nanometre (90nm) process technology before expanding to 28nm, ... However, Union Electronics and Information Technology Minister Ashwini Vaishnaw said this week that the Dholera plant is expected to begin commercial production by mid - 2028.",
+   "corroboration": "TelecomTalk/Lok Sabha 25 Mar 2026 (opened): Tata fab 'investment of Rs 91,526 crore'; Outlook Business (opened): 'Tata Electronics is expected to begin chip production at its Dholera fabrication plant with 90nm process technology before expanding to 28nm.'; TrendForce citing Bloomberg (y25); Electronics For You citing The Economic Times (opened) for 90nm and Tata's statement 'The plan has always been to start with 55nm and 90nm and move to 28nm'",
+   "limitations": "Capacity is a plan.; Bloomberg original not opened; target dates can move.; Desk report likely drawing on Bloomberg/ET; the minister's statement itself was not found in a PIB release. Tata says 55nm and 90nm were always the first phase, so 'downgrade' framing is disputed.",
    "in_script": true,
    "central": true,
    "evidence": [
@@ -658,22 +806,36 @@
      "kind": "news",
      "access": "opened",
      "outlet": "TrendForce, citing Bloomberg"
+    },
+    {
+     "url": "https://www.outlookbusiness.com/corporate/tata-electronics-to-start-indias-first-chip-fab-with-90nm-technology",
+     "date": "2026-07-17",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "Outlook Business Desk (curated by Anjali Pal), 'Tata Electronics to Start India's First Chip Fab With 90nm Technology'"
     }
    ]
   },
   {
-   "id": "c19",
-   "text": "Micron's packaging plant in Gujarat began commercial production in February 2026. — Micron's Sanand ATMP (assembly, test, marking, packaging) plant was inaugurated by PM Modi on 28 Feb 2026; commercial production commenced Feb 2026 (MoU June 2023).",
-   "status": "INDEPENDENTLY REPORTED",
+   "id": "c20",
+   "text": "Micron's chip packaging plant in Gujarat began commercial production in February 2026.",
+   "status": "CONFIRMED",
    "event_date": "2026-02-28",
    "classification": "demonstrated achievement",
    "independence": "independently verified",
-   "supporting_evidence": "Entrepreneur India, 'PM Narendra Modi Inaugurates Micron's Semiconductor Facility in Gujarat': the memorandum of understanding was signed in June 2023, groundbreaking followed in September 2023, pilot installation began in February 2024, and commercial production commenced in February 2026.",
-   "corroboration": "PIB 5 May 2026 (opened): two projects shipping commercially (not named)",
-   "limitations": "Packaging/test of memory, not chip fabrication.",
+   "supporting_evidence": "PM India (Prime Minister's Office), 'PM inaugurates Micron Technology's Semiconductor Assembly, Test and Packaging (ATMP) facility in Sanand, Gujarat': PMO: PM Modi inaugurated Micron's ATMP facility in Sanand on 28 Feb 2026, 'marking the commencement of commercial production'. Quote: Prime Minister Shri Narendra Modi, today inaugurated the Micron ATMP (Assembly, Test, Marking, and Packaging) facility in Sanand, Gujarat. This landmark event, marking the commencement of commercial production, signifies a historic milestone in India’s journey toward global technology leadership. | Entrepreneur India, 'PM Narendra Modi Inaugurates Micron's Semiconductor Facility in Gujarat': Micron's Sanand ATMP (assembly, test, marking, packaging) plant was inaugurated by PM Modi on 28 Feb 2026; commercial production commenced Feb 2026 (MoU June 2023). Quote: the memorandum of understanding was signed in June 2023, groundbreaking followed in September 2023, pilot installation began in February 2024, and commercial production commenced in February 2026.",
+   "corroboration": "Entrepreneur India (y27); PIB 5 May 2026 (opened): two projects shipping commercially (not named)",
+   "limitations": "Government statement; ATMP is assembly/test/packaging, not wafer fabrication. Micron's own newsroom release was not opened.; Packaging/test of memory, not chip fabrication.",
    "in_script": true,
    "central": true,
    "evidence": [
+    {
+     "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-micron-technologys-semiconductor-assembly-test-and-packaging-atmp-facility-in-sanandgujarat/",
+     "date": "2026-02-28",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "PM India (Prime Minister's Office), 'PM inaugurates Micron Technology's Semiconductor Assembly, Test and Packaging (ATMP) facility in Sanand, Gujarat'"
+    },
     {
      "url": "https://www.entrepreneur.com/en-in/news-and-trends/pm-narendra-modi-inaugurates-microns-semiconductor/503087",
      "date": "2026-02-28",
@@ -684,15 +846,15 @@
    ]
   },
   {
-   "id": "c20",
-   "text": "India's private companies now fund 45.2% of its research. — India's private industry share of GERD rose from 32.2% to 45.2% (2013-14 to 2023-24); private R&D Rs 1.27 lakh crore vs government Rs 1.18 lakh crore in 2023-24.",
+   "id": "c21",
+   "text": "In 2023 to 2024, India's private companies funded about 45% of its research.",
    "status": "INDEPENDENTLY REPORTED",
-   "event_date": "2026-07-31",
+   "event_date": "2024-03-31",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "ANI via The Tribune, 'Private sector leads India's R&D spending for first time...': Private sector R&D expenditure increased to Rs 1.27 lakh crore in 2023-24 from Rs 1.02 lakh crore in the previous year, while government sector spending rose to Rs 1.18 lakh crore from Rs 1.11 lakh crore.",
-   "corroboration": "Policy Edge (opened): 'Private Industry Share of GERD increased from 32.2% to 45.2%'",
-   "limitations": "Policy Edge notes the 'combined government sector' share is 48.2%; 'private leads' depends on how government sector is grouped.",
+   "supporting_evidence": "ANI via The Tribune, 'Private sector leads India's R&D spending for first time...': India's private industry share of GERD rose from 32.2% to 45.2% (2013-14 to 2023-24); private R&D Rs 1.27 lakh crore vs government Rs 1.18 lakh crore in 2023-24. Quote: Private sector R&D expenditure increased to Rs 1.27 lakh crore in 2023-24 from Rs 1.02 lakh crore in the previous year, while government sector spending rose to Rs 1.18 lakh crore from Rs 1.11 lakh crore. | Business Standard, Ashish Dhawan and Anisha Grover, 'India's R&D inflection moment' (opinion column): Business Standard column: DST figures show India's R&D investment crossed 0.84% of GDP in 2023-24, an all-time high; private sector share rose from 32% (2020-21) to 45%. Quote: The Department of Science and Technology just released figures showing India’s research & development (R&D) investment crossed 0.84 per cent of gross domestic product (GDP) in 2023-24, an all-time high that’s projected to go up further. ... The private sector’s share rose from 32 per cent in 2020-21 to 45 per cent in just three years.",
+   "corroboration": "Policy Edge (opened): 'Private Industry Share of GERD increased from 32.2% to 45.2%'; PIB 13 Aug 2026 (opened, n5) for 0.84%; The Policy Edge / Tribune (y16, y19) for 45.2%",
+   "limitations": "Policy Edge notes the 'combined government sector' share is 48.2%; 'private leads' depends on how government sector is grouped.; Opinion column by advocates for higher R&D spending, not a news report; rounds 45.2% to 45%. Does not give the 354 researchers-per-million figure (no new source found for it; remains Policy Edge only, y16).",
    "in_script": true,
    "central": true,
    "evidence": [
@@ -702,17 +864,24 @@
      "kind": "news",
      "access": "opened",
      "outlet": "ANI via The Tribune, 'Private sector leads India's R&D spending for first time...'"
+    },
+    {
+     "url": "https://www.business-standard.com/opinion/columns/india-s-r-d-inflection-moment-126083000775_1.html",
+     "date": "2026-08-30",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "Business Standard, Ashish Dhawan and Anisha Grover, 'India's R&D inflection moment' (opinion column)"
     }
    ]
   },
   {
-   "id": "c21",
-   "text": "A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. — Anusandhan National Research Foundation: Rs 50,000 crore over 2023-28; minister said Rs 36,000 crore (~80% per his words; ~72% arithmetically) is to come from non-government sources.",
+   "id": "c22",
+   "text": "A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources.",
    "status": "CONFIRMED",
    "event_date": "2023-08-09",
-   "classification": "forecast",
+   "classification": "announcement",
    "independence": "independently verified",
-   "supporting_evidence": "PIB 28 Jun 2023 (Cabinet) and PIB 9 Aug 2023 (Minister Jitendra Singh): “(It envisages spending of) Rs. 50,000 crore for five years, out of which Rs. 36,000 crore, almost 80%, is going to come from non-government sources, from industry & philanthropists, from domestic as well as outside sources,” he said.",
+   "supporting_evidence": "PIB 28 Jun 2023 (Cabinet) and PIB 9 Aug 2023 (Minister Jitendra Singh): Anusandhan National Research Foundation: Rs 50,000 crore over 2023-28; minister said Rs 36,000 crore (~80% per his words; ~72% arithmetically) is to come from non-government sources. Quote: “(It envisages spending of) Rs. 50,000 crore for five years, out of which Rs. 36,000 crore, almost 80%, is going to come from non-government sources, from industry & philanthropists, from domestic as well as outside sources,” he said.",
    "corroboration": "PIB PRID 1935892 (opened): 'total estimated cost of Rs. 50,000 crore during five years (2023-28)'",
    "limitations": "36,000/50,000 = 72%, not 80%; private contribution is a projection. Actual ANRF disbursals not verified.",
    "in_script": true,
@@ -728,18 +897,25 @@
    ]
   },
   {
-   "id": "c22",
-   "text": "the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour — [shared with reel_03 e21] As of 17 Feb 2026, 38,000+ high-end GPUs had been made available at Rs 65 per hour under IndiaAI; 20,000 more announced 'in the coming weeks'.",
+   "id": "c23",
+   "text": "the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour",
    "status": "CONFIRMED",
    "event_date": "2026-02-17",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "PIB backgrounder, '20,000 additional GPUs power India's next phase of AI leadership': Under the Mission, the existing 38,000 plus high-end GPUs have been made available at ₹ 65 per hour , lowering compute barriers for startups, researchers, students and public institutions. ... announced that India will expand its compute capacity beyond the existing 38,000 Graphics Processing Units (GPUs), with an additional 20,000 GPUs to be added in the coming weeks.",
-   "corroboration": "Lok Sabha reply 25 Mar 2026 via TelecomTalk (opened): 'more than 38 thousand GPUs ... onboarded'; Communications Today 22 Jul 2026 (opened): rates 'as low as Rs 65–92 an hour'",
-   "limitations": "'Made available' means onboarded via empanelled private providers, not government-owned; ₹65 is the lowest subsidised rate. Whether the extra 20,000 were added by Dec 2026 is NOT VERIFIED (a 45,081 portal figure for 2 Sep 2026 is search-index only).",
+   "supporting_evidence": "PIB Backgrounder, '20,000 additional GPUs power India's next phase of AI leadership' (Release ID 2229397): PIB backgrounder (re-opened 1 Dec 2026): the existing 38,000-plus high-end GPUs have been made available at Rs 65 per hour; 20,000 more announced for the coming weeks. Quote: Under the Mission, the existing 38,000 plus high-end GPUs have been made available at ₹ 65 per hour , lowering compute barriers for startups, researchers, students and public institutions. | PIB backgrounder, '20,000 additional GPUs power India's next phase of AI leadership': [shared with reel_03 e21] As of 17 Feb 2026, 38,000+ high-end GPUs had been made available at Rs 65 per hour under IndiaAI; 20,000 more announced 'in the coming weeks'. Quote: Under the Mission, the existing 38,000 plus high-end GPUs have been made available at ₹ 65 per hour , lowering compute barriers for startups, researchers, students and public institutions. ... announced that India will expand its compute capacity beyond the existing 38,000 Graphics Processing Units (GPUs), with an additional 20,000 GPUs to be added in the coming weeks.",
+   "corroboration": "Re-opening of the same primary as y12 (not new corroboration); TelecomTalk/Communications Today cited in y12; Lok Sabha reply 25 Mar 2026 via TelecomTalk (opened): 'more than 38 thousand GPUs ... onboarded'; Communications Today 22 Jul 2026 (opened): rates 'as low as Rs 65–92 an hour'",
+   "limitations": "Rs 65/hour is the lowest subsidised rate; GPUs are provided by empanelled private providers. Status of the extra 20,000 by Dec 2026 still NOT VERIFIED.; 'Made available' means onboarded via empanelled private providers, not government-owned; ₹65 is the lowest subsidised rate. Whether the extra 20,000 were added by Dec 2026 is NOT VERIFIED (a 45,081 portal figure for 2 Sep 2026 is search-index only).",
    "in_script": true,
    "central": true,
    "evidence": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+     "date": "2026-02-17",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "PIB Backgrounder, '20,000 additional GPUs power India's next phase of AI leadership' (Release ID 2229397)"
+    },
     {
      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
      "date": "2026-02-17",
@@ -750,37 +926,15 @@
    ]
   },
   {
-   "id": "c23",
-   "text": "Researchers and students received just 0.8% of that compute subsidy. — [shared with reel_03 e22] Uptake problem: Communications Today reports India's AI Mission 'can't find enough users' for its 38,000 GPUs; ThePrint (20 Oct 2026) reports 9 foundation-model builders received Rs 1,058 crore of Rs 1,275 crore committed compute subsidy, while researchers/students/fellows got Rs 10.14 crore (0.8%), and an official said 'there is not enough uptake of GPUs in India right now'.",
-   "status": "INDEPENDENTLY REPORTED",
-   "event_date": "2026-10-20",
-   "classification": "announcement",
-   "independence": "independently verified",
-   "supporting_evidence": "ThePrint, 'IndiaAI Mission: 9 model builders get Rs 1,058 cr of govt's compute subsidy, researchers only Rs 10 cr': Nine organisations building artificial intelligence foundation models have received Rs 1,058 crore of the Rs 1,275 crore the Centre has committed so far to subsidise computing power under the IndiaAI Mission. Researchers, students and fellows—for whom the scheme was also meant—have received Rs 10.14 crore between them, or 0.8 percent.",
-   "corroboration": "Communications Today 22 Jul 2026 (opened), headline '38,000 GPUs, one big problem: India's AI Mission can't find enough users'",
-   "limitations": "ThePrint's own analysis of portal allocation data; the uptake quote is from an unnamed official.",
-   "in_script": true,
-   "central": true,
-   "evidence": [
-    {
-     "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
-     "date": "2026-10-20",
-     "kind": "news",
-     "access": "opened",
-     "outlet": "ThePrint, 'IndiaAI Mission: 9 model builders get Rs 1,058 cr of govt's compute subsidy, researchers only Rs 10 cr'"
-    }
-   ]
-  },
-  {
    "id": "c24",
-   "text": "Of 217 unicorns co-founded by Indians, 156 are based outside India. — Hurun Global Unicorn Index 2026 (cutoff 1 Jan 2026): India 61 unicorns, 4th; Indians co-founded 217 unicorns worldwide, 156 of them based outside India; US 806 and China 381.",
+   "text": "Of 217 unicorns co-founded by Indians, 156 are based outside India.",
    "status": "INDEPENDENTLY REPORTED",
-   "event_date": "2026-06-26",
+   "event_date": "2026-06-25",
    "classification": "official statistic",
    "independence": "independently verified",
-   "supporting_evidence": "IANS (India figures); Vision IAS summary of Business Standard (US/China figures): India retained its position among the world's leading startup ecosystems with 61 unicorns, ranking fourth globally in the Hurun Global Unicorn Index 2026. ... Indians have co-founded 217 unicorns worldwide of which 156 are based outside India, including 142 in the United States (Vision IAS: 'The United States leads with 806 unicorns, followed by China with 381')",
-   "corroboration": "Vision IAS/Business Standard summary (opened, Tier 3) for China 381; SCMP (403)",
-   "limitations": "Hurun is a private list; counts differ from CB Insights (China 166 there per search-index). Valuation-based, not commercialisation quality.",
+   "supporting_evidence": "IANS (India figures); Vision IAS summary of Business Standard (US/China figures): Hurun Global Unicorn Index 2026 (cutoff 1 Jan 2026): India 61 unicorns, 4th; Indians co-founded 217 unicorns worldwide, 156 of them based outside India; US 806 and China 381. Quote: India retained its position among the world's leading startup ecosystems with 61 unicorns, ranking fourth globally in the Hurun Global Unicorn Index 2026. ... Indians have co-founded 217 unicorns worldwide of which 156 are based outside India, including 142 in the United States (Vision IAS: 'The United States leads with 806 unicorns, followed by China with 381') | Deccan Herald (Uma Kannan), 'Five startups cross $1 billion valuation mark in H1 2026, says Tracxn': Deccan Herald: per Hurun Global Unicorn Index 2026, Indians co-founded 217 unicorns, 156 abroad (142 in the USA) and 61 in India, together valued at $599 billion; UK (70) overtook India (61) for third. Quote: The UK, with 70 unicorns, overtook India (61 unicorns) for third place. Indians co-founded 217 unicorns - 156 are abroad, led by 142 in the USA , and 61 in India— together valued at $599 billion, according to the report.",
+   "corroboration": "Vision IAS/Business Standard summary (opened, Tier 3) for China 381; SCMP (403); IANS (y36); Hurun's own release not opened (hurun.net index page opened but release text not found)",
+   "limitations": "Hurun is a private list; counts differ from CB Insights (China 166 there per search-index). Valuation-based, not commercialisation quality.; Restates Hurun's report; Hurun is a private list with its own valuation method.",
    "in_script": true,
    "central": true,
    "evidence": [
@@ -790,6 +944,13 @@
      "kind": "news",
      "access": "opened",
      "outlet": "IANS (India figures); Vision IAS summary of Business Standard (US/China figures)"
+    },
+    {
+     "url": "https://www.deccanherald.com/business/five-startups-cross-1-billion-valuation-mark-in-h1-2026-says-tracxn-4052265",
+     "date": "2026-06-25",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "Deccan Herald (Uma Kannan), 'Five startups cross $1 billion valuation mark in H1 2026, says Tracxn'"
     }
    ]
   }
@@ -806,23 +967,23 @@
   "framework": "V9",
   "kind": "youtube",
   "payoff": "Directly answers the opening paradox in the closing lines: talent is real, but leadership needs the whole chain.",
-  "hook_promise": "The central question is posed in the first 30 seconds and answered only in the final chapter.",
+  "hook_promise": "The central question is posed in the first thirty seconds and answered only in the closing lines.",
   "payoff_decided_before_hook": true,
   "layers": {
    "pattern_interruption": {
     "sentences": [
      1
     ],
-    "how": "Opens on a proud, verified fact that immediately sets up a contradiction, not a generic 'India vs China' intro.",
+    "how": "Opens on a proud, precisely qualified fact that immediately sets up a contradiction, not a generic 'India vs China' intro.",
     "text": [
-     "India has the world's second-largest AI talent pool."
+     "Outside China, India's AI talent pool trails only America's."
     ]
    },
    "bold_claim": {
     "sentences": [
      5
     ],
-    "how": "A bold, defensible proposition that the video tests with data rather than slogans.",
+    "how": "A bold, defensible proposition that the video then tests with data rather than slogans.",
     "text": [
      "If talent were enough, India would already lead."
     ],
@@ -836,7 +997,7 @@
     ],
     "how": "Authority from Stanford, national statistics offices, WIPO, IFR and the World Bank throughout.",
     "text": [
-     "Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America."
+     "Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025."
     ],
     "claims": [
      "c2"
@@ -845,24 +1006,23 @@
    "numerical_specificity": {
     "sentences": [
      14,
-     30,
-     31
+     28
     ],
     "how": "Every chapter turns on paired, dated numbers that make the gap concrete.",
     "text": [
      "China spent 2.80% of its GDP on research and development in 2025.",
-     "In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500."
+     "In 2025, China installed 354,000 industrial robots, 59% of the world total."
     ],
     "claims": [
-     "c7",
-     "c14"
+     "c8",
+     "c15"
     ]
    },
    "curiosity_gap": {
     "sentences": [
      6
     ],
-    "how": "The central question is posed in the first 30 seconds and answered only in the final chapter.",
+    "how": "The central question is posed in the first thirty seconds and answered only in the closing lines.",
     "text": [
      "Why doesn't engineering talent automatically become technological leadership?"
     ]
@@ -878,106 +1038,103 @@
    },
    "ambition": {
     "sentences": [
-     66
+     60
     ],
-    "how": "The ambition is explicit: India building its own frontier-level technology, with DeepSeek as the benchmark.",
+    "how": "The ambition is explicit: India building its own frontier technology, with DeepSeek as the benchmark.",
     "text": [
      "If those numbers move, India's own DeepSeek becomes far more likely."
     ]
    },
    "impossible_challenge": {
     "sentences": [
-     26,
-     38
+     24,
+     35
     ],
     "how": "Shows the real difficulty: institutions, fabs and factories take years to build, not just ideas.",
     "text": [
-     "Ideas are arriving faster than the system can process them.",
-     "Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology."
+     "Ideas are arriving faster than the system can approve them.",
+     "India approved its first commercial fab, Tata's plant in Dholera, in 2024."
     ]
    },
    "conflict_stakes": {
     "sentences": [
-     28,
-     29
+     26
     ],
-    "how": "Stakes: who converts research into products captures the industries and jobs that follow.",
+    "how": "Stakes: whoever converts research into products captures the industries and jobs that follow.",
     "text": [
-     "In 2024, China made 28% of the world's manufacturing output. India made 3%."
+     "In 2024, China made 28% of the world's manufacturing output."
     ]
    },
    "mechanism": {
     "sentences": [
-     55,
-     56,
-     57,
-     58,
-     59
+     9,
+     49
     ],
-    "how": "Explains the actual mechanism of technological leadership as a chain, plus DeepSeek's mixture-of-experts mechanism.",
+    "how": "Explains the mechanism of technological leadership as a chain, plus DeepSeek's mixture-of-experts mechanism.",
     "text": [
-     "Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home."
+     "Because talent is only the first link in a chain.",
+     "Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts."
     ]
    },
    "unexpected_revelation": {
     "sentences": [
-     47,
-     60
+     23,
+     54
     ],
-    "how": "Overlooked findings that reframe the debate: the chips exist, but the links that use and keep talent are weak.",
+    "how": "Overlooked findings that reframe the debate: approvals collapsed while filings soared, and Indian founders build abroad.",
     "text": [
-     "Researchers and students received just 0.8% of that compute subsidy.",
+     "But India's patent office granted only 19,872 patents that year, down from 64,941.",
      "Of 217 unicorns co-founded by Indians, 156 are based outside India."
     ]
    },
    "verified_result": {
     "sentences": [
-     24,
-     40
+     22,
+     37
     ],
-    "how": "States what India has actually achieved, separately from targets such as Dholera's 2028 date.",
+    "how": "States what India has actually achieved, separately from plans such as the Dholera fab.",
     "text": [
-     "Micron's packaging plant in Gujarat began commercial production in February 2026.",
+     "Micron's chip packaging plant in Gujarat began commercial production in February 2026.",
      "In 2025, Indian applicants filed 105,163 patent applications, up 37.5%."
     ],
     "claims": [
-     "c11",
-     "c19"
+     "c12",
+     "c20"
     ]
    },
    "future_prediction": {
     "sentences": [
-     62,
-     63,
-     64,
-     65,
-     66
+     56,
+     60
     ],
-    "how": "Four measurable milestones and a conditional prediction, with no invented dates for success.",
+    "how": "Four measurable milestones and a conditional prediction, with no invented dates.",
     "text": [
      "If those numbers move, India's own DeepSeek becomes far more likely.",
-     "Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers?"
+     "Does India's research spending rise in the next official statistics?"
     ]
    },
    "payoff": {
     "sentences": [
-     67,
-     68,
-     69
+     61,
+     62,
+     63
     ],
     "how": "Directly answers the opening paradox in the closing lines: talent is real, but leadership needs the whole chain.",
     "text": [
-     "That is the real answer. China built every link. India has the strongest first link, and the others are under construction."
+     "That is the real answer.",
+     "China built every link.",
+     "India has a strong first link, and the others are under construction."
     ]
    },
    "follower_conversion": {
     "sentences": [
-     70,
-     71
+     64,
+     65
     ],
     "how": "The subscribe line is earned by a specific tracking promise and a clear editorial identity.",
     "text": [
-     "I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want."
+     "I'll keep tracking those numbers, from the sources, not the slogans.",
+     "Subscribe if that's the India-China story you want."
     ]
    }
   },
@@ -991,7 +1148,7 @@
   },
   "curiosity_renewals": [
    {
-    "sentence": 3,
+    "sentence": 2,
     "type": "contradiction"
    },
    {
@@ -1008,67 +1165,75 @@
    },
    {
     "sentence": 12,
-    "type": "turning point"
+    "type": "surprising number"
    },
    {
     "sentence": 14,
-    "type": "surprising number"
-   },
-   {
-    "sentence": 17,
-    "type": "surprising number"
-   },
-   {
-    "sentence": 19,
-    "type": "surprising number"
-   },
-   {
-    "sentence": 21,
-    "type": "turning point"
-   },
-   {
-    "sentence": 23,
-    "type": "result that challenges expectations"
-   },
-   {
-    "sentence": 25,
     "type": "meaningful consequence"
    },
    {
-    "sentence": 27,
-    "type": "surprising number"
-   },
-   {
-    "sentence": 29,
-    "type": "surprising number"
-   },
-   {
-    "sentence": 31,
-    "type": "meaningful consequence"
-   },
-   {
-    "sentence": 33,
-    "type": "turning point"
-   },
-   {
-    "sentence": 35,
+    "sentence": 16,
     "type": "unexpected obstacle"
    },
    {
-    "sentence": 38,
-    "type": "result that challenges expectations"
+    "sentence": 18,
+    "type": "contradiction"
    },
    {
-    "sentence": 41,
+    "sentence": 20,
     "type": "turning point"
    },
    {
-    "sentence": 44,
+    "sentence": 22,
+    "type": "mechanism reveal"
+   },
+   {
+    "sentence": 24,
+    "type": "result that challenges expectations"
+   },
+   {
+    "sentence": 26,
+    "type": "surprising number"
+   },
+   {
+    "sentence": 28,
+    "type": "meaningful consequence"
+   },
+   {
+    "sentence": 31,
+    "type": "unexpected obstacle"
+   },
+   {
+    "sentence": 33,
     "type": "contradiction"
+   },
+   {
+    "sentence": 35,
+    "type": "turning point"
+   },
+   {
+    "sentence": 38,
+    "type": "mechanism reveal"
+   },
+   {
+    "sentence": 41,
+    "type": "result that challenges expectations"
+   },
+   {
+    "sentence": 44,
+    "type": "surprising number"
    },
    {
     "sentence": 47,
     "type": "meaningful consequence"
+   },
+   {
+    "sentence": 50,
+    "type": "unexpected obstacle"
+   },
+   {
+    "sentence": 53,
+    "type": "contradiction"
    }
   ],
   "next_loop": {
@@ -1078,18 +1243,18 @@
   "counterarguments": [
    {
     "objection": "India can leapfrog with talent and cheap compute without matching China's research budget.",
-    "evidence": "DeepSeek's own report excludes prior research from its $5.6M figure, and India's subsidised GPUs reached researchers and students at only a sliver of the subsidy (ThePrint), so compute alone has not produced labs."
+    "evidence": "DeepSeek's own report excludes prior research from its $5.6M figure; India's subsidised GPU pool is real, but the script notes a pool of chips is not the same as funded research teams."
    },
    {
     "objection": "Comparing national statistics is unfair because the series and years differ.",
-    "evidence": "The script names the years, notes the nine-month overlap for R&D intensity, and avoids engineering-graduate counts that lack a primary source."
+    "evidence": "The script names the years, uses China's revised 2023 figure, avoids researcher-density figures from mismatched series, and omits engineering-graduate counts that lack a primary source."
    }
   ],
   "return_reason": "The subscribe line is earned by a specific tracking promise and a clear editorial identity.",
   "gates": {
    "uniqueness": {
     "pass": true,
-    "evidence": "The chain framing (\"Because talent is only the first link in a chain.\") and the 0.8% subsidy finding make this distinct from typical India-China rankings."
+    "evidence": "The chain framing (\"Because talent is only the first link in a chain.\") and the patent-approval collapse make this distinct from typical India-China rankings."
    },
    "curiosity_continuity": {
     "pass": true,
@@ -1097,11 +1262,11 @@
    },
    "proof_before_prediction": {
     "pass": true,
-    "evidence": "Seven chapters of dated evidence precede the conditional future: \"If those numbers move, India's own DeepSeek becomes far more likely.\" Targets such as Dholera's mid-2028 date are labelled as expectations."
+    "evidence": "Seven chapters of dated evidence precede the conditional \"If those numbers move, India's own DeepSeek becomes far more likely.\""
    },
    "hook_payoff_alignment": {
     "pass": true,
-    "evidence": "The opening talent paradox is resolved by \"China built every link. India has the strongest first link, and the others are under construction.\" in the closing lines"
+    "evidence": "The opening talent paradox is resolved in the closing lines: \"China built every link.\" and India's strong first link."
    },
    "audience_loyalty": {
     "pass": true,
@@ -1109,7 +1274,7 @@
    },
    "professional_storytelling": {
     "pass": true,
-    "evidence": "Varied rhythm, paired comparisons spoken slowly, fair treatment of both countries (\"China has limits too.\"), about 737 spoken words estimated at just under six minutes."
+    "evidence": "Varied rhythm, paired comparisons spoken slowly, fair treatment of both countries (\"China has limits too.\"), 705 spoken words estimated at about five and a half minutes."
    }
   },
   "research_brief": {
@@ -1144,93 +1309,93 @@
   "revision_log": [
    {
     "weakness": "first draft failed the project checker",
-    "change": "v2 (new script after re-verification of every figure)"
+    "change": "v3 (re-sourced: Stanford excludes China, China 2023 revised to 2.58%; single-source claims removed: researchers per million, 0.8% subsidy, Dholera 2028)"
    }
   ],
   "spoken_review": "Written review, not an audio test; durations are estimates.",
   "spoken_review_method": "written review",
   "limitations": [
-   "India's 0.84% R&D share (FY2023-24) and researcher density (354 per million) come from secondary copies of DST data (PDF 404) and are a revised series; China's 2,107 is the UNESCO/World Bank series, so the researcher comparison mixes sources",
-   "Stanford AI Index and Hurun unicorn figures were seen via ThePrint and secondary reports",
-   "WIPO 2026 figures came via press copies (WIPO page 403)",
-   "stats.gov.cn was unreachable; China's R&D figures come via official-press copies",
-   "Engineering-graduate counts are omitted: no primary source found",
-   "SMIC's 7nm finding dates from 2023 (TechInsights)"
+   "Stanford's talent ranking excludes China (Zeki data identifies talent outside China); the script says 'outside China'",
+   "India's 0.84% comes from DST figures via a Government of India parliamentary reply; the DST PDF itself returned 404",
+   "China's 2023 R&D intensity was revised to 2.58% by NBS; earlier copies say 2.65%",
+   "Removed for single sourcing: researchers per million (India), the 0.8% compute-subsidy share, Dholera's mid-2028 date",
+   "CATL and BYD shares are computed from SNE Research's GWh figures",
+   "Hurun unicorn figures via press (Hurun release not found)"
   ],
   "window_mode": "last_24h",
   "window_note": "Creator-assigned backlog topic: exempt from the 24-hour discovery window, not from verification."
  },
  "youtube_title": "India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race",
  "thumbnail_headline": "TALENT ISN'T ENOUGH",
- "description": "India has the world's second-largest pool of AI authors and inventors, and the largest net outflow of AI talent. This documentary follows the chain from talent to leadership, link by link, using dated, sourced numbers: research spending (China 2.80% of GDP in 2025; India 0.84% in 2023-24), researchers per million, papers, patents and India's patent backlog, manufacturing share, industrial robots, EV batteries, chips (SMIC 7nm, Tata Dholera now expected mid-2028, Micron Sanand), the IndiaAI Mission's GPUs and who actually uses them, and DeepSeek's real cost footnote. No slogans, no national superiority claims: where each country is strong, where each is limited, and the milestones that will show whether the gap closes. Sources: DeepSeek-V3 technical report, NBS/MOST China, DST India (via published summaries), World Bank, NSF, WIPO, IFR World Robotics 2026, SNE Research, PIB, ThePrint, Stanford AI Index 2026, Hurun.",
+ "description": "India has the world's second-largest pool of AI authors and inventors, and the largest net outflow of AI talent. This documentary follows the chain from talent to leadership, link by link, using dated, sourced numbers: research spending (China 2.80% of GDP in 2025 and a revised 2.58% in 2023; India 0.84% in 2023-24), papers, patents and India's patent backlog, manufacturing share, industrial robots, EV batteries, chips (SMIC 7nm, Tata Dholera approved but not yet producing, Micron Sanand), the IndiaAI Mission's GPUs, and DeepSeek's real cost footnote. No slogans, no national superiority claims: where each country is strong, where each is limited, and the milestones that will show whether the gap closes. Sources: DeepSeek-V3 technical report, NBS/MOST China, DST India (via published summaries), World Bank, NSF, WIPO, IFR World Robotics 2026, SNE Research, PIB, ThePrint, Stanford AI Index 2026, Hurun.",
  "chapters": [
   {
    "title": "Opening: the talent paradox",
    "time": "00:00",
-   "script": "India has the world's second-largest AI talent pool. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?",
+   "script": "Outside China, India's AI talent pool trails only America's. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025. It also recorded something else: one of the largest net outflows of AI talent it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?",
    "recording_guidance": "Proud half-smile on 'second only to America', thoughtful frown on 'largest net outflow'; hold eye contact on the question.",
    "loop": "If talent is not enough, what is missing?"
   },
   {
    "title": "DeepSeek's hidden ingredient",
-   "time": "00:33",
+   "time": "00:31",
    "script": "Start with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.",
    "recording_guidance": "Investigative; slow on the parameter numbers; emphasise 'hidden ingredient'.",
    "loop": "How big is that hidden ingredient?"
   },
   {
    "title": "Research money and people",
-   "time": "01:10",
-   "script": "Here's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's science department reports 0.84% for 2023 to 2024. Even with China's 2023 figure, that's over three times India's share. People follow the money. China has about 2,107 researchers per million people. India has 354. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but a quarter of China.",
+   "time": "01:09",
+   "script": "Here's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's government reports 0.84% for 2023 to 2024. Even China's revised 2023 figure, 2.58%, is over three times India's share. The output follows the money. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but about a quarter of China.",
    "recording_guidance": "Authoritative and slow on every comparison pair; brief pause after 'People follow the money.'",
    "loop": "But Indian inventors are accelerating, so why the gap?"
   },
   {
    "title": "The patent surge and the backlog",
-   "time": "02:01",
-   "script": "Now the surprising part. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941, while pending applications rose to about 362,000. Ideas are arriving faster than the system can process them.",
+   "time": "01:54",
+   "script": "Now the surprising part. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941. Ideas are arriving faster than the system can approve them.",
    "recording_guidance": "Surprised on the 37.5% growth, reflective on the backlog line.",
    "loop": "Ideas are not the only bottleneck; factories are next."
   },
   {
    "title": "The factory floor: manufacturing, robots, batteries",
-   "time": "02:34",
+   "time": "02:22",
    "script": "Then comes the factory floor, where research becomes power. In 2024, China made 28% of the world's manufacturing output. India made 3%. In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. In electric vehicle batteries, China's CATL and BYD together held over 55% of global usage in 2025. India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.",
    "recording_guidance": "Brisker through manufacturing, robots and batteries; serious on the one-gigawatt line.",
    "loop": "Chips tell the same story, with one real bright spot."
   },
   {
    "title": "Chips: SMIC, Dholera and Micron",
-   "time": "03:17",
-   "script": "Chips tell the same story. China's SMIC produced a 7-nanometre chip without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology. Still, progress is real. Micron's packaging plant in Gujarat began commercial production in February 2026.",
+   "time": "03:05",
+   "script": "Chips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.",
    "recording_guidance": "Investigative on SMIC and Dholera; subtle smile on 'Still, progress is real.'",
    "loop": "So is India simply behind?"
   },
   {
    "title": "India's strengths, and the 0.8% catch",
-   "time": "03:48",
-   "script": "So is India simply behind? Not exactly. India's private companies now fund 45.2% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But here's the catch. Researchers and students received just 0.8% of that compute subsidy. The chips exist. The labs using them don't yet.",
+   "time": "03:32",
+   "script": "So is India simply behind? Not exactly. In 2023 to 2024, India's private companies funded about 45% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But a pool of chips is not the same as research teams using them.",
    "recording_guidance": "Curious, then lower voice on 'But here's the catch.'",
-   "loop": "Is China's path guaranteed?"
+   "loop": "Is China's path certain?"
   },
   {
    "title": "China's limits",
-   "time": "04:28",
+   "time": "04:07",
    "script": "China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.",
    "recording_guidance": "Even, fair tone; no triumphalism.",
    "loop": "Back to the central question."
   },
   {
    "title": "The answer: talent is the first link",
-   "time": "04:43",
+   "time": "04:21",
    "script": "So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.",
    "recording_guidance": "Reflective, then controlled intensity on 'China built every link.'",
    "loop": "The milestones that will show if the gap closes."
   },
   {
    "title": "Milestones to watch",
-   "time": "05:11",
-   "script": "The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has the strongest first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.",
+   "time": "04:50",
+   "script": "The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent office clear its backlog? Do the GPUs reach research teams? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has a strong first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.",
    "recording_guidance": "Authoritative on the four questions; inspired on the conditional; warm close.",
    "loop": "Tracked from the sources, not the slogans."
   }

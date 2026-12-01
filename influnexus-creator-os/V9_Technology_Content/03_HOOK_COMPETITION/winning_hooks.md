@@ -81,7 +81,7 @@ Rejected despite their totals:
 
 ## YOUTUBE VIDEO 2: India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race
 
-**Winning hook (Contradiction, 70/80):** "India has the world's second-largest AI talent pool."
+**Winning hook (Contradiction, 70/80):** "Outside China, India's AI talent pool trails only America's."
 
 Why it won: Top acceptable hook (70/80): a verified, surprising contradiction setup (second-largest AI talent pool, per Stanford) that is instantly clear and leads straight into the central question, which the chain answer pays off. It edges the 'if talent were enough' line (68/80), which appears later as the question itself.
 

@@ -413,10 +413,10 @@ RECORDING APPROVAL REPORT
 - **Central narrative question:** Could Musk's biggest technological impact be changing what humanity can afford to build beyond Earth?
 - **Winning opening hook:** "In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag."
 - **Event / period:** 2001-2026 (latest: Starship ship catch 14 Nov 2026; NASA Artemis update Nov 2026)
-- **Exact expanded spoken word count:** 741 (written: 695)
+- **Exact expanded spoken word count:** 737 (written: 691)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 24.4 s
-- **Estimated recording duration:** about 353.7 s (331.0-380.1 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 24.1 s
+- **Estimated recording duration:** about 351.7 s (329.1-377.9 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
@@ -429,11 +429,11 @@ Musk has said raw materials are only about 2% of a rocket's price. Imagine scrap
 
 So what did reuse change? A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720. That's roughly twenty times cheaper. One caution: that's a list price, not SpaceX's internal cost. But the direction is clear, and it's verified.
 
-Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But the booster from that flight was lost, and no caught ship has flown again yet.
+Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But the booster from that flight was lost, and I found no record of a caught ship flying again.
 
 The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.
 
-Then comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. Engineers point to the hard part. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer estimates an orbital data centre would cost more than three times one on Earth. Musk says SpaceX already manages heat across thousands of satellites. For now, it's a proposal.
+Then comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. Engineers point to the hard part. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer's estimates put an orbital data centre at two to three times the cost of one on Earth. For now, it's a proposal.
 
 So, back to the question. Has Musk changed what humanity can afford to build beyond Earth? For launch, yes. Reuse made orbit roughly twenty times cheaper, and that's on the record. For everything beyond launch, not yet. Moon cities, Mars and orbital computers depend on three unproven numbers. Does a caught Starship fly again? Does refuelling in orbit work at scale? And what does a kilogram to orbit really cost? If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy. If not, his legacy is the one already proven: the rocket that comes back. I'll track those three numbers flight by flight, with the sources on screen. If you want evidence before hype, subscribe.
 ```
@@ -457,9 +457,9 @@ So, back to the question. Has Musk changed what humanity can afford to build bey
 - 01:17 The mechanism: bringing the booster back
 - 02:07 The verified result: twenty times cheaper
 - 02:37 Starship: full reuse, so far
-- 03:24 The invisible obstacle: refuelling, the Moon and Mars
-- 04:09 Data centres in orbit: the heat problem
-- 04:54 The answer, and the three numbers to watch
+- 03:26 The invisible obstacle: refuelling, the Moon and Mars
+- 04:11 Data centres in orbit: the heat problem
+- 04:52 The answer, and the three numbers to watch
 
 ### YouTube description
 
@@ -473,29 +473,66 @@ Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him
 
 - [WIRED, Chris Anderson, 'Elon Musk's Mission to Mars' (Q&A), UNT web archive copy of wired.com/2012/10/ff-elon-musk-qa/all](https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all) — 2012-10-21; Tier 1; verified achievement; opened directly
 - [Physics Today news item 'SpaceX rocket reaches orbit after fourth attempt' (reprinting SpaceX statement + editorial)](https://physicstoday.aip.org/news/spacex-rocket-reaches-orbit-after-fourth-attempt) — 2008-09-29; Tier 2; verified achievement; opened directly
+- [SpaceX (Space Exploration Technologies Corp.), Form S-1/A registration statement, SEC EDGAR accession 0001628280-26-040364 (filed 3 Jun 2026)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) — 2026-06-03; Tier 1; company-reported achievement; opened directly
+- [SpaceX website (spacex.com), page meta description](https://www.spacex.com/vehicles/falcon-1/) — 2026-12-01; Tier 1; company-reported achievement; opened directly
 - [Space.com, 'SpaceX Successfully Launches Falcon 1 Rocket Into Orbit'](https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html) — 2008-09-29; Tier 2; verified achievement; opened directly
+- [NASA, 'Commercial Orbital Transportation Services: A New Era in Spaceflight', NASA/SP-2014-617](https://www.nasa.gov/sites/default/files/files/SP-2014-617.pdf) — 2014-05-19; Tier 1; verified achievement; opened directly
+- [TechCrunch (Michael Arrington), 'SpaceX Falcon 1 Makes History This Evening: Earth Orbit Achieved On Fourth Attempt'](https://techcrunch.com/2008/09/29/spacex-falcon-1-makes-history-this-evening) — 2008-09-29; Tier 2; verified achievement; opened directly
+- [CBS News / 60 Minutes, 'Tesla and SpaceX: Elon Musk's industrial empire' (Scott Pelley)](https://www.cbsnews.com/news/tesla-and-spacex-elon-musks-industrial-empire/) — 2014-03-30; Tier 2; verified achievement; opened directly
 - [Space.com (Brian Berger) on CBS 60 Minutes interview, 'Why SpaceX's Elon Musk Says 2008 Was His Worst Year Ever'](https://www.space.com/25355-elon-musk-60-minutes-interview.html) — 2014-04-03; Tier 2; company-reported achievement; opened directly
+- [CBS News / 60 Minutes, 'Tesla and SpaceX: Elon Musk's industrial empire' (Scott Pelley; broadcaster's own transcript)](https://www.cbsnews.com/news/tesla-and-spacex-elon-musks-industrial-empire/) — 2014-03-30; Tier 1; company-reported achievement; opened directly
 - [Space.com, 'SpaceX Successfully Launches Falcon 1 Rocket Into Orbit'](https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html) — 2008-09-29; Tier 2; verified achievement; opened directly
+- [FAA Office of Commercial Space Transportation, '2009 U.S. Commercial Space Transportation Developments & Concepts'](https://www.faa.gov/about/office_org/headquarters_offices/ast/media/Developments%20and%20Concepts%20January%202009.pdf) — 2009-01-21; Tier 1; verified achievement; opened directly
+- [SpaceX (Space Exploration Technologies Corp.), Form S-1/A registration statement, SEC EDGAR accession 0001628280-26-040364 (filed 3 Jun 2026)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) — 2026-06-03; Tier 1; company-reported achievement; opened directly
+- [TechCrunch (Michael Arrington), 'SpaceX Falcon 1 Makes History This Evening: Earth Orbit Achieved On Fourth Attempt'](https://techcrunch.com/2008/09/29/spacex-falcon-1-makes-history-this-evening) — 2008-09-29; Tier 2; verified achievement; opened directly
+- [Discover Magazine, Bad Astronomy blog (Phil Plait), 'Space X makes it to space!'](https://www.discovermagazine.com/the-sciences/space-x-makes-it-to-space) — 2008-09-29; Tier 2; verified achievement; opened directly
 - [Space.com, 'NASA Taps SpaceX, Orbital Sciences to Haul Cargo to Space Station'](https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html) — 2008-12-23; Tier 2; verified achievement; opened directly
+- [NASA Office of Inspector General, IG-13-016, 'Commercial Cargo: NASA's Management of Commercial Orbital Transportation Services and ISS Commercial Resupply Contracts'](https://oig.nasa.gov/docs/IG-13-016.pdf) — 2013-06-13; Tier 1; verified achievement; opened directly
+- [NASA, 'Commercial Orbital Transportation Services: A New Era in Spaceflight', NASA/SP-2014-617](https://www.nasa.gov/sites/default/files/files/SP-2014-617.pdf) — 2014-05-19; Tier 1; verified achievement; opened directly
+- [SatNews, 'Billions Of Bucks For SpaceX + Orbital From NASA For ISS Services To Be Rendered'](https://satnews.com/2008/12/23/billions-of-bucks-for-spacex-orbital-from-nasa-for-iss-services-to-be-rendered/) — 2008-12-23; Tier 2; verified achievement; opened directly
 - [WIRED Q&A (archive)](https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all) — 2012-10-21; Tier 1; company-reported achievement; opened directly
 - [Space.com, 'Wow! SpaceX Lands Orbital Rocket Successfully in Historic First'](https://www.space.com/31420-spacex-rocket-landing-success.html) — 2015-12-21; Tier 2; verified achievement; opened directly
+- [The Verge (Loren Grush), Falcon 9 ORBCOMM-2 landing report](https://www.theverge.com/2015/12/21/10640306/spacex-elon-musk-rocket-landing-success) — 2015-12-21; Tier 2; verified achievement; opened directly
+- [SpaceX (Space Exploration Technologies Corp.), Form S-1/A registration statement, SEC EDGAR accession 0001628280-26-040364 (filed 3 Jun 2026)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) — 2026-06-03; Tier 1; company-reported achievement; opened directly
 - [Space.com, 'Used SpaceX Rocket Launches Satellite, Then Lands in Historic 1st Reflight'](https://www.space.com/36291-spacex-used-rocket-launch-landing-success.html) — 2017-03-30; Tier 2; verified achievement; opened directly
+- [The Verge (Loren Grush), SES-10 booster reflight report](https://www.theverge.com/2017/3/30/15117096/spacex-launch-reusable-rocket-success-falcon-9-landing) — 2017-03-30; Tier 2; verified achievement; opened directly
+- [SpaceX (Space Exploration Technologies Corp.), Form S-1/A registration statement, SEC EDGAR accession 0001628280-26-040364 (filed 3 Jun 2026)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) — 2026-06-03; Tier 1; company-reported achievement; opened directly
 - [Space.com (Mike Wall), 'SpaceX sets rocket-reuse record on 100th Falcon 9 launch of the year'](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches) — 2026-08-25; Tier 2; verified achievement; opened directly
+- [BGR, 'SpaceX Just Proved Rocket Reuse Works Better Than Anyone Expected'](https://www.bgr.com/2273946/spacex-falcon-9-rocket-booster-reuse-37th-time/) — 2026-10-05; Tier 2; verified achievement; opened directly
 - [Space.com, same 37th-flight article](https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches) — 2026-08-25; Tier 2; verified achievement; opened directly
+- [SpaceX (Space Exploration Technologies Corp.), Form S-1/A registration statement, SEC EDGAR accession 0001628280-26-040364 (filed 3 Jun 2026)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) — 2026-06-03; Tier 1; company-reported achievement; opened directly
+- [Jalopnik, 'SpaceX Was Over Half Of All Orbital Rocket Launches Worldwide In 2025'](https://www.jalopnik.com/2067687/spacex-half-orbital-rocket-launches-2025/) — 2026-01-05; Tier 2; verified achievement; opened directly
 - [NASA Ames, Harry W. Jones, 'The Recent Large Reduction in Space Launch Cost', ICES-2018-81 (NTRS 20200001093)](https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf) — 2018-07-08; Tier 1; verified achievement; opened directly
+- [NASA Ames, Harry W. Jones, 'The Recent Large Reduction in Space Launch Cost', ICES-2018-81 (NTRS 20200001093), re-opened 1 Dec 2026](https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf) — 2018-07-08; Tier 1; verified achievement; opened directly
 - [TechCrunch, 'The SpaceX IPO filing is filled with AI bets, Starship dreams, and Elon Musk at the center'](https://techcrunch.com/2026/05/20/the-spacex-ipo-filing-ai-bets-starship-dreams-elon-musk/) — 2026-05-20; Tier 2; engineering target; opened directly
+- [SpaceX (Space Exploration Technologies Corp.), Form S-1/A registration statement, SEC EDGAR accession 0001628280-26-040364 (filed 3 Jun 2026)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) — 2026-06-03; Tier 1; engineering target; opened directly
 - [Scientific American (syndicating Space.com, Mike Wall), 'SpaceX catches a falling Starship...'](https://www.scientificamerican.com/article/spacex-catches-a-falling-starship-a-first-in-spaceflight-history/) — 2024-10-13; Tier 2; verified achievement; opened directly
+- [Associated Press (Marcia Dunn) via PBS NewsHour, 'In engineering feat by SpaceX, mechanical arms catch Starship booster back at its launch pad'](https://www.pbs.org/newshour/science/in-engineering-feat-by-spacex-mechanical-arms-catch-starship-booster-back-at-its-launch-pad) — 2024-10-13; Tier 2; verified achievement; opened directly
+- [SpaceX (Space Exploration Technologies Corp.), Form S-1/A registration statement, SEC EDGAR accession 0001628280-26-040364 (filed 3 Jun 2026)](https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm) — 2026-06-03; Tier 1; company-reported achievement; opened directly
 - [OPB/NPR, 'SpaceX's Starship launches on first orbital mission from Texas'](https://www.opb.org/article/2026/09/28/spacexs-starship-launches-on-first-orbital-mission-from-texas/) — 2026-09-28; Tier 2; prototype; opened directly
+- [Al Jazeera (staff, AP and Reuters), 'SpaceX's showpiece Starship rocket reaches orbit for first time'](https://www.aljazeera.com/news/2026/9/28/spacexs-showpiece-starship-rocket-reaches-orbit-for-first-time) — 2026-09-28; Tier 2; verified achievement; opened directly
+- [SpacePolicyOnline (Marcia Smith), 'Starship IFT-15 is in Orbit — Will it be "Caught" When It Returns to Earth?'](https://spacepolicyonline.com/?p=91790) — 2026-11-13; Tier 2; verified achievement; opened directly
 - [Space.com (Mike Wall), 'The view from the tower: Watch Starship come in for chopsticks catch'](https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video) — 2026-11-19; Tier 2; prototype; opened directly
+- [Al Jazeera (AP and Reuters), 'SpaceX's Starship captured by launchpad arms in dramatic first'](https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first) — 2026-11-15; Tier 2; verified achievement; opened directly
+- [Interesting Engineering (Aamir Khollam), 'SpaceX catches Starship after blistering 17,000 mph orbital return in historic first'](https://interestingengineering.com/space/spacex-starship-ship-42-first-upper-stage-catch) — 2026-11-14; Tier 2; verified achievement; opened directly
+- [SpacePolicyOnline (Marcia Smith), 'Starship IFT-15 is in Orbit — Will it be "Caught" When It Returns to Earth?' (updated 14 Nov 2026)](https://spacepolicyonline.com/?p=91790) — 2026-11-13; Tier 2; verified achievement; opened directly
 - [AP (Marcia Dunn) via Anchorage Daily News, 'SpaceX's Starship soars into orbit after booster explosion prevents an unprecedented double catch'](https://www.adn.com/nation-world/2026/11/13/spacexs-starship-soars-into-orbit-after-booster-explosion-prevents-an-unprecedented-double-catch/) — 2026-11-14; Tier 2; engineering target; opened directly
 - [NASA OIG IG-26-004](https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf) — 2026-03-10; Tier 1; engineering target; opened directly
 - [NASA Office of Inspector General, IG-26-004 'NASA's Management of the Human Landing System Contracts'](https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf) — 2026-03-10; Tier 1; engineering target; opened directly
 - [NASA, 'NASA Shares Plans to Accelerate Artemis Return to Moon'](https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/) — 2026-11-04; Tier 1; future proposal; opened directly
 - [NBC News, 'In a reversal, SpaceX prioritizes city on the moon over Mars project, Musk says'](https://www.nbcnews.com/science/space/spacex-prioritizes-moon-before-mars-musk-says-rcna258168) — 2026-02-09; Tier 2; future proposal; opened directly
+- [Elon Musk, post on X (@elonmusk), status 2020640004628742577](https://x.com/elonmusk/status/2020640004628742577) — 2026-02-08; Tier 1; future proposal; opened directly
+- [Reuters via BNN Bloomberg, 'SpaceX prioritizes lunar "self-growing city" over Mars project, Musk says'](https://www.bnnbloomberg.ca/business/2026/02/09/spacex-prioritizes-lunar-self-growing-city-over-mars-project-musk-says/) — 2026-02-09; Tier 2; future proposal; opened directly
+- [Scientific American (Claire Cameron), 'Elon Musk says SpaceX will prioritize a city on the moon instead of a colony on Mars'](https://www.scientificamerican.com/article/elon-musk-says-spacex-to-prioritize-landing-on-the-moon-instead-of-mars-city/) — 2026-02-09; Tier 2; future proposal; opened directly
 - [Scientific American, 'SpaceX plans to launch one million satellites to power orbital AI data centers'](https://www.scientificamerican.com/article/spacex-plans-to-launch-one-million-satellites-to-power-orbital-ai-data/) — 2026-02-02; Tier 2; future proposal; opened directly
+- [FCC Space Bureau Public Notice DA 26-113, 'Space Bureau Accepts for Filing SpaceX's Application for Orbital Data Centers' (ICFS File No. SAT-LOA-20260108-00016)](https://docs.fcc.gov/public/attachments/DA-26-113A1.txt) — 2026-02-04; Tier 1; future proposal; opened directly
+- [GeekWire (Alan Boyle), 'SpaceX seeks go-ahead from the FCC to put up to a million data center satellites in orbit'](https://www.geekwire.com/2026/spacex-fcc-million-data-center-satellites/) — 2026-01-31; Tier 2; future proposal; opened directly
+- [The Register (Brandon Vigliarolo), 'SpaceX wants to fill Earth orbit with a million datacenter satellites'](https://www.theregister.com/2026/02/05/spacex_1m_satellite_datacenter/) — 2026-02-05; Tier 2; future proposal; opened directly
 - [Astronomy magazine, 'AI outgrows Earth' (August 2026 issue)](https://www.astronomy.com/science/ai-outgrows-earth/) — 2026-08-12; Tier 2; research hypothesis; opened directly
+- [Boeing / NASA, 'Active Thermal Control System (ATCS) Overview' (hosted on nasa.gov)](https://www.nasa.gov/pdf/473486main_iss_atcs_overview.pdf) — 2006-11-21; Tier 1; verified achievement; opened directly
 - [Astronomy magazine, 'AI outgrows Earth'](https://www.astronomy.com/science/ai-outgrows-earth/) — 2026-08-12; Tier 2; research hypothesis; opened directly
-- [Tom's Hardware, 'SpaceX details its AI1 compute satellite' (quoting SpaceNews, March 2026)](https://www.tomshardware.com/uk/tech-industry/spacex-details-its-ai1-compute-satellite) — 2026-06-09; Tier 2; company-reported achievement; opened directly
+- [Andrew McCalip, 'Economics of Orbital vs Terrestrial Data Centers' (personal web page, interactive model)](https://andrewmccalip.com/space-datacenters) — 2026-12-01; Tier 1; research hypothesis; opened directly
+- [IEEE Spectrum, 'How Stupid Would It Be to Put Data Centers in Space?'](https://spectrum.ieee.org/orbital-data-centers) — 2026-02-26; Tier 2; research hypothesis; opened directly
 
 ### Certification
 
@@ -504,21 +541,21 @@ RECORDING APPROVAL REPORT
 - Topic: Elon Musk's technological ambitions beyond Mars: what humanity can afford to build beyond Earth
 - Script version: v3 (two length revisions: 969 → 779 → 740 spoken words)
 - Research completed: yes — `01_RESEARCH/youtube_01_elon_musk.md`
-- Primary sources verified (opened): 6 (e1, e16, e23, e24, e25, e8)
-- Independent verification status: 19 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e3, e30, e34, e35, e38, e4, e5, e6, e7). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
+- Primary sources verified (opened): 24 (e1, e16, e23, e24, e25, e8, n1, n10, n11, n14, n16, n18, n20, n21, n23, n29, n32, n35, n36, n39, n4, n40, n5, n8)
+- Independent verification status: 38 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e3, e30, e34, e35, e4, e5, e6, e7, n12, n13, n15, n17, n19, n22, n24, n25, n26, n27, n28, n3, n30, n31, n33, n34, n37, n6, n7, n9). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 695
-- Expanded spoken word count: 741
+- Written word count: 691
+- Expanded spoken word count: 737
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 24.4 s (2 cued pauses, 67 sentence breaks)
-- Estimated recording duration: about 353.7 s (range 331.0-380.1 s; estimate, not measured)
+- Estimated pause duration: 24.1 s (2 cued pauses, 66 sentence breaks)
+- Estimated recording duration: about 351.7 s (range 329.1-377.9 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session
-- Final status: **BLOCKED — project checker: verification: c3 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: SpaceX was founded in 2002. — SpaceX was founded in 2002.; project checker: verification: c4 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. — Falcon 1's first three launches failed: March 2006 (fuel leak and fire), March 20/21 2007 (second stage roll control, ~300 km), Aug 2 2008 (stage collision).; project checker: verification: c5 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Musk later said a fourth failure would have been game over. — Musk: SpaceX had virtually no money in 2008; a fourth failure would have been 'game over'.**
+- Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session; Musk's heat-rejection reply (21 Mar 2026 presentation) was single-sourced and removed; The orbital data-centre cost ratio is given as two to three times because the engineer's own calculator now shows about 2.1x while IEEE Spectrum reported about 3x; 'No caught ship has flown again' rests on finding no report of one
+- Final status: **BLOCKED — project checker: verification: c16 (high-risk) is MEDIUM (3 independent reputable reports: al jazeera (staff, ap and reuters), 'spacex's showpiece starship rocket reaches orbit for first time', opb/npr, 'spacex's starship launches on first orbital mission from texas', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?'); needs MEDIUM-HIGH: In September 2026, Starship reached orbit for the first time.; project checker: verification: c17 (high-risk) is MEDIUM (4 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: On November 14, 2026, the tower caught the ship itself, a world first.; project checker: verification: c18 (high-risk) is MEDIUM (5 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', ap (marcia dunn) via anchorage daily news, 'spacex's starship soars into orbit after booster explosion prevents an unprecedented double catch', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: But the booster from that flight was lost, and I found no record of a caught ship flying again.**
 
 ---
 
@@ -528,35 +565,35 @@ RECORDING APPROVAL REPORT
 - **Alternative titles:** India vs China: The Chain That Turns Engineers into Technology Leaders | The 0.8% Problem: What India Must Learn from China and DeepSeek
 - **Thumbnail text:** TALENT ISN'T ENOUGH
 - **Central narrative question:** Why doesn't engineering talent automatically become technological leadership?
-- **Winning opening hook:** "India has the world's second-largest AI talent pool."
+- **Winning opening hook:** "Outside China, India's AI talent pool trails only America's."
 - **Event / period:** Data years 2022-2026; latest: China R&D communique 16 Oct 2026, ThePrint 20 Oct 2026, WIPO 18 Nov 2026
-- **Exact expanded spoken word count:** 738 (written: 624)
+- **Exact expanded spoken word count:** 698 (written: 594)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 25.5 s
-- **Estimated recording duration:** about 353.5 s (330.9-379.7 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 23.4 s
+- **Estimated recording duration:** about 333.6 s (312.2-358.4 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-India has the world's second-largest AI talent pool. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
+Outside China, India's AI talent pool trails only America's. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025. It also recorded something else: one of the largest net outflows of AI talent it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
 
 Start with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.
 
-Here's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's science department reports 0.84% for 2023 to 2024. Even with China's 2023 figure, that's over three times India's share. People follow the money. China has about 2,107 researchers per million people. India has 354. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but a quarter of China.
+Here's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's government reports 0.84% for 2023 to 2024. Even China's revised 2023 figure, 2.58%, is over three times India's share. The output follows the money. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but about a quarter of China.
 
-Now the surprising part. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941, while pending applications rose to about 362,000. Ideas are arriving faster than the system can process them.
+Now the surprising part. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941. Ideas are arriving faster than the system can approve them.
 
 Then comes the factory floor, where research becomes power. In 2024, China made 28% of the world's manufacturing output. India made 3%. In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. In electric vehicle batteries, China's CATL and BYD together held over 55% of global usage in 2025. India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.
 
-Chips tell the same story. China's SMIC produced a 7-nanometre chip without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology. Still, progress is real. Micron's packaging plant in Gujarat began commercial production in February 2026.
+Chips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.
 
-So is India simply behind? Not exactly. India's private companies now fund 45.2% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But here's the catch. Researchers and students received just 0.8% of that compute subsidy. The chips exist. The labs using them don't yet.
+So is India simply behind? Not exactly. In 2023 to 2024, India's private companies funded about 45% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But a pool of chips is not the same as research teams using them.
 
 China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.
 
 So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.
 
-The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has the strongest first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
+The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent office clear its backlog? Do the GPUs reach research teams? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has a strong first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
 ```
 
 ### Vocal guidance
@@ -574,19 +611,19 @@ The milestones to watch are measurable. Does India's research spending rise in t
 ### Chapter timestamps (estimated from word position)
 
 - 00:00 Opening: the talent paradox
-- 00:33 DeepSeek's hidden ingredient
-- 01:10 Research money and people
-- 02:01 The patent surge and the backlog
-- 02:34 The factory floor: manufacturing, robots, batteries
-- 03:17 Chips: SMIC, Dholera and Micron
-- 03:48 India's strengths, and the 0.8% catch
-- 04:28 China's limits
-- 04:43 The answer: talent is the first link
-- 05:11 Milestones to watch
+- 00:31 DeepSeek's hidden ingredient
+- 01:09 Research money and people
+- 01:54 The patent surge and the backlog
+- 02:22 The factory floor: manufacturing, robots, batteries
+- 03:05 Chips: SMIC, Dholera and Micron
+- 03:32 India's strengths, and the 0.8% catch
+- 04:07 China's limits
+- 04:21 The answer: talent is the first link
+- 04:50 Milestones to watch
 
 ### YouTube description
 
-India has the world's second-largest pool of AI authors and inventors, and the largest net outflow of AI talent. This documentary follows the chain from talent to leadership, link by link, using dated, sourced numbers: research spending (China 2.80% of GDP in 2025; India 0.84% in 2023-24), researchers per million, papers, patents and India's patent backlog, manufacturing share, industrial robots, EV batteries, chips (SMIC 7nm, Tata Dholera now expected mid-2028, Micron Sanand), the IndiaAI Mission's GPUs and who actually uses them, and DeepSeek's real cost footnote. No slogans, no national superiority claims: where each country is strong, where each is limited, and the milestones that will show whether the gap closes. Sources: DeepSeek-V3 technical report, NBS/MOST China, DST India (via published summaries), World Bank, NSF, WIPO, IFR World Robotics 2026, SNE Research, PIB, ThePrint, Stanford AI Index 2026, Hurun.
+India has the world's second-largest pool of AI authors and inventors, and the largest net outflow of AI talent. This documentary follows the chain from talent to leadership, link by link, using dated, sourced numbers: research spending (China 2.80% of GDP in 2025 and a revised 2.58% in 2023; India 0.84% in 2023-24), papers, patents and India's patent backlog, manufacturing share, industrial robots, EV batteries, chips (SMIC 7nm, Tata Dholera approved but not yet producing, Micron Sanand), the IndiaAI Mission's GPUs, and DeepSeek's real cost footnote. No slogans, no national superiority claims: where each country is strong, where each is limited, and the milestones that will show whether the gap closes. Sources: DeepSeek-V3 technical report, NBS/MOST China, DST India (via published summaries), World Bank, NSF, WIPO, IFR World Robotics 2026, SNE Research, PIB, ThePrint, Stanford AI Index 2026, Hurun.
 
 ### Hashtags
 
@@ -594,54 +631,72 @@ India has the world's second-largest pool of AI authors and inventors, and the l
 
 ### Sources
 
-- [DeepSeek-V3 Technical Report, section 1 and Table 1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
+- [Stanford HAI, AI Index Report 2026, Chapter 1 'Research and Development' (PDF), section 1.8 AI Authors and Inventors](https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf) — 2026-04-13; Tier 1; verified achievement; opened directly
 - [ThePrint (20 Oct 2026), citing Stanford AI Index 2026](https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/) — 2026-10-20; Tier 2; verified achievement; opened directly
+- [ETV Bharat Tech Team, 'India Holds World's 2nd Largest AI Talent Pool, But Much Of It Is Leaving For Better Opportunities'](https://www.etvbharat.com/en/technology/india-holds-worlds-2nd-largest-ai-talent-pool-but-much-of-it-is-leaving-for-better-opportunities-enn26041702530) — 2026-04-17; Tier 2; verified achievement; opened directly
 - [ChinaTalk, 'Deepseek: The Quiet Giant Leading China's AI Race' (translation of 36Kr/An Yong interview)](https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas) — 2024-11-27; Tier 1; company-reported achievement; opened directly
 - [DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437)](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
+- [TechCrunch (Kyle Wiggers), 'DeepSeek's new AI model appears to be one of the best 'open' challengers yet'](https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/) — 2024-12-26; Tier 2; company-reported achievement; opened directly
+- [NVIDIA NeMo AutoModel docs, model coverage page 'DeepSeek-V3'](https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V3) — 2026-12-01; Tier 2; company-reported achievement; opened directly
+- [DeepSeek-V3 Technical Report, section 1 and Table 1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
+- [National Bureau of Statistics of China (English), 'Statistical Communiqué on National Expenditures on Science and Technology in 2025'](https://www.stats.gov.cn/english/PressRelease/202610/t20261019_1965621.html) — 2026-10-16; Tier 1; verified achievement; opened directly
 - [NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release)](https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html) — 2026-10-16; Tier 1; verified achievement; opened directly
+- [PIB (Ministry of Science & Technology), 'Parliament Question: Innovation Ecosystem', Release ID 2298884](https://pib.gov.in/PressReleasePage.aspx?PRID=2298884) — 2026-08-13; Tier 1; verified achievement; opened directly
 - [The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply](https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084) — 2026-08-05; Tier 2; verified achievement; opened directly
-- [Computed from e24 and e25](https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm) — 2026-08-05; Tier 1; verified achievement; opened directly
-- [World Bank Open Data API, 'Researchers in R&D (per million people)'](https://api.worldbank.org/v2/country/CHN;IND/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=4) — 2023-12-31; Tier 1; verified achievement; opened directly
-- [The Policy Edge, summary of DST 'R&D Statistics at a Glance 2025-26'](https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084) — 2026-08-05; Tier 2; verified achievement; opened directly
+- [Business Standard, Ashish Dhawan and Anisha Grover, 'India's R&D inflection moment' (opinion column)](https://www.business-standard.com/opinion/columns/india-s-r-d-inflection-moment-126083000775_1.html) — 2026-08-30; Tier 2; verified achievement; opened directly
+- [National Bureau of Statistics of China (English), 'Statistical Communiqué on National Expenditures on Science and Technology in 2024'](https://www.stats.gov.cn/english/PressRelease/202510/t20251010_1961462.html) — 2025-09-29; Tier 1; verified achievement; opened directly
 - [NSF NCSES, Science and Engineering Indicators 2024, 'Publication Output' Table PBS-1](https://ncses.nsf.gov/pubs/nsb202333/publication-output-by-region-country-or-economy-and-by-scientific-field) — 2023-12-11; Tier 1; verified achievement; opened directly
+- [WIPO Media Center press release PR/2026/962, 'World Intellectual Property Indicators: Global Patent and Trademark Filings Hit Record High; India Crosses 100,000 Annual Patent Application Mark'](https://www.wipo.int/pressroom/en/articles/2026/article_0017.html) — 2026-11-18; Tier 1; verified achievement; opened directly
 - [Xinhua via People's Daily Online, 'Global patent filings hit record high in 2025, China leads: WIPO'](https://en.people.cn/n3/2026/1119/c90000-20520801.html) — 2026-11-18; Tier 2; verified achievement; opened directly
+- [WIPO, World Intellectual Property Indicators 2026 (full report PDF, WIPO pub 941)](https://www.wipo.int/edocs/pubdocs/en/wipo-pub-941-2026-en-world-intellectual-property-indicators-2026.pdf) — 2026-11-18; Tier 1; verified achievement; opened directly
+- [WIPO, Intellectual property statistical country profile: India (PDF)](https://www.wipo.int/edocs/statistics-country-profile/en/in.pdf) — 2026-11-18; Tier 1; verified achievement; opened directly
 - [The Policy Edge, 'WIPO: More Indians Seek Patents, but India's Patent Office Grants Fewer as Applications Pile Up'](https://www.policyedge.in/p/wipo-more-indians-seek-patents-but-indias-patent-office-grants-fewer-as-applications-pile-up) — 2026-11-19; Tier 2; verified achievement; opened directly
 - [World Bank Open Data API, NV.IND.MANF.CD (computed shares)](https://api.worldbank.org/v2/country/CHN;IND;WLD/indicator/NV.IND.MANF.CD?format=json&mrv=4) — 2024-12-31; Tier 1; verified achievement; opened directly
+- [International Business Times UK (Bernadette B. Tixon), 'China Tightens Its Grip on Global Manufacturing as US Share Slides to 17%'](https://www.ibtimes.co.uk/chinas-manufacturing-dominance-global-shift-1810921) — 2026-07-27; Tier 2; verified achievement; opened directly
 - [International Federation of Robotics press release, 'Five Million Robots now Operate in Factories Globally'](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally) — 2026-09-24; Tier 1; verified achievement; opened directly
+- [The Robot Report staff, '5 million robots now working in factories worldwide, reports IFR'](https://www.therobotreport.com/5-million-robots-now-working-factories-worldwide-ifr-reports/) — 2026-09-24; Tier 2; verified achievement; opened directly
+- [SNE Research press release, 'From Jan to Dec 2025, Global EV Battery Usage Posted 1,187GWh, a 31.7% YoY Growth'](https://www.sneresearch.com/en/insight/release_view/586/page/0) — 2026-02-04; Tier 1; verified achievement; opened directly
 - [CnEVPost, reporting SNE Research](https://cnevpost.com/2026/02/04/global-ev-battery-market-share-2025/) — 2026-02-04; Tier 2; verified achievement; opened directly
+- [Nikkei Asia, republished by KrASIA, 'China's EV battery makers widen lead to over 70% global share'](https://kr-asia.com/chinas-ev-battery-makers-widen-lead-to-over-70-global-share) — 2026-03-25; Tier 2; verified achievement; opened directly
+- [Ministry of Heavy Industries, Lok Sabha Unstarred Question No. 5077 answered 24.03.2026](https://www.heavyindustries.gov.in/sites/default/files/2026-03/lsauq_5077.pdf) — 2026-03-24; Tier 1; commercial deployment; opened directly
 - [Ministry of Heavy Industries, Rajya Sabha Unstarred Q.3908 answered 27.03.2026](https://www.heavyindustries.gov.in/sites/default/files/2026-03/rsauq3908.pdf) — 2026-03-27; Tier 1; commercial deployment; opened directly
+- [pv magazine India (Uma Gupta), 'Land acquisition completed for 40 GWh capacity awarded under PLI ACC scheme'](https://www.pv-magazine-india.com/2026/03/25/land-acquisition-completed-for-40-gwh-capacity-awarded-under-pli-acc-scheme) — 2026-03-25; Tier 2; commercial deployment; opened directly
 - [TechInsights, 'TechInsights Finds SMIC 7nm (N+2) in Huawei Mate 60 Pro'](https://www.techinsights.com/blog/techinsights-finds-smic-7nm-n2-huawei-mate-60-pro) — 2023-09-04; Tier 2; verified achievement; opened directly
+- [PC Watch (Impress Watch), 'Huawei新スマホ「Mate 60 Pro」は中国製7nmプロセスのチップ。TechInsights分析'](https://pc.watch.impress.co.jp/docs/news/1528837.html) — 2023-09-05; Tier 2; verified achievement; opened directly
 - [TechCrunch, 'India approves $15.2 billion in semiconductor investments...'](https://techcrunch.com/2024/02/29/india-semiconductor-investments-fab-facility/) — 2024-02-29; Tier 2; future proposal; opened directly
 - [TrendForce, citing Bloomberg](https://www.trendforce.com/news/2026/07/20/news-tatas-india-fab-reportedly-to-launch-at-90nm-instead-of-28nm-commercial-production-delayed-to-mid-2028/) — 2026-07-20; Tier 2; engineering target; opened directly
+- [Outlook Business Desk (curated by Anjali Pal), 'Tata Electronics to Start India's First Chip Fab With 90nm Technology'](https://www.outlookbusiness.com/corporate/tata-electronics-to-start-indias-first-chip-fab-with-90nm-technology) — 2026-07-17; Tier 2; commercial deployment; opened directly
+- [PM India (Prime Minister's Office), 'PM inaugurates Micron Technology's Semiconductor Assembly, Test and Packaging (ATMP) facility in Sanand, Gujarat'](https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-micron-technologys-semiconductor-assembly-test-and-packaging-atmp-facility-in-sanandgujarat/) — 2026-02-28; Tier 1; commercial deployment; opened directly
 - [Entrepreneur India, 'PM Narendra Modi Inaugurates Micron's Semiconductor Facility in Gujarat'](https://www.entrepreneur.com/en-in/news-and-trends/pm-narendra-modi-inaugurates-microns-semiconductor/503087) — 2026-02-28; Tier 2; commercial deployment; opened directly
 - [ANI via The Tribune, 'Private sector leads India's R&D spending for first time...'](https://www.tribuneindia.com/news/business/private-sector-leads-indias-rd-spending-for-first-time-as-total-investment-reaches-rs-2-45-lakh-crore-in-fy24/) — 2026-07-31; Tier 2; verified achievement; opened directly
 - [PIB 28 Jun 2023 (Cabinet) and PIB 9 Aug 2023 (Minister Jitendra Singh)](https://pib.gov.in/PressReleasePage.aspx?PRID=1947230) — 2023-08-09; Tier 1; future proposal; opened directly
+- [PIB Backgrounder, '20,000 additional GPUs power India's next phase of AI leadership' (Release ID 2229397)](https://pib.gov.in/PressReleasePage.aspx?PRID=2229397) — 2026-02-17; Tier 1; commercial deployment; opened directly
 - [PIB backgrounder, '20,000 additional GPUs power India's next phase of AI leadership'](https://pib.gov.in/PressReleasePage.aspx?PRID=2229397) — 2026-02-17; Tier 1; commercial deployment; opened directly
-- [ThePrint, 'IndiaAI Mission: 9 model builders get Rs 1,058 cr of govt's compute subsidy, researchers only Rs 10 cr'](https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/) — 2026-10-20; Tier 2; verified achievement; opened directly
 - [IANS (India figures); Vision IAS summary of Business Standard (US/China figures)](https://ianslive.in/india-4th-in-hurun-global-list-with-61-unicorns--20260626121623) — 2026-06-26; Tier 2; verified achievement; opened directly
+- [Deccan Herald (Uma Kannan), 'Five startups cross $1 billion valuation mark in H1 2026, says Tracxn'](https://www.deccanherald.com/business/five-startups-cross-1-billion-valuation-mark-in-h1-2026-says-tracxn-4052265) — 2026-06-25; Tier 2; verified achievement; opened directly
 
 ### Certification
 
 RECORDING APPROVAL REPORT
 
 - Topic: India versus China: the real engineering and technology race, and why talent alone doesn't produce leadership
-- Script version: v2 (new script after re-verification of every figure)
+- Script version: v3 (re-sourced: Stanford excludes China, China 2023 revised to 2.58%; single-source claims removed: researchers per million, 0.8% subsidy, Dholera 2028)
 - Research completed: yes — `01_RESEARCH/youtube_02_india_china.md`
-- Primary sources verified (opened): 12 (y1, y10, y12, y15, y2, y20, y31, y32, y33, y34, y5, y8)
-- Independent verification status: 13 independent Tier-2 source(s) opened (y13, y16, y19, y21, y22, y24, y25, y27, y29, y30, y36, y37, y9). Independent and official datasets (World Bank, NSF, IFR, WIPO, SNE Research, TechInsights, Stanford AI Index) carry the comparisons; no figure comes from a company promoting itself except DeepSeek's own cost note, which is attributed.
+- Primary sources verified (opened): 21 (n1, n10, n11, n15, n17, n21, n23, n5, n7, n8, n9, y1, y12, y2, y20, y31, y32, y33, y34, y5, y8)
+- Independent verification status: 22 independent Tier-2 source(s) opened (n12, n14, n16, n18, n19, n2, n20, n22, n3, n4, n6, y19, y21, y22, y24, y25, y27, y29, y30, y36, y37, y9). Independent and official datasets (World Bank, NSF, IFR, WIPO, SNE Research, TechInsights, Stanford AI Index) carry the comparisons; no figure comes from a company promoting itself except DeepSeek's own cost note, which is attributed.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 624
-- Expanded spoken word count: 738
+- Written word count: 594
+- Expanded spoken word count: 698
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 25.5 s (2 cued pauses, 70 sentence breaks)
-- Estimated recording duration: about 353.5 s (range 330.9-379.7 s; estimate, not measured)
+- Estimated pause duration: 23.4 s (2 cued pauses, 64 sentence breaks)
+- Estimated recording duration: about 333.6 s (range 312.2-358.4 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: India's 0.84% R&D share (FY2023-24) and researcher density (354 per million) come from secondary copies of DST data (PDF 404) and are a revised series; China's 2,107 is the UNESCO/World Bank series, so the researcher comparison mixes sources; Stanford AI Index and Hurun unicorn figures were seen via ThePrint and secondary reports; WIPO 2026 figures came via press copies (WIPO page 403); stats.gov.cn was unreachable; China's R&D figures come via official-press copies; Engineering-graduate counts are omitted: no primary source found; SMIC's 7nm finding dates from 2023 (TechInsights)
-- Final status: **BLOCKED — project checker: verification: c2 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.; project checker: verification: c3 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: the largest net outflow of AI talent of any country it tracked — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.; project checker: verification: c5 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts**
+- Outstanding factual limitations: Stanford's talent ranking excludes China (Zeki data identifies talent outside China); the script says 'outside China'; India's 0.84% comes from DST figures via a Government of India parliamentary reply; the DST PDF itself returned 404; China's 2023 R&D intensity was revised to 2.58% by NBS; earlier copies say 2.65%; Removed for single sourcing: researchers per million (India), the 0.8% compute-subsidy share, Dholera's mid-2028 date; CATL and BYD shares are computed from SNE Research's GWh figures; Hurun unicorn figures via press (Hurun release not found)
+- Final status: **APPROVED FOR RECORDING**
 
 ---
 

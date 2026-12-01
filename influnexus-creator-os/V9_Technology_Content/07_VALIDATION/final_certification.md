@@ -122,42 +122,42 @@ RECORDING APPROVAL REPORT
 - Topic: Elon Musk's technological ambitions beyond Mars: what humanity can afford to build beyond Earth
 - Script version: v3 (two length revisions: 969 → 779 → 740 spoken words)
 - Research completed: yes — `01_RESEARCH/youtube_01_elon_musk.md`
-- Primary sources verified (opened): 6 (e1, e16, e23, e24, e25, e8)
-- Independent verification status: 19 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e3, e30, e34, e35, e38, e4, e5, e6, e7). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
+- Primary sources verified (opened): 24 (e1, e16, e23, e24, e25, e8, n1, n10, n11, n14, n16, n18, n20, n21, n23, n29, n32, n35, n36, n39, n4, n40, n5, n8)
+- Independent verification status: 38 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e3, e30, e34, e35, e4, e5, e6, e7, n12, n13, n15, n17, n19, n22, n24, n25, n26, n27, n28, n3, n30, n31, n33, n34, n37, n6, n7, n9). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 695
-- Expanded spoken word count: 741
+- Written word count: 691
+- Expanded spoken word count: 737
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 24.4 s (2 cued pauses, 67 sentence breaks)
-- Estimated recording duration: about 353.7 s (range 331.0-380.1 s; estimate, not measured)
+- Estimated pause duration: 24.1 s (2 cued pauses, 66 sentence breaks)
+- Estimated recording duration: about 351.7 s (range 329.1-377.9 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session
-- Final status: **BLOCKED — project checker: verification: c3 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: SpaceX was founded in 2002. — SpaceX was founded in 2002.; project checker: verification: c4 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. — Falcon 1's first three launches failed: March 2006 (fuel leak and fire), March 20/21 2007 (second stage roll control, ~300 km), Aug 2 2008 (stage collision).; project checker: verification: c5 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Musk later said a fourth failure would have been game over. — Musk: SpaceX had virtually no money in 2008; a fourth failure would have been 'game over'.**
+- Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session; Musk's heat-rejection reply (21 Mar 2026 presentation) was single-sourced and removed; The orbital data-centre cost ratio is given as two to three times because the engineer's own calculator now shows about 2.1x while IEEE Spectrum reported about 3x; 'No caught ship has flown again' rests on finding no report of one
+- Final status: **BLOCKED — project checker: verification: c16 (high-risk) is MEDIUM (3 independent reputable reports: al jazeera (staff, ap and reuters), 'spacex's showpiece starship rocket reaches orbit for first time', opb/npr, 'spacex's starship launches on first orbital mission from texas', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?'); needs MEDIUM-HIGH: In September 2026, Starship reached orbit for the first time.; project checker: verification: c17 (high-risk) is MEDIUM (4 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: On November 14, 2026, the tower caught the ship itself, a world first.; project checker: verification: c18 (high-risk) is MEDIUM (5 independent reputable reports: al jazeera (ap and reuters), 'spacex's starship captured by launchpad arms in dramatic first', ap (marcia dunn) via anchorage daily news, 'spacex's starship soars into orbit after booster explosion prevents an unprecedented double catch', interesting engineering (aamir khollam), 'spacex catches starship after blistering 17,000 mph orbital return in historic first', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch', spacepolicyonline (marcia smith), 'starship ift-15 is in orbit — will it be "caught" when it returns to earth?' (updated 14 nov 2026)); needs MEDIUM-HIGH: But the booster from that flight was lost, and I found no record of a caught ship flying again.**
 
 ## YOUTUBE VIDEO 2: India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race
 
 RECORDING APPROVAL REPORT
 
 - Topic: India versus China: the real engineering and technology race, and why talent alone doesn't produce leadership
-- Script version: v2 (new script after re-verification of every figure)
+- Script version: v3 (re-sourced: Stanford excludes China, China 2023 revised to 2.58%; single-source claims removed: researchers per million, 0.8% subsidy, Dholera 2028)
 - Research completed: yes — `01_RESEARCH/youtube_02_india_china.md`
-- Primary sources verified (opened): 12 (y1, y10, y12, y15, y2, y20, y31, y32, y33, y34, y5, y8)
-- Independent verification status: 13 independent Tier-2 source(s) opened (y13, y16, y19, y21, y22, y24, y25, y27, y29, y30, y36, y37, y9). Independent and official datasets (World Bank, NSF, IFR, WIPO, SNE Research, TechInsights, Stanford AI Index) carry the comparisons; no figure comes from a company promoting itself except DeepSeek's own cost note, which is attributed.
+- Primary sources verified (opened): 21 (n1, n10, n11, n15, n17, n21, n23, n5, n7, n8, n9, y1, y12, y2, y20, y31, y32, y33, y34, y5, y8)
+- Independent verification status: 22 independent Tier-2 source(s) opened (n12, n14, n16, n18, n19, n2, n20, n22, n3, n4, n6, y19, y21, y22, y24, y25, y27, y29, y30, y36, y37, y9). Independent and official datasets (World Bank, NSF, IFR, WIPO, SNE Research, TechInsights, Stanford AI Index) carry the comparisons; no figure comes from a company promoting itself except DeepSeek's own cost note, which is attributed.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 624
-- Expanded spoken word count: 738
+- Written word count: 594
+- Expanded spoken word count: 698
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 25.5 s (2 cued pauses, 70 sentence breaks)
-- Estimated recording duration: about 353.5 s (range 330.9-379.7 s; estimate, not measured)
+- Estimated pause duration: 23.4 s (2 cued pauses, 64 sentence breaks)
+- Estimated recording duration: about 333.6 s (range 312.2-358.4 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: India's 0.84% R&D share (FY2023-24) and researcher density (354 per million) come from secondary copies of DST data (PDF 404) and are a revised series; China's 2,107 is the UNESCO/World Bank series, so the researcher comparison mixes sources; Stanford AI Index and Hurun unicorn figures were seen via ThePrint and secondary reports; WIPO 2026 figures came via press copies (WIPO page 403); stats.gov.cn was unreachable; China's R&D figures come via official-press copies; Engineering-graduate counts are omitted: no primary source found; SMIC's 7nm finding dates from 2023 (TechInsights)
-- Final status: **BLOCKED — project checker: verification: c2 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.; project checker: verification: c3 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: the largest net outflow of AI talent of any country it tracked — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.; project checker: verification: c5 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts**
+- Outstanding factual limitations: Stanford's talent ranking excludes China (Zeki data identifies talent outside China); the script says 'outside China'; India's 0.84% comes from DST figures via a Government of India parliamentary reply; the DST PDF itself returned 404; China's 2023 R&D intensity was revised to 2.58% by NBS; earlier copies say 2.65%; Removed for single sourcing: researchers per million (India), the 0.8% compute-subsidy share, Dholera's mid-2028 date; CATL and BYD shares are computed from SNE Research's GWh figures; Hurun unicorn figures via press (Hurun release not found)
+- Final status: **APPROVED FOR RECORDING**
 

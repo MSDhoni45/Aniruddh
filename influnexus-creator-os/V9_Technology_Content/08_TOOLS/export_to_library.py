@@ -88,11 +88,11 @@ def export(sid: str, d: dict, ev: dict, brief: dict) -> dict:
         company = "company" in c["classification"] or "founder" in c["classification"] or "own" in c["classification"]
         extra = {k: c[k] for k in ("domain", "comparability", "reporting_periods", "stage", "finance_type") if k in c}
         claims.append({**extra,
-            "id": f"c{i}", "text": c["script_text"] + " — " + "; ".join(e["claim"] for e in items),
+            "id": f"c{i}", "text": c["script_text"],
             "status": "CONFIRMED" if tier1 else "INDEPENDENTLY REPORTED",
             "event_date": c.get("event_date") or (items[0]["date"] if items else ""), "classification": classify(c["classification"]),
             "independence": "self-reported" if company and not tier2 else "independently verified",
-            "supporting_evidence": " | ".join(f"{e['source']}: {e.get('exact_quote', '')}" for e in items),
+            "supporting_evidence": " | ".join(f"{e['source']}: {e['claim']} Quote: {e.get('exact_quote', '')}" for e in items),
             "corroboration": "; ".join(x for x in (e.get("independent_verification", "") for e in items) if x.strip() and x.strip().lower() not in ("none", "n/a")) or "none found beyond the primary source",
             "limitations": "; ".join(e.get("limitations", "") for e in items),
             "in_script": True, "central": True,
