@@ -1,0 +1,652 @@
+{
+  "kind": "short",
+  "date": "2026-12-01",
+  "slug": "google-ai-math-breakthrough",
+  "topic": "Google's AI-assisted mathematical breakthrough: an unchecked Cogentic factoring claim versus DeepMind's Lean-checked, peer-reviewed AlphaProof Nexus results",
+  "language": "english",
+  "script": "Google's AI claims a factoring proof, and no outsider has checked it. Researchers posted it last week, claiming to beat a 1992 record. One wrong step can sink an AI proof. So how do you trust a machine? DeepMind's answer: Lean, which checks every logical step. Using it, AlphaProof Nexus settled nine Erdős problems, peer-reviewed in Science. This proof's Lean check is promised, not public. If it compiles and experts agree, a 34-year gap closes. In AI math, the checker is the breakthrough. I separate checked results from hype; follow along.",
+  "hook": "Google's AI claims a factoring proof, and no outsider has checked it.",
+  "hooks": [
+    {
+      "text": "Google's AI says it solved a 1992 maths record overnight.",
+      "technique": "bold claim + payoff",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 6,
+        "factual_defensibility": 5,
+        "curiosity": 7,
+        "originality": 6,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 6
+      },
+      "misleading": false
+    },
+    {
+      "text": "Nine of 353 open Erdős problems just fell to an AI.",
+      "technique": "numerical claim + payoff",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 9,
+        "curiosity": 7,
+        "originality": 5,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 6
+      },
+      "misleading": false
+    },
+    {
+      "text": "Peer-reviewed in Science: an AI settled nine Erdős problems.",
+      "technique": "credibility + numbers",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 7,
+        "factual_defensibility": 10,
+        "curiosity": 6,
+        "originality": 5,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 6
+      },
+      "misleading": false
+    },
+    {
+      "text": "Google's AI claims a factoring proof, and no outsider has checked it.",
+      "technique": "impossible challenge + solution",
+      "scores": {
+        "scroll_stopping": 9,
+        "clarity": 9,
+        "factual_defensibility": 9,
+        "curiosity": 9,
+        "originality": 8,
+        "emotional_relevance": 7,
+        "spoken_naturalness": 9,
+        "payoff_compatibility": 10
+      },
+      "misleading": false
+    },
+    {
+      "text": "The most exciting AI proof this month is the one nobody can check.",
+      "technique": "contradiction",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 7,
+        "factual_defensibility": 8,
+        "curiosity": 8,
+        "originality": 8,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 9
+      },
+      "misleading": false
+    },
+    {
+      "text": "An AI just solved maths problems that stumped experts for 56 years.",
+      "technique": "achievement",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 8,
+        "factual_defensibility": 8,
+        "curiosity": 7,
+        "originality": 5,
+        "emotional_relevance": 7,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 6
+      },
+      "misleading": false
+    },
+    {
+      "text": "Your bank's encryption rests on factoring, and an AI just touched it.",
+      "technique": "personal relevance",
+      "scores": {
+        "scroll_stopping": 9,
+        "clarity": 6,
+        "factual_defensibility": 4,
+        "curiosity": 8,
+        "originality": 7,
+        "emotional_relevance": 8,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 4
+      },
+      "misleading": true
+    },
+    {
+      "text": "Google wants an AI that does research maths without a human.",
+      "technique": "ambition",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 8,
+        "factual_defensibility": 8,
+        "curiosity": 6,
+        "originality": 6,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "AI is now discovering proofs mathematicians missed for decades.",
+      "technique": "discovery",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 7,
+        "factual_defensibility": 8,
+        "curiosity": 6,
+        "originality": 4,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 6
+      },
+      "misleading": false
+    },
+    {
+      "text": "In 1992, two mathematicians set a factoring record. An AI says it beat it.",
+      "technique": "historical comparison",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 8,
+        "curiosity": 7,
+        "originality": 7,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "The breakthrough in AI maths isn't the AI.",
+      "technique": "counterintuitive result",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 6,
+        "factual_defensibility": 8,
+        "curiosity": 8,
+        "originality": 8,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 9
+      },
+      "misleading": false
+    },
+    {
+      "text": "Everyone predicted AI would fake maths. It's now passing a machine checker.",
+      "technique": "prediction versus reality",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 6,
+        "factual_defensibility": 7,
+        "curiosity": 7,
+        "originality": 7,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "There's a tiny program deciding whether AI maths is real.",
+      "technique": "hidden mechanism",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 8,
+        "curiosity": 8,
+        "originality": 8,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "Google's biggest AI proof claim is missing one thing: the check.",
+      "technique": "unexpected limitation",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 8,
+        "factual_defensibility": 9,
+        "curiosity": 8,
+        "originality": 7,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 9
+      },
+      "misleading": false
+    },
+    {
+      "text": "If this AI proof holds, a 34-year-old gap in maths closes.",
+      "technique": "future consequence",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 8,
+        "factual_defensibility": 8,
+        "curiosity": 8,
+        "originality": 6,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 25 November 2026 Google researchers posted a paper in the google-research GitHub repository claiming an unconditional factoring algorithm with expected time L_N[1/3, 105], improving the rigorous L_N[1/2, 1] record set by Lenstra and Pomerance in 1992; the paper says it was entirely obtained by the Cogentic agent framework running Gemini 4, with no human interaction beyond the initial prompt.",
+      "status": "CONFIRMED",
+      "event_date": "2026-11-25",
+      "classification": "company-reported result",
+      "independence": "self-reported",
+      "supporting_evidence": "Primary README lists the paper under 'November 25, 2026'; the 54-page PDF abstract states the L_N[1/3, 105] bound and 'improving on the rigorous L_N[1/2, 1] bound of Lenstra and Pomerance (1992)'; its footnote credits Cogentic with Gemini 4 and no human interaction beyond the initial prompt. The 1992 bound stood until this claim, 34 years later in 2026.",
+      "corroboration": "Traictory (26 Nov 2026) and LavX News (26 Nov 2026), both opened, independently describe the same repository posting, date and claim.",
+      "limitations": "The mathematics is self-reported and unreviewed; 'record' means the best proven worst-case bound, not the fastest practical method (the heuristic number field sieve stays far faster in practice).",
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/README.md",
+          "date": "2026-11-25",
+          "kind": "primary",
+          "access": "opened"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/paper.pdf",
+          "date": "2026-11-25",
+          "kind": "primary",
+          "access": "opened"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/README.md",
+          "date": "2026-11-25",
+          "kind": "primary",
+          "access": "opened"
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.40324",
+          "date": "2026-09-30",
+          "kind": "primary",
+          "access": "opened",
+          "note": "read via export.arxiv.org API"
+        },
+        {
+          "url": "https://traictory.com/news/2026-11-26-google-cogentic-factoring-papers",
+          "date": "2026-11-26",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "traictory.com"
+        },
+        {
+          "url": "https://news.lavx.hu/article/google-research-posts-ai-generated-paper-claiming-unconditional-integer-factorization-in-subexponential-time",
+          "date": "2026-11-26",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "news.lavx.hu"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "As of 1 December 2026 no independent check of the factoring proof has been published: the paper is not peer reviewed and its Lean 4 formalization is described as completed but to be released in a companion submission, so it is not public.",
+      "status": "INDEPENDENTLY REPORTED",
+      "event_date": "2026-11-25",
+      "classification": "announcement",
+      "independence": "independently verified",
+      "supporting_evidence": "The primary README says the Mathlib-only Lean 4 (v4.35.0) formalization 'has also been completed and will be released in a companion submission'; MadRobot via wpnews (26 Nov) reports none was public and found no public verdict from a number theorist; searches on 1 Dec 2026 found no named expert assessment.",
+      "corroboration": "wpnews.pro (syndicating MadRobot, 26 Nov 2026, opened) and Traictory (26 Nov 2026, opened) both describe the claim as unchecked; search-index excerpts from explainx.ai and FourWeekMBA say the same (leads only).",
+      "limitations": "An absence of evidence can change at any moment; recheck on recording day. Google's companion Lean release could appear without notice.",
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/integer_factorization/README.md",
+          "date": "2026-11-25",
+          "kind": "primary",
+          "access": "opened"
+        },
+        {
+          "url": "https://wpnews.pro/news/googles-ai-says-it-proved-how-fast-any-big-number-can-be-factored-a-goal-since",
+          "date": "2026-11-26",
+          "kind": "news",
+          "access": "opened",
+          "syndicated_from": "https://madrobot.blog/2026/11/26/google-cogentic-ai-factoring-proof-six-papers/"
+        },
+        {
+          "url": "https://traictory.com/news/2026-11-26-google-cogentic-factoring-papers",
+          "date": "2026-11-26",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "traictory.com"
+        },
+        {
+          "url": "https://explainx.ai/blog/google-cogentic-six-math-papers-factoring-l-1-3-gemini-4-claimed-vs-verified-2026",
+          "date": "2026-11-27",
+          "kind": "blog",
+          "access": "search-index"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "A single subtle logical error in an intermediate step can invalidate an AI-generated proof, which is why Google DeepMind's approach generates proofs in Lean, a proof assistant whose compiler checks every logical step.",
+      "status": "CONFIRMED",
+      "event_date": "2026-05-21",
+      "classification": "research finding",
+      "independence": "independently verified",
+      "supporting_evidence": "The arXiv paper says LLM unreliability limits their use in research and that in Lean 'a compiler automatically verifies every logical step'; Nature Computational Science says unreliability 'derives from subtle logical errors (hallucinations) in intermediate steps'.",
+      "corroboration": "Nature Computational Science research highlight by Jake Rogers (19 Nov 2026), opened, independent of the authors.",
+      "limitations": "Lean checks the proof of the statement as formalized; if the formal statement misstates the problem, the check proves the wrong thing (the paper itself reports misformalizations).",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.22763",
+          "date": "2026-05-21",
+          "kind": "primary",
+          "access": "opened",
+          "note": "PDF v2 opened"
+        },
+        {
+          "url": "https://www.nature.com/articles/s43588-026-01103-9",
+          "date": "2026-11-19",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "nature.com"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Google DeepMind's AlphaProof Nexus autonomously resolved 9 of 353 open Erdős problems it attempted, with Lean-checked proofs, including two questions open for 56 years (posed by Erdős and Sárközy in 1970); the work is published in Science 394, 234-239 (2026).",
+      "status": "CONFIRMED",
+      "event_date": "2026-05-21",
+      "classification": "research finding",
+      "independence": "independently verified",
+      "supporting_evidence": "arXiv 2605.22763 abstract: 'resolved 9 of 353 open Erdős problems'; body: 'two questions that had been open for 56 years', problem 12 'posed by Erdős and Sárközy in 1970'; the public results repository lists 353 attempted entries; the Nature Computational Science highlight cites 'Science 394, 234-239 (2026)' and DOI 10.1126/science.aej2213.",
+      "corroboration": "erdosproblems.com/12 (Thomas Bloom's independent database, opened) records that DeepMind provided the construction answering problem 12; Nature Computational Science (19 Nov 2026, opened) summarises the 9 solved problems; the authors say results are logged on Terence Tao's wiki of AI contributions.",
+      "limitations": "Science.org returned 403 so the journal page itself was not opened; peer review is confirmed via the Nature highlight's citation. Success rate was about 2.5 percent, only problems already formalized in Lean were attempted, and most Erdős problems remain unsolved.",
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2605.22763",
+          "date": "2026-05-21",
+          "kind": "primary",
+          "access": "opened",
+          "note": "PDF v2 opened"
+        },
+        {
+          "url": "https://github.com/google-deepmind/alphaproof-nexus-results",
+          "date": "2026-05-21",
+          "kind": "primary",
+          "access": "opened"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-deepmind/alphaproof-nexus-results/main/erdos_problems_attempted.txt",
+          "date": "2026-05-21",
+          "kind": "primary",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.nature.com/articles/s43588-026-01103-9",
+          "date": "2026-11-19",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "nature.com"
+        },
+        {
+          "url": "https://www.erdosproblems.com/12",
+          "date": "2026-04-08",
+          "kind": "reference",
+          "access": "opened",
+          "outlet": "erdosproblems.com"
+        },
+        {
+          "url": "https://doi.org/10.1126/science.aej2213",
+          "date": "2026-10-08",
+          "kind": "primary",
+          "access": "search-index",
+          "note": "journal page blocked (HTTP 403); date from search excerpts"
+        }
+      ]
+    }
+  ],
+  "cover_headline": "Google's AI proof: checked or not?",
+  "instagram_caption": "Google researchers posted an AI-written factoring proof on 25 Nov that claims to beat a proven 1992 record. No outside expert has checked it yet, and its Lean proof is promised but not public. Meanwhile DeepMind's AlphaProof Nexus used Lean to settle nine Erdős problems, now peer reviewed in Science. Note: even if the factoring proof holds, it does not break encryption; its constant is far too large. Sources in the comments.",
+  "linkedin_caption": "Two Google AI maths stories, two very different levels of evidence. On 25 November, researchers posted a paper written by their Cogentic agents on Gemini 4 claiming a proven factoring bound that improves on Lenstra and Pomerance's 1992 result. It is not peer reviewed and its Lean formalization is not yet public. Separately, Google DeepMind's AlphaProof Nexus produced Lean-checked proofs for nine of 353 attempted open Erdős problems, published in Science. The lesson for anyone evaluating AI research claims: ask what has been machine-checked and independently reviewed, not just what has been announced.",
+  "hashtags": [
+    "#AI",
+    "#Mathematics",
+    "#GoogleDeepMind",
+    "#LeanProver"
+  ],
+  "vocal_guidance": "Calm, sceptical, curious; not alarmed. Light stress on 'no outsider'. Pause after 'So how do you trust a machine?'. Slow and clear on 'Lean' and 'Erdős' (AIR-dush). Slight rise on 'If it compiles', then land 'the checker is the breakthrough' slowly. Natural Indian accent, conversational pace about 140 words per minute.",
+  "editorial": {
+    "framework": "V9",
+    "kind": "short",
+    "payoff": "In AI mathematics, the breakthrough worth trusting is the machine checker, not the announcement: the factoring claim waits on its Lean check, while the Erdős results already passed it",
+    "hook_promise": "Tell the viewer whether Google's unchecked AI factoring proof can be trusted, and how anyone checks a machine's proof",
+    "payoff_decided_before_hook": true,
+    "layers": {
+      "pattern_interruption": {
+        "sentences": [
+          1
+        ],
+        "how": "Opens on a tension, a Google AI claim nobody outside has checked, instead of a news-style announcement, so the viewer stops on a contradiction."
+      },
+      "bold_claim": {
+        "sentences": [
+          1
+        ],
+        "how": "States a strong but defensible claim: the factoring proof is real as a posted claim and unchecked as of today.",
+        "claims": [
+          "c1",
+          "c2"
+        ]
+      },
+      "credibility": {
+        "sentences": [
+          2,
+          6
+        ],
+        "how": "Grounds the story in specifics: researchers posted it on a dated record, and the DeepMind result is peer reviewed in Science.",
+        "claims": [
+          "c1",
+          "c4"
+        ]
+      },
+      "numerical_specificity": {
+        "sentences": [
+          2,
+          6,
+          8
+        ],
+        "how": "Uses three meaningful numbers, the 1992 record, nine solved Erdős problems and a 34-year gap, each traced to the register.",
+        "claims": [
+          "c1",
+          "c4"
+        ]
+      },
+      "curiosity_gap": {
+        "sentences": [
+          4
+        ],
+        "how": "Asks the question the whole reel answers, how anyone can trust a machine's proof, before revealing the checker."
+      },
+      "protagonist": {
+        "sentences": [
+          1,
+          5
+        ],
+        "how": "Names the real actors: Google's AI and its researchers making the claim, and Google DeepMind supplying the answer with Lean."
+      },
+      "ambition": {
+        "sentences": [
+          2
+        ],
+        "how": "Shows the scale of the goal: an AI trying to beat a proven mathematical record that has stood since 1992."
+      },
+      "impossible_challenge": {
+        "sentences": [
+          3
+        ],
+        "how": "Names the hard problem: a single wrong step can sink an AI proof, and such errors are subtle and hard to spot."
+      },
+      "conflict_stakes": {
+        "sentences": [
+          3
+        ],
+        "how": "Sets the stakes: if one step is wrong the whole claimed breakthrough collapses, so trust is the real fight here."
+      },
+      "mechanism": {
+        "sentences": [
+          5
+        ],
+        "how": "Explains the technical mechanism in plain words: Lean is software whose compiler checks every logical step of a proof."
+      },
+      "unexpected_revelation": {
+        "sentences": [
+          7
+        ],
+        "how": "Reveals the twist: the factoring proof's own Lean check, the thing that would settle it, is promised but not public."
+      },
+      "verified_result": {
+        "sentences": [
+          6
+        ],
+        "how": "Gives the checked result: AlphaProof Nexus used Lean to settle nine Erdős problems, peer reviewed in Science.",
+        "claims": [
+          "c4"
+        ]
+      },
+      "future_prediction": {
+        "sentences": [
+          8
+        ],
+        "how": "Makes a conditional forecast only after the proof: if the Lean check compiles and experts agree, the 34-year gap closes."
+      },
+      "payoff": {
+        "sentences": [
+          9
+        ],
+        "how": "Delivers the promised answer in one line: in AI maths the breakthrough you can trust is the checker, not the claim."
+      },
+      "follower_conversion": {
+        "sentences": [
+          10
+        ],
+        "how": "Gives a specific reason to follow: the creator separates checked results from hype, which this reel just demonstrated."
+      }
+    },
+    "curiosity_renewals": [
+      {
+        "sentence": 3,
+        "type": "unexpected obstacle"
+      },
+      {
+        "sentence": 5,
+        "type": "mechanism reveal"
+      },
+      {
+        "sentence": 7,
+        "type": "turning point"
+      }
+    ],
+    "future": {
+      "proven": "AlphaProof Nexus's nine Erdős proofs compile in Lean and are peer reviewed in Science",
+      "unsolved": "whether the Cogentic factoring proof is correct; no independent check has been published",
+      "next_milestone": "Google releasing the promised Lean 4 formalization in a companion submission",
+      "success_looks_like": "the Lean files compile against Mathlib and number theorists confirm the formal statement matches the claim",
+      "could_prevent": "a compile failure, a misformalized statement, or an expert finding a gap in the argument"
+    },
+    "series": "Beyond the AI Hype",
+    "return_reason": "I tell you which AI breakthroughs have actually been checked, and which are still just claims, in under a minute",
+    "next_loop": {
+      "opens": "whether Google's promised Lean formalization of the factoring proof appears and compiles",
+      "tracked": false
+    },
+    "gates": {
+      "uniqueness": {
+        "pass": true,
+        "evidence": "Instead of repeating 'AI solved factoring', the script contrasts an unchecked claim with a Lean-checked, peer-reviewed result and names the checker as the real story."
+      },
+      "curiosity_continuity": {
+        "pass": true,
+        "evidence": "Renewals at sentence 3 (one wrong step sinks a proof), 4 (how to trust a machine), 5 (Lean reveal) and 7 (the check is not public) keep a question open until sentence 9."
+      },
+      "proof_before_prediction": {
+        "pass": true,
+        "evidence": "The verified Erdős result (sentence 6) and the not-public Lean check (sentence 7) come before the conditional forecast in sentence 8, which uses 'if'."
+      },
+      "hook_payoff_alignment": {
+        "pass": true,
+        "evidence": "The hook asks whether an unchecked proof counts; sentence 9 answers that the checker is what makes AI maths trustworthy, and sentence 7 says this proof is not checked yet."
+      },
+      "audience_loyalty": {
+        "pass": true,
+        "evidence": "Sentence 10 states the creator's distinct role, separating checked results from hype, which the reel itself demonstrates, inside the Beyond the AI Hype series."
+      },
+      "professional_storytelling": {
+        "pass": true,
+        "evidence": "Ten short spoken sentences move from tension to question, mechanism, proof, twist, condition and closure, with no filler and controlled reveals."
+      }
+    },
+    "revision_log": [
+      {
+        "weakness": "First draft ran 161 spoken words and about 73 seconds, far over 35-45",
+        "change": "Cut to one narrative thread, removed the six-papers list and the encryption aside from the script, moved encryption to the caption"
+      },
+      {
+        "weakness": "Draft used 'guaranteed', flagged as a hype word",
+        "change": "Replaced with 'record', meaning the best proven bound, and explained the nuance in claim c1 limitations"
+      },
+      {
+        "weakness": "Hook 'Google says its AI wrote...' had a 9-word opening phrase and 'Google says' overstated corporate endorsement of a repo marked not an official product",
+        "change": "Rewrote to 'Google's AI claims a factoring proof' (6-word opening) and attributed posting to researchers"
+      },
+      {
+        "weakness": "'a goal chased since 1992' was vague about what was improved",
+        "change": "Changed to 'claiming to beat a 1992 record', the Lenstra-Pomerance proven bound, traced in c1"
+      },
+      {
+        "weakness": "Second draft estimated 46.4 seconds, over 45",
+        "change": "Shortened the payoff and the obstacle sentence to reach 96 spoken words and about 44.3 seconds"
+      }
+    ],
+    "spoken_review": "Written review only, read silently for rhythm: ten short sentences, each under 13 words; the colon after 'DeepMind's answer' needs a beat; 'Erdős' may trip, so say AIR-dush; 'peer-reviewed in Science' should be slower; no tongue-twisters found.",
+    "spoken_review_method": "written review",
+    "research_brief": {
+      "what_happened": "On 25 Nov 2026 Google researchers posted six Cogentic-written papers, including a claimed unconditional L_N[1/3, 105] factoring bound; earlier DeepMind's AlphaProof Nexus solved 9 of 353 Erdős problems with Lean proofs.",
+      "when": "Factoring paper 25 Nov 2026; AlphaProof Nexus preprint 21 May 2026, Science 394 (2026), Nature Computational Science highlight 19 Nov 2026.",
+      "who": "Cogentic harness by Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang; AlphaProof Nexus by Tsoukalas, Kovsharov, Shirobokov et al., Google DeepMind.",
+      "why_matters": "AI is moving from competition maths to research problems, and the question of how to trust machine-written proofs decides whether mathematicians can use them.",
+      "surprising": "The factoring paper credits the AI with no human input beyond the prompt, yet the Lean proof that would settle it is not public.",
+      "mechanism": "LLM agents generate proofs; Lean's compiler checks every logical step and returns errors that steer the next attempt.",
+      "numbers": "1992 Lenstra-Pomerance bound L_N[1/2, 1]; claimed L_N[1/3, 105]; 9 of 353 Erdős problems; 44 of 492 OEIS conjectures; two problems open 56 years.",
+      "independently_verified": "AlphaProof Nexus results: peer reviewed in Science, summarised by Nature Computational Science, recorded on erdosproblems.com.",
+      "company_claims": "The factoring proof's correctness and its completed Lean formalization are Google's own claims, not yet independently checked.",
+      "next_milestone": "Release of the promised Lean 4 formalization in a companion submission, and expert review of the factoring paper.",
+      "why_share": "It gives people a simple test for AI science headlines: has it been machine-checked and reviewed, or only announced?",
+      "why_follow": "The creator separates verified AI breakthroughs from claims, with sources, which most AI news coverage does not do."
+    },
+    "topic_scores": {
+      "timeliness": 8,
+      "audience_relevance": 7,
+      "novelty": 8,
+      "emotional_impact": 6,
+      "curiosity_potential": 9,
+      "human_ambition": 7,
+      "technical_depth": 8,
+      "numerical_evidence": 7,
+      "credibility": 8,
+      "shareability": 7,
+      "visual_storytelling": 6,
+      "follower_conversion": 8,
+      "creator_positioning": 9
+    },
+    "limitations": [
+      "The factoring proof is unverified; the script presents it only as a claim, and its status must be rechecked before recording.",
+      "Science.org returned HTTP 403, so the Science paper itself was not opened; peer-reviewed publication is confirmed through the Nature Computational Science highlight (opened) citing Science 394, 234-239 (2026).",
+      "Several sites were unreachable from this session (the-decoder.com, rdworldonline.com, sciencemediacentre.es, 36kr.com); their content was seen only as search excerpts and is not used as evidence.",
+      "Traictory, LavX and wpnews are smaller outlets; they corroborate the posting date and claim, not the mathematics.",
+      "Creator-requested topic: exempt from the 24-hour research window (RUNBOOK), not from verification; the factoring posting is six days old.",
+      "'Record' means the best proven worst-case bound; the heuristic number field sieve remains much faster in practice, and the claimed bound does not threaten RSA.",
+      "No X/Twitter discussion was read; engagement metrics are UNKNOWN."
+    ]
+  }
+}
