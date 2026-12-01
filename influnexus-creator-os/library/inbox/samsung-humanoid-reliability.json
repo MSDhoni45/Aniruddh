@@ -1,0 +1,624 @@
+{
+  "kind": "short",
+  "date": "2026-12-01",
+  "slug": "samsung-humanoid-reliability",
+  "topic": "Samsung humanoid robotics and industrial reliability",
+  "language": "english",
+  "creator_request": true,
+  "script": "For a factory robot, 99 percent is a fail. Samsung reportedly showed its board a humanoid built for factories. Its robotics lab head says lines need 99.99 percent success. Why those extra nines? Errors stack: 100 steps at 99 percent finish cleanly about 37 percent of the time. The prototype reportedly balanced and gripped objects; its success rate isn't public. If CES goes well, factory lines are the real test. The race isn't who walks first; it's who fails least. Follow to see every robot demo measured against that number.",
+  "hook": "For a factory robot, 99 percent is a fail.",
+  "hooks": [
+    {
+      "text": "Samsung's humanoid has one enemy, and it isn't walking.",
+      "technique": "bold claim + payoff",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 7,
+        "factual_defensibility": 8,
+        "curiosity": 8,
+        "originality": 7,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "For a factory robot, 99 percent is a fail.",
+      "technique": "numerical claim + payoff",
+      "scores": {
+        "scroll_stopping": 9,
+        "clarity": 9,
+        "factual_defensibility": 9,
+        "curiosity": 9,
+        "originality": 8,
+        "emotional_relevance": 7,
+        "spoken_naturalness": 9,
+        "payoff_compatibility": 9
+      },
+      "misleading": false
+    },
+    {
+      "text": "Samsung's robotics lab head wants 99.99 percent, not 99.",
+      "technique": "credibility + numbers",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 9,
+        "curiosity": 7,
+        "originality": 6,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "A robot that almost never fails: that's Samsung's real target.",
+      "technique": "impossible challenge + solution",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 8,
+        "curiosity": 7,
+        "originality": 6,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "A robot that succeeds 99 percent of the time is useless in a factory.",
+      "technique": "contradiction",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 8,
+        "factual_defensibility": 6,
+        "curiosity": 8,
+        "originality": 7,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 8
+      },
+      "misleading": true
+    },
+    {
+      "text": "Samsung's first humanoid just passed its board demo.",
+      "technique": "achievement",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 8,
+        "factual_defensibility": 6,
+        "curiosity": 5,
+        "originality": 4,
+        "emotional_relevance": 4,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 5
+      },
+      "misleading": true
+    },
+    {
+      "text": "The phone in your hand may one day be built by a humanoid.",
+      "technique": "personal relevance",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 7,
+        "factual_defensibility": 6,
+        "curiosity": 6,
+        "originality": 5,
+        "emotional_relevance": 7,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 4
+      },
+      "misleading": false
+    },
+    {
+      "text": "Samsung wants humanoids on its own production lines.",
+      "technique": "ambition",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 8,
+        "factual_defensibility": 8,
+        "curiosity": 6,
+        "originality": 5,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 6
+      },
+      "misleading": false
+    },
+    {
+      "text": "Here is why most robot demos tell you almost nothing.",
+      "technique": "discovery",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 7,
+        "curiosity": 8,
+        "originality": 6,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "Robot AI today is where self-driving was ten years ago, says Samsung.",
+      "technique": "historical comparison",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 6,
+        "factual_defensibility": 7,
+        "curiosity": 6,
+        "originality": 6,
+        "emotional_relevance": 4,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 5
+      },
+      "misleading": false
+    },
+    {
+      "text": "Ninety-nine percent reliable can mean failing most of the time.",
+      "technique": "counterintuitive result",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 6,
+        "factual_defensibility": 9,
+        "curiosity": 8,
+        "originality": 8,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "CES will show Samsung's humanoid; the factory will judge it.",
+      "technique": "prediction versus reality",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 7,
+        "factual_defensibility": 8,
+        "curiosity": 6,
+        "originality": 6,
+        "emotional_relevance": 4,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "Errors stack, and that is the humanoid problem nobody films.",
+      "technique": "hidden mechanism",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 6,
+        "factual_defensibility": 8,
+        "curiosity": 7,
+        "originality": 7,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "Samsung's humanoid can grip objects; nobody knows how often.",
+      "technique": "unexpected limitation",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 8,
+        "factual_defensibility": 8,
+        "curiosity": 7,
+        "originality": 6,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "If Samsung's humanoid hits four nines, factories change.",
+      "technique": "future consequence",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 6,
+        "factual_defensibility": 7,
+        "curiosity": 6,
+        "originality": 6,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Samsung Electronics reportedly showed a prototype of its first humanoid robot, aimed at factory work, to its board in Seoul, and plans a public reveal at CES in Las Vegas (6-9 January 2027).",
+      "status": "INDEPENDENTLY REPORTED",
+      "event_date": "2026-11-26",
+      "classification": "prototype",
+      "independence": "independently verified",
+      "supporting_evidence": "Search-index excerpts: TNW reports co-CEO TM Roh watched the demonstration on Thursday (26 Nov 2026) at Samsung's robotics hub in Seoul; Reuters (via Engadget and Investing.com) and Bloomberg (30 Nov 2026) report a planned CES reveal in January; Yonhap cited industry officials; reports say the robot is aimed at manufacturing first.",
+      "corroboration": "Reuters, Bloomberg and Yonhap reported it separately, each from its own sources; Quartz, TNW, Engadget and Android Authority repeat it.",
+      "limitations": "Based on unnamed sources; Samsung declined to comment and has not confirmed the robot, its name, specifications, price or CES plan. The 26 Nov date is inferred from TNW's 'Thursday' last week and one secondary site; no article was opened directly because the hosts were blocked in this session.",
+      "evidence": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january",
+          "date": "2026-11-30",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "Bloomberg"
+        },
+        {
+          "url": "https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
+          "date": "2026-11 (Reuters via Investing.com; exact day not shown in the search index)",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "Reuters"
+        },
+        {
+          "url": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
+          "date": "2026-11 (exact day not shown in the search index)",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "TNW"
+        },
+        {
+          "url": "https://qz.com/samsung-first-humanoid-robot-ces-unveil-113026",
+          "date": "2026-11-30 (from the URL slug)",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "Quartz"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Samsung's robotics lab head Kris Hauser (Robotics eXperience unit) said at the Samsung AI Forum 2026 that even a 99% task success rate is insufficient for factories and production lines need at least 99.99%.",
+      "status": "INDEPENDENTLY REPORTED",
+      "event_date": "2026-09-30",
+      "classification": "historical fact",
+      "independence": "self-reported",
+      "supporting_evidence": "Money Today (mt.co.kr, 30 Sep 2026): even if a robot's task success rate reaches 99% it is insufficient for factories; over 99.99% is necessary for actual production sites. Herald Corp (Samsung AI Forum 2026, held Wednesday 30 Sep): the success rate needs to be at least 99.99 percent to deploy on a production line. Reuters also quoted him on the 99.99% figure.",
+      "corroboration": "Two Korean outlets (Money Today, Herald Corp) report the same talk independently; Reuters-attributed coverage repeats the figure.",
+      "limitations": "It is a Samsung executive's own stated requirement, not a measured standard; his name is spelled Kris or Chris in different outlets; the talk itself was not watched and the articles were not opened directly (search-index excerpts only).",
+      "evidence": [
+        {
+          "url": "https://www.mt.co.kr/en/industry/2026/09/30/2026093017115087406",
+          "date": "2026-09-30",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "Money Today"
+        },
+        {
+          "url": "https://biz.heraldcorp.com/article/10889505",
+          "date": "2026-09-30",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "Herald Corp"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Per-step errors compound: a 100-step task at 99% success per step completes without any error with probability 0.99^100, about 36.6%, roughly 37 percent; at 99.99% per step it is 0.9999^100, about 99.0%, roughly 99 runs in 100.",
+      "status": "CONFIRMED",
+      "event_date": "2026-12-01 (arithmetic checked on this date; the relationship is timeless)",
+      "classification": "research finding",
+      "independence": "independently verified",
+      "supporting_evidence": "Arithmetic: 0.99 to the power 100 = 0.366 (about 37 percent of runs clean); The Robot Report makes the same point: at 99% per action a 100-step workflow succeeds on the first attempt only about 36.6% of the time.",
+      "corroboration": "Recomputed here in Python (0.99**100 = 0.36603; 0.9999**100 = 0.99005) and matches The Robot Report's figure.",
+      "limitations": "Assumes independent steps with the same success rate; real factory tasks can retry or recover from errors, and Samsung has not said how many steps its tasks have. The 100-step task is an illustration, not a Samsung figure.",
+      "evidence": [
+        {
+          "url": "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/",
+          "date": "2026 (exact date not shown in the search index)",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "The Robot Report"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "In the board demonstration the prototype reportedly balanced its body and used its arms and fingers to handle objects; no task success rate, name or specifications have been published.",
+      "status": "INDEPENDENTLY REPORTED",
+      "event_date": "2026-11-26",
+      "classification": "prototype",
+      "independence": "independently verified",
+      "supporting_evidence": "Reports based on Yonhap and Reuters: directors saw it balance its body and use its arms and fingers to handle objects; the demo focused on whole-body control and grasping; Samsung has not disclosed a name or technical specifications.",
+      "corroboration": "Yonhap-based and Reuters-based reports agree; TechRepublic and Android Authority repeat the description.",
+      "limitations": "Closed-door demonstration; nothing is independently measured; reliability of the hands is unknown; a claimed 90-minute length and foldable-hinge-derived hand drives are single-source details left out of the script.",
+      "evidence": [
+        {
+          "url": "https://www.techrepublic.com/article/news-samsung-first-humanoid-robot-ces-2027/",
+          "date": "2026-11 (exact day not shown in the search index)",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "TechRepublic"
+        },
+        {
+          "url": "https://www.androidauthority.com/samsung-humanoid-robot-ces-2027-3736373/",
+          "date": "2026-11 (exact day not shown in the search index)",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Samsung announced on 1 March 2026 a strategy to turn its global manufacturing into AI-driven factories by 2030, deploying humanoid robots in phases (operating, logistics and assembly robots); it became Rainbow Robotics' largest shareholder (35%) on 31 December 2024 and set up a Future Robotics Office.",
+      "status": "CONFIRMED",
+      "event_date": "2026-03-01",
+      "classification": "announcement",
+      "independence": "self-reported",
+      "supporting_evidence": "Samsung Newsroom release (1 Mar 2026), seen through the search index: AI-driven factories by 2030 with humanoid robots in phases; Korea JoongAng Daily and Korea Times reported it the same day; Samsung Newsroom and TechCrunch (30-31 Dec 2024): stake raised from 14.7% to 35% for KRW 267 billion, Future Robotics Office reporting to the CEO.",
+      "corroboration": "Korea JoongAng Daily, Korea Times and Gizmochina report the 2030 plan; TechCrunch, The Robot Report and Korea JoongAng Daily report the Rainbow Robotics deal.",
+      "limitations": "A plan, not an achievement; humanoids are not reported working on Samsung production lines today; the primary newsroom page could not be opened (host blocked) and was read through search excerpts only.",
+      "evidence": [
+        {
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+          "date": "2026-03-01",
+          "kind": "primary",
+          "access": "search-index",
+          "outlet": "Samsung Newsroom"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/business/companies/20260301/samsung-electronics-to-shift-to-ai-driven-autonomous-factories-by-2030",
+          "date": "2026-03-01",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "Korea Times"
+        },
+        {
+          "url": "https://techcrunch.com/2024/12/30/samsung-pays-181m-to-become-largest-shareholder-of-rainbow-robotics",
+          "date": "2024-12-30",
+          "kind": "news",
+          "access": "search-index",
+          "outlet": "TechCrunch"
+        }
+      ]
+    }
+  ],
+  "cover_headline": "99% is a fail",
+  "instagram_caption": "Samsung has reportedly shown its board its first humanoid, ahead of a planned CES reveal in January (Samsung has not confirmed it). Its robotics lab head says factories need 99.99% task success. Why? Errors stack: 100 steps at 99% each run clean only about 37% of the time. Demo first, factory floor second.",
+  "linkedin_caption": "Samsung has reportedly demonstrated its first humanoid prototype to its board, with a CES reveal expected in January; Samsung has declined to comment. The more useful number came earlier from its robotics lab head: production lines need 99.99% task success, not 99%. The arithmetic explains why. A 100-step task at 99% reliability per step completes without error only about 37% of the time; at 99.99% it is about 99 runs in 100. For anyone evaluating humanoids in manufacturing, the question is not whether the robot walks, but how rarely it fails.",
+  "hashtags": [
+    "#Samsung",
+    "#HumanoidRobots",
+    "#Robotics",
+    "#Manufacturing"
+  ],
+  "vocal_guidance": "Calm and certain on the hook; land 'a fail' with a beat. Slow down on 'ninety-nine point nine nine'. Pause after 'Why those extra nines?'. Say 'about thirty-seven percent' clearly, then lift slightly on the payoff and keep the last line warm and direct, not salesy.",
+  "editorial": {
+    "framework": "V9",
+    "kind": "short",
+    "window_mode": "last_24h",
+    "payoff": "The humanoid race will be won by the robot that fails least, not the one that walks first, because errors compound across every step.",
+    "hook_promise": "Explain why ninety-nine percent reliability counts as failure for a factory robot like Samsung's.",
+    "payoff_decided_before_hook": true,
+    "layers": {
+      "pattern_interruption": {
+        "sentences": [
+          1
+        ],
+        "how": "Opens on an inverted expectation: a score most people call excellent is called a fail, which stops the scroll without hype."
+      },
+      "bold_claim": {
+        "sentences": [
+          1
+        ],
+        "how": "States the defensible core claim that ninety-nine percent reliability is not good enough for factory robots, backed by Samsung's own lab head.",
+        "claims": [
+          "c2"
+        ]
+      },
+      "credibility": {
+        "sentences": [
+          2,
+          3
+        ],
+        "how": "Grounds the story in Samsung's reported board demo and the named role of its robotics lab head, not anonymous speculation.",
+        "claims": [
+          "c1",
+          "c2"
+        ]
+      },
+      "numerical_specificity": {
+        "sentences": [
+          3,
+          5
+        ],
+        "how": "Uses the exact 99.99 percent requirement and the 100-step, 37 percent calculation to show the scale of the reliability gap.",
+        "claims": [
+          "c2",
+          "c3"
+        ]
+      },
+      "curiosity_gap": {
+        "sentences": [
+          4
+        ],
+        "how": "Asks why two extra nines matter, an open question the next sentence answers and the payoff resolves."
+      },
+      "protagonist": {
+        "sentences": [
+          2,
+          3
+        ],
+        "how": "Names a real organisation, Samsung, and its robotics lab head as the people attempting this, with no invented motives."
+      },
+      "ambition": {
+        "sentences": [
+          2
+        ],
+        "how": "Shows the goal before the detail: a humanoid built for factories, part of Samsung's plan for AI-driven factories."
+      },
+      "impossible_challenge": {
+        "sentences": [
+          3
+        ],
+        "how": "Sets the hard bar of 99.99 percent success, a technically demanding standard rather than a vague obstacle."
+      },
+      "conflict_stakes": {
+        "sentences": [
+          5,
+          7
+        ],
+        "how": "Shows the consequence of small errors stacking across a task and that the factory, not a stage, decides success."
+      },
+      "mechanism": {
+        "sentences": [
+          5
+        ],
+        "how": "Explains the technical mechanism of reliability: per-step success multiplies across steps, so small error rates compound."
+      },
+      "unexpected_revelation": {
+        "sentences": [
+          5
+        ],
+        "how": "Reveals that ninety-nine percent per step yields a clean run only about a third of the time, which deepens understanding."
+      },
+      "verified_result": {
+        "sentences": [
+          6
+        ],
+        "how": "States what is actually reported so far, balancing and gripping objects, and flags that no success rate is public.",
+        "claims": [
+          "c4"
+        ]
+      },
+      "future_prediction": {
+        "sentences": [
+          7
+        ],
+        "how": "Gives a conditional milestone: if the CES reveal goes well, factory lines become the measurable test."
+      },
+      "payoff": {
+        "sentences": [
+          8
+        ],
+        "how": "Resolves the hook and the question by reframing the humanoid race as a reliability contest, not a walking contest."
+      },
+      "follower_conversion": {
+        "sentences": [
+          9
+        ],
+        "how": "Offers a distinctive lens viewers can return for: judging each robot demo against the reliability number."
+      }
+    },
+    "curiosity_renewals": [
+      {
+        "sentence": 5,
+        "type": "surprising number"
+      },
+      {
+        "sentence": 6,
+        "type": "unexpected obstacle"
+      }
+    ],
+    "future": {
+      "proven": "A prototype was reportedly shown to Samsung's board balancing and handling objects; Samsung owns 35% of Rainbow Robotics and announced an AI-driven factory plan for 2030.",
+      "unsolved": "Whether any Samsung humanoid reaches factory-grade reliability; no task success rate, specification or name is public.",
+      "next_milestone": "A possible public reveal at CES in Las Vegas, 6-9 January 2027 (reported, not confirmed by Samsung).",
+      "success_looks_like": "Published task success rates near 99.99 percent on real production work, followed by a pilot on a Samsung line.",
+      "could_prevent": "Dexterous hands that cannot hold reliability over thousands of cycles, cost, safety certification around workers, or Samsung pausing the project as it did with Ballie."
+    },
+    "series": "The Next Engineering Challenge",
+    "return_reason": "I judge robot demos against the numbers that matter on a factory floor, separating staged success from deployable reliability.",
+    "next_loop": {
+      "opens": "whether Samsung reveals the humanoid at CES and publishes any reliability figure",
+      "tracked": false
+    },
+    "gates": {
+      "uniqueness": {
+        "pass": true,
+        "evidence": "Instead of repeating the CES headline, sentences 3-5 reframe the story around the 99.99 percent bar and the compounding-error arithmetic, an angle the news coverage only mentions."
+      },
+      "curiosity_continuity": {
+        "pass": true,
+        "evidence": "Sentence 1 sets a paradox, sentence 4 asks why, sentence 5 answers with a surprising number, sentence 6 adds the unknown success rate, sentence 7 points to the real test."
+      },
+      "proof_before_prediction": {
+        "pass": true,
+        "evidence": "The reported demo result (sentence 6) and the requirement (sentence 3) come before the conditional CES and factory prediction in sentence 7; reported items are labelled 'reportedly'."
+      },
+      "hook_payoff_alignment": {
+        "pass": true,
+        "evidence": "The hook says 99 percent is a fail; the payoff in sentence 8 explains it through the fails-least reframing after sentence 5 shows why mathematically."
+      },
+      "audience_loyalty": {
+        "pass": true,
+        "evidence": "Sentence 9 gives a specific, reusable lens (measure every robot demo against the reliability number) that matches the creator's role of separating demos from deployment."
+      },
+      "professional_storytelling": {
+        "pass": true,
+        "evidence": "Nine short spoken sentences, none over sixteen words, with a question break, a single numeric reveal, and a closing contrast; reviewed in writing, not recorded."
+      }
+    },
+    "revision_log": [
+      {
+        "weakness": "First draft ran 173 spoken words and about 78 seconds, far over the short-form limit.",
+        "change": "Cut to nine sentences, removed the 2030 plan and Kris Hauser's name from the spoken text, kept both in captions and the register."
+      },
+      {
+        "weakness": "Draft said 'Samsung's first humanoid', which conflicts with Rainbow Robotics' existing humanoids now in the Samsung group.",
+        "change": "Rewrote sentence 2 as 'a humanoid built for factories' and kept 'reportedly' because Samsung has not confirmed."
+      },
+      {
+        "weakness": "Question 'Why does one decimal matter?' was inaccurate: 99.99 adds two nines, not one decimal.",
+        "change": "Changed it to 'Why those extra nines?'"
+      },
+      {
+        "weakness": "The 37 percent figure risked sounding like a Samsung measurement.",
+        "change": "Framed it as stacking arithmetic for an illustrative 100-step task and recorded it as computed, with The Robot Report as corroboration."
+      }
+    ],
+    "spoken_review": "Written review only (no audio recorded): read through for rhythm; the colon in sentence five needs a short pause, 'ninety-nine point nine nine' needs a slower pace, and sentence eight's semicolon is a natural breath.",
+    "spoken_review_method": "written review",
+    "research_brief": {
+      "what_happened": "Samsung reportedly demonstrated a humanoid prototype aimed at factory work to its board and plans a CES reveal in January.",
+      "when": "Board demo reportedly Thursday 26 November 2026; reports published 27-30 November 2026; CES runs 6-9 January 2027.",
+      "who": "Samsung Electronics (Robotics eXperience unit and Future Robotics Office), co-CEO TM Roh reportedly attended; robotics lab head Kris Hauser set the reliability bar.",
+      "why_matters": "Samsung plans AI-driven factories by 2030; humanoids only pay off on lines if they are almost never wrong.",
+      "surprising": "Ninety-nine percent per-step reliability yields a clean 100-step run only about 37 percent of the time.",
+      "mechanism": "Per-step success probabilities multiply; reported focus on whole-body control and dexterous hands, reportedly using foldable-hinge precision (single source, not scripted).",
+      "numbers": "99.99 percent requirement; 0.99^100 = about 37 percent; 35 percent stake in Rainbow Robotics; 2030 factory goal.",
+      "independently_verified": "Multiple outlets (Reuters, Bloomberg, Yonhap) independently report the demo and CES plan; the arithmetic is verified here.",
+      "company_claims": "The 2030 AI-factory plan and the 99.99 percent requirement are Samsung's own statements; Samsung has not confirmed the robot or CES plan.",
+      "next_milestone": "A possible CES reveal in January 2027 and any published task success rate or factory pilot.",
+      "why_share": "It gives a simple number that explains why impressive robot videos do not mean factory-ready robots.",
+      "why_follow": "The creator offers a repeatable test for robot hype: reliability numbers over demos."
+    },
+    "topic_scores": {
+      "timeliness": 9,
+      "audience_relevance": 7,
+      "novelty": 7,
+      "emotional_impact": 6,
+      "curiosity_potential": 8,
+      "human_ambition": 7,
+      "technical_depth": 7,
+      "numerical_evidence": 8,
+      "credibility": 7,
+      "shareability": 7,
+      "visual_storytelling": 7,
+      "follower_conversion": 7,
+      "creator_positioning": 8
+    },
+    "limitations": [
+      "No source page could be opened directly: news.samsung.com and engadget.com failed to resolve in this session, so every source is a search-index excerpt (access: search-index).",
+      "The board demo and CES plan rest on unnamed sources; Samsung declined to comment and has not confirmed them.",
+      "The 26 November demo date is inferred from TNW's 'Thursday last week' and one secondary site.",
+      "The 37 percent figure is an illustrative calculation for a 100-step task with independent steps, not a Samsung measurement.",
+      "No success rate, name or specifications of the prototype are public; reliability of its hands is unknown.",
+      "Kris Hauser's name appears as Kris and Chris in different outlets; it is kept out of the spoken script.",
+      "X/Twitter discussion was not checked; engagement is UNKNOWN.",
+      "The closing line offers a lens rather than a tracked follow-up; no CES follow-up is promised (next_loop.tracked false)."
+    ]
+  }
+}

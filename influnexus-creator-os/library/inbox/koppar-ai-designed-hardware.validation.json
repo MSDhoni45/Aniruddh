@@ -1,0 +1,806 @@
+{
+  "framework": "GCI-8",
+  "kind": "short",
+  "approved": true,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "An AI designed a phone modem, and it passed every check."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "An AI designed a phone modem, and it passed every check."
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        3,
+        4
+      ],
+      "text": [
+        "Koppar, a startup, wants sentences to become circuit boards.",
+        "From a one-page spec, its AI picked parts and routed four layers."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        2,
+        4
+      ],
+      "text": [
+        "It still had twelve problems.",
+        "From a one-page spec, its AI picked parts and routed four layers."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "It still had twelve problems."
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Koppar, a startup, wants sentences to become circuit boards."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Koppar, a startup, wants sentences to become circuit boards."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        5
+      ],
+      "text": [
+        "The catch is what rule checks cannot see."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        5,
+        6
+      ],
+      "text": [
+        "The catch is what rule checks cannot see.",
+        "A review found mismatched antenna lines and a SIM slot facing inward."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "From a one-page spec, its AI picked parts and routed four layers."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        6
+      ],
+      "text": [
+        "A review found mismatched antenna lines and a SIM slot facing inward."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        7
+      ],
+      "text": [
+        "Fixed by hand, Koppar says it now registers on 4G and makes calls."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "If that review gets automated, nobody redraws the copper."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        9
+      ],
+      "text": [
+        "Passing checks makes a board legal, not good, and that gap is what I cover."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        9
+      ],
+      "text": [
+        "Passing checks makes a board legal, not good, and that gap is what I cover."
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 15,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "An AI designed a phone modem, and it passed every check.",
+  "payoff": "Passing every automated check makes a board legal, not good; a person still caught what the checks could not see.",
+  "words": 94,
+  "seconds": 43.1,
+  "evidence": [
+    {
+      "claim": "c1",
+      "classification": "company-reported result",
+      "event_date": "2026-10 (design published in October 2026; Show HN posted 2026-10-31)",
+      "sources": [
+        {
+          "url": "https://koppar.ai/blog/lte-modem-design-review/",
+          "date": "2026-11-06",
+          "access": "opened"
+        },
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+          "date": "2026-11 (repository file, undated commit)",
+          "access": "opened (raw file)"
+        },
+        {
+          "url": "https://runtimewire.com/article/koppar-founder-says-ai-modem-review-caught-errors-beyond-cle-709c05",
+          "date": "2026-10-31",
+          "access": "opened; headline, standfirst and correction note only, body behind a sign-in wall"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50317331",
+          "date": "2026-10-31",
+          "access": "item metadata opened via the HN API; comments not read"
+        }
+      ]
+    },
+    {
+      "claim": "c2",
+      "classification": "company-reported result",
+      "event_date": "2026-10-30 (review completed before rev B was ordered on 31 Oct 2026)",
+      "sources": [
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+          "date": "2026-11 (repository file)",
+          "access": "opened (raw file)"
+        },
+        {
+          "url": "https://koppar.ai/blog/lte-modem-design-review/",
+          "date": "2026-11-06",
+          "access": "opened"
+        },
+        {
+          "url": "https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review",
+          "date": "2026-11-28",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c3",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-11 (RealPCB public task pcb-6b4cc11f313f; design files public since October 2026)",
+      "sources": [
+        {
+          "url": "https://github.com/esunalabs/realpcb",
+          "date": "2026-11 (repository README)",
+          "access": "opened (raw README)"
+        },
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+          "date": "2026-11 (repository README)",
+          "access": "opened (raw README)"
+        }
+      ]
+    },
+    {
+      "claim": "c4",
+      "classification": "announcement",
+      "event_date": "2026-10-17 (first blog post: Hello from Koppar)",
+      "sources": [
+        {
+          "url": "https://koppar.ai/",
+          "date": "2026-12-01 (accessed)",
+          "access": "opened"
+        },
+        {
+          "url": "https://koppar.ai/blog/hello-koppar/",
+          "date": "2026-10-17",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c5",
+      "classification": "company-reported result",
+      "event_date": "2026-11-22 (bring-up finished; published 2026-11-28)",
+      "sources": [
+        {
+          "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+          "date": "2026-11-28",
+          "access": "opened"
+        },
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+          "date": "2026-11 (repository README)",
+          "access": "opened (raw README)"
+        },
+        {
+          "url": "https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review",
+          "date": "2026-11-28",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "Beyond the AI Hype",
+  "future": {
+    "proven": "A Koppar-designed modem, after a human review and hand-redrawn copper, registers on 4G and makes calls, by the company's account.",
+    "unsolved": "Whether the AI can catch datasheet-level and mechanical problems without a person, and independent hands-on testing.",
+    "next_milestone": "Rev C with recovery pads, buttons and test points, and Koppar's automated checks for the review findings on a fresh board.",
+    "success_looks_like": "A board from a spec that works on first build with no hand redraw and an outside engineer confirming it.",
+    "could_prevent": "Antenna, layout-guide and mechanical rules that live in datasheets and are hard to encode as checks."
+  },
+  "revision_log": [
+    {
+      "weakness": "First draft ran 104 spoken words and an estimated 47.4 s, over the 45 s ceiling",
+      "change": "Cut to nine sentences and 96 spoken words by tightening the mechanism, review and result lines"
+    },
+    {
+      "weakness": "The hook's opening phrase ran ten words to the first break, over the eight-word limit",
+      "change": "Added a comma after 'phone modem' so the opening phrase lands in six words"
+    },
+    {
+      "weakness": "The prediction 'sentences could become boards' restated the ambition and Koppar already claims it",
+      "change": "Rewrote it as a conditional about automating the review so nobody redraws the copper"
+    },
+    {
+      "weakness": "An early result line implied the AI alone produced the working board",
+      "change": "Added 'Fixed by hand' and 'Koppar says' so the human fixes and the attribution are spoken"
+    }
+  ],
+  "limitations": [
+    "The working-modem result is self-reported by Koppar; no independent hands-on test was found.",
+    "Only board 2 of 2 works end to end; board 1 needs its module reflowed.",
+    "The 12 problems were found in Koppar's own review, assisted by Claude Code over MCP.",
+    "The working board's copper was redrawn by hand, so it is not a purely AI-drawn board.",
+    "RuntimeWire's article body is behind a sign-in wall; only its headline, standfirst and correction note were read.",
+    "Founder full name, funding and location are not confirmed from an opened source.",
+    "The latest development (28 Nov 2026) is older than the 24-hour window; this is a creator-requested topic."
+  ],
+  "problems": [],
+  "compliance": {
+    "framework": "V9",
+    "rules": [
+      {
+        "rule": "RULE 01",
+        "id": "pattern_interruption",
+        "title": "Pattern interruption",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "An AI designed a phone modem, and it passed every check."
+        ],
+        "contribution": "Opens on an unusual achievement, an AI-designed phone modem, with no introduction, so the scroll stops on the first clause.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 02",
+        "id": "bold_claim",
+        "title": "Bold, defensible claim",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "An AI designed a phone modem, and it passed every check."
+        ],
+        "contribution": "States the strong, defensible promise that the AI design passed every check, which the evidence register attributes to Koppar's own checks.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 03",
+        "id": "credibility",
+        "title": "Credibility and authority",
+        "sentences": [
+          3,
+          4
+        ],
+        "text": [
+          "Koppar, a startup, wants sentences to become circuit boards.",
+          "From a one-page spec, its AI picked parts and routed four layers."
+        ],
+        "contribution": "Names the real company and the documented process, a public one-page spec turned into a four-layer board that an outside benchmark also lists.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 04",
+        "id": "numerical_specificity",
+        "title": "Meaningful numerical specificity",
+        "sentences": [
+          2,
+          4
+        ],
+        "text": [
+          "It still had twelve problems.",
+          "From a one-page spec, its AI picked parts and routed four layers."
+        ],
+        "contribution": "Twelve problems, one-page spec and four layers show the scale of the gap and of the task with verified numbers only.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 05",
+        "id": "curiosity_gap",
+        "title": "Curiosity gap",
+        "sentences": [
+          2
+        ],
+        "text": [
+          "It still had twelve problems."
+        ],
+        "contribution": "Twelve problems after a clean pass opens the question of how both can be true, answered in sentences five and six.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 06",
+        "id": "protagonist",
+        "title": "Real protagonist",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Koppar, a startup, wants sentences to become circuit boards."
+        ],
+        "contribution": "Koppar, the startup behind the tool, is the identifiable actor; no motives or emotions are invented for its people.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 07",
+        "id": "ambition",
+        "title": "Extraordinary ambition",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Koppar, a startup, wants sentences to become circuit boards."
+        ],
+        "contribution": "Sentences becoming circuit boards is the extraordinary goal, stated before any technical detail.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 08",
+        "id": "impossible_challenge",
+        "title": "Difficult challenge",
+        "sentences": [
+          5
+        ],
+        "text": [
+          "The catch is what rule checks cannot see."
+        ],
+        "contribution": "Names the real difficulty: rule checks can only see what they are written to see, so a legal board can still be a bad one.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 09",
+        "id": "conflict_stakes",
+        "title": "Conflict and stakes",
+        "sentences": [
+          5,
+          6
+        ],
+        "text": [
+          "The catch is what rule checks cannot see.",
+          "A review found mismatched antenna lines and a SIM slot facing inward."
+        ],
+        "contribution": "Shows the stakes in physical terms: a mismatched antenna weakens the radio and an inward SIM slot means no card fits at all.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 10",
+        "id": "mechanism",
+        "title": "Technical mechanism",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "From a one-page spec, its AI picked parts and routed four layers."
+        ],
+        "contribution": "Explains how the tool works in plain words: from a spec it chooses parts, then places and routes copper across four layers.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 11",
+        "id": "unexpected_revelation",
+        "title": "Unexpected revelation",
+        "sentences": [
+          6
+        ],
+        "text": [
+          "A review found mismatched antenna lines and a SIM slot facing inward."
+        ],
+        "contribution": "Reveals that the flaws were physical and obvious to a person, an inward SIM slot, despite a perfect automated score.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 12",
+        "id": "verified_result",
+        "title": "Verified achievement",
+        "sentences": [
+          7
+        ],
+        "text": [
+          "Fixed by hand, Koppar says it now registers on 4G and makes calls."
+        ],
+        "contribution": "Gives the result with attribution, Koppar says it registers on 4G and makes calls, and admits the hand fixes that made it work.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 13",
+        "id": "future_prediction",
+        "title": "Evidence-based future prediction",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "If that review gets automated, nobody redraws the copper."
+        ],
+        "contribution": "Conditional prediction after the proof: only if the review itself is automated would the hand redraw disappear.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 14",
+        "id": "payoff",
+        "title": "Satisfying payoff",
+        "sentences": [
+          9
+        ],
+        "text": [
+          "Passing checks makes a board legal, not good, and that gap is what I cover."
+        ],
+        "contribution": "Answers the hook: passing every check made the board legal, not good, which is why twelve problems survived.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 15",
+        "id": "follower_conversion",
+        "title": "Follower conversion",
+        "sentences": [
+          9
+        ],
+        "text": [
+          "Passing checks makes a board legal, not good, and that gap is what I cover."
+        ],
+        "contribution": "Gives a specific reason to follow, separating what AI really built from the headline, earned by the story just told.",
+        "pass": true
+      }
+    ],
+    "storytelling": "15/15",
+    "gates": [
+      {
+        "gate": "GATE 01",
+        "id": "uniqueness",
+        "title": "Uniqueness",
+        "pass": true,
+        "evidence": "Most coverage says 'AI-designed modem works'; the script's angle is the gap between passing checks and a good board, sentences 5, 6 and 9."
+      },
+      {
+        "gate": "GATE 02",
+        "id": "curiosity_continuity",
+        "title": "Curiosity continuity",
+        "pass": true,
+        "evidence": "Sentence 2 opens a contradiction, sentence 5 promises the reason, sentence 6 delivers it, sentence 7 turns to whether it works, and no sentence restates another."
+      },
+      {
+        "gate": "GATE 03",
+        "id": "proof_before_prediction",
+        "title": "Proof before prediction",
+        "pass": true,
+        "evidence": "The attributed result in sentence 7 comes before the conditional prediction in sentence 8, and company claims are marked 'Koppar says'."
+      },
+      {
+        "gate": "GATE 04",
+        "id": "hook_payoff_alignment",
+        "title": "Hook-to-payoff alignment",
+        "pass": true,
+        "evidence": "The hook says it passed every check; the payoff in sentence 9 explains why passing every check was not enough."
+      },
+      {
+        "gate": "GATE 05",
+        "id": "audience_loyalty",
+        "title": "Audience loyalty",
+        "pass": true,
+        "evidence": "The viewer learns a transferable idea (legal is not good) and sentence 9 promises more of that hype-versus-built separation."
+      },
+      {
+        "gate": "GATE 06",
+        "id": "professional_storytelling",
+        "title": "Professional storytelling",
+        "pass": true,
+        "evidence": "Written review: nine short sentences, longest fifteen spoken words, one clear arc from claim to twist to answer; read as natural English."
+      }
+    ],
+    "quality_gates": "6/6",
+    "hooks": [
+      {
+        "text": "An AI designed a phone modem, and it passed every check.",
+        "type": "bold claim + payoff",
+        "total": 69,
+        "misleading": false,
+        "chosen": true
+      },
+      {
+        "text": "Zero errors, every net connected, and twelve real problems.",
+        "type": "numerical claim + payoff",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "KiCad found zero errors on this AI-designed modem; a datasheet review found twelve.",
+        "type": "credibility + numbers",
+        "total": 57,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Can an AI design a phone modem from one page of text?",
+        "type": "impossible challenge + solution",
+        "total": 61,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "It passed every check and still could not take a SIM card.",
+        "type": "contradiction",
+        "total": 65,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "An AI-designed board now makes phone calls, its makers say.",
+        "type": "achievement",
+        "total": 58,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Your computer could get its own phone line from a board an AI drew.",
+        "type": "personal relevance",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "One startup wants a single sentence to become a finished circuit board.",
+        "type": "ambition",
+        "total": 58,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "A short review found what every automated check missed.",
+        "type": "discovery",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Autorouters have drawn copper for decades; this one starts from a spec.",
+        "type": "historical comparison",
+        "total": 50,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Zero design-rule errors was the warning sign, not the finish line.",
+        "type": "counterintuitive result",
+        "total": 57,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "AI was supposed to replace hardware engineers; this board needed one.",
+        "type": "prediction versus reality",
+        "total": 60,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "The antenna lines looked fine to software and wrong to physics.",
+        "type": "hidden mechanism",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The AI's modem had a SIM slot no card could enter.",
+        "type": "unexpected limitation",
+        "total": 66,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "If AI can draw phone hardware, who checks the copper?",
+        "type": "future consequence",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      }
+    ],
+    "hooks_evaluated": "15/15",
+    "factual_verification": "SUPPORTED",
+    "claims": [
+      {
+        "id": "c1",
+        "status": "REPORTED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://koppar.ai/blog/lte-modem-design-review/",
+            "date": "2026-11-06",
+            "type": "primary (company blog)",
+            "access": "opened"
+          },
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+            "date": "2026-11 (repository file, undated commit)",
+            "type": "primary (design review file)",
+            "access": "opened (raw file)"
+          },
+          {
+            "url": "https://runtimewire.com/article/koppar-founder-says-ai-modem-review-caught-errors-beyond-cle-709c05",
+            "date": "2026-10-31",
+            "type": "independent journalism",
+            "access": "opened; headline, standfirst and correction note only, body behind a sign-in wall"
+          },
+          {
+            "url": "https://news.ycombinator.com/item?id=50317331",
+            "date": "2026-10-31",
+            "type": "public discussion (Show HN)",
+            "access": "item metadata opened via the HN API; comments not read"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "REPORTED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+            "date": "2026-11 (repository file)",
+            "type": "primary (design review file)",
+            "access": "opened (raw file)"
+          },
+          {
+            "url": "https://koppar.ai/blog/lte-modem-design-review/",
+            "date": "2026-11-06",
+            "type": "primary (company blog)",
+            "access": "opened"
+          },
+          {
+            "url": "https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review",
+            "date": "2026-11-28",
+            "type": "secondary (rewrite of the company blog)",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://github.com/esunalabs/realpcb",
+            "date": "2026-11 (repository README)",
+            "type": "independent benchmark repository",
+            "access": "opened (raw README)"
+          },
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+            "date": "2026-11 (repository README)",
+            "type": "primary (design repository)",
+            "access": "opened (raw README)"
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "status": "REPORTED",
+        "independence": "self-reported",
+        "classification": "announcement",
+        "sources": [
+          {
+            "url": "https://koppar.ai/",
+            "date": "2026-12-01 (accessed)",
+            "type": "primary (company homepage)",
+            "access": "opened"
+          },
+          {
+            "url": "https://koppar.ai/blog/hello-koppar/",
+            "date": "2026-10-17",
+            "type": "primary (company blog)",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c5",
+        "status": "REPORTED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+            "date": "2026-11-28",
+            "type": "primary (company blog)",
+            "access": "opened"
+          },
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+            "date": "2026-11 (repository README)",
+            "type": "primary (design repository)",
+            "access": "opened (raw README)"
+          },
+          {
+            "url": "https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review",
+            "date": "2026-11-28",
+            "type": "secondary (rewrite of the company blog)",
+            "access": "opened"
+          }
+        ]
+      }
+    ],
+    "spoken_words": 96,
+    "written_words": 94,
+    "estimated_seconds": 43.9,
+    "estimated_range": [
+      38.8,
+      47.1
+    ],
+    "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
+    "spoken_review": "written review: Written review, not an audio test: sentences are short and stress falls on 'twelve', 'legal' and 'good'; 'wrong impedance' was cut to 'mismatched' for length and easier delivery; pause after sentence two and before the payoff.",
+    "blockers": [],
+    "approval": "APPROVED FOR RECORDING"
+  }
+}
