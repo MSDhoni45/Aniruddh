@@ -4,7 +4,7 @@ Hook scores are editorial judgements (0-10 per dimension, 80 maximum), not predi
 
 ## REEL 1: Anthropic's Claude-discovered quantum attack on structured lattices behind post-quantum encryption
 
-**Winning hook (Bold defensible claim, 66/80):** "An AI found a crack in encryption built to survive quantum computers."
+**Winning hook (Bold defensible claim, 66/80):** "An AI found a crack in quantum-safe encryption."
 
 Why it won: Top acceptable hook (66/80): defensible (Anthropic's papers, and the independent panel takes the result seriously), instantly clear, and it sets up the twist 'Experts say: keep using it' and the payoff about real risk.
 
@@ -17,7 +17,7 @@ Rejected despite their totals:
 
 ## REEL 2: Google's Gemini-found proof of Hadwiger's covering (illumination) conjecture in three dimensions
 
-**Winning hook (Bold defensible claim, 63/80):** "A Google AI may have cracked a geometry puzzle from the 1950s."
+**Winning hook (Bold defensible claim, 63/80):** "Google's AI may have cracked a 1950s puzzle."
 
 Why it won: Highest-scoring acceptable hook (63/80). It is defensible ('may have', 'from the 1950s' avoids the disputed exact age), clear in two seconds, and it sets up the payoff question 'who checked it?'. Two higher-curiosity hooks were rejected for overstating the evidence.
 
@@ -81,7 +81,7 @@ Rejected despite their totals:
 
 ## YOUTUBE VIDEO 2: India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race
 
-**Winning hook (Contradiction, 70/80):** "India has the second-largest pool of AI researchers in the world."
+**Winning hook (Contradiction, 70/80):** "India has the world's second-largest AI talent pool."
 
 Why it won: Top acceptable hook (70/80): a verified, surprising contradiction setup (second-largest AI talent pool, per Stanford) that is instantly clear and leads straight into the central question, which the chain answer pays off. It edges the 'if talent were enough' line (68/80), which appears later as the question itself.
 

@@ -11,13 +11,13 @@ Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him
 
 Chapters:
 00:00 Opening: a greenhouse and a price tag
-00:36 Falcon 1: three failures and a lifeline
-01:16 The mechanism: bringing the booster back
-02:06 The verified result: twenty times cheaper
-02:35 Starship: full reuse, so far
-03:22 The invisible obstacle: refuelling, the Moon and Mars
-04:06 Data centres in orbit: the heat problem
-04:50 The answer, and the three numbers to watch
+00:37 Falcon 1: three failures and a lifeline
+01:17 The mechanism: bringing the booster back
+02:07 The verified result: twenty times cheaper
+02:37 Starship: full reuse, so far
+03:24 The invisible obstacle: refuelling, the Moon and Mars
+04:09 Data centres in orbit: the heat problem
+04:54 The answer, and the three numbers to watch
 
 ## YOUTUBE VIDEO 2: India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race
 
@@ -30,13 +30,13 @@ India has the world's second-largest pool of AI authors and inventors, and the l
 
 Chapters:
 00:00 Opening: the talent paradox
-00:34 DeepSeek's hidden ingredient
-01:11 Research money and people
+00:33 DeepSeek's hidden ingredient
+01:10 Research money and people
 02:01 The patent surge and the backlog
 02:34 The factory floor: manufacturing, robots, batteries
 03:17 Chips: SMIC, Dholera and Micron
 03:48 India's strengths, and the 0.8% catch
-04:27 China's limits
-04:42 The answer: talent is the first link
-05:17 Milestones to watch
+04:28 China's limits
+04:43 The answer: talent is the first link
+05:11 Milestones to watch
 

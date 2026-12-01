@@ -1,0 +1,712 @@
+{
+ "kind": "short",
+ "date": "2026-12-01",
+ "slug": "v9batch-claude-quantum-lattices",
+ "topic": "Anthropic's Claude-discovered quantum attack on structured lattices behind post-quantum encryption",
+ "language": "english",
+ "creator_request": true,
+ "script": "An AI found a crack in quantum-safe encryption. Experts say: keep using it. Anthropic says an internal Claude model discovered it, in four papers published November 30. They target the lattice maths behind new quantum-resistant standards. The attack exploits extra structure; plainer lattices are unaffected. Then independent cryptographers priced it. Even two to the power of a thousand quantum operations falls short. If the attack improves, these standards could need upgrades. For now, older encryption like RSA is the bigger quantum risk. I'll keep checking what AI breakthroughs actually break.",
+ "hook": "An AI found a crack in quantum-safe encryption.",
+ "hooks": [
+  {
+   "text": "An AI found a crack in quantum-safe encryption.",
+   "technique": "bold claim + payoff",
+   "scores": {
+    "scroll_stopping": 9,
+    "clarity": 8,
+    "factual_defensibility": 8,
+    "curiosity": 9,
+    "originality": 7,
+    "emotional_relevance": 7,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 10
+   },
+   "misleading": false
+  },
+  {
+   "text": "This attack would need more than two to the power of a thousand quantum operations.",
+   "technique": "numerical claim + payoff",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 6,
+    "factual_defensibility": 9,
+    "curiosity": 7,
+    "originality": 7,
+    "emotional_relevance": 4,
+    "spoken_naturalness": 6,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "Twenty-one cryptographers just reviewed an AI's attack on quantum-safe encryption.",
+   "technique": "credibility + numbers",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "Build encryption that survives quantum computers. Then an AI goes looking for the crack.",
+   "technique": "impossible challenge + solution",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 6,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "An AI found a flaw in the new encryption. Experts say: keep using it.",
+   "technique": "contradiction",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 8,
+    "factual_defensibility": 8,
+    "curiosity": 9,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 9
+   },
+   "misleading": false
+  },
+  {
+   "text": "Anthropic published four papers it says Claude discovered, on the maths behind new encryption.",
+   "technique": "achievement",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 6,
+    "factual_defensibility": 9,
+    "curiosity": 6,
+    "originality": 6,
+    "emotional_relevance": 4,
+    "spoken_naturalness": 6,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "Your bank is switching to quantum-safe encryption. An AI just tested its foundations.",
+   "technique": "personal relevance",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 8,
+    "factual_defensibility": 7,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 8,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "Cryptographers spent eight years building quantum-proof standards. An AI just probed them.",
+   "technique": "ambition",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 7,
+    "factual_defensibility": 6,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 7
+   },
+   "misleading": true,
+   "rejection_reason": "'eight years' was not verified in the evidence register"
+  },
+  {
+   "text": "An AI discovered a new quantum algorithm against the maths of modern encryption.",
+   "technique": "discovery",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "In 1994, Shor's algorithm doomed RSA. In 2026, an AI went after its replacement.",
+   "technique": "historical comparison",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 7,
+    "factual_defensibility": 6,
+    "curiosity": 8,
+    "originality": 8,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 7
+   },
+   "misleading": true,
+   "rejection_reason": "the Shor history is not in the evidence register for this script and 'went after' overstates a galactic-cost attack"
+  },
+  {
+   "text": "The scariest-sounding encryption news of the year changes nothing you should do today.",
+   "technique": "counterintuitive result",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 8,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 7,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 7
+   },
+   "misleading": false
+  },
+  {
+   "text": "Headlines said AI broke quantum-safe encryption. The experts' verdict: galactic cost.",
+   "technique": "prediction versus reality",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 9
+   },
+   "misleading": false
+  },
+  {
+   "text": "The attack works on structured lattices. Plainer lattices are untouched.",
+   "technique": "hidden mechanism",
+   "scores": {
+    "scroll_stopping": 5,
+    "clarity": 5,
+    "factual_defensibility": 9,
+    "curiosity": 6,
+    "originality": 6,
+    "emotional_relevance": 3,
+    "spoken_naturalness": 6,
+    "payoff_compatibility": 7
+   },
+   "misleading": false
+  },
+  {
+   "text": "The AI's attack is real. Running it would take more than the universe has.",
+   "technique": "unexpected limitation",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 8,
+    "factual_defensibility": 6,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": true,
+   "rejection_reason": "'more than the universe has' is a paraphrase of an expert's analogy, not a measured claim"
+  },
+  {
+   "text": "If this attack improves, the world's new encryption standards may need upgrades.",
+   "technique": "future consequence",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 7,
+    "originality": 6,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Anthropic says an internal Claude model discovered it, in four papers published November 30. — Anthropic's lattices folder holds four papers and a Lean 4 formalization; the results were discovered by an internal research Claude model and the formalization was written by AI models; 132 main statements and 190 further statements are checked by Comparator (81/24/19/8 main statements per paper).; Lead paper 'Galactic quasi-polynomial quantum algorithms for integral and module lattices' (283 pages, author 'Anthropic', November 2026) solves random search Module-LWE and approximates SVP/SIVP/CVP for module lattices of polylogarithmic rank over power-of-two cyclotomic rings; algorithms are galactic and not practical for ML-KEM/ML-DSA parameter sets; for ML-KEM-512 some sampling instances have rank over Z greater than 2^10400; ML-DSA's Module-SIS parameters are not treated. Companion papers: 114, 95 and 49 pages.; Quantum Computing Report: lead paper 283 pp., companion papers 114/95/49 pp.; targets ML-KEM (FIPS 203) and ML-DSA (FIPS 204) asymptotically; unstructured LWE, code-based, hash-based signatures and RSA remain unaffected; the BSI said separate RSA-2048 rumours were unsubstantiated.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-30",
+   "classification": "company-reported result",
+   "independence": "independently verified",
+   "supporting_evidence": "Anthropic, formal-math/lattices README.md (GitHub): This folder holds four papers on lattice problems and lattice-based cryptography, and a Lean 4 formalization of their results. The results were discovered by an internal research Claude model. The formalization was written by AI models. [...] | The main theorems: 132 statements | `PaperDefs/` | Comparator | | Intermediate theorems, remarks and detailed forms: 190 statements | `PaperDetails/` | Comparator | [...] That the statements say what the papers say is for the reader to judge; AI readers have compared them with the text. | Anthropic, four papers (PDFs) in formal-math/lattices/papers: For module lattices of polylogarithmic rank over power-of-two cyclotomic rings, we approximate SVP, SIVP and CVP within a factor linear in the dimension. In this setting we also solve random instances of search Module-LWE with short secret and error, for suitable moduli of polynomial size [...] The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA. [...] For ML-KEM-512, with n = 256 and d = m = 2, the canonical filtration of a module lattice of rank d + m + 1 = 5 is computed, and by Remark 23.9 some sampling instances have rank over Z greater than n^(52·5^2) = 2^10400. [...] The Module-SIS parameters of ML-DSA are not treated. | Quantum Computing Report, 'Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices': Targets NIST-standardized Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM, FIPS 203) and Digital Signature Algorithm (ML-DSA, FIPS 204) asymptotically; unstructured LWE, code-based schemes, hash-based signatures, and RSA remain unaffected",
+   "corroboration": "Statement counts repeated by Quantum Computing Report (e13) and The Hacker News (e10), which copy the README; AI discovery not independently confirmed (Kobeissi via TNW, e15, is second-hand). GitHub never counts as independent.; CIRG (e4) independently describes the algorithm and its impracticality; page counts also reported by QCR (e13).; Page counts match the PDFs (e2); scope matches CIRG (e4).",
+   "limitations": "Fetched as raw README.md (raw.githubusercontent.com); GitHub API listing blocked for this session (403). Lean build and Comparator check NOT run by the researcher. The researcher is Claude (Anthropic): conflict of interest.; All four PDFs downloaded from raw.githubusercontent.com and read with pdftotext (pdfinfo: 283, 114, 95, 49 pages; Author: Anthropic). Superscripts flattened by text extraction and rewritten with ^. Not peer reviewed in a journal. Researcher did not check the mathematics.; Trade outlet. The BSI statement is reported, not opened (the link goes to the BSI homepage only). The 'hash-based unaffected' claim is QCR's inference from scope, not a CIRG statement.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+     "date": "2026-11-30",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Anthropic, formal-math/lattices README.md (GitHub)"
+    },
+    {
+     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+     "date": "2026-11-30",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Anthropic, four papers (PDFs) in formal-math/lattices/papers"
+    },
+    {
+     "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+     "date": "2026-11-30",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "Quantum Computing Report, 'Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices'"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "They target the lattice maths behind new quantum-resistant standards. — Lead paper 'Galactic quasi-polynomial quantum algorithms for integral and module lattices' (283 pages, author 'Anthropic', November 2026) solves random search Module-LWE and approximates SVP/SIVP/CVP for module lattices of polylogarithmic rank over power-of-two cyclotomic rings; algorithms are galactic and not practical for ML-KEM/ML-DSA parameter sets; for ML-KEM-512 some sampling instances have rank over Z greater than 2^10400; ML-DSA's Module-SIS parameters are not treated. Companion papers: 114, 95 and 49 pages.; NIST finalized FIPS 203 (ML-KEM, from CRYSTALS-Kyber), FIPS 204 (ML-DSA, from CRYSTALS-Dilithium) and FIPS 205 (SLH-DSA, hash-based, from Sphincs+) on 13 Aug 2024; designed to withstand quantum attack; SLH-DSA is a backup in case ML-DSA proves vulnerable; NIST urged immediate integration.; CIRG initial assessment (30 Nov 2026): results shared 16 Nov; Anthropic's most prominent claim is a quantum quasi-polynomial-time algorithm for certain module-lattice problems incl. some versions of Ring- and Module-LWE; applied to ML-KEM/ML-DSA it needs vastly more computation than the best known attacks, scale 'galactic'; even 2^1000 quantum operations far below its cost for ML-KEM-512 and ML-DSA-44; significance is asymptotic (degree n grows, but standards fix n=256 and raise rank k); attack expected to improve; recommends continuing the PQC transition, highest security level, hybrids, agility, more diverse standards.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-30",
+   "classification": "research finding",
+   "independence": "independently verified",
+   "supporting_evidence": "Anthropic, four papers (PDFs) in formal-math/lattices/papers: For module lattices of polylogarithmic rank over power-of-two cyclotomic rings, we approximate SVP, SIVP and CVP within a factor linear in the dimension. In this setting we also solve random instances of search Module-LWE with short secret and error, for suitable moduli of polynomial size [...] The algorithms are galactic: the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA. [...] For ML-KEM-512, with n = 256 and d = m = 2, the canonical filtration of a module lattice of rank d + m + 1 = 5 is computed, and by Remark 23.9 some sampling instances have rank over Z greater than n^(52·5^2) = 2^10400. [...] The Module-SIS parameters of ML-DSA are not treated. | NIST news release, 'NIST Releases First 3 Finalized Post-Quantum Encryption Standards': FIPS 204, intended as the primary standard for protecting digital signatures. The standard uses the CRYSTALS-Dilithium algorithm, which has been renamed ML-DSA, short for Module-Lattice-Based Digital Signature Algorithm. FIPS 205, also designed for digital signatures. The standard employs the Sphincs+ algorithm, which has been renamed SLH-DSA, short for Stateless Hash-Based Digital Signature Algorithm. The standard is based on a different math approach than ML-DSA, and it is intended as a backup method in case ML-DSA proves vulnerable. | Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography': At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more computation than the best previously known attacks. Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic. [...] We used AI models to help optimize the current attack and estimate its cost. To give a sense of scale, even (say) 2^1000 quantum operations would be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44), even under assumptions favorable to the attacker. [...] We recommend continuing the transition to post-quantum cryptography. At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires.",
+   "corroboration": "CIRG (e4) independently describes the algorithm and its impracticality; page counts also reported by QCR (e13).; Date and FIPS numbers repeated by The Hacker News (e10), which links csrc.nist.gov FIPS 203/204.; CIRG is itself the independent expert review (21 named cryptographers, e5); its quotes are reproduced by MIT Technology Review (e8), WIRED (e11) and The Hacker News (e10).",
+   "limitations": "All four PDFs downloaded from raw.githubusercontent.com and read with pdftotext (pdfinfo: 283, 114, 95, 49 pages; Author: Anthropic). Superscripts flattened by text extraction and rewritten with ^. Not peer reviewed in a journal. Researcher did not check the mathematics.; Page released 13 Aug 2024, updated 29 Aug 2025. It does not address the 2026 result.; 'Initial' assessment; reviewers were invited by Anthropic; cost estimate made with AI help. '2^1000' is a superscript (2<sup>1000</sup>) in the original. Not a formal peer review.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+     "date": "2026-11-30",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Anthropic, four papers (PDFs) in formal-math/lattices/papers"
+    },
+    {
+     "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+     "date": "2024-08-13",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "NIST news release, 'NIST Releases First 3 Finalized Post-Quantum Encryption Standards'"
+    },
+    {
+     "url": "https://cirg.org/statements/1/",
+     "date": "2026-11-30",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography'"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "The attack exploits extra structure; plainer lattices are unaffected. — CIRG initial assessment (30 Nov 2026): results shared 16 Nov; Anthropic's most prominent claim is a quantum quasi-polynomial-time algorithm for certain module-lattice problems incl. some versions of Ring- and Module-LWE; applied to ML-KEM/ML-DSA it needs vastly more computation than the best known attacks, scale 'galactic'; even 2^1000 quantum operations far below its cost for ML-KEM-512 and ML-DSA-44; significance is asymptotic (degree n grows, but standards fix n=256 and raise rank k); attack expected to improve; recommends continuing the PQC transition, highest security level, hybrids, agility, more diverse standards.; Quantum Computing Report: lead paper 283 pp., companion papers 114/95/49 pp.; targets ML-KEM (FIPS 203) and ML-DSA (FIPS 204) asymptotically; unstructured LWE, code-based, hash-based signatures and RSA remain unaffected; the BSI said separate RSA-2048 rumours were unsubstantiated.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-30",
+   "classification": "research finding",
+   "independence": "independently verified",
+   "supporting_evidence": "Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography': At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more computation than the best previously known attacks. Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic. [...] We used AI models to help optimize the current attack and estimate its cost. To give a sense of scale, even (say) 2^1000 quantum operations would be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44), even under assumptions favorable to the attacker. [...] We recommend continuing the transition to post-quantum cryptography. At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires. | Quantum Computing Report, 'Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices': Targets NIST-standardized Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM, FIPS 203) and Digital Signature Algorithm (ML-DSA, FIPS 204) asymptotically; unstructured LWE, code-based schemes, hash-based signatures, and RSA remain unaffected",
+   "corroboration": "CIRG is itself the independent expert review (21 named cryptographers, e5); its quotes are reproduced by MIT Technology Review (e8), WIRED (e11) and The Hacker News (e10).; Page counts match the PDFs (e2); scope matches CIRG (e4).",
+   "limitations": "'Initial' assessment; reviewers were invited by Anthropic; cost estimate made with AI help. '2^1000' is a superscript (2<sup>1000</sup>) in the original. Not a formal peer review.; Trade outlet. The BSI statement is reported, not opened (the link goes to the BSI homepage only). The 'hash-based unaffected' claim is QCR's inference from scope, not a CIRG statement.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://cirg.org/statements/1/",
+     "date": "2026-11-30",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography'"
+    },
+    {
+     "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+     "date": "2026-11-30",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "Quantum Computing Report, 'Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices'"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Even two to the power of a thousand quantum operations falls short. — CIRG initial assessment (30 Nov 2026): results shared 16 Nov; Anthropic's most prominent claim is a quantum quasi-polynomial-time algorithm for certain module-lattice problems incl. some versions of Ring- and Module-LWE; applied to ML-KEM/ML-DSA it needs vastly more computation than the best known attacks, scale 'galactic'; even 2^1000 quantum operations far below its cost for ML-KEM-512 and ML-DSA-44; significance is asymptotic (degree n grows, but standards fix n=256 and raise rank k); attack expected to improve; recommends continuing the PQC transition, highest security level, hybrids, agility, more diverse standards.; CIRG is a group of cryptographers that reviews cryptanalytic advances; its homepage lists 21 members serving in a personal capacity (incl. Dan Boneh, Chris Peikert, Vadim Lyubashevsky, Daniele Micciancio, Vinod Vaikuntanathan, Nadia Heninger, Matthew Green).; MIT Technology Review: the breakthrough is 'kind of fine'; quotes Anthropic's statement and CIRG; PQShield CEO Ali El Kaafarani says the attack is not practically feasible and the real, immediate quantum risk remains RSA and elliptic-curve cryptography; CIRG described as a newly formed panel of 21 experts.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-30",
+   "classification": "research finding",
+   "independence": "independently verified",
+   "supporting_evidence": "Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography': At present, when applied to NIST’s structured-lattice standards (currently ML-KEM and ML-DSA), Anthropic’s attack algorithm requires vastly more computation than the best previously known attacks. Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic. [...] We used AI models to help optimize the current attack and estimate its cost. To give a sense of scale, even (say) 2^1000 quantum operations would be far below its cost for the smallest parameter sets (ML-KEM-512 and ML-DSA-44), even under assumptions favorable to the attacker. [...] We recommend continuing the transition to post-quantum cryptography. At present, the reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires. | Cryptography Incident Review Group homepage: The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances. [...] Members serve in a personal capacity; affiliations are listed for identification only. | MIT Technology Review, 'Anthropic’s bombshell cryptography breakthrough is kind of fine, actually': “However, it’s important to separate the mathematics from the practical security implications. The attack requires a large-scale quantum computer far beyond anything that would ever exist in the universe, and is not practically feasible in real-world parameters.” [...] “Nothing in these findings suggests organisations should pause their migration to post-quantum cryptography,\" he says. \"Ultimately, the real and immediate quantum risk remains with the RSA and elliptic-curve cryptography still widely used today, and we shouldn’t let frontier research distract us from that urgent reality.”",
+   "corroboration": "CIRG is itself the independent expert review (21 named cryptographers, e5); its quotes are reproduced by MIT Technology Review (e8), WIRED (e11) and The Hacker News (e10).; '21-member' / '21 cryptographers' reported by The Next Web (e12), MIT Technology Review (e8) and The Hacker News (e10); member count 21 counted directly on the page.; Independent outlet; agrees with CIRG (e4) and NPR (e9).",
+   "limitations": "'Initial' assessment; reviewers were invited by Anthropic; cost estimate made with AI help. '2^1000' is a superscript (2<sup>1000</sup>) in the original. Not a formal peer review.; Group is newly formed (site went live the week before, per MIT TR and WIRED). Date is the access date.; El Kaafarani leads a PQC company (an interest in continued migration).",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://cirg.org/statements/1/",
+     "date": "2026-11-30",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography'"
+    },
+    {
+     "url": "https://cirg.org/",
+     "date": "2026-12-01",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Cryptography Incident Review Group homepage"
+    },
+    {
+     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "date": "2026-12-01",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "MIT Technology Review, 'Anthropic’s bombshell cryptography breakthrough is kind of fine, actually'"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "If the attack improves, these standards could need upgrades. — CIRG expects the attack to be improved soon; the key question is whether improvements will reduce the cost of breaking the NIST standards.; Anthropic's announcement (long X post, 30 Nov 2026 23:01 UTC): results have no practical real-world consequences; asymptotic speedup only for key sizes much larger than used; it could not be extended to a practical threat; ML-KEM/ML-DSA still 'two of the strongest public key algorithms available'; lowers long-term confidence in structured lattices; found using unreleased Claude models; drafts shared with outside cryptographers and the US government; recommends continuing the PQC transition. Observed metrics at ~17:20 UTC 1 Dec: 8,933,178 views, 42,099 likes, 6,760 reposts, 3,286 quotes, 2,660 replies.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-30",
+   "classification": "forecast",
+   "independence": "independently verified",
+   "supporting_evidence": "Cryptography Incident Review Group, Initial Assessment: It is reasonable to expect that the attack will be improved in the near future. A key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems. | Anthropic (@AnthropicAI) on X, announcement post: The results do not have practical, real-world consequences for today’s security systems. [...] For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. [...] We shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government.",
+   "corroboration": "Quoted by MIT Technology Review (e8); Martin Albrecht makes the same point in WIRED (e11).; Wording confirmed independently by MIT Technology Review (e8), NPR (e9) and WIRED (e11), which quote the same statement.",
+   "limitations": "Expert forecast, not a result.; Full long-post text extracted from the fetched x.com page data; metrics are a snapshot, not final. No separate anthropic.com statement page exists (two guessed URLs 404); the post's 'statement' link goes to the CIRG page. Company claim, not independent.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://cirg.org/statements/1/",
+     "date": "2026-11-30",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Cryptography Incident Review Group, Initial Assessment"
+    },
+    {
+     "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+     "date": "2026-11-30",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Anthropic (@AnthropicAI) on X, announcement post"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "For now, older encryption like RSA is the bigger quantum risk. — NIST finalized FIPS 203 (ML-KEM, from CRYSTALS-Kyber), FIPS 204 (ML-DSA, from CRYSTALS-Dilithium) and FIPS 205 (SLH-DSA, hash-based, from Sphincs+) on 13 Aug 2024; designed to withstand quantum attack; SLH-DSA is a backup in case ML-DSA proves vulnerable; NIST urged immediate integration.; MIT Technology Review: the breakthrough is 'kind of fine'; quotes Anthropic's statement and CIRG; PQShield CEO Ali El Kaafarani says the attack is not practically feasible and the real, immediate quantum risk remains RSA and elliptic-curve cryptography; CIRG described as a newly formed panel of 21 experts.; WIRED (before and after release): no immediate risk for lay people (Martin Albrecht, King's College London); the attack only matters if a code-breaking quantum computer exists; it signals that the hardness of these problems is not as well understood as thought; alternatives such as HQC and SPHINCS+ exist; Global Risk Institute 2024 survey put Q-Day before 2035 at about one in three.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-30",
+   "classification": "research finding",
+   "independence": "independently verified",
+   "supporting_evidence": "NIST news release, 'NIST Releases First 3 Finalized Post-Quantum Encryption Standards': FIPS 204, intended as the primary standard for protecting digital signatures. The standard uses the CRYSTALS-Dilithium algorithm, which has been renamed ML-DSA, short for Module-Lattice-Based Digital Signature Algorithm. FIPS 205, also designed for digital signatures. The standard employs the Sphincs+ algorithm, which has been renamed SLH-DSA, short for Stateless Hash-Based Digital Signature Algorithm. The standard is based on a different math approach than ML-DSA, and it is intended as a backup method in case ML-DSA proves vulnerable. | MIT Technology Review, 'Anthropic’s bombshell cryptography breakthrough is kind of fine, actually': “However, it’s important to separate the mathematics from the practical security implications. The attack requires a large-scale quantum computer far beyond anything that would ever exist in the universe, and is not practically feasible in real-world parameters.” [...] “Nothing in these findings suggests organisations should pause their migration to post-quantum cryptography,\" he says. \"Ultimately, the real and immediate quantum risk remains with the RSA and elliptic-curve cryptography still widely used today, and we shouldn’t let frontier research distract us from that urgent reality.” | WIRED, Andy Greenberg and Lily Hay Newman, 'Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat': “For a lay person, there's nothing they need to immediately worry about,” says Martin Albrecht, a professor in cryptography at King's College London who focuses on post-quantum cryptography. [...] “It gives us the signal that we don't understand the hardness of these problems as well as we think we do,” Albrecht says.",
+   "corroboration": "Date and FIPS numbers repeated by The Hacker News (e10), which links csrc.nist.gov FIPS 203/204.; Independent outlet; agrees with CIRG (e4) and NPR (e9).; Independent experts (Albrecht, Kenn White, Davi Ottenheimer); consistent with CIRG (e4).",
+   "limitations": "Page released 13 Aug 2024, updated 29 Aug 2025. It does not address the 2026 result.; El Kaafarani leads a PQC company (an interest in continued migration).; Main body written before the papers were published; an update was added at 6:23 pm ET on 30 Nov. The Q-Day survey figure is WIRED's summary of a 2024 survey (not opened).",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+     "date": "2024-08-13",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "NIST news release, 'NIST Releases First 3 Finalized Post-Quantum Encryption Standards'"
+    },
+    {
+     "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+     "date": "2026-12-01",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "MIT Technology Review, 'Anthropic’s bombshell cryptography breakthrough is kind of fine, actually'"
+    },
+    {
+     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+     "date": "2026-11-30",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "WIRED, Andy Greenberg and Lily Hay Newman, 'Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat'"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#PostQuantum",
+  "#Cryptography",
+  "#AIResearch",
+  "#QuantumComputing"
+ ],
+ "vocal_guidance": "Serious, slightly furrowed brow; not alarmed. Medium, calm authority. Progression: Concern → reassurance (keep using it) → investigation → relief (galactic) → clarity (real risk) → curiosity (next) → trust. Emphasise: crack, keep using it, internal Claude model, special structure, galactic, two to the power of a thousand, RSA, actually break. Pauses: after 'quantum computers'; after 'galactic'; before the final line. Pace: About 145 wpm; slow down on 'two to the power of a thousand'. Eye contact: Steady on lens; brief glance down on the technical line, back up for 'galactic'. Close: Calm, slight knowing smile. Even and warm; a promise, not a slogan.",
+ "editorial": {
+  "framework": "V9",
+  "kind": "short",
+  "payoff": "Resolves the opening contradiction: keep switching because older encryption like RSA is the bigger quantum risk.",
+  "hook_promise": "'Keep using it' after 'a crack' creates a contradiction the viewer needs resolved, answered in the closing lines.",
+  "payoff_decided_before_hook": true,
+  "layers": {
+   "pattern_interruption": {
+    "sentences": [
+     1
+    ],
+    "how": "Opens on AI cracking the very encryption built to be future-proof, an immediate surprise with no introduction.",
+    "text": [
+     "An AI found a crack in quantum-safe encryption."
+    ]
+   },
+   "bold_claim": {
+    "sentences": [
+     1
+    ],
+    "how": "Bold yet defensible: the papers describe a real quantum algorithm against the lattice problems under the new standards.",
+    "text": [
+     "An AI found a crack in quantum-safe encryption."
+    ],
+    "claims": [
+     "c1"
+    ]
+   },
+   "credibility": {
+    "sentences": [
+     3,
+     6
+    ],
+    "how": "Credibility comes from Anthropic's published papers (attributed) and an independent cryptography panel's assessment.",
+    "text": [
+     "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
+     "Then independent cryptographers priced it."
+    ],
+    "claims": [
+     "c1"
+    ]
+   },
+   "numerical_specificity": {
+    "sentences": [
+     3,
+     7
+    ],
+    "how": "Four papers, a dated release and two to the power of a thousand operations make the scale concrete and verified.",
+    "text": [
+     "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
+     "Even two to the power of a thousand quantum operations falls short."
+    ],
+    "claims": [
+     "c1",
+     "c4"
+    ]
+   },
+   "curiosity_gap": {
+    "sentences": [
+     2
+    ],
+    "how": "'Keep using it' after 'a crack' creates a contradiction the viewer needs resolved, answered in the closing lines.",
+    "text": [
+     "Experts say: keep using it."
+    ]
+   },
+   "protagonist": {
+    "sentences": [
+     3
+    ],
+    "how": "Anthropic and its internal Claude research model are the identifiable agents behind the discovery.",
+    "text": [
+     "Anthropic says an internal Claude model discovered it, in four papers published November 30."
+    ]
+   },
+   "ambition": {
+    "sentences": [
+     4
+    ],
+    "how": "The ambition: test the hardness of the maths the world's new quantum-resistant standards are built on.",
+    "text": [
+     "They target the lattice maths behind new quantum-resistant standards."
+    ]
+   },
+   "impossible_challenge": {
+    "sentences": [
+     4
+    ],
+    "how": "The difficulty is real: these lattice problems were chosen because no known attack breaks them efficiently.",
+    "text": [
+     "They target the lattice maths behind new quantum-resistant standards."
+    ]
+   },
+   "conflict_stakes": {
+    "sentences": [
+     8
+    ],
+    "how": "Stakes: if the attack improves, the standards governments and banks are adopting could need upgrades.",
+    "text": [
+     "If the attack improves, these standards could need upgrades."
+    ]
+   },
+   "mechanism": {
+    "sentences": [
+     5
+    ],
+    "how": "Explains what the attack exploits, the extra algebraic structure, and that plainer lattices are untouched.",
+    "text": [
+     "The attack exploits extra structure; plainer lattices are unaffected."
+    ]
+   },
+   "unexpected_revelation": {
+    "sentences": [
+     7
+    ],
+    "how": "The reveal: the headline crack would need more than two to the power of a thousand quantum operations.",
+    "text": [
+     "Even two to the power of a thousand quantum operations falls short."
+    ]
+   },
+   "verified_result": {
+    "sentences": [
+     6,
+     7
+    ],
+    "how": "States the verified result from the independent panel before any prediction is made.",
+    "text": [
+     "Then independent cryptographers priced it.",
+     "Even two to the power of a thousand quantum operations falls short."
+    ],
+    "claims": [
+     "c4"
+    ]
+   },
+   "future_prediction": {
+    "sentences": [
+     8
+    ],
+    "how": "A conditional, evidence-based milestone: the panel itself expects the attack may improve; no invented date.",
+    "text": [
+     "If the attack improves, these standards could need upgrades."
+    ]
+   },
+   "payoff": {
+    "sentences": [
+     9
+    ],
+    "how": "Resolves the opening contradiction: keep switching because older encryption like RSA is the bigger quantum risk.",
+    "text": [
+     "For now, older encryption like RSA is the bigger quantum risk."
+    ]
+   },
+   "follower_conversion": {
+    "sentences": [
+     10
+    ],
+    "how": "The follow reason grows from the story: a creator who checks what AI breakthroughs actually break.",
+    "text": [
+     "I'll keep checking what AI breakthroughs actually break."
+    ]
+   }
+  },
+  "series": "Beyond the AI Hype",
+  "future": {
+   "proven": "Anthropic published papers and a Lean formalization describing a quantum algorithm against module-lattice problems; an independent panel estimated its cost as galactic.",
+   "unsolved": "Whether the attack can be improved enough to threaten the parameter sets in ML-KEM and ML-DSA; independent peer review.",
+   "next_milestone": "Improvements to the attack and updated cost estimates from CIRG and the wider cryptography community.",
+   "success_looks_like": "The standards stay far beyond any practical attack while the post-quantum migration continues.",
+   "could_prevent": "A much cheaper variant of the attack, which would force parameter upgrades or a shift away from structured lattices."
+  },
+  "curiosity_renewals": [
+   {
+    "sentence": 2,
+    "type": "contradiction"
+   },
+   {
+    "sentence": 7,
+    "type": "result that challenges expectations"
+   }
+  ],
+  "next_loop": {
+   "opens": "Improvements to the attack and updated cost estimates from CIRG and the wider cryptography community.",
+   "tracked": false
+  },
+  "return_reason": "The follow reason grows from the story: a creator who checks what AI breakthroughs actually break.",
+  "gates": {
+   "uniqueness": {
+    "pass": true,
+    "evidence": "Instead of repeating 'AI breaks encryption', the angle is the contradiction \"Experts say: keep using it.\" and what the attack really targets."
+   },
+   "curiosity_continuity": {
+    "pass": true,
+    "evidence": "The contradiction opens the loop, the mechanism and panel build it, \"Even two to the power of a thousand quantum operations falls short.\" turns it, and the closing lines resolve it."
+   },
+   "proof_before_prediction": {
+    "pass": true,
+    "evidence": "The independent cost estimate comes before \"If the attack improves, these standards could need upgrades.\" so proof precedes prediction."
+   },
+   "hook_payoff_alignment": {
+    "pass": true,
+    "evidence": "The hook's crack is resolved by \"For now, older encryption like RSA is the bigger quantum risk.\" which explains why experts say keep using it."
+   },
+   "audience_loyalty": {
+    "pass": true,
+    "evidence": "\"I'll keep checking what AI breakthroughs actually break.\" turns this case into a recurring investigative promise."
+   },
+   "professional_storytelling": {
+    "pass": true,
+    "evidence": "Ten short, varied sentences; one technical term; numbers spoken naturally; about 94 spoken words, estimated 43 seconds at 140 words per minute."
+   }
+  },
+  "research_brief": {
+   "what_happened": "Anthropic published four papers and a Lean formalization describing a quantum algorithm against structured (module) lattice problems under ML-KEM and ML-DSA; an independent panel judged it impractical.",
+   "when": "30 Nov 2026 (papers and CIRG statement); NIST standards finalized 13 Aug 2024.",
+   "who": "Anthropic (an internal research Claude model, per Anthropic); the Cryptography Incident Review Group, 21 named cryptographers.",
+   "why_matters": "The world is migrating to these post-quantum standards now; any weakness affects long-term confidence.",
+   "surprising": "An AI found an attack, yet experts say keep using the standards because the cost is galactic.",
+   "mechanism": "A quasi-polynomial-time quantum algorithm exploiting the extra algebraic structure of module lattices; unstructured lattices are unaffected.",
+   "numbers": "Four papers (283, 114, 95, 49 pages); cost beyond 2^1000 quantum operations for the smallest parameter sets; 21 CIRG members.",
+   "independently_verified": "CIRG statement, MIT Technology Review, WIRED, NPR, The Next Web.",
+   "company_claims": "That an internal Claude model discovered the results; that the Lean formalization covers 132 main statements.",
+   "next_milestone": "Whether the attack can be improved to reduce the cost of breaking the NIST standards (CIRG expects improvement).",
+   "why_share": "It defuses a scary headline with independent evidence people can pass on.",
+   "why_follow": "It models the creator's lens: what AI breakthroughs actually break, checked independently."
+  },
+  "topic_scores": {
+   "timeliness": 10,
+   "audience_relevance": 8,
+   "novelty": 9,
+   "emotional_impact": 7,
+   "curiosity_potential": 9,
+   "human_ambition": 6,
+   "technical_depth": 8,
+   "numerical_evidence": 8,
+   "credibility": 9,
+   "shareability": 8,
+   "visual_storytelling": 6,
+   "follower_conversion": 8,
+   "creator_positioning": 9
+  },
+  "revision_log": [
+   {
+    "weakness": "first draft failed the project checker",
+    "change": "v3 (rewritten after re-verification; two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)"
+   }
+  ],
+  "spoken_review": "Written review, not an audio test; durations are estimates.",
+  "spoken_review_method": "written review",
+  "limitations": [
+   "Disclosure: researched and written by Claude, an Anthropic model, about Anthropic's own research; verdicts come from independent sources",
+   "That a Claude model discovered the results is Anthropic's own account",
+   "Not peer reviewed; the Lean build was not run in this session",
+   "CIRG's assessment is labelled initial and used AI models to estimate cost",
+   "Scott Aaronson's blog (403), Al Jazeera and Reuters were not opened"
+  ],
+  "window_mode": "last_24h",
+  "window_note": "Creator-assigned backlog topic: exempt from the 24-hour discovery window, not from verification."
+ },
+ "cover_headline": "AI cracked quantum-safe encryption?",
+ "instagram_caption": "An AI found a crack in the maths behind quantum-safe encryption. Independent cryptographers say exploiting it would cost more than 2^1000 quantum operations, and that the switch to post-quantum encryption should continue. The real quantum risk is still older encryption like RSA.",
+ "linkedin_caption": "On 30 November, Anthropic published four papers, which it says were discovered by an internal Claude model, describing a quantum algorithm against module-lattice problems, the structured lattices beneath ML-KEM (FIPS 203) and ML-DSA (FIPS 204). The Cryptography Incident Review Group's initial assessment calls the cost galactic: even 2^1000 quantum operations would fall far short for the smallest parameter sets. Its guidance is unchanged: continue the post-quantum transition, prefer higher security levels and hybrids, and design for crypto-agility. The signal for security leaders is about long-term confidence in structured lattices, not an emergency."
+}

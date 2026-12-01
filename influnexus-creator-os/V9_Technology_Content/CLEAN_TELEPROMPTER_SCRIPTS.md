@@ -4,15 +4,15 @@ Spoken words only. No directions, sources or timestamps.
 
 ## REEL 1: Anthropic's Claude-discovered quantum attack on structured lattices behind post-quantum encryption
 
-An AI found a crack in encryption built to survive quantum computers. Experts say: keep using it. On November 30, Anthropic published four papers it says an internal Claude model discovered. The target was lattice maths, the foundation of the new quantum-resistant standards. The attack targets their special structure; plainer lattices are unaffected. Independent cryptographers called its cost galactic. Even two to the power of a thousand quantum operations falls far short. The real quantum risk remains older encryption like RSA. Next: can the attack be improved? I'll keep checking what AI breakthroughs actually break.
+An AI found a crack in quantum-safe encryption. Experts say: keep using it. Anthropic says an internal Claude model discovered it, in four papers published November 30. They target the lattice maths behind new quantum-resistant standards. The attack exploits extra structure; plainer lattices are unaffected. Then independent cryptographers priced it. Even two to the power of a thousand quantum operations falls short. If the attack improves, these standards could need upgrades. For now, older encryption like RSA is the bigger quantum risk. I'll keep checking what AI breakthroughs actually break.
 
 ## REEL 2: Google's Gemini-found proof of Hadwiger's covering (illumination) conjecture in three dimensions
 
-A Google AI may have cracked a geometry puzzle from the 1950s. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight. The best proof needed fourteen. Now Google researchers say their Gemini system found a proof of eight. The trick: two opposite lights cover everything except a thin outline. That outline always splits into six pieces. Six more lights. Eight. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the answer is eight. Before I trust any AI breakthrough, I ask: who checked it?
+Google's AI may have cracked a 1950s puzzle. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight; the best proof needed fourteen. Google researchers say their Gemini system found a proof of eight. Two opposite lights cover everything except a thin outline. That outline splits into six pieces: six more lights. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the puzzle closes. So the answer is probably eight, pending review. Before I trust any AI breakthrough, I ask: who checked it?
 
 ## REEL 3: India versus China through DeepSeek's engineering: the $5.6M footnote and the research gap
 
-DeepSeek's $5.6 million AI had a footnote. It covered only the final training run. Liang Wenfeng's young team trained it on export-restricted chips. Their trick: of 671 billion parameters, only 37 billion switch on per token. India now offers 38,000 cheap government GPUs. Yet researchers and students got 0.8% of its compute subsidy. Relative to GDP, China spends over triple India on research. Cheap AI sits on expensive research. Fund researchers, and India could build its own DeepSeek. I track that race by the numbers.
+DeepSeek's $5.6 million AI had a footnote. It covered only the final training run. Liang Wenfeng's young team trained it on export-restricted chips. Of 671 billion parameters, only 37 billion switch on per token. Its R1 model later passed peer review in Nature. India now offers 38,000 cheap government GPUs. Relative to GDP, China spends over triple India's share on research. If India funds research teams, its own DeepSeek could follow. Cheap AI sits on expensive research. I track that race by the numbers.
 
 ## REEL 4: Samsung's first in-house humanoid (reported) and the industrial reliability bar
 
@@ -20,7 +20,7 @@ Ninety-nine percent sounds perfect. On a factory line, it's failure. A job is a 
 
 ## REEL 5: Koppar's AI-designed LTE modem board: passed every check, still had twelve problems
 
-An AI designed a 4G modem board. It passed every automatic check, yet had twelve problems. Startup Koppar wants plain English to become circuit boards. From a one-page spec, its AI chose parts and routed the board around a bought-in modem. But a datasheet review found antenna lines at 35 ohms instead of 50, and a SIM slot facing into the board. People fixed all twelve and redrew the copper by hand. One of two boards now makes calls. Rule checks make a board legal, not good. Next milestone: AI doing that review itself. I'm tracking it.
+An AI designed a 4G modem board. It passed every automatic check, yet had twelve problems. Startup Koppar wants plain English to become circuit boards. Its AI chose parts and routed the board around a bought-in modem. A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot. People fixed them and redrew the copper by hand. One of two boards now makes calls. Next, a third revision could test those lessons. Until then, rule checks make a board legal, not good. That gap is what I'll keep testing.
 
 ## YOUTUBE VIDEO 1: Musk's Real Legacy Isn't Mars. It's the Price of Orbit.
 
@@ -34,7 +34,7 @@ So what did reuse change? A 2018 NASA analysis put the Space Shuttle at about $5
 
 Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But the booster from that flight was lost, and no caught ship has flown again yet.
 
-The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. And in February 2026, Musk said SpaceX would prioritise a city on the Moon, with Mars work starting in five to seven years.
+The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.
 
 Then comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. Engineers point to the hard part. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer estimates an orbital data centre would cost more than three times one on Earth. Musk says SpaceX already manages heat across thousands of satellites. For now, it's a proposal.
 
@@ -42,7 +42,7 @@ So, back to the question. Has Musk changed what humanity can afford to build bey
 
 ## YOUTUBE VIDEO 2: India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race
 
-India has the second-largest pool of AI researchers in the world. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
+India has the world's second-largest AI talent pool. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
 
 Start with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.
 
@@ -56,8 +56,8 @@ Chips tell the same story. China's SMIC produced a 7-nanometre chip without the 
 
 So is India simply behind? Not exactly. India's private companies now fund 45.2% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But here's the catch. Researchers and students received just 0.8% of that compute subsidy. The chips exist. The labs using them don't yet.
 
-China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country has a guaranteed path.
+China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.
 
-So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India. China built every link. India has the strongest first link, and the others are under construction.
+So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.
 
-The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
+The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has the strongest first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.

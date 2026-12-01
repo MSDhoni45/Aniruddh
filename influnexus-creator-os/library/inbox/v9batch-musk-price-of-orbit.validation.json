@@ -1,0 +1,1373 @@
+{
+  "framework": "GCI-8",
+  "kind": "youtube",
+  "approved": false,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1,
+        2
+      ],
+      "text": [
+        "In 2001, Elon Musk wanted to put a small greenhouse on Mars.",
+        "The plan died on a price tag."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        7
+      ],
+      "text": [
+        "Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?"
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        27,
+        42
+      ],
+      "text": [
+        "A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit.",
+        "To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        24,
+        29
+      ],
+      "text": [
+        "By August 2026, one single booster had flown 37 times.",
+        "That's roughly twenty times cheaper."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        6,
+        7
+      ],
+      "text": [
+        "So here's the question.",
+        "Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?"
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        1,
+        9
+      ],
+      "text": [
+        "In 2001, Elon Musk wanted to put a small greenhouse on Mars.",
+        "SpaceX was founded in 2002."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        33,
+        46
+      ],
+      "text": [
+        "Starship is the attempt to fix that, a giant rocket where both stages come back.",
+        "In February 2026, Musk said SpaceX would prioritise a city on the Moon."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        43,
+        51
+      ],
+      "text": [
+        "Moving super-cold propellant between two vehicles in space has never been done.",
+        "In a vacuum, heat can only escape by radiating away, so radiators get huge."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        11,
+        40
+      ],
+      "text": [
+        "Musk later said a fourth failure would have been game over.",
+        "But the booster from that flight was lost, and no caught ship has flown again yet."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        20
+      ],
+      "text": [
+        "After separation, the booster flips around, relights its engines to slow down, unfolds its legs and lands upright."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        23,
+        24
+      ],
+      "text": [
+        "Now the surprising part.",
+        "By August 2026, one single booster had flown 37 times."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        29,
+        30,
+        39
+      ],
+      "text": [
+        "That's roughly twenty times cheaper.",
+        "One caution: that's a list price, not SpaceX's internal cost.",
+        "On November 14, 2026, the tower caught the ship itself, a world first."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        65
+      ],
+      "text": [
+        "If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        58,
+        59,
+        66
+      ],
+      "text": [
+        "For launch, yes.",
+        "Reuse made orbit roughly twenty times cheaper, and that's on the record.",
+        "If not, his legacy is the one already proven: the rocket that comes back."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        67,
+        68
+      ],
+      "text": [
+        "I'll track those three numbers flight by flight, with the sources on screen.",
+        "If you want evidence before hype, subscribe."
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 15,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag.",
+  "payoff": "Answers the opening question directly, and the price-tag opening becomes the meaning of the ending.",
+  "words": 695,
+  "seconds": 321.3,
+  "evidence": [
+    {
+      "claim": "c1",
+      "classification": "company-reported result",
+      "event_date": "2012-10-21",
+      "sources": [
+        {
+          "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+          "date": "2012-10-21",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c2",
+      "classification": "company-reported result",
+      "event_date": "2012-10-21",
+      "sources": [
+        {
+          "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+          "date": "2012-10-21",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c3",
+      "classification": "historical fact",
+      "event_date": "2002-01-01",
+      "sources": [
+        {
+          "url": "https://physicstoday.aip.org/news/spacex-rocket-reaches-orbit-after-fourth-attempt",
+          "date": "2008-09-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c4",
+      "classification": "historical fact",
+      "event_date": "2008-09-29",
+      "sources": [
+        {
+          "url": "https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html",
+          "date": "2008-09-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c5",
+      "classification": "company-reported result",
+      "event_date": "2014-04-03",
+      "sources": [
+        {
+          "url": "https://www.space.com/25355-elon-musk-60-minutes-interview.html",
+          "date": "2014-04-03",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c6",
+      "classification": "demonstrated achievement",
+      "event_date": "2008-09-29",
+      "sources": [
+        {
+          "url": "https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html",
+          "date": "2008-09-29",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c7",
+      "classification": "demonstrated achievement",
+      "event_date": "2008-12-23",
+      "sources": [
+        {
+          "url": "https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html",
+          "date": "2008-12-23",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c8",
+      "classification": "company-reported result",
+      "event_date": "2012-10-21",
+      "sources": [
+        {
+          "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+          "date": "2012-10-21",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c9",
+      "classification": "demonstrated achievement",
+      "event_date": "2015-12-21",
+      "sources": [
+        {
+          "url": "https://www.space.com/31420-spacex-rocket-landing-success.html",
+          "date": "2015-12-21",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c10",
+      "classification": "demonstrated achievement",
+      "event_date": "2017-03-30",
+      "sources": [
+        {
+          "url": "https://www.space.com/36291-spacex-used-rocket-launch-landing-success.html",
+          "date": "2017-03-30",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c11",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-08-25",
+      "sources": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches",
+          "date": "2026-08-25",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c12",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-08-25",
+      "sources": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches",
+          "date": "2026-08-25",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c13",
+      "classification": "research finding",
+      "event_date": "2018-07-08",
+      "sources": [
+        {
+          "url": "https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf",
+          "date": "2018-07-08",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c14",
+      "classification": "company-reported result",
+      "event_date": "2026-05-20",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/05/20/the-spacex-ipo-filing-ai-bets-starship-dreams-elon-musk/",
+          "date": "2026-05-20",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c15",
+      "classification": "demonstrated achievement",
+      "event_date": "2024-10-13",
+      "sources": [
+        {
+          "url": "https://www.scientificamerican.com/article/spacex-catches-a-falling-starship-a-first-in-spaceflight-history/",
+          "date": "2024-10-13",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c16",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-09-28",
+      "sources": [
+        {
+          "url": "https://www.opb.org/article/2026/09/28/spacexs-starship-launches-on-first-orbital-mission-from-texas/",
+          "date": "2026-09-28",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c17",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video",
+          "date": "2026-11-19",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c18",
+      "classification": "research finding",
+      "event_date": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video",
+          "date": "2026-11-19",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.adn.com/nation-world/2026/11/13/spacexs-starship-soars-into-orbit-after-booster-explosion-prevents-an-unprecedented-double-catch/",
+          "date": "2026-11-14",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c19",
+      "classification": "official statistic",
+      "event_date": "2026-03-10",
+      "sources": [
+        {
+          "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+          "date": "2026-03-10",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c20",
+      "classification": "official statistic",
+      "event_date": "2026-03-10",
+      "sources": [
+        {
+          "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+          "date": "2026-03-10",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c21",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-03-10",
+      "sources": [
+        {
+          "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+          "date": "2026-03-10",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c22",
+      "classification": "forecast",
+      "event_date": "2026-11-04",
+      "sources": [
+        {
+          "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+          "date": "2026-11-04",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c23",
+      "classification": "forecast",
+      "event_date": "2026-02-09",
+      "sources": [
+        {
+          "url": "https://www.nbcnews.com/science/space/spacex-prioritizes-moon-before-mars-musk-says-rcna258168",
+          "date": "2026-02-09",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c24",
+      "classification": "forecast",
+      "event_date": "2026-02-02",
+      "sources": [
+        {
+          "url": "https://www.scientificamerican.com/article/spacex-plans-to-launch-one-million-satellites-to-power-orbital-ai-data/",
+          "date": "2026-02-02",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c25",
+      "classification": "research finding",
+      "event_date": "2026-08-12",
+      "sources": [
+        {
+          "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+          "date": "2026-08-12",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c26",
+      "classification": "research finding",
+      "event_date": "2026-08-12",
+      "sources": [
+        {
+          "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+          "date": "2026-08-12",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c27",
+      "classification": "company-reported result",
+      "event_date": "2026-06-09",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/uk/tech-industry/spacex-details-its-ai1-compute-satellite",
+          "date": "2026-06-09",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "The Next Engineering Challenge",
+  "future": {
+    "proven": "Booster reuse is routine (one booster flew 37 times by August 2026) and NASA's 2018 analysis put Falcon 9's list price about twenty times below the Shuttle per kilogram; Starship has reached orbit and the tower has caught both stages on separate flights.",
+    "unsolved": "Reflight of a caught Starship, ship-to-ship propellant transfer in orbit, Starship's real cost per kilogram, and the thermal economics of orbital data centres.",
+    "next_milestone": "The first reflight of a caught Starship and the first ship-to-ship cryogenic propellant transfer demonstration.",
+    "success_looks_like": "Starships flying repeatedly with orbital refuelling and a published cost per kilogram far below Falcon 9.",
+    "could_prevent": "Failures in propellant transfer, slow turnaround of caught ships, and radiator mass making orbital computing uneconomic."
+  },
+  "revision_log": [
+    {
+      "weakness": "first draft failed the project checker",
+      "change": "v3 (two length revisions: 969 → 779 → 740 spoken words)"
+    }
+  ],
+  "limitations": [
+    "Musk's Russia, $65M and 2% figures are his own 2012 account",
+    "Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost",
+    "No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027",
+    "The 37-flight record is the latest found (25 Aug 2026); it may have been extended since",
+    "SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked)",
+    "spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session"
+  ],
+  "problems": [
+    "verification: c3 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: SpaceX was founded in 2002. — SpaceX was founded in 2002.",
+    "verification: c4 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. — Falcon 1's first three launches failed: March 2006 (fuel leak and fire), March 20/21 2007 (second stage roll control, ~300 km), Aug 2 2008 (stage collision).",
+    "verification: c5 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Musk later said a fourth failure would have been game over. — Musk: SpaceX had virtually no money in 2008; a fourth failure would have been 'game over'.",
+    "verification: c6 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: On September 28, 2008, the fourth Falcon 1 reached orbit, the first privately built liquid-fuelled rocket to do it. — Falcon 1 flight 4 reached orbit on 28 Sept 2008, the first privately built liquid-fuelled rocket to do so; payload was a 165 kg mass simulator.",
+    "verification: c7 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: NASA signed a cargo contract worth about $1.6 billion. — On 23 Dec 2008 NASA awarded SpaceX a Commercial Resupply Services contract: 12 flights, about $1.6 billion, at least 20 t of cargo.",
+    "verification: c7 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+    "verification: c9 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: In December 2015, a Falcon 9 booster landed after an orbital launch for the first time. — 21 Dec 2015: first landing of an orbital-class booster (Falcon 9, ORBCOMM-2, Landing Zone 1), 11 satellites deployed.",
+    "verification: c10 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: In 2017, a used booster flew again. — 30 March 2017: first reflight of an orbital-class booster (SES-10), booster landed again.",
+    "verification: c11 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: By August 2026, one single booster had flown 37 times. — Booster B1067 flew a record 37th mission on 25 Aug 2026 (100th Falcon 9 launch of 2026); six boosters had 30+ flights.",
+    "verification: c12 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: In 2025, Falcon 9 flew 165 missions, every one successful. — Falcon 9 flew 165 missions in 2025, all successful, more than all other orbital rockets combined.",
+    "verification: c13 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts",
+    "verification: c14 (high-risk) is LOW (a single source or incomplete evidence); needs HIGH: SpaceX's own filing calls it critical to cutting launch costs by 99% or more. — S-1 (May 2026): Starship critical to cutting cost to orbit by 99% or more vs historical average; Starship designed for 100 t to orbit; Starship R&D $3B in 2025 and $930M in Q1 2026; Starlink >half of 2025 revenue (~$11B); $37B+ lost since inception.",
+    "verification: c14 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+    "verification: c15 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: In October 2024, the launch tower's arms caught a booster. — First Super Heavy booster catch by tower arms, Starship Flight 5, 13 Oct 2024.",
+    "verification: c16 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: In September 2026, Starship reached orbit for the first time. — Flight 14 (28 Sept 2026) was Starship's first flight to reach orbit; deployed 26 Starlink V3 satellites; flight cut from ~10 h to 3 h after an engine failure; Pacific splashdown.",
+    "verification: c17 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: On November 14, 2026, the tower caught the ship itself, a world first. — Flight 15 (13-14 Nov 2026): Ship 42 was caught by the tower arms ~22.5 h after launch after 14 orbits and deploying 26 Starlink V3 satellites; first ever upper-stage catch. Booster 22 diverted to the Gulf (low-fuel alarm) and was lost, so no double catch.",
+    "verification: c17 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+    "verification: c18 (high-risk) is MEDIUM (2 independent reputable reports: ap (marcia dunn) via anchorage daily news, 'spacex's starship soars into orbit after booster explosion prevents an unprecedented double catch', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch'); needs MEDIUM-HIGH: But the booster from that flight was lost, and no caught ship has flown again yet. — Flight 15 (13-14 Nov 2026): Ship 42 was caught by the tower arms ~22.5 h after launch after 14 orbits and deploying 26 Starlink V3 satellites; first ever upper-stage catch. Booster 22 diverted to the Gulf (low-fuel alarm) and was lost, so no double catch.; SpaceX's stated goal is to catch both stages for full reuse; SpaceX VP Kiko Dontchev: Falcon 'still not fully reusable' because the second stage is thrown away.",
+    "verification: c18 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+    "verification: c23 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years. — Feb 2026: Musk said SpaceX shifted priority to a 'self-growing city' on the Moon; Mars city work to start in 5-7 years; WSJ reported a March 2027 uncrewed lunar landing target. In 2025 he had targeted an uncrewed Mars mission by end-2026.",
+    "verification: c24 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: SpaceX asked the FCC to approve up to one million computing satellites. — SpaceX filed with the FCC (30 Jan 2026) for up to one million 'orbital data center' satellites in 500-2,000 km orbits; filing says lowest-cost AI compute will be in space within a few years.",
+    "verification: c25 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: The space station needs about 477 square metres of radiators to shed 70 kilowatts. — Heat is the biggest bottleneck for orbital data centres (Penn's Igor Bargatin); ISS EATCS rejects up to 70 kW using 476.9 m² of radiators; radiators need to be ~10x lighter.",
+    "verification: c26 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: One engineer estimates an orbital data centre would cost more than three times one on Earth. — Engineer Andrew McCalip estimated a 1 GW orbital data centre at ~$51B over five years, >3x terrestrial, even assuming ~$500/kg launch; Falcon 9 ~ $2,700/kg.",
+    "verification: c26 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+    "verification: c27 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Musk says SpaceX already manages heat across thousands of satellites. — Musk on thermal critiques: 'safe to say SpaceX knows how to do heat rejection in space', pointing to 10,000+ Starlinks."
+  ],
+  "compliance": {
+    "framework": "V9",
+    "rules": [
+      {
+        "rule": "RULE 01",
+        "id": "pattern_interruption",
+        "title": "Pattern interruption",
+        "sentences": [
+          1,
+          2
+        ],
+        "text": [
+          "In 2001, Elon Musk wanted to put a small greenhouse on Mars.",
+          "The plan died on a price tag."
+        ],
+        "contribution": "Opens on a small, unexpected detail (a greenhouse, killed by price) instead of a generic Musk biography intro.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 02",
+        "id": "bold_claim",
+        "title": "Bold, defensible claim",
+        "sentences": [
+          7
+        ],
+        "text": [
+          "Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?"
+        ],
+        "contribution": "A strong, defensible proposition, later tested against NASA's own cost data rather than asserted.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 03",
+        "id": "credibility",
+        "title": "Credibility and authority",
+        "sentences": [
+          27,
+          42
+        ],
+        "text": [
+          "A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit.",
+          "To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit."
+        ],
+        "contribution": "Authority comes from NASA analyses and official audits, not from SpaceX marketing.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 04",
+        "id": "numerical_specificity",
+        "title": "Meaningful numerical specificity",
+        "sentences": [
+          24,
+          29
+        ],
+        "text": [
+          "By August 2026, one single booster had flown 37 times.",
+          "That's roughly twenty times cheaper."
+        ],
+        "contribution": "Numbers measure the central claim: reuse counts and cost per kilogram, each with a dated source.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 05",
+        "id": "curiosity_gap",
+        "title": "Curiosity gap",
+        "sentences": [
+          6,
+          7
+        ],
+        "text": [
+          "So here's the question.",
+          "Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?"
+        ],
+        "contribution": "States the central question early and withholds the answer until the final chapter.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 06",
+        "id": "protagonist",
+        "title": "Real protagonist",
+        "sentences": [
+          1,
+          9
+        ],
+        "text": [
+          "In 2001, Elon Musk wanted to put a small greenhouse on Mars.",
+          "SpaceX was founded in 2002."
+        ],
+        "contribution": "A real protagonist and organisation drive every chapter, from Falcon 1 to Starship.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 07",
+        "id": "ambition",
+        "title": "Extraordinary ambition",
+        "sentences": [
+          33,
+          46
+        ],
+        "text": [
+          "Starship is the attempt to fix that, a giant rocket where both stages come back.",
+          "In February 2026, Musk said SpaceX would prioritise a city on the Moon."
+        ],
+        "contribution": "The ambition is explicit and escalating: full reuse, then a Moon city, Mars and orbital computers.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 08",
+        "id": "impossible_challenge",
+        "title": "Difficult challenge",
+        "sentences": [
+          43,
+          51
+        ],
+        "text": [
+          "Moving super-cold propellant between two vehicles in space has never been done.",
+          "In a vacuum, heat can only escape by radiating away, so radiators get huge."
+        ],
+        "contribution": "Explains why each step is genuinely hard (cryogenic transfer in orbit, radiative cooling) rather than calling it complicated.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 09",
+        "id": "conflict_stakes",
+        "title": "Conflict and stakes",
+        "sentences": [
+          11,
+          40
+        ],
+        "text": [
+          "Musk later said a fourth failure would have been game over.",
+          "But the booster from that flight was lost, and no caught ship has flown again yet."
+        ],
+        "contribution": "Stakes are concrete: company survival in 2008, and today the whole beyond-Earth plan rests on unproven reuse.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 10",
+        "id": "mechanism",
+        "title": "Technical mechanism",
+        "sentences": [
+          20
+        ],
+        "text": [
+          "After separation, the booster flips around, relights its engines to slow down, unfolds its legs and lands upright."
+        ],
+        "contribution": "Describes the actual landing sequence and why reuse cuts cost (materials are a small share of price).",
+        "pass": true
+      },
+      {
+        "rule": "RULE 11",
+        "id": "unexpected_revelation",
+        "title": "Unexpected revelation",
+        "sentences": [
+          23,
+          24
+        ],
+        "text": [
+          "Now the surprising part.",
+          "By August 2026, one single booster had flown 37 times."
+        ],
+        "contribution": "Rewards the viewer with a figure most people do not know: one booster flying 37 missions.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 12",
+        "id": "verified_result",
+        "title": "Verified achievement",
+        "sentences": [
+          29,
+          30,
+          39
+        ],
+        "text": [
+          "That's roughly twenty times cheaper.",
+          "One caution: that's a list price, not SpaceX's internal cost.",
+          "On November 14, 2026, the tower caught the ship itself, a world first."
+        ],
+        "contribution": "States verified results precisely and labels the price caveat, separating achievement from marketing.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 13",
+        "id": "future_prediction",
+        "title": "Evidence-based future prediction",
+        "sentences": [
+          65
+        ],
+        "text": [
+          "If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy."
+        ],
+        "contribution": "A conditional, evidence-based future: only if reflight, refuelling and cost per kilogram are proven does building beyond Earth become a budget question.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 14",
+        "id": "payoff",
+        "title": "Satisfying payoff",
+        "sentences": [
+          58,
+          59,
+          66
+        ],
+        "text": [
+          "For launch, yes.",
+          "Reuse made orbit roughly twenty times cheaper, and that's on the record.",
+          "If not, his legacy is the one already proven: the rocket that comes back."
+        ],
+        "contribution": "Answers the opening question directly, and the price-tag opening becomes the meaning of the ending.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 15",
+        "id": "follower_conversion",
+        "title": "Follower conversion",
+        "sentences": [
+          67,
+          68
+        ],
+        "text": [
+          "I'll track those three numbers flight by flight, with the sources on screen.",
+          "If you want evidence before hype, subscribe."
+        ],
+        "contribution": "The subscribe line is earned by a specific, evidence-based tracking promise that grows out of the story.",
+        "pass": true
+      }
+    ],
+    "storytelling": "15/15",
+    "gates": [
+      {
+        "gate": "GATE 01",
+        "id": "uniqueness",
+        "title": "Uniqueness",
+        "pass": true,
+        "evidence": "Not a biography: the cost-of-orbit lens and the closing scoreboard \"Does a caught Starship fly again?\" give a distinctive angle on a familiar subject."
+      },
+      {
+        "gate": "GATE 02",
+        "id": "curiosity_continuity",
+        "title": "Curiosity continuity",
+        "pass": true,
+        "evidence": "Each chapter ends on a forward hook: \"But the real problem remained.\", \"Falcon 9 still throws away its second stage.\", \"The next obstacle is harder to film.\" and the central question carries through."
+      },
+      {
+        "gate": "GATE 03",
+        "id": "proof_before_prediction",
+        "title": "Proof before prediction",
+        "pass": true,
+        "evidence": "Verified results (orbit in 2008, \"By August 2026, one single booster had flown 37 times.\", NASA's cost analysis) come before Starship, refuelling and orbital data centres, each labelled \"a target, not a result\" or a proposal."
+      },
+      {
+        "gate": "GATE 04",
+        "id": "hook_payoff_alignment",
+        "title": "Hook-to-payoff alignment",
+        "pass": true,
+        "evidence": "The opening \"The plan died on a price tag.\" is resolved by \"Reuse made orbit roughly twenty times cheaper, and that's on the record.\" and the central question is answered explicitly."
+      },
+      {
+        "gate": "GATE 05",
+        "id": "audience_loyalty",
+        "title": "Audience loyalty",
+        "pass": true,
+        "evidence": "The ending \"I'll track those three numbers flight by flight, with the sources on screen.\" positions the creator as the evidence-first investigator viewers return to."
+      },
+      {
+        "gate": "GATE 06",
+        "id": "professional_storytelling",
+        "title": "Professional storytelling",
+        "pass": true,
+        "evidence": "Varied sentence lengths, one analogy (\"Imagine scrapping an airliner after every flight.\"), clear chapter transitions and about 740 spoken words estimated at under six minutes."
+      }
+    ],
+    "quality_gates": "6/6",
+    "hooks": [
+      {
+        "text": "Musk's biggest achievement may not be Mars. It may be the price of getting off Earth.",
+        "type": "bold claim + payoff",
+        "total": 65,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "SpaceX made reaching orbit roughly twenty times cheaper than the Space Shuttle.",
+        "type": "numerical claim + payoff",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "NASA's own numbers: $54,500 per kilogram on the Shuttle, about $2,720 on Falcon 9.",
+        "type": "credibility + numbers",
+        "total": 51,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Catch a falling skyscraper with a pair of mechanical arms. SpaceX did it twice.",
+        "type": "impossible challenge + solution",
+        "total": 60,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "Musk wanted Mars. What he actually changed is the price of everything before Mars.",
+        "type": "contradiction",
+        "total": 61,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "One SpaceX booster has now flown 37 times.",
+        "type": "achievement",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "If launch keeps getting cheaper, who gets to build in space changes.",
+        "type": "personal relevance",
+        "total": 54,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag.",
+        "type": "ambition",
+        "total": 71,
+        "misleading": false,
+        "chosen": true
+      },
+      {
+        "text": "In space, heat has only one way out. That's the problem with orbital AI.",
+        "type": "discovery",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The Shuttle threw away a fortune every flight. Falcon 9 lands and flies again.",
+        "type": "historical comparison",
+        "total": 54,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "A rocket's materials are about 2% of its price. The rest is throwing it away.",
+        "type": "counterintuitive result",
+        "total": 57,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "Musk said an uncrewed Mars landing by the end of 2026. Here's what actually happened.",
+        "type": "prediction versus reality",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The trick that changed spaceflight: a booster that flips, relights and lands.",
+        "type": "hidden mechanism",
+        "total": 58,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Starship can be caught. Nobody has refuelled one in orbit yet.",
+        "type": "unexpected limitation",
+        "total": 62,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Three numbers will decide whether Musk's Moon city and orbital data centres ever happen.",
+        "type": "future consequence",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      }
+    ],
+    "hooks_evaluated": "15/15",
+    "factual_verification": "NOT SUPPORTED",
+    "claims": [
+      {
+        "id": "c1",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+            "date": "2012-10-21",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+            "date": "2012-10-21",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "historical fact",
+        "sources": [
+          {
+            "url": "https://physicstoday.aip.org/news/spacex-rocket-reaches-orbit-after-fourth-attempt",
+            "date": "2008-09-29",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "historical fact",
+        "sources": [
+          {
+            "url": "https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html",
+            "date": "2008-09-29",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c5",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://www.space.com/25355-elon-musk-60-minutes-interview.html",
+            "date": "2014-04-03",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c6",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html",
+            "date": "2008-09-29",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c7",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html",
+            "date": "2008-12-23",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c8",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+            "date": "2012-10-21",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c9",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.space.com/31420-spacex-rocket-landing-success.html",
+            "date": "2015-12-21",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c10",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.space.com/36291-spacex-used-rocket-launch-landing-success.html",
+            "date": "2017-03-30",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c11",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches",
+            "date": "2026-08-25",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c12",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches",
+            "date": "2026-08-25",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c13",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf",
+            "date": "2018-07-08",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c14",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://techcrunch.com/2026/05/20/the-spacex-ipo-filing-ai-bets-starship-dreams-elon-musk/",
+            "date": "2026-05-20",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c15",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.scientificamerican.com/article/spacex-catches-a-falling-starship-a-first-in-spaceflight-history/",
+            "date": "2024-10-13",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c16",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.opb.org/article/2026/09/28/spacexs-starship-launches-on-first-orbital-mission-from-texas/",
+            "date": "2026-09-28",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c17",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video",
+            "date": "2026-11-19",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c18",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video",
+            "date": "2026-11-19",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.adn.com/nation-world/2026/11/13/spacexs-starship-soars-into-orbit-after-booster-explosion-prevents-an-unprecedented-double-catch/",
+            "date": "2026-11-14",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c19",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+            "date": "2026-03-10",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c20",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+            "date": "2026-03-10",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c21",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+            "date": "2026-03-10",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c22",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+            "date": "2026-11-04",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c23",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://www.nbcnews.com/science/space/spacex-prioritizes-moon-before-mars-musk-says-rcna258168",
+            "date": "2026-02-09",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c24",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://www.scientificamerican.com/article/spacex-plans-to-launch-one-million-satellites-to-power-orbital-ai-data/",
+            "date": "2026-02-02",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c25",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+            "date": "2026-08-12",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c26",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+            "date": "2026-08-12",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c27",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://www.tomshardware.com/uk/tech-industry/spacex-details-its-ai1-compute-satellite",
+            "date": "2026-06-09",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      }
+    ],
+    "spoken_words": 741,
+    "written_words": 695,
+    "estimated_seconds": 341.0,
+    "estimated_range": [
+      301.3,
+      365.4
+    ],
+    "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
+    "spoken_review": "written review: Written review, not an audio test; durations are estimates.",
+    "blockers": [
+      "verification: c3 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: SpaceX was founded in 2002. — SpaceX was founded in 2002.",
+      "verification: c4 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. — Falcon 1's first three launches failed: March 2006 (fuel leak and fire), March 20/21 2007 (second stage roll control, ~300 km), Aug 2 2008 (stage collision).",
+      "verification: c5 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Musk later said a fourth failure would have been game over. — Musk: SpaceX had virtually no money in 2008; a fourth failure would have been 'game over'.",
+      "verification: c6 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: On September 28, 2008, the fourth Falcon 1 reached orbit, the first privately built liquid-fuelled rocket to do it. — Falcon 1 flight 4 reached orbit on 28 Sept 2008, the first privately built liquid-fuelled rocket to do so; payload was a 165 kg mass simulator.",
+      "verification: c7 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: NASA signed a cargo contract worth about $1.6 billion. — On 23 Dec 2008 NASA awarded SpaceX a Commercial Resupply Services contract: 12 flights, about $1.6 billion, at least 20 t of cargo.",
+      "verification: c7 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+      "verification: c9 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: In December 2015, a Falcon 9 booster landed after an orbital launch for the first time. — 21 Dec 2015: first landing of an orbital-class booster (Falcon 9, ORBCOMM-2, Landing Zone 1), 11 satellites deployed.",
+      "verification: c10 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: In 2017, a used booster flew again. — 30 March 2017: first reflight of an orbital-class booster (SES-10), booster landed again.",
+      "verification: c11 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: By August 2026, one single booster had flown 37 times. — Booster B1067 flew a record 37th mission on 25 Aug 2026 (100th Falcon 9 launch of 2026); six boosters had 30+ flights.",
+      "verification: c12 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: In 2025, Falcon 9 flew 165 missions, every one successful. — Falcon 9 flew 165 missions in 2025, all successful, more than all other orbital rockets combined.",
+      "verification: c13 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts",
+      "verification: c14 (high-risk) is LOW (a single source or incomplete evidence); needs HIGH: SpaceX's own filing calls it critical to cutting launch costs by 99% or more. — S-1 (May 2026): Starship critical to cutting cost to orbit by 99% or more vs historical average; Starship designed for 100 t to orbit; Starship R&D $3B in 2025 and $930M in Q1 2026; Starlink >half of 2025 revenue (~$11B); $37B+ lost since inception.",
+      "verification: c14 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+      "verification: c15 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: In October 2024, the launch tower's arms caught a booster. — First Super Heavy booster catch by tower arms, Starship Flight 5, 13 Oct 2024.",
+      "verification: c16 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: In September 2026, Starship reached orbit for the first time. — Flight 14 (28 Sept 2026) was Starship's first flight to reach orbit; deployed 26 Starlink V3 satellites; flight cut from ~10 h to 3 h after an engine failure; Pacific splashdown.",
+      "verification: c17 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: On November 14, 2026, the tower caught the ship itself, a world first. — Flight 15 (13-14 Nov 2026): Ship 42 was caught by the tower arms ~22.5 h after launch after 14 orbits and deploying 26 Starlink V3 satellites; first ever upper-stage catch. Booster 22 diverted to the Gulf (low-fuel alarm) and was lost, so no double catch.",
+      "verification: c17 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+      "verification: c18 (high-risk) is MEDIUM (2 independent reputable reports: ap (marcia dunn) via anchorage daily news, 'spacex's starship soars into orbit after booster explosion prevents an unprecedented double catch', space.com (mike wall), 'the view from the tower: watch starship come in for chopsticks catch'); needs MEDIUM-HIGH: But the booster from that flight was lost, and no caught ship has flown again yet. — Flight 15 (13-14 Nov 2026): Ship 42 was caught by the tower arms ~22.5 h after launch after 14 orbits and deploying 26 Starlink V3 satellites; first ever upper-stage catch. Booster 22 diverted to the Gulf (low-fuel alarm) and was lost, so no double catch.; SpaceX's stated goal is to catch both stages for full reuse; SpaceX VP Kiko Dontchev: Falcon 'still not fully reusable' because the second stage is thrown away.",
+      "verification: c18 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+      "verification: c23 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years. — Feb 2026: Musk said SpaceX shifted priority to a 'self-growing city' on the Moon; Mars city work to start in 5-7 years; WSJ reported a March 2027 uncrewed lunar landing target. In 2025 he had targeted an uncrewed Mars mission by end-2026.",
+      "verification: c24 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: SpaceX asked the FCC to approve up to one million computing satellites. — SpaceX filed with the FCC (30 Jan 2026) for up to one million 'orbital data center' satellites in 500-2,000 km orbits; filing says lowest-cost AI compute will be in space within a few years.",
+      "verification: c25 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: The space station needs about 477 square metres of radiators to shed 70 kilowatts. — Heat is the biggest bottleneck for orbital data centres (Penn's Igor Bargatin); ISS EATCS rejects up to 70 kW using 476.9 m² of radiators; radiators need to be ~10x lighter.",
+      "verification: c26 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: One engineer estimates an orbital data centre would cost more than three times one on Earth. — Engineer Andrew McCalip estimated a 1 GW orbital data centre at ~$51B over five years, >3x terrestrial, even assuming ~$500/kg launch; Falcon 9 ~ $2,700/kg.",
+      "verification: c26 is an extraordinary claim: open the primary source directly (search snippets are not enough)",
+      "verification: c27 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Musk says SpaceX already manages heat across thousands of satellites. — Musk on thermal critiques: 'safe to say SpaceX knows how to do heat rejection in space', pointing to 10,000+ Starlinks."
+    ],
+    "approval": "NOT APPROVED: RETURNED TO REVISION"
+  }
+}

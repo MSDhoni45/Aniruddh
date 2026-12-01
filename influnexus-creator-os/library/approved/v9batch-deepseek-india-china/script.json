@@ -1,0 +1,750 @@
+{
+  "kind": "short",
+  "date": "2026-12-01",
+  "slug": "v9batch-deepseek-india-china",
+  "topic": "India versus China through DeepSeek's engineering: the $5.6M footnote and the research gap",
+  "language": "english",
+  "creator_request": true,
+  "script": "DeepSeek's $5.6 million AI had a footnote. It covered only the final training run. Liang Wenfeng's young team trained it on export-restricted chips. Of 671 billion parameters, only 37 billion switch on per token. Its R1 model later passed peer review in Nature. India now offers 38,000 cheap government GPUs. Relative to GDP, China spends over triple India's share on research. If India funds research teams, its own DeepSeek could follow. Cheap AI sits on expensive research. I track that race by the numbers.",
+  "hook": "DeepSeek's $5.6 million AI had a footnote.",
+  "hooks": [
+    {
+      "text": "DeepSeek's $5.6 million AI had a footnote.",
+      "technique": "bold claim + payoff",
+      "scores": {
+        "scroll_stopping": 9,
+        "clarity": 8,
+        "factual_defensibility": 9,
+        "curiosity": 9,
+        "originality": 8,
+        "emotional_relevance": 7,
+        "spoken_naturalness": 9,
+        "payoff_compatibility": 10
+      },
+      "misleading": false
+    },
+    {
+      "text": "Of 671 billion parameters, DeepSeek wakes only 37 billion at a time.",
+      "technique": "numerical claim + payoff",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 9,
+        "curiosity": 8,
+        "originality": 7,
+        "emotional_relevance": 4,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "DeepSeek's own report: $5.576 million, final run only, research excluded.",
+      "technique": "credibility + numbers",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 6,
+        "factual_defensibility": 10,
+        "curiosity": 8,
+        "originality": 6,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 9
+      },
+      "misleading": false
+    },
+    {
+      "text": "Build a top AI model on chips your country can no longer buy.",
+      "technique": "impossible challenge + solution",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 8,
+        "factual_defensibility": 8,
+        "curiosity": 8,
+        "originality": 7,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "India has thousands of AI chips sitting cheap. Researchers barely got any of the subsidy.",
+      "technique": "contradiction",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 7,
+        "factual_defensibility": 9,
+        "curiosity": 8,
+        "originality": 8,
+        "emotional_relevance": 8,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "A young Chinese team trained a frontier-class model on 2,048 restricted chips.",
+      "technique": "achievement",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 8,
+        "curiosity": 7,
+        "originality": 6,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "The country that funds research, not chips, may build the next DeepSeek.",
+      "technique": "personal relevance",
+      "scores": {
+        "scroll_stopping": 7,
+        "clarity": 7,
+        "factual_defensibility": 7,
+        "curiosity": 7,
+        "originality": 7,
+        "emotional_relevance": 7,
+        "spoken_naturalness": 7,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "India wants its own DeepSeek. Here's what it's actually missing.",
+      "technique": "ambition",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 9,
+        "factual_defensibility": 8,
+        "curiosity": 8,
+        "originality": 6,
+        "emotional_relevance": 8,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 9
+      },
+      "misleading": false
+    },
+    {
+      "text": "The trick behind DeepSeek: most of the model stays asleep.",
+      "technique": "discovery",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 8,
+        "factual_defensibility": 8,
+        "curiosity": 8,
+        "originality": 7,
+        "emotional_relevance": 5,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "In 2023, India spent 0.84% of GDP on research. China spent 2.65%.",
+      "technique": "historical comparison",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 6,
+        "factual_defensibility": 7,
+        "curiosity": 6,
+        "originality": 5,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 8
+      },
+      "misleading": true,
+      "rejection_reason": "India's 0.84% is fiscal 2023-24 from a revised series seen only in secondary copies; 'In 2023' overstates the match"
+    },
+    {
+      "text": "India's problem isn't AI chips anymore.",
+      "technique": "counterintuitive result",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 9,
+        "factual_defensibility": 7,
+        "curiosity": 9,
+        "originality": 8,
+        "emotional_relevance": 7,
+        "spoken_naturalness": 9,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    },
+    {
+      "text": "Everyone said DeepSeek cost $5.6 million. Its own report says otherwise.",
+      "technique": "prediction versus reality",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 8,
+        "factual_defensibility": 9,
+        "curiosity": 8,
+        "originality": 7,
+        "emotional_relevance": 6,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 9
+      },
+      "misleading": false
+    },
+    {
+      "text": "DeepSeek switches on only 37 billion of its 671 billion parameters per token.",
+      "technique": "hidden mechanism",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 6,
+        "factual_defensibility": 9,
+        "curiosity": 7,
+        "originality": 6,
+        "emotional_relevance": 4,
+        "spoken_naturalness": 6,
+        "payoff_compatibility": 7
+      },
+      "misleading": false
+    },
+    {
+      "text": "India bought the GPUs. Its researchers got 0.8% of the subsidy.",
+      "technique": "unexpected limitation",
+      "scores": {
+        "scroll_stopping": 8,
+        "clarity": 8,
+        "factual_defensibility": 9,
+        "curiosity": 8,
+        "originality": 8,
+        "emotional_relevance": 8,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 9
+      },
+      "misleading": false
+    },
+    {
+      "text": "If India funds researchers, its own DeepSeek could follow.",
+      "technique": "future consequence",
+      "scores": {
+        "scroll_stopping": 6,
+        "clarity": 8,
+        "factual_defensibility": 7,
+        "curiosity": 6,
+        "originality": 5,
+        "emotional_relevance": 7,
+        "spoken_naturalness": 8,
+        "payoff_compatibility": 8
+      },
+      "misleading": false
+    }
+  ],
+  "claims": [
+    {
+      "domain": "finance",
+      "finance_type": "historical result",
+      "id": "c1",
+      "text": "DeepSeek's $5.6 million AI had a footnote. It covered only the final training run. — Full training of DeepSeek-V3 took 2.788M H800 GPU hours (2,664K pre-training + 119K context extension + 5K post-training), costed at $5.576M assuming $2 per H800 GPU hour; the figure covers only the official training run and excludes prior research and ablation experiments.; Table 1 breakdown: Pre-training 2664K GPU hours / $5.328M; context extension 119K / $0.238M; post-training 5K / $0.01M; total 2788K / $5.576M, assuming H800 rental at $2 per GPU hour.",
+      "status": "CONFIRMED",
+      "event_date": "2024-12-27",
+      "classification": "company-reported result",
+      "independence": "self-reported",
+      "supporting_evidence": "DeepSeek-V3 Technical Report, section 1 and Table 1: Combined with 119K GPU hours for the context length extension and 5K GPU hours for post-training, DeepSeek-V3 costs only 2.788M GPU hours for its full training. Assuming the rental price of the H800 GPU is $2 per GPU hour, our total training costs amount to only $5.576M. Note that the aforementioned costs include only the official training of DeepSeek-V3, excluding the costs associated with prior research and ablation experiments on architectures, algorithms, or data. | DeepSeek-V3 Technical Report, Table 1: in H800 GPU Hours 2664K 119K 5K 2788K / in USD $5.328M $0.238M $0.01M $5.576M / Table 1 | Training costs of DeepSeek-V3, assuming the rental price of H800 is $2 per GPU hour.",
+      "corroboration": "TechCrunch 26 Dec 2024 (opened) reports the company's claim of $5.5 million / about two months on H800s; no independent audit exists; none",
+      "limitations": "A notional rental cost, not money actually spent; excludes hardware purchase, staff, research and ablations by the report's own words.; Same as e4.",
+      "in_script": true,
+      "central": true,
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "DeepSeek-V3 Technical Report, section 1 and Table 1"
+        },
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "DeepSeek-V3 Technical Report, Table 1"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Liang Wenfeng's young team trained it on export-restricted chips. — Liang (36Kr/Waves interview, July 2024, ChinaTalk translation): the team is mostly fresh graduates from top universities, 4th/5th-year PhD candidates and people a few years out of school; the team behind V2 had no one returning from overseas.; V3 was trained on a cluster of 2,048 NVIDIA H800 GPUs; each trillion tokens took 180K H800 GPU hours (3.7 days on the cluster); pre-training finished in under two months.; H800 chips became barred from sale to China under US export controls in 2023; DeepSeek says R1 was trained mainly on H800s.; Liang Wenfeng founded High-Flyer (quant fund) in 2015 and launched DeepSeek in 2023 (Korea Times: May 2023); studied information engineering at Zhejiang University (graduated 2010); in April 2023 High-Flyer said it would set up an independent AGI research organisation.",
+      "status": "CONFIRMED",
+      "event_date": "2024-12-27",
+      "classification": "historical fact",
+      "independence": "independently verified",
+      "supporting_evidence": "ChinaTalk, 'Deepseek: The Quiet Giant Leading China's AI Race' (translation of 36Kr/An Yong interview): Liang Wenfeng: There are no wizards. We are mostly fresh graduates from top universities, PhD candidates in their fourth or fifth year, and some young people who graduated just a few years ago. ... Liang Wenfeng: The team behind the V2 model doesn't include anyone returning to China from overseas — they are all local. | DeepSeek-V3 Technical Report, sections 1 and 3.1: During the pre-training stage, training DeepSeek-V3 on each trillion tokens requires only 180K H800 GPU hours, i.e., 3.7 days on our cluster with 2048 H800 GPUs. Consequently, our pre-training stage is completed in less than two months and costs 2664K GPU hours. | Nature news (Elizabeth Gibney), 'Secrets of DeepSeek AI model revealed in landmark paper' (republished by Scientific American): DeepSeek says R1 was trained mainly on Nvidia's H800 chips, which in 2023 became forbidden from being sold to China under US export controls. | The Korea Times, 'How tech start-up DeepSeek emerged as unlikely game-changer in US-China AI war': When he launched DeepSeek in May 2023, Liang said he was focused on artificial general intelligence (AGI) research. ... In 2015, Liang founded High-Flyer Quant ... In a WeChat post in April 2023, High-Flyer Quant said it was shifting its focus to establish an independent research organisation dedicated to \"exploring the essence of AGI\"",
+      "corroboration": "Korea Times 30 Jan 2025 (opened): 'DeepSeek's team of young scientists is made up almost exclusively of Chinese nationals from some of the top schools in the country, such as Tsinghua University and Peking University.'; TechCrunch (opened): 'train the model using a data center of Nvidia H800 GPUs in just around two months'; TechCrunch 26 Dec 2024 (opened): H800 GPUs 'that Chinese companies were recently restricted by the U.S. Department of Commerce from procuring'; TechCrunch (opened): 'Founded by Liang Wenfeng, a computer science graduate, High-Flyer...'; ChinaTalk translation (opened) on Zhejiang University background",
+      "limitations": "Founder's self-description, in translation, about the V2 team (mid-2024); no headcount or roster published. Use 'its founder says'.; Self-reported; 2,048 GPUs is the cluster for this run, not DeepSeek's total fleet (see e9).; Training hardware claim is DeepSeek's; the export-control fact is independent.; Founding date differs by source: May 2023 (Korea Times) vs 17 July 2023 (Wikipedia, search-index only). Say '2023'.",
+      "in_script": true,
+      "central": true,
+      "evidence": [
+        {
+          "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+          "date": "2024-11-27",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "ChinaTalk, 'Deepseek: The Quiet Giant Leading China's AI Race' (translation of 36Kr/An Yong interview)"
+        },
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "DeepSeek-V3 Technical Report, sections 1 and 3.1"
+        },
+        {
+          "url": "https://www.nature.com/articles/d41586-025-03015-6",
+          "date": "2025-09-17",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "Nature news (Elizabeth Gibney), 'Secrets of DeepSeek AI model revealed in landmark paper' (republished by Scientific American)"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/world/20250130/how-tech-start-up-deepseek-emerged-as-unlikely-game-changer-in-us-china-ai-war",
+          "date": "2025-01-30",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "The Korea Times, 'How tech start-up DeepSeek emerged as unlikely game-changer in US-China AI war'"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Of 671 billion parameters, only 37 billion switch on per token. — DeepSeek-V3 is a Mixture-of-Experts model with 671B total parameters, 37B activated per token, using Multi-head Latent Attention (MLA) and DeepSeekMoE, an auxiliary-loss-free load-balancing strategy and a multi-token prediction objective; pre-trained on 14.8 trillion tokens.; Each MoE layer has 1 shared expert and 256 routed experts; 8 routed experts are activated per token; MTP depth is 1 (each token predicts one additional token).; High-Flyer had a reserve of 10,000 A100 chips before DeepSeek's rise (ChinaTalk intro); TechCrunch: High-Flyer's cluster of 10,000 A100s cost 1 billion yen.",
+      "status": "CONFIRMED",
+      "event_date": "2024-12-27",
+      "classification": "research finding",
+      "independence": "independently verified",
+      "supporting_evidence": "DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437): We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-train DeepSeek-V3 on 14.8 trillion diverse and high-quality tokens | DeepSeek-V3 Technical Report, section 4.2 hyper-parameters: Each MoE layer consists of 1 shared expert and 256 routed experts, where the intermediate hidden dimension of each expert is 2048. Among the routed experts, 8 experts will be activated for each token, and each token will be ensured to be sent to at most 4 nodes. The multi-token prediction depth D is set to 1, i.e., besides the exact next token, each token will predict one additional token. | TechCrunch, 'DeepSeek's new AI model appears to be one of the best open challengers yet': has 10,000 Nvidia A100 GPUs and cost 1 billion yen (~$138 million).",
+      "corroboration": "TechCrunch 26 Dec 2024 (opened) reports 671 billion parameters; open weights are public on Hugging Face; none (architecture is inspectable in the open weights/config, not independently re-checked here); ChinaTalk (opened): 'the only non-big tech giant with a reserve of 10,000 A100 chips'",
+      "limitations": "Architecture figures are self-reported; TechCrunch notes 685B on Hugging Face (includes the MTP module weights).; Technical detail; self-reported.; Original source is High-Flyer/36Kr; yen-to-dollar conversion is TechCrunch's.",
+      "in_script": true,
+      "central": true,
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437)"
+        },
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "DeepSeek-V3 Technical Report, section 4.2 hyper-parameters"
+        },
+        {
+          "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+          "date": "2024-12-26",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "TechCrunch, 'DeepSeek's new AI model appears to be one of the best open challengers yet'"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Its R1 model later passed peer review in Nature. — Peer-reviewed DeepSeek-R1 paper in Nature (online 17 Sep 2025): supplementary Table 4 puts R1 training at 147K H800 GPU hours = $294K at $2/GPU hour (R1-Zero 101K/$202K; SFT data creation 5K/$10K; R1 41K/$82K). R1-Zero ran ~198 hours and R1 ~80 hours on 64*8 (512) H800 GPUs; A100s were used for preparatory 30B-parameter experiments.",
+      "status": "CONFIRMED",
+      "event_date": "2025-09-17",
+      "classification": "research finding",
+      "independence": "independently verified",
+      "supporting_evidence": "DeepSeek-AI, 'DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning', Nature 645, Supplementary Information: For the training of DeepSeek-R1-Zero, we employed 64*8 H800 GPUs, and the process required approximately 198 hours. Additionally, during the training phase of DeepSeek-R1, we utilized the same 64*8 H800 GPUs, completing the process in about 4 days, or roughly 80 hours. ... Supplementary Table 4: Training costs of DeepSeek-R1, assuming the rental price of H800 is $2 per GPU hour. ... in H800 GPU Hours 101K 5K 41K 147K / in USD $202K $10K $82K $294K",
+      "corroboration": "Nature news 17 Sep 2025 (opened, Tier 2): 'reveals for the first time how much R1 cost to train: the equivalent of just US$294,000'; Reuters headline via CTV 18 Sep 2025 (opened headline only)",
+      "limitations": "Notional rental cost of the RL/SFT stage only; it sits on top of the V3 base model (~$6M notional per Nature news). Peer review checked the method, not the cost accounting.",
+      "in_script": true,
+      "central": true,
+      "evidence": [
+        {
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09422-z/MediaObjects/41586_2025_9422_MOESM1_ESM.pdf",
+          "date": "2025-09-17",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "DeepSeek-AI, 'DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning', Nature 645, Supplementary Information"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "India now offers 38,000 cheap government GPUs. — As of 17 Feb 2026, 38,000+ high-end GPUs had been made available at Rs 65 per hour under IndiaAI; 20,000 more announced 'in the coming weeks'.; IndiaAI Mission approved by Cabinet on 7 March 2024 with an outlay of Rs 10,371.92 crore, including AI compute infrastructure of 10,000 or more GPUs and indigenous foundation models.",
+      "status": "CONFIRMED",
+      "event_date": "2026-02-17",
+      "classification": "official statistic",
+      "independence": "independently verified",
+      "supporting_evidence": "PIB backgrounder, '20,000 additional GPUs power India's next phase of AI leadership': Under the Mission, the existing 38,000 plus high-end GPUs have been made available at ₹ 65 per hour , lowering compute barriers for startups, researchers, students and public institutions. ... announced that India will expand its compute capacity beyond the existing 38,000 Graphics Processing Units (GPUs), with an additional 20,000 GPUs to be added in the coming weeks. | PIB (Cabinet), 'Cabinet Approves Over Rs 10,300 crore for IndiaAI Mission': the Cabinet chaired by the Prime Minister Shri Narendra Modi has approved the comprehensive national-level IndiaAI mission with a budget outlay of Rs.10,371.92 crore. ... The ecosystem will comprise AI compute infrastructure of 10,000 or more Graphics Processing Units (GPUs), built through public-private partnership.",
+      "corroboration": "Lok Sabha reply 25 Mar 2026 via TelecomTalk (opened): 'more than 38 thousand GPUs ... onboarded'; Communications Today 22 Jul 2026 (opened): rates 'as low as Rs 65–92 an hour'; Communications Today 22 Jul 2026 (opened) refers to the 'original 10,000-chip target set in 2024'",
+      "limitations": "'Made available' means onboarded via empanelled private providers, not government-owned; ₹65 is the lowest subsidised rate. Whether the extra 20,000 were added by Dec 2026 is NOT VERIFIED (a 45,081 portal figure for 2 Sep 2026 is search-index only).; Budget outlay, not spend.",
+      "in_script": true,
+      "central": true,
+      "evidence": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+          "date": "2026-02-17",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "PIB backgrounder, '20,000 additional GPUs power India's next phase of AI leadership'"
+        },
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2012355",
+          "date": "2024-03-07",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "PIB (Cabinet), 'Cabinet Approves Over Rs 10,300 crore for IndiaAI Mission'"
+        }
+      ]
+    },
+    {
+      "domain": "national_comparison",
+      "comparability": "Same metric, gross domestic expenditure on R&D as a share of GDP, from each country's official statistics; calendar 2023 for China versus fiscal 2023-24 for India, overlapping nine months.",
+      "reporting_periods": "China CY2023 (2.65%, NBS) and CY2025 (2.80%); India FY2023-24 (0.84%, DST via published summaries)",
+      "id": "c6",
+      "text": "Relative to GDP, China spends over triple India's share on research. — China's R&D (GERD) intensity: 2.65% of GDP in calendar 2023 (3,335.71 billion yuan); 2.80% in calendar 2025 (3,928.82 billion yuan, up 8.2%), per NBS/MOST/MOF communiques.; India's GERD in 2023-24 was Rs 2,44,767.81 crore (~Rs 2.45 lakh crore), 0.84% of GDP (DST R&D Statistics at a Glance 2025-26); private industry share rose to 45.2%; projected 0.90% for 2025-26 (estimate).; Like-for-like ratio: China 2.65% (CY2023) vs India 0.84% (FY2023-24) = 3.15x (computed here).",
+      "status": "CONFIRMED",
+      "event_date": "2026-10-16",
+      "classification": "official statistic",
+      "independence": "independently verified",
+      "supporting_evidence": "NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release): 2025年，全国共投入研究与试验发展（R&D）经费39288.2亿元，比上年增加2961.3亿元，增长8.2%；研究与试验发展（R&D）经费投入强度（与国内生产总值之比）为2.80%，比上年提高0.11个百分点。 (2023 communique, gov.cn: 2023年，全国共投入研究与试验发展（R&D）经费33357.1亿元 ... 投入强度 ... 为2.65%) | The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply: R&D Expenditure ₹2,44,767.81 crore in 2023–24, up from ₹79,355.89 crore in 2013–14 ... Research Intensity 0.84% of GDP in 2023–24, compared with 0.64% in 2020–21 | Computed from e24 and e25: 研究与试验发展（R&D）经费投入强度（与国内生产总值之比）为2.65% / 0.84% of GDP in 2023–24",
+      "corroboration": "World Bank/UIS series (opened via API): China 2.577% for 2023 (different methodology basis); The Tribune/ANI 31 Jul 2026 (opened): 'R&D spending as a share of GDP increased marginally to 0.84 per cent'; Inputs from two independent publishers (NBS; DST via Tribune/Policy Edge)",
+      "limitations": "stats.gov.cn itself did not connect (HTTP 000); Xinhua reprint and gov.cn copy opened. NBS and UIS figures differ slightly.; DST PDF returned HTTP 404 (not opened). Tribune says 0.84% was up from 0.82% (2022-23) while Policy Edge compares with 0.64% (2020-21) - implies a revised series/new survey; old World Bank/UIS series shows 0.646% for 2020. Do not present 0.64%->0.84% as pure growth.; Periods overlap by 9 months (calendar vs fiscal year); different national survey methods.",
+      "in_script": true,
+      "central": true,
+      "evidence": [
+        {
+          "url": "https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html",
+          "date": "2026-10-16",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release)"
+        },
+        {
+          "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+          "date": "2026-08-05",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply"
+        },
+        {
+          "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+          "date": "2026-08-05",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "Computed from e24 and e25"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "If India funds research teams, its own DeepSeek could follow. — China's R&D (GERD) intensity: 2.65% of GDP in calendar 2023 (3,335.71 billion yuan); 2.80% in calendar 2025 (3,928.82 billion yuan, up 8.2%), per NBS/MOST/MOF communiques.; India's GERD in 2023-24 was Rs 2,44,767.81 crore (~Rs 2.45 lakh crore), 0.84% of GDP (DST R&D Statistics at a Glance 2025-26); private industry share rose to 45.2%; projected 0.90% for 2025-26 (estimate).; As of 17 Feb 2026, 38,000+ high-end GPUs had been made available at Rs 65 per hour under IndiaAI; 20,000 more announced 'in the coming weeks'.",
+      "status": "CONFIRMED",
+      "event_date": "2026-10-16",
+      "classification": "forecast",
+      "independence": "independently verified",
+      "supporting_evidence": "NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release): 2025年，全国共投入研究与试验发展（R&D）经费39288.2亿元，比上年增加2961.3亿元，增长8.2%；研究与试验发展（R&D）经费投入强度（与国内生产总值之比）为2.80%，比上年提高0.11个百分点。 (2023 communique, gov.cn: 2023年，全国共投入研究与试验发展（R&D）经费33357.1亿元 ... 投入强度 ... 为2.65%) | The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply: R&D Expenditure ₹2,44,767.81 crore in 2023–24, up from ₹79,355.89 crore in 2013–14 ... Research Intensity 0.84% of GDP in 2023–24, compared with 0.64% in 2020–21 | PIB backgrounder, '20,000 additional GPUs power India's next phase of AI leadership': Under the Mission, the existing 38,000 plus high-end GPUs have been made available at ₹ 65 per hour , lowering compute barriers for startups, researchers, students and public institutions. ... announced that India will expand its compute capacity beyond the existing 38,000 Graphics Processing Units (GPUs), with an additional 20,000 GPUs to be added in the coming weeks.",
+      "corroboration": "World Bank/UIS series (opened via API): China 2.577% for 2023 (different methodology basis); The Tribune/ANI 31 Jul 2026 (opened): 'R&D spending as a share of GDP increased marginally to 0.84 per cent'; Lok Sabha reply 25 Mar 2026 via TelecomTalk (opened): 'more than 38 thousand GPUs ... onboarded'; Communications Today 22 Jul 2026 (opened): rates 'as low as Rs 65–92 an hour'",
+      "limitations": "stats.gov.cn itself did not connect (HTTP 000); Xinhua reprint and gov.cn copy opened. NBS and UIS figures differ slightly.; DST PDF returned HTTP 404 (not opened). Tribune says 0.84% was up from 0.82% (2022-23) while Policy Edge compares with 0.64% (2020-21) - implies a revised series/new survey; old World Bank/UIS series shows 0.646% for 2020. Do not present 0.64%->0.84% as pure growth.; 'Made available' means onboarded via empanelled private providers, not government-owned; ₹65 is the lowest subsidised rate. Whether the extra 20,000 were added by Dec 2026 is NOT VERIFIED (a 45,081 portal figure for 2 Sep 2026 is search-index only).",
+      "in_script": true,
+      "central": true,
+      "evidence": [
+        {
+          "url": "https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html",
+          "date": "2026-10-16",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release)"
+        },
+        {
+          "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+          "date": "2026-08-05",
+          "kind": "news",
+          "access": "opened",
+          "outlet": "The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply"
+        },
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+          "date": "2026-02-17",
+          "kind": "primary",
+          "access": "opened",
+          "outlet": "PIB backgrounder, '20,000 additional GPUs power India's next phase of AI leadership'"
+        }
+      ]
+    }
+  ],
+  "hashtags": [
+    "#DeepSeek",
+    "#IndiaAI",
+    "#AIResearch",
+    "#TechRace"
+  ],
+  "vocal_guidance": "Raised eyebrow, a little conspiratorial, like pointing at fine print. Medium, investigative. Progression: Intrigue (footnote) → respect (the engineering) → hope (India's GPUs) → surprise (0.8%) → seriousness (research gap) → constructive resolve. Emphasise: footnote, final training run, export-restricted, 37 billion, 38,000, 0.8%, over triple, expensive research. Pauses: after 'had a footnote'; after '0.8% of its compute subsidy'; before the final line. Pace: About 145 wpm; slow on the parameter numbers and on 'Cheap AI sits on expensive research.' Eye contact: On lens; look aside briefly as if reading the report on 'It covered only the final training run', back for the verdict. Close: Confident, warm. Measured, constructive, no national rhetoric.",
+  "editorial": {
+    "framework": "V9",
+    "kind": "short",
+    "payoff": "Resolves the footnote: the cheap headline sat on uncounted research, which is India's real gap.",
+    "hook_promise": "What was the footnote, and what does it mean for India? Both are answered later.",
+    "payoff_decided_before_hook": true,
+    "layers": {
+      "pattern_interruption": {
+        "sentences": [
+          1
+        ],
+        "how": "Undercuts one of the most repeated AI numbers in the first line, an immediate pattern break.",
+        "text": [
+          "DeepSeek's $5.6 million AI had a footnote."
+        ]
+      },
+      "bold_claim": {
+        "sentences": [
+          1,
+          2
+        ],
+        "how": "Bold but defensible: DeepSeek's own technical report states the exclusion of prior research.",
+        "text": [
+          "DeepSeek's $5.6 million AI had a footnote.",
+          "It covered only the final training run."
+        ],
+        "claims": [
+          "c1"
+        ]
+      },
+      "credibility": {
+        "sentences": [
+          2,
+          5
+        ],
+        "how": "Authority from DeepSeek's own report and Nature's peer review of its R1 model.",
+        "text": [
+          "It covered only the final training run.",
+          "Its R1 model later passed peer review in Nature."
+        ],
+        "claims": [
+          "c1",
+          "c4"
+        ]
+      },
+      "numerical_specificity": {
+        "sentences": [
+          4,
+          7
+        ],
+        "how": "Specific numbers drive the comparison: 671 versus 37 billion parameters and the R&D-to-GDP ratio.",
+        "text": [
+          "Of 671 billion parameters, only 37 billion switch on per token.",
+          "Relative to GDP, China spends over triple India's share on research."
+        ],
+        "claims": [
+          "c3",
+          "c6"
+        ]
+      },
+      "curiosity_gap": {
+        "sentences": [
+          1
+        ],
+        "how": "What was the footnote, and what does it mean for India? Both are answered later.",
+        "text": [
+          "DeepSeek's $5.6 million AI had a footnote."
+        ]
+      },
+      "protagonist": {
+        "sentences": [
+          3
+        ],
+        "how": "A named founder and his young team are the protagonists; India's mission is the counterpart.",
+        "text": [
+          "Liang Wenfeng's young team trained it on export-restricted chips."
+        ]
+      },
+      "ambition": {
+        "sentences": [
+          3,
+          6
+        ],
+        "how": "Two ambitions: building top AI despite chip limits, and India building its own capacity.",
+        "text": [
+          "Liang Wenfeng's young team trained it on export-restricted chips.",
+          "India now offers 38,000 cheap government GPUs."
+        ]
+      },
+      "impossible_challenge": {
+        "sentences": [
+          3
+        ],
+        "how": "The difficulty is concrete: restricted access to the best chips forced engineering efficiency.",
+        "text": [
+          "Liang Wenfeng's young team trained it on export-restricted chips."
+        ]
+      },
+      "conflict_stakes": {
+        "sentences": [
+          7
+        ],
+        "how": "Stakes: the research-funding gap decides whether India can produce its own frontier lab.",
+        "text": [
+          "Relative to GDP, China spends over triple India's share on research."
+        ]
+      },
+      "mechanism": {
+        "sentences": [
+          4
+        ],
+        "how": "Explains mixture-of-experts in one accurate sentence: only a fraction of the parameters work per token.",
+        "text": [
+          "Of 671 billion parameters, only 37 billion switch on per token."
+        ]
+      },
+      "unexpected_revelation": {
+        "sentences": [
+          2
+        ],
+        "how": "The reveal: the famous cheap number excluded the research that made it possible.",
+        "text": [
+          "It covered only the final training run."
+        ]
+      },
+      "verified_result": {
+        "sentences": [
+          5,
+          6
+        ],
+        "how": "Verified results on both sides: Nature's peer review of R1 and India's officially reported GPU pool.",
+        "text": [
+          "Its R1 model later passed peer review in Nature.",
+          "India now offers 38,000 cheap government GPUs."
+        ],
+        "claims": [
+          "c4",
+          "c5"
+        ]
+      },
+      "future_prediction": {
+        "sentences": [
+          8
+        ],
+        "how": "A conditional, measurable milestone: research funding for teams, with no invented date.",
+        "text": [
+          "If India funds research teams, its own DeepSeek could follow."
+        ]
+      },
+      "payoff": {
+        "sentences": [
+          9
+        ],
+        "how": "Resolves the footnote: the cheap headline sat on uncounted research, which is India's real gap.",
+        "text": [
+          "Cheap AI sits on expensive research."
+        ]
+      },
+      "follower_conversion": {
+        "sentences": [
+          10
+        ],
+        "how": "The follow reason comes from the method used throughout: sourced numbers, not slogans.",
+        "text": [
+          "I track that race by the numbers."
+        ]
+      }
+    },
+    "series": "The Global Technology Race",
+    "future": {
+      "proven": "DeepSeek-V3's final training run was reported at about $5.6M with prior research excluded; a mixture-of-experts design activates 37B of 671B parameters; R1 passed peer review in Nature; India offers 38,000+ subsidised GPUs.",
+      "unsolved": "DeepSeek's total development cost; whether India's research spending and research teams grow enough to produce a frontier model.",
+      "next_milestone": "India's next official R&D statistics, and an Indian foundation model from the IndiaAI programme reaching frontier benchmarks.",
+      "success_looks_like": "Indian labs publishing efficient frontier-class models on Indian compute, with research intensity rising.",
+      "could_prevent": "Flat research budgets, compute that does not reach researchers, and continued talent outflow."
+    },
+    "curiosity_renewals": [
+      {
+        "sentence": 2,
+        "type": "result that challenges expectations"
+      },
+      {
+        "sentence": 7,
+        "type": "surprising number"
+      }
+    ],
+    "next_loop": {
+      "opens": "India's next official R&D statistics, and an Indian foundation model from the IndiaAI programme reaching frontier benchmarks.",
+      "tracked": false
+    },
+    "return_reason": "The follow reason comes from the method used throughout: sourced numbers, not slogans.",
+    "gates": {
+      "uniqueness": {
+        "pass": true,
+        "evidence": "The angle joins DeepSeek's own footnote to India's research-funding gap (\"Relative to GDP, China spends over triple India's share on research.\"), not the usual chip-count comparison."
+      },
+      "curiosity_continuity": {
+        "pass": true,
+        "evidence": "The footnote opens a loop, the mechanism and peer review sustain it, India's GPUs raise hope, the R&D ratio twists it, and \"Cheap AI sits on expensive research.\" closes it."
+      },
+      "proof_before_prediction": {
+        "pass": true,
+        "evidence": "Evidence from the report, Nature, PIB and official statistics precedes the conditional \"If India funds research teams, its own DeepSeek could follow.\""
+      },
+      "hook_payoff_alignment": {
+        "pass": true,
+        "evidence": "The hook's footnote is resolved by \"Cheap AI sits on expensive research.\" which explains why the famous number misled."
+      },
+      "audience_loyalty": {
+        "pass": true,
+        "evidence": "\"I track that race by the numbers.\" builds a recurring franchise of evidence-based India-China comparison without nationalism."
+      },
+      "professional_storytelling": {
+        "pass": true,
+        "evidence": "Short sentences, natural number phrasing, one mechanism line; 96 spoken words, estimated 44 seconds at 140 words per minute."
+      }
+    },
+    "research_brief": {
+      "what_happened": "DeepSeek's widely quoted $5.6M was the notional cost of V3's final training run only; India now offers 38,000+ subsidised GPUs, but researchers received about 0.8% of the compute subsidy.",
+      "when": "V3 report 27 Dec 2024; IndiaAI update 17 Feb 2026; ThePrint 20 Oct 2026; China R&D 2025 published 16 Oct 2026.",
+      "who": "Liang Wenfeng and DeepSeek's team; India's IndiaAI Mission; NBS China and DST India statistics.",
+      "why_matters": "It reframes India-China AI competition from chips to research funding and access.",
+      "surprising": "India's bottleneck is not GPUs but who gets to use them and research funding.",
+      "mechanism": "Mixture of experts: only 37B of 671B parameters activate per token, cutting compute per token.",
+      "numbers": "$5.576M (2.788M H800 GPU hours at $2/h); 671B/37B parameters; 38,000+ GPUs at ₹65/h; 0.8% of subsidy; China 2.65% vs India 0.84% of GDP on R&D.",
+      "independently_verified": "ThePrint, Korea Times, Nature (R1 peer review), SemiAnalysis estimates.",
+      "company_claims": "The $5.576M cost note and the young local team (Liang's interview).",
+      "next_milestone": "India's next official R&D statistics; subsidy reaching researchers; an Indian frontier model.",
+      "why_share": "Indians and tech viewers debate this comparison constantly.",
+      "why_follow": "Sourced India-China comparisons without slogans."
+    },
+    "topic_scores": {
+      "timeliness": 7,
+      "audience_relevance": 9,
+      "novelty": 7,
+      "emotional_impact": 8,
+      "curiosity_potential": 8,
+      "human_ambition": 8,
+      "technical_depth": 8,
+      "numerical_evidence": 10,
+      "credibility": 8,
+      "shareability": 9,
+      "visual_storytelling": 7,
+      "follower_conversion": 9,
+      "creator_positioning": 9
+    },
+    "revision_log": [
+      {
+        "weakness": "first draft failed the project checker",
+        "change": "v3 (rewritten after re-verification; three length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)"
+      }
+    ],
+    "spoken_review": "Written review, not an audio test; durations are estimates.",
+    "spoken_review_method": "written review",
+    "limitations": [
+      "$5.576M is DeepSeek's notional rental cost of the final run; total costs are unpublished (SemiAnalysis estimates are estimates)",
+      "'Young team' rests on Liang's own July 2024 interview",
+      "India's 0.84% (FY2023-24) comes from secondary copies of DST data (the DST PDF returned 404); it is a revised series, not comparable with the older 0.64%",
+      "0.8% is ThePrint's report of subsidy disbursed so far (Oct 2026)",
+      "stats.gov.cn and WIPO primary pages were blocked; Chinese figures come via official-press copies"
+    ],
+    "window_mode": "last_24h",
+    "window_note": "Creator-assigned backlog topic: exempt from the 24-hour discovery window, not from verification."
+  },
+  "cover_headline": "DeepSeek's $5.6M had a footnote",
+  "instagram_caption": "DeepSeek's famous $5.6M covered only its final training run, not the research behind it. India now offers 38,000+ cheap government GPUs, yet researchers and students got just 0.8% of the compute subsidy. Relative to GDP, China spends over three times as much on R&D. Cheap AI sits on expensive research.",
+  "linkedin_caption": "DeepSeek-V3's widely quoted $5.576M is, in DeepSeek's own words, the cost of the official training run only, 2.788M H800 GPU hours at an assumed $2/hour, excluding prior research and ablations. The efficiency is real: a mixture-of-experts design activates 37B of 671B parameters per token. For India the lesson is not chips. IndiaAI has made 38,000+ GPUs available at ₹65/hour, but ThePrint reports researchers, students and fellows received about 0.8% of the compute subsidy so far. And China's R&D intensity (2.65% of GDP in 2023) is over three times India's (0.84% in FY2023-24). Compute is necessary; funded research teams are what turn it into a DeepSeek."
+}

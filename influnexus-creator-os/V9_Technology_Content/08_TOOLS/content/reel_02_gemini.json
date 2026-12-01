@@ -2,14 +2,14 @@
  "id": "reel_02_gemini",
  "kind": "reel",
  "number": 2,
- "version": "v3 (after two length revisions)",
+ "version": "v3 (after two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)",
  "topic": "Google's Gemini-found proof of Hadwiger's covering (illumination) conjecture in three dimensions",
  "event_date": "arXiv:2611.32334 v1 24 Nov 2026, v3 27 Nov 2026; Google Research post 30 Nov 2026",
- "series": "Who Checked It? (AI breakthroughs versus evidence)",
+ "series": "Beyond the AI Hype",
  "cover_text": "8 lights. 70 years. An AI found the proof?",
- "rate_wpm": 145,
- "clean": "A Google AI may have cracked a geometry puzzle from the 1950s. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight. The best proof needed fourteen. Now Google researchers say their Gemini system found a proof of eight. The trick: two opposite lights cover everything except a thin outline. That outline always splits into six pieces. Six more lights. Eight. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the answer is eight. Before I trust any AI breakthrough, I ask: who checked it?",
- "annotated": "[Curious] A Google AI may have cracked a geometry puzzle from the 1950s. How many lights can illuminate every point of any solid shape? [Brief pause] Mathematicians guessed eight. [Emphasize] The best proof needed fourteen. [Increase energy] Now Google researchers say their Gemini system found a proof of eight. [Investigative] The trick: two opposite lights cover everything except a thin outline. That outline always splits into six pieces. Six more lights. [Subtle smile] Eight. [Serious] The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the answer is eight. [Hold eye contact] Before I trust any AI breakthrough, I ask: who checked it?",
+ "rate_wpm": 140,
+ "clean": "Google's AI may have cracked a 1950s puzzle. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight; the best proof needed fourteen. Google researchers say their Gemini system found a proof of eight. Two opposite lights cover everything except a thin outline. That outline splits into six pieces: six more lights. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the puzzle closes. So the answer is probably eight, pending review. Before I trust any AI breakthrough, I ask: who checked it?",
+ "annotated": "[Curious] Google's AI may have cracked a 1950s puzzle. [Brief pause] How many lights can illuminate every point of any solid shape? [Emphasize] Mathematicians guessed eight; the best proof needed fourteen. [Increase energy] Google researchers say their Gemini system found a proof of eight. [Investigative] Two opposite lights cover everything except a thin outline. [Subtle smile] That outline splits into six pieces: six more lights. [Serious] The authors say the Lean proof checker verified every step. [Slow down] If geometers confirm this preprint, the puzzle closes. So the answer is probably eight, pending review. [Hold eye contact] Before I trust any AI breakthrough, I ask: who checked it?",
  "topic_scores": {
   "Timeliness": [
    9,
@@ -67,7 +67,7 @@
  "hooks": [
   {
    "category": "Bold defensible claim",
-   "text": "A Google AI may have cracked a geometry puzzle from the 1950s.",
+   "text": "Google's AI may have cracked a 1950s puzzle.",
    "scores": [
     8,
     9,
@@ -326,36 +326,49 @@
  ],
  "claims": [
   {
-   "script_text": "geometry puzzle from the 1950s",
+   "script_text": "Google's AI may have cracked a 1950s puzzle.",
    "evidence": [
-    "e4",
-    "e7"
+    "e1",
+    "e3",
+    "e4"
    ],
-   "classification": "verified historical fact"
+   "classification": "research finding",
+   "event_date": "2026-11-24"
   },
   {
-   "script_text": "Mathematicians guessed eight. The best proof needed fourteen.",
+   "script_text": "Mathematicians guessed eight; the best proof needed fourteen.",
    "evidence": [
     "e7",
     "e4"
    ],
-   "classification": "verified achievement (prior bound)"
+   "classification": "historical fact",
+   "event_date": "2021-12-20"
   },
   {
-   "script_text": "Now Google researchers say their Gemini system found a proof of eight.",
+   "script_text": "Google researchers say their Gemini system found a proof of eight.",
    "evidence": [
     "e1",
     "e3",
     "e10"
    ],
-   "classification": "research hypothesis (claimed proof, preprint) / company-reported AI role"
+   "classification": "company-reported result",
+   "event_date": "2026-11-24"
   },
   {
-   "script_text": "two opposite lights cover everything except a thin outline. That outline always splits into six pieces.",
+   "script_text": "Two opposite lights cover everything except a thin outline.",
    "evidence": [
     "e2"
    ],
-   "classification": "research hypothesis (the paper's mechanism)"
+   "classification": "research finding",
+   "event_date": "2026-11-24"
+  },
+  {
+   "script_text": "That outline splits into six pieces: six more lights.",
+   "evidence": [
+    "e2"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-11-24"
   },
   {
    "script_text": "The authors say the Lean proof checker verified every step.",
@@ -364,150 +377,153 @@
     "e6",
     "e13"
    ],
-   "classification": "company-reported (authors' claim; files inspected, not compiled)"
+   "classification": "company-reported result",
+   "event_date": "2026-11-27"
   },
   {
-   "script_text": "If geometers confirm this preprint",
+   "script_text": "If geometers confirm this preprint, the puzzle closes.",
    "evidence": [
     "e1",
     "e9"
    ],
-   "classification": "future milestone"
+   "classification": "forecast",
+   "event_date": "2026-11-27"
   }
  ],
  "rules": {
   "1": {
    "passages": [
-    "A Google AI may have cracked a geometry puzzle from the 1950s."
+    "Google's AI may have cracked a 1950s puzzle."
    ],
-   "why": "Opens on an unexpected collision of AI and a decades-old puzzle, not a generic intro.",
+   "why": "Opens on an AI and a decades-old puzzle colliding, an unexpected pairing that stops the scroll.",
    "result": "PASS"
   },
   "2": {
    "passages": [
-    "A Google AI may have cracked a geometry puzzle from the 1950s."
+    "Google's AI may have cracked a 1950s puzzle."
    ],
-   "why": "Bold but defensible: 'may have' matches a claimed, unreviewed proof, and 1950s matches Hadwiger 1957.",
+   "why": "Bold but defensible: 'may have' matches a claimed, unreviewed proof, and 1950s matches the problem's origins.",
    "result": "PASS"
   },
   "3": {
    "passages": [
-    "Now Google researchers say their Gemini system found a proof of eight.",
+    "Google researchers say their Gemini system found a proof of eight.",
     "The authors say the Lean proof checker verified every step."
    ],
-   "why": "Authority comes from named institutions and a formal proof checker, attributed rather than asserted.",
+   "why": "Credibility comes from the named Google research team's paper and its machine-checked Lean formalization, both attributed.",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "Mathematicians guessed eight. The best proof needed fourteen."
+    "Mathematicians guessed eight; the best proof needed fourteen."
    ],
-   "why": "Eight versus fourteen is the whole stakes of the story, both verified from the papers.",
+   "why": "Eight versus fourteen carries the stakes; both numbers come from the paper and the prior published bound.",
    "result": "PASS"
   },
   "5": {
    "passages": [
     "How many lights can illuminate every point of any solid shape?"
    ],
-   "why": "Poses the puzzle early and answers it only after the mechanism, keeping viewers watching.",
+   "why": "Poses the puzzle early and answers it only through the mechanism and the closing lines.",
    "result": "PASS"
   },
   "6": {
    "passages": [
-    "Now Google researchers say their Gemini system found a proof of eight."
+    "Google researchers say their Gemini system found a proof of eight."
    ],
-   "why": "Identifiable agents: the Google research team and their Gemini system named in the paper.",
+   "why": "Identifiable agents: the Google research team and the Gemini system their paper credits.",
    "result": "PASS"
   },
   "7": {
    "passages": [
-    "Mathematicians guessed eight. The best proof needed fourteen."
+    "Mathematicians guessed eight; the best proof needed fourteen.",
+    "Google researchers say their Gemini system found a proof of eight."
    ],
-   "why": "The ambition is to close the gap from fourteen to the conjectured optimum of eight for every shape.",
+   "why": "The ambition is to close the gap from fourteen to the conjectured optimum of eight, for every possible shape.",
    "result": "PASS"
   },
   "8": {
    "passages": [
     "How many lights can illuminate every point of any solid shape?",
-    "The best proof needed fourteen."
+    "Mathematicians guessed eight; the best proof needed fourteen."
    ],
-   "why": "The difficulty is generality: any solid shape at all, which is why decades of work stopped at fourteen.",
+   "why": "The difficulty is generality: any solid shape at all, which is why decades of proofs stopped at fourteen.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "If geometers confirm this preprint, the answer is eight."
+    "If geometers confirm this preprint, the puzzle closes."
    ],
-   "why": "Stakes: a decades-old question is either settled or not, and the claim hinges on outside confirmation.",
+   "why": "Stakes: a decades-old question is settled only if outside geometers confirm the preprint.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "The trick: two opposite lights cover everything except a thin outline.",
-    "That outline always splits into six pieces. Six more lights."
+    "Two opposite lights cover everything except a thin outline.",
+    "That outline splits into six pieces: six more lights."
    ],
-   "why": "Explains the actual proof idea (shadow boundary split into six arcs) in plain words, accurate to the paper.",
+   "why": "Explains the actual proof idea in plain words: two lights plus six for a short shadow outline.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "Six more lights. Eight."
+    "That outline splits into six pieces: six more lights."
    ],
-   "why": "The reveal that a famously hard problem yields to a simple two-plus-six idea rewards the viewer.",
+   "why": "The reveal: a famously hard problem yields to a simple two-plus-six idea.",
    "result": "PASS"
   },
   "12": {
    "passages": [
     "The authors say the Lean proof checker verified every step."
    ],
-   "why": "States what exists (a Lean formalization) and attributes the verification claim; it is not called peer reviewed.",
+   "why": "States what exists, an attributed Lean verification, without calling the proof peer reviewed.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "If geometers confirm this preprint, the answer is eight."
+    "If geometers confirm this preprint, the puzzle closes."
    ],
    "why": "Conditional, evidence-based milestone: expert confirmation of a preprint, with no invented date.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "If geometers confirm this preprint, the answer is eight."
+    "So the answer is probably eight, pending review."
    ],
-   "why": "Answers the opening puzzle (how many lights) and the opening 'may have' with its condition.",
+   "why": "Answers the opening puzzle with its honest condition: probably eight, pending review.",
    "result": "PASS"
   },
   "15": {
    "passages": [
     "Before I trust any AI breakthrough, I ask: who checked it?"
    ],
-   "why": "The follow reason arises from the story: the creator's repeatable verification lens, not a generic call to follow.",
+   "why": "The follow reason grows from the story: the creator's repeatable 'who checked it?' lens.",
    "result": "PASS"
   }
  },
  "gates": {
   "1": {
-   "evidence": "Most coverage says AI solves old math problem; this angle centres the trust question and the actual shadow-outline mechanism, ending on \"who checked it?\" rather than hype.",
+   "evidence": "Most coverage says 'AI solves old maths problem'; this angle centres the trust question and the actual shadow-outline mechanism, ending on \"who checked it?\" rather than hype.",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The puzzle question opens a loop, \"The best proof needed fourteen.\" raises tension, the mechanism builds to \"Eight.\", and the preprint condition keeps the final question open until the close.",
+   "evidence": "The puzzle question opens a loop, \"Mathematicians guessed eight; the best proof needed fourteen.\" raises tension, the mechanism builds to six more lights, and the review condition carries it to the close.",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The verified prior bound and the paper's mechanism come first; only then \"If geometers confirm this preprint, the answer is eight.\" frames the future as conditional.",
+   "evidence": "The prior bound and the paper's mechanism come first; only then \"If geometers confirm this preprint, the puzzle closes.\" frames the future conditionally.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook's \"may have cracked\" is resolved by \"If geometers confirm this preprint, the answer is eight.\" and the trust lens \"who checked it?\" directly answers the \"may\".",
+   "evidence": "The hook's 'may have cracked' is resolved by \"So the answer is probably eight, pending review.\" directly answering both the puzzle and the 'may'.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "The closing \"Before I trust any AI breakthrough, I ask: who checked it?\" gives viewers a recurring reason to follow an investigator who separates claims from checked results.",
+   "evidence": "\"Before I trust any AI breakthrough, I ask: who checked it?\" gives a recurring reason to follow an investigator who separates claims from checked results.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Short spoken sentences with varied rhythm (\"Six more lights. Eight.\"), one clear analogy (lights), no jargon beyond a named proof checker, estimated about 44 seconds aloud.",
+   "evidence": "Short spoken sentences with varied rhythm, one analogy (lights), no jargon beyond a named proof checker; 96 spoken words, estimated 44 seconds at 140 wpm.",
    "result": "PASS"
   }
  },
@@ -518,5 +534,22 @@
   "'Gemini system' is the paper's own account of the AI's role",
   "The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'"
  ],
- "independence_note": "Interesting Engineering (Tier 2) and John D. Cook (Tier 3) report the claim but did not check the proof; the Lean formalization is the authors' own."
+ "independence_note": "Interesting Engineering (Tier 2) and John D. Cook (Tier 3) report the claim but did not check the proof; the Lean formalization is the authors' own.",
+ "future": {
+  "proven": "A preprint with an accompanying Lean 4 formalization claims eight smaller copies always suffice in three dimensions; the previous proven bound was fourteen.",
+  "unsolved": "Peer review, independent confirmation by geometers, an independent rebuild of the Lean proof, and the conjecture in four or more dimensions.",
+  "next_milestone": "Expert confirmation or peer-reviewed publication of arXiv 2611.32334, and an independent Lean rebuild.",
+  "success_looks_like": "Named geometers confirm the argument and the Lean files compile independently with no gaps.",
+  "could_prevent": "A gap found in the argument, or the formal statement turning out not to match the conjecture."
+ },
+ "renewals": [
+  {
+   "sentence": 3,
+   "type": "surprising number"
+  },
+  {
+   "sentence": 6,
+   "type": "mechanism reveal"
+  }
+ ]
 }

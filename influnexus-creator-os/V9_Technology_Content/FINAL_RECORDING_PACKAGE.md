@@ -7,18 +7,18 @@ Scripts, vocal guidance, captions, titles, covers, thumbnails and recording cert
 - **Reel number:** 1
 - **Topic:** Anthropic's Claude-discovered quantum attack on structured lattices behind post-quantum encryption
 - **Event / publication date:** Anthropic papers and CIRG statement 30 Nov 2026; NIST standards finalized 13 Aug 2024
-- **Series:** Who Checked It? (AI breakthroughs versus evidence)
+- **Series:** Beyond the AI Hype
 - **Cover text:** AI cracked quantum-safe encryption?
-- **Winning hook:** "An AI found a crack in encryption built to survive quantum computers."
-- **Exact expanded spoken word count:** 99 (written: 95)
-- **Speaking rate:** 145 wpm
-- **Estimated pause duration:** 3.2 s
-- **Estimated recording duration:** about 44.2 s (41.5-45.6 s across the realistic rate range; estimate)
+- **Winning hook:** "An AI found a crack in quantum-safe encryption."
+- **Exact expanded spoken word count:** 94 (written: 90)
+- **Speaking rate:** 140 wpm
+- **Estimated pause duration:** 3.6 s
+- **Estimated recording duration:** about 43.9 s (40.0-43.9 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-An AI found a crack in encryption built to survive quantum computers. Experts say: keep using it. On November 30, Anthropic published four papers it says an internal Claude model discovered. The target was lattice maths, the foundation of the new quantum-resistant standards. The attack targets their special structure; plainer lattices are unaffected. Independent cryptographers called its cost galactic. Even two to the power of a thousand quantum operations falls far short. The real quantum risk remains older encryption like RSA. Next: can the attack be improved? I'll keep checking what AI breakthroughs actually break.
+An AI found a crack in quantum-safe encryption. Experts say: keep using it. Anthropic says an internal Claude model discovered it, in four papers published November 30. They target the lattice maths behind new quantum-resistant standards. The attack exploits extra structure; plainer lattices are unaffected. Then independent cryptographers priced it. Even two to the power of a thousand quantum operations falls short. If the attack improves, these standards could need upgrades. For now, older encryption like RSA is the bigger quantum risk. I'll keep checking what AI breakthroughs actually break.
 ```
 
 ### Vocal guidance
@@ -50,32 +50,32 @@ On 30 November, Anthropic published four papers, which it says were discovered b
 - [Anthropic, formal-math/lattices README.md (GitHub)](https://github.com/anthropics/formal-math/tree/main/lattices) — 2026-11-30; Tier 1; company-reported achievement; opened directly
 - [Anthropic, four papers (PDFs) in formal-math/lattices/papers](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) — 2026-11-30; Tier 1; research hypothesis; opened directly
 - [Quantum Computing Report, 'Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices'](https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/) — 2026-11-30; Tier 2; verified achievement; opened directly
-- [Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography'](https://cirg.org/statements/1/) — 2026-11-30; Tier 1; verified achievement; opened directly
 - [NIST news release, 'NIST Releases First 3 Finalized Post-Quantum Encryption Standards'](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards) — 2024-08-13; Tier 1; verified achievement; opened directly
+- [Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography'](https://cirg.org/statements/1/) — 2026-11-30; Tier 1; verified achievement; opened directly
 - [Cryptography Incident Review Group homepage](https://cirg.org/) — 2026-12-01; Tier 1; verified achievement; opened directly
 - [MIT Technology Review, 'Anthropic’s bombshell cryptography breakthrough is kind of fine, actually'](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) — 2026-12-01; Tier 2; verified achievement; opened directly
-- [WIRED, Andy Greenberg and Lily Hay Newman, 'Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat'](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) — 2026-11-30; Tier 2; verified achievement; opened directly
-- [The Next Web, Ana Maria Constantin, 'Anthropic says Claude found theoretical attack on post-quantum encryption'](https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption) — 2026-12-01; Tier 2; verified achievement; opened directly
 - [Cryptography Incident Review Group, Initial Assessment](https://cirg.org/statements/1/) — 2026-11-30; Tier 1; speculation; opened directly
+- [Anthropic (@AnthropicAI) on X, announcement post](https://x.com/AnthropicAI/status/2127538548119339339) — 2026-11-30; Tier 1; company-reported achievement; opened directly
+- [WIRED, Andy Greenberg and Lily Hay Newman, 'Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat'](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) — 2026-11-30; Tier 2; verified achievement; opened directly
 
 ### Certification
 
 RECORDING APPROVAL REPORT
 
 - Topic: Anthropic's Claude-discovered quantum attack on structured lattices behind post-quantum encryption
-- Script version: v3 (rewritten after re-verification; two length revisions)
+- Script version: v3 (rewritten after re-verification; two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)
 - Research completed: yes — `01_RESEARCH/reel_01_claude.md`
-- Primary sources verified (opened): 6 (e1, e2, e4, e5, e6, e7)
-- Independent verification status: 4 independent Tier-2 source(s) opened (e11, e12, e13, e8). CIRG (21 named cryptographers) and MIT Technology Review, WIRED, NPR and The Next Web were opened; Anthropic's own claims are attributed.
+- Primary sources verified (opened): 7 (e1, e2, e3, e4, e5, e6, e7)
+- Independent verification status: 3 independent Tier-2 source(s) opened (e11, e13, e8). CIRG (21 named cryptographers) and MIT Technology Review, WIRED, NPR and The Next Web were opened; Anthropic's own claims are attributed.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 95
-- Expanded spoken word count: 99
-- Estimated speaking rate: 145 words per minute
-- Estimated pause duration: 3.2 s (1 cued pauses, 9 sentence breaks)
-- Estimated recording duration: about 44.2 s (range 41.5-45.6 s; estimate, not measured)
+- Written word count: 90
+- Expanded spoken word count: 94
+- Estimated speaking rate: 140 words per minute
+- Estimated pause duration: 3.6 s (1 cued pauses, 9 sentence breaks)
+- Estimated recording duration: about 43.9 s (range 40.0-43.9 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Disclosure: researched and written by Claude, an Anthropic model, about Anthropic's own research; verdicts come from independent sources; That a Claude model discovered the results is Anthropic's own account; Not peer reviewed; the Lean build was not run in this session; CIRG's assessment is labelled initial and used AI models to estimate cost; Scott Aaronson's blog (403), Al Jazeera and Reuters were not opened
@@ -88,18 +88,18 @@ RECORDING APPROVAL REPORT
 - **Reel number:** 2
 - **Topic:** Google's Gemini-found proof of Hadwiger's covering (illumination) conjecture in three dimensions
 - **Event / publication date:** arXiv:2611.32334 v1 24 Nov 2026, v3 27 Nov 2026; Google Research post 30 Nov 2026
-- **Series:** Who Checked It? (AI breakthroughs versus evidence)
+- **Series:** Beyond the AI Hype
 - **Cover text:** 8 lights. 70 years. An AI found the proof?
-- **Winning hook:** "A Google AI may have cracked a geometry puzzle from the 1950s."
-- **Exact expanded spoken word count:** 98 (written: 95)
-- **Speaking rate:** 145 wpm
-- **Estimated pause duration:** 3.8 s
-- **Estimated recording duration:** about 44.4 s (41.7-45.8 s across the realistic rate range; estimate)
+- **Winning hook:** "Google's AI may have cracked a 1950s puzzle."
+- **Exact expanded spoken word count:** 96 (written: 93)
+- **Speaking rate:** 140 wpm
+- **Estimated pause duration:** 3.6 s
+- **Estimated recording duration:** about 44.7 s (40.8-44.7 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-A Google AI may have cracked a geometry puzzle from the 1950s. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight. The best proof needed fourteen. Now Google researchers say their Gemini system found a proof of eight. The trick: two opposite lights cover everything except a thin outline. That outline always splits into six pieces. Six more lights. Eight. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the answer is eight. Before I trust any AI breakthrough, I ask: who checked it?
+Google's AI may have cracked a 1950s puzzle. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight; the best proof needed fourteen. Google researchers say their Gemini system found a proof of eight. Two opposite lights cover everything except a thin outline. That outline splits into six pieces: six more lights. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the puzzle closes. So the answer is probably eight, pending review. Before I trust any AI breakthrough, I ask: who checked it?
 ```
 
 ### Vocal guidance
@@ -128,10 +128,10 @@ A preprint by Dror Aiger, Sariel Har-Peled and Goran Žužić (arXiv:2611.32334)
 
 ### Sources
 
-- [arXiv:2611.32334v3 PDF, Introduction and AI Disclosure](https://arxiv.org/pdf/2611.32334v3) — 2026-11-27; Tier 1; verified achievement; opened directly
-- [arXiv:2112.10698, A. Prymak](https://arxiv.org/abs/2112.10698) — 2021-12-20; Tier 1; verified achievement; opened directly
 - [arXiv abstract page, 'Hadwiger's Covering Conjecture in Three Dimensions'](https://arxiv.org/abs/2611.32334) — 2026-11-24; Tier 1; company-reported achievement; opened directly
 - [arXiv:2611.32334v1/v2 PDF, Section 1.3 'AI Disclosure'](https://arxiv.org/pdf/2611.32334v1) — 2026-11-24; Tier 1; company-reported achievement; opened directly
+- [arXiv:2611.32334v3 PDF, Introduction and AI Disclosure](https://arxiv.org/pdf/2611.32334v3) — 2026-11-27; Tier 1; verified achievement; opened directly
+- [arXiv:2112.10698, A. Prymak](https://arxiv.org/abs/2112.10698) — 2021-12-20; Tier 1; verified achievement; opened directly
 - [Interesting Engineering, Neetika Walter, 'Gemini-assisted proof cracks 69-year-old Hadwiger conjecture, sets new 3D limit'](https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture) — 2026-11-30; Tier 2; company-reported achievement; opened directly
 - [arXiv:2611.32334v1 PDF, abstract and Section 1.1](https://arxiv.org/pdf/2611.32334v1) — 2026-11-24; Tier 1; company-reported achievement; opened directly
 - [arXiv:2611.32334v1 and v2 PDFs, Section 1.2](https://arxiv.org/pdf/2611.32334v2) — 2026-11-25; Tier 1; company-reported achievement; opened directly
@@ -144,7 +144,7 @@ A preprint by Dror Aiger, Sariel Har-Peled and Goran Žužić (arXiv:2611.32334)
 RECORDING APPROVAL REPORT
 
 - Topic: Google's Gemini-found proof of Hadwiger's covering (illumination) conjecture in three dimensions
-- Script version: v3 (after two length revisions)
+- Script version: v3 (after two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)
 - Research completed: yes — `01_RESEARCH/reel_02_gemini.md`
 - Primary sources verified (opened): 8 (e1, e13, e2, e3, e4, e5, e6, e7)
 - Independent verification status: 1 independent Tier-2 source(s) opened (e10). Interesting Engineering (Tier 2) and John D. Cook (Tier 3) report the claim but did not check the proof; the Lean formalization is the authors' own.
@@ -152,11 +152,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 95
-- Expanded spoken word count: 98
-- Estimated speaking rate: 145 words per minute
-- Estimated pause duration: 3.8 s (1 cued pauses, 11 sentence breaks)
-- Estimated recording duration: about 44.4 s (range 41.7-45.8 s; estimate, not measured)
+- Written word count: 93
+- Expanded spoken word count: 96
+- Estimated speaking rate: 140 words per minute
+- Estimated pause duration: 3.6 s (1 cued pauses, 9 sentence breaks)
+- Estimated recording duration: about 44.7 s (range 40.8-44.7 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Preprint, not peer reviewed; no named independent geometer has confirmed it; Lean files inspected statically, not compiled; nobody has publicly reported rebuilding them; Amount of human steering not quantified; the Gemini harness is unpublished; 'Gemini system' is the paper's own account of the AI's role; The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'
@@ -169,18 +169,18 @@ RECORDING APPROVAL REPORT
 - **Reel number:** 3
 - **Topic:** India versus China through DeepSeek's engineering: the $5.6M footnote and the research gap
 - **Event / publication date:** DeepSeek-V3 report 27 Dec 2024; IndiaAI GPU update 17 Feb 2026; ThePrint subsidy report 20 Oct 2026; China R&D communique 16 Oct 2026
-- **Series:** The Global Tech Race
+- **Series:** The Global Technology Race
 - **Cover text:** DeepSeek's $5.6M had a footnote
 - **Winning hook:** "DeepSeek's $5.6 million AI had a footnote."
-- **Exact expanded spoken word count:** 100 (written: 85)
-- **Speaking rate:** 145 wpm
-- **Estimated pause duration:** 3.2 s
-- **Estimated recording duration:** about 44.6 s (41.9-46.1 s across the realistic rate range; estimate)
+- **Exact expanded spoken word count:** 96 (written: 84)
+- **Speaking rate:** 140 wpm
+- **Estimated pause duration:** 3.6 s
+- **Estimated recording duration:** about 44.7 s (40.8-44.7 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-DeepSeek's $5.6 million AI had a footnote. It covered only the final training run. Liang Wenfeng's young team trained it on export-restricted chips. Their trick: of 671 billion parameters, only 37 billion switch on per token. India now offers 38,000 cheap government GPUs. Yet researchers and students got 0.8% of its compute subsidy. Relative to GDP, China spends over triple India on research. Cheap AI sits on expensive research. Fund researchers, and India could build its own DeepSeek. I track that race by the numbers.
+DeepSeek's $5.6 million AI had a footnote. It covered only the final training run. Liang Wenfeng's young team trained it on export-restricted chips. Of 671 billion parameters, only 37 billion switch on per token. Its R1 model later passed peer review in Nature. India now offers 38,000 cheap government GPUs. Relative to GDP, China spends over triple India's share on research. If India funds research teams, its own DeepSeek could follow. Cheap AI sits on expensive research. I track that race by the numbers.
 ```
 
 ### Vocal guidance
@@ -211,14 +211,16 @@ DeepSeek-V3's widely quoted $5.576M is, in DeepSeek's own words, the cost of the
 
 - [DeepSeek-V3 Technical Report, section 1 and Table 1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
 - [DeepSeek-V3 Technical Report, Table 1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
-- [The Korea Times, 'How tech start-up DeepSeek emerged as unlikely game-changer in US-China AI war'](https://www.koreatimes.co.kr/world/20250130/how-tech-start-up-deepseek-emerged-as-unlikely-game-changer-in-us-china-ai-war) — 2025-01-30; Tier 2; verified achievement; opened directly
 - [ChinaTalk, 'Deepseek: The Quiet Giant Leading China's AI Race' (translation of 36Kr/An Yong interview)](https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas) — 2024-11-27; Tier 1; company-reported achievement; opened directly
 - [DeepSeek-V3 Technical Report, sections 1 and 3.1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
 - [Nature news (Elizabeth Gibney), 'Secrets of DeepSeek AI model revealed in landmark paper' (republished by Scientific American)](https://www.nature.com/articles/d41586-025-03015-6) — 2025-09-17; Tier 2; verified achievement; opened directly
+- [The Korea Times, 'How tech start-up DeepSeek emerged as unlikely game-changer in US-China AI war'](https://www.koreatimes.co.kr/world/20250130/how-tech-start-up-deepseek-emerged-as-unlikely-game-changer-in-us-china-ai-war) — 2025-01-30; Tier 2; verified achievement; opened directly
 - [DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437)](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
 - [DeepSeek-V3 Technical Report, section 4.2 hyper-parameters](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
+- [TechCrunch, 'DeepSeek's new AI model appears to be one of the best open challengers yet'](https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/) — 2024-12-26; Tier 2; company-reported achievement; opened directly
+- [DeepSeek-AI, 'DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning', Nature 645, Supplementary Information](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09422-z/MediaObjects/41586_2025_9422_MOESM1_ESM.pdf) — 2025-09-17; Tier 1; company-reported achievement; opened directly
 - [PIB backgrounder, '20,000 additional GPUs power India's next phase of AI leadership'](https://pib.gov.in/PressReleasePage.aspx?PRID=2229397) — 2026-02-17; Tier 1; commercial deployment; opened directly
-- [ThePrint, 'IndiaAI Mission: 9 model builders get Rs 1,058 cr of govt's compute subsidy, researchers only Rs 10 cr'](https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/) — 2026-10-20; Tier 2; verified achievement; opened directly
+- [PIB (Cabinet), 'Cabinet Approves Over Rs 10,300 crore for IndiaAI Mission'](https://pib.gov.in/PressReleasePage.aspx?PRID=2012355) — 2024-03-07; Tier 1; future proposal; opened directly
 - [NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release)](https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html) — 2026-10-16; Tier 1; verified achievement; opened directly
 - [The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply](https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084) — 2026-08-05; Tier 2; verified achievement; opened directly
 - [Computed from e24 and e25](https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm) — 2026-08-05; Tier 1; verified achievement; opened directly
@@ -228,19 +230,19 @@ DeepSeek-V3's widely quoted $5.576M is, in DeepSeek's own words, the cost of the
 RECORDING APPROVAL REPORT
 
 - Topic: India versus China through DeepSeek's engineering: the $5.6M footnote and the research gap
-- Script version: v3 (rewritten after re-verification; three length revisions)
+- Script version: v3 (rewritten after re-verification; three length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)
 - Research completed: yes — `01_RESEARCH/reel_03_deepseek.md`
-- Primary sources verified (opened): 9 (e1, e11, e2, e21, e24, e26, e4, e5, e6)
-- Independent verification status: 4 independent Tier-2 source(s) opened (e10, e22, e25, e7). ThePrint, Korea Times, Nature (peer review of R1) and SemiAnalysis are independent of DeepSeek and the Indian government; DeepSeek's cost figure is its own.
+- Primary sources verified (opened): 11 (e1, e11, e2, e20, e21, e24, e26, e4, e5, e6, e8)
+- Independent verification status: 4 independent Tier-2 source(s) opened (e10, e12, e25, e7). ThePrint, Korea Times, Nature (peer review of R1) and SemiAnalysis are independent of DeepSeek and the Indian government; DeepSeek's cost figure is its own.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 85
-- Expanded spoken word count: 100
-- Estimated speaking rate: 145 words per minute
-- Estimated pause duration: 3.2 s (1 cued pauses, 9 sentence breaks)
-- Estimated recording duration: about 44.6 s (range 41.9-46.1 s; estimate, not measured)
+- Written word count: 84
+- Expanded spoken word count: 96
+- Estimated speaking rate: 140 words per minute
+- Estimated pause duration: 3.6 s (1 cued pauses, 9 sentence breaks)
+- Estimated recording duration: about 44.7 s (range 40.8-44.7 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: $5.576M is DeepSeek's notional rental cost of the final run; total costs are unpublished (SemiAnalysis estimates are estimates); 'Young team' rests on Liang's own July 2024 interview; India's 0.84% (FY2023-24) comes from secondary copies of DST data (the DST PDF returned 404); it is a revised series, not comparable with the older 0.64%; 0.8% is ThePrint's report of subsidy disbursed so far (Oct 2026); stats.gov.cn and WIPO primary pages were blocked; Chinese figures come via official-press copies
@@ -258,8 +260,8 @@ RECORDING APPROVAL REPORT
 - **Winning hook:** "Ninety-nine percent sounds perfect. On a factory line, it's failure."
 - **Exact expanded spoken word count:** 101 (written: 93)
 - **Speaking rate:** 148 wpm
-- **Estimated pause duration:** 3.5 s
-- **Estimated recording duration:** about 44.4 s (42.6-46.8 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 4.0 s
+- **Estimated recording duration:** about 44.9 s (43.1-47.3 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
@@ -320,12 +322,12 @@ RECORDING APPROVAL REPORT
 - Written word count: 93
 - Expanded spoken word count: 101
 - Estimated speaking rate: 148 words per minute
-- Estimated pause duration: 3.5 s (1 cued pauses, 10 sentence breaks)
-- Estimated recording duration: about 44.4 s (range 42.6-46.8 s; estimate, not measured)
+- Estimated pause duration: 4.0 s (1 cued pauses, 10 sentence breaks)
+- Estimated recording duration: about 44.9 s (range 43.1-47.3 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: The humanoid demo is reported from unnamed sources (Reuters, Yonhap, Money Today); Samsung declined to comment; No name, specifications, success rate or price published; Hauser's 99.99% is a stated requirement, not a measured result of the prototype; one outlet quotes '80 percent' in his laugh line, so the script avoids it; The 37% figure is a simplified calculation that assumes independent steps; Reuters and Bloomberg were read only through TNW, Engadget and TechRepublic (blocked hosts)
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — project checker: layer future_prediction: phrase the prediction conditionally (if, could, next, aims...); project checker: editorial.curiosity_renewals: at least 2 mid-script renewals {sentence, type from ['unexpected obstacle', 'surprising number', 'contradiction', 'mechanism reveal', 'turning point', 'meaningful consequence', 'result that challenges expectations']}; project checker: editorial.future: state ['proven', 'unsolved', 'next_milestone', 'success_looks_like', 'could_prevent']**
 
 ---
 
@@ -334,18 +336,18 @@ RECORDING APPROVAL REPORT
 - **Reel number:** 5
 - **Topic:** Koppar's AI-designed LTE modem board: passed every check, still had twelve problems
 - **Event / publication date:** Design review 6 Nov 2026; bring-up post 28 Nov 2026; RealPCB benchmark update 30 Nov 2026
-- **Series:** Demo vs Deployment
+- **Series:** Beyond the AI Hype
 - **Cover text:** Passed every check. Still broken.
 - **Winning hook:** "An AI designed a 4G modem board."
-- **Exact expanded spoken word count:** 100 (written: 97)
-- **Speaking rate:** 145 wpm
-- **Estimated pause duration:** 2.7 s
-- **Estimated recording duration:** about 44.1 s (41.4-45.6 s across the realistic rate range; estimate)
+- **Exact expanded spoken word count:** 96 (written: 94)
+- **Speaking rate:** 140 wpm
+- **Estimated pause duration:** 3.1 s
+- **Estimated recording duration:** about 44.2 s (40.3-44.2 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-An AI designed a 4G modem board. It passed every automatic check, yet had twelve problems. Startup Koppar wants plain English to become circuit boards. From a one-page spec, its AI chose parts and routed the board around a bought-in modem. But a datasheet review found antenna lines at 35 ohms instead of 50, and a SIM slot facing into the board. People fixed all twelve and redrew the copper by hand. One of two boards now makes calls. Rule checks make a board legal, not good. Next milestone: AI doing that review itself. I'm tracking it.
+An AI designed a 4G modem board. It passed every automatic check, yet had twelve problems. Startup Koppar wants plain English to become circuit boards. Its AI chose parts and routed the board around a bought-in modem. A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot. People fixed them and redrew the copper by hand. One of two boards now makes calls. Next, a third revision could test those lessons. Until then, rule checks make a board legal, not good. That gap is what I'll keep testing.
 ```
 
 ### Vocal guidance
@@ -381,27 +383,26 @@ Koppar's LTE modem board is a useful case study in AI-assisted hardware. From a 
 - [Koppar homepage (koppar.ai) and 'Hello from Koppar' (17 Oct 2026)](https://koppar.ai/) — 2026-12-01; Tier 1; commercial deployment; opened directly
 - [Koppar-AI/koppar-lte-modem, spec.txt](https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt) — 2026-10; Tier 1; company-reported achievement; opened directly
 - [Koppar blog, 'We built the LTE modem: it registers on 4G, texts and makes calls'](https://koppar.ai/blog/lte-modem-bring-up/) — 2026-11-28; Tier 1; prototype; opened directly
-- [Esuna Labs, RealPCB README, task.json and benchmark page](https://esunalabs.com/realpcb/) — 2026-12-01; Tier 2; verified achievement; opened directly
-- [RuntimeWire, 'Koppar founder says AI modem review caught errors beyond clean electrical checks' and 'Koppar's AI-designed LTE modem registers on 4G and makes calls from a Mac'](https://runtimewire.com/article/koppar-founder-says-ai-modem-review-caught-errors-beyond-cle-709c05) — 2026-10-31; Tier 2; company-reported achievement; opened directly
+- [Koppar-AI/koppar-lte-modem, REV-C.md](https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REV-C.md) — 2026-11; Tier 1; future proposal; opened directly
 
 ### Certification
 
 RECORDING APPROVAL REPORT
 
 - Topic: Koppar's AI-designed LTE modem board: passed every check, still had twelve problems
-- Script version: v3 (rewritten after re-verification: board around a bought-in module, one of two boards works)
+- Script version: v3 (rewritten after re-verification: board around a bought-in module, one of two boards works) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)
 - Research completed: yes — `01_RESEARCH/reel_05_koppar.md`
-- Primary sources verified (opened): 7 (k1, k2, k3, k4, k7, k8, k9)
-- Independent verification status: 2 independent Tier-2 source(s) opened (k10, k11). Esuna Labs' RealPCB benchmark (Tier 2) independently hosts the board as a task; RuntimeWire reported the founder's account.
+- Primary sources verified (opened): 8 (k1, k14, k2, k3, k4, k7, k8, k9)
+- Independent verification status: 0 independent Tier-2 source(s) opened (none). Esuna Labs' RealPCB benchmark (Tier 2) independently hosts the board as a task; RuntimeWire reported the founder's account.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 97
-- Expanded spoken word count: 100
-- Estimated speaking rate: 145 words per minute
-- Estimated pause duration: 2.7 s (0 cued pauses, 9 sentence breaks)
-- Estimated recording duration: about 44.1 s (range 41.4-45.6 s; estimate, not measured)
+- Written word count: 94
+- Expanded spoken word count: 96
+- Estimated speaking rate: 140 words per minute
+- Estimated pause duration: 3.1 s (0 cued pauses, 9 sentence breaks)
+- Estimated recording duration: about 44.2 s (range 40.3-44.2 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: The board was designed around a bought-in Quectel EC25 module; the AI did not design the modem chip; Two of the twelve findings (no test points, no recovery) followed the spec's own instructions; parts-list errors and four open items fall outside the twelve; Only one of two boards works; its module was hand-soldered; voice calls fall back to 3G with VoLTE off; no compliance testing reported; The design review was done with Claude Code (an Anthropic tool); Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found
@@ -417,10 +418,10 @@ RECORDING APPROVAL REPORT
 - **Central narrative question:** Could Musk's biggest technological impact be changing what humanity can afford to build beyond Earth?
 - **Winning opening hook:** "In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag."
 - **Event / period:** 2001-2026 (latest: Starship ship catch 14 Nov 2026; NASA Artemis update Nov 2026)
-- **Exact expanded spoken word count:** 740 (written: 694)
+- **Exact expanded spoken word count:** 741 (written: 695)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 20.8 s
-- **Estimated recording duration:** about 349.7 s (327.0-376.0 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 24.4 s
+- **Estimated recording duration:** about 353.7 s (331.0-380.1 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
@@ -435,7 +436,7 @@ So what did reuse change? A 2018 NASA analysis put the Space Shuttle at about $5
 
 Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But the booster from that flight was lost, and no caught ship has flown again yet.
 
-The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. And in February 2026, Musk said SpaceX would prioritise a city on the Moon, with Mars work starting in five to seven years.
+The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.
 
 Then comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. Engineers point to the hard part. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer estimates an orbital data centre would cost more than three times one on Earth. Musk says SpaceX already manages heat across thousands of satellites. For now, it's a proposal.
 
@@ -457,13 +458,13 @@ So, back to the question. Has Musk changed what humanity can afford to build bey
 ### Chapter timestamps (estimated from word position)
 
 - 00:00 Opening: a greenhouse and a price tag
-- 00:36 Falcon 1: three failures and a lifeline
-- 01:16 The mechanism: bringing the booster back
-- 02:06 The verified result: twenty times cheaper
-- 02:35 Starship: full reuse, so far
-- 03:22 The invisible obstacle: refuelling, the Moon and Mars
-- 04:06 Data centres in orbit: the heat problem
-- 04:50 The answer, and the three numbers to watch
+- 00:37 Falcon 1: three failures and a lifeline
+- 01:17 The mechanism: bringing the booster back
+- 02:07 The verified result: twenty times cheaper
+- 02:37 Starship: full reuse, so far
+- 03:24 The invisible obstacle: refuelling, the Moon and Mars
+- 04:09 Data centres in orbit: the heat problem
+- 04:54 The answer, and the three numbers to watch
 
 ### YouTube description
 
@@ -476,6 +477,7 @@ Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him
 ### Sources
 
 - [WIRED, Chris Anderson, 'Elon Musk's Mission to Mars' (Q&A), UNT web archive copy of wired.com/2012/10/ff-elon-musk-qa/all](https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all) — 2012-10-21; Tier 1; verified achievement; opened directly
+- [Physics Today news item 'SpaceX rocket reaches orbit after fourth attempt' (reprinting SpaceX statement + editorial)](https://physicstoday.aip.org/news/spacex-rocket-reaches-orbit-after-fourth-attempt) — 2008-09-29; Tier 2; verified achievement; opened directly
 - [Space.com, 'SpaceX Successfully Launches Falcon 1 Rocket Into Orbit'](https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html) — 2008-09-29; Tier 2; verified achievement; opened directly
 - [Space.com (Brian Berger) on CBS 60 Minutes interview, 'Why SpaceX's Elon Musk Says 2008 Was His Worst Year Ever'](https://www.space.com/25355-elon-musk-60-minutes-interview.html) — 2014-04-03; Tier 2; company-reported achievement; opened directly
 - [Space.com, 'SpaceX Successfully Launches Falcon 1 Rocket Into Orbit'](https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html) — 2008-09-29; Tier 2; verified achievement; opened directly
@@ -508,20 +510,20 @@ RECORDING APPROVAL REPORT
 - Script version: v3 (two length revisions: 969 → 779 → 740 spoken words)
 - Research completed: yes — `01_RESEARCH/youtube_01_elon_musk.md`
 - Primary sources verified (opened): 6 (e1, e16, e23, e24, e25, e8)
-- Independent verification status: 18 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e30, e34, e35, e38, e4, e5, e6, e7). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
+- Independent verification status: 19 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e3, e30, e34, e35, e38, e4, e5, e6, e7). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 694
-- Expanded spoken word count: 740
+- Written word count: 695
+- Expanded spoken word count: 741
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 20.8 s (2 cued pauses, 66 sentence breaks)
-- Estimated recording duration: about 349.7 s (range 327.0-376.0 s; estimate, not measured)
+- Estimated pause duration: 24.4 s (2 cued pauses, 67 sentence breaks)
+- Estimated recording duration: about 353.7 s (range 331.0-380.1 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — project checker: verification: c3 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: SpaceX was founded in 2002. — SpaceX was founded in 2002.; project checker: verification: c4 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. — Falcon 1's first three launches failed: March 2006 (fuel leak and fire), March 20/21 2007 (second stage roll control, ~300 km), Aug 2 2008 (stage collision).; project checker: verification: c5 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Musk later said a fourth failure would have been game over. — Musk: SpaceX had virtually no money in 2008; a fourth failure would have been 'game over'.**
 
 ---
 
@@ -531,17 +533,17 @@ RECORDING APPROVAL REPORT
 - **Alternative titles:** India vs China: The Chain That Turns Engineers into Technology Leaders | The 0.8% Problem: What India Must Learn from China and DeepSeek
 - **Thumbnail text:** TALENT ISN'T ENOUGH
 - **Central narrative question:** Why doesn't engineering talent automatically become technological leadership?
-- **Winning opening hook:** "India has the second-largest pool of AI researchers in the world."
+- **Winning opening hook:** "India has the world's second-largest AI talent pool."
 - **Event / period:** Data years 2022-2026; latest: China R&D communique 16 Oct 2026, ThePrint 20 Oct 2026, WIPO 18 Nov 2026
-- **Exact expanded spoken word count:** 737 (written: 623)
+- **Exact expanded spoken word count:** 738 (written: 624)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 21.7 s
-- **Estimated recording duration:** about 349.3 s (326.7-375.5 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 25.5 s
+- **Estimated recording duration:** about 353.5 s (330.9-379.7 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-India has the second-largest pool of AI researchers in the world. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
+India has the world's second-largest AI talent pool. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
 
 Start with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.
 
@@ -555,11 +557,11 @@ Chips tell the same story. China's SMIC produced a 7-nanometre chip without the 
 
 So is India simply behind? Not exactly. India's private companies now fund 45.2% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But here's the catch. Researchers and students received just 0.8% of that compute subsidy. The chips exist. The labs using them don't yet.
 
-China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country has a guaranteed path.
+China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.
 
-So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India. China built every link. India has the strongest first link, and the others are under construction.
+So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.
 
-The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
+The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has the strongest first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
 ```
 
 ### Vocal guidance
@@ -577,15 +579,15 @@ The milestones to watch are measurable. Does India's research spending rise in t
 ### Chapter timestamps (estimated from word position)
 
 - 00:00 Opening: the talent paradox
-- 00:34 DeepSeek's hidden ingredient
-- 01:11 Research money and people
+- 00:33 DeepSeek's hidden ingredient
+- 01:10 Research money and people
 - 02:01 The patent surge and the backlog
 - 02:34 The factory floor: manufacturing, robots, batteries
 - 03:17 Chips: SMIC, Dholera and Micron
 - 03:48 India's strengths, and the 0.8% catch
-- 04:27 China's limits
-- 04:42 The answer: talent is the first link
-- 05:17 Milestones to watch
+- 04:28 China's limits
+- 04:43 The answer: talent is the first link
+- 05:11 Milestones to watch
 
 ### YouTube description
 
@@ -597,10 +599,10 @@ India has the world's second-largest pool of AI authors and inventors, and the l
 
 ### Sources
 
+- [DeepSeek-V3 Technical Report, section 1 and Table 1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
 - [ThePrint (20 Oct 2026), citing Stanford AI Index 2026](https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/) — 2026-10-20; Tier 2; verified achievement; opened directly
 - [ChinaTalk, 'Deepseek: The Quiet Giant Leading China's AI Race' (translation of 36Kr/An Yong interview)](https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas) — 2024-11-27; Tier 1; company-reported achievement; opened directly
 - [DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437)](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
-- [DeepSeek-V3 Technical Report, section 1 and Table 1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
 - [NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release)](https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html) — 2026-10-16; Tier 1; verified achievement; opened directly
 - [The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply](https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084) — 2026-08-05; Tier 2; verified achievement; opened directly
 - [Computed from e24 and e25](https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm) — 2026-08-05; Tier 1; verified achievement; opened directly
@@ -636,15 +638,15 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 623
-- Expanded spoken word count: 737
+- Written word count: 624
+- Expanded spoken word count: 738
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 21.7 s (2 cued pauses, 69 sentence breaks)
-- Estimated recording duration: about 349.3 s (range 326.7-375.5 s; estimate, not measured)
+- Estimated pause duration: 25.5 s (2 cued pauses, 70 sentence breaks)
+- Estimated recording duration: about 353.5 s (range 330.9-379.7 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: India's 0.84% R&D share (FY2023-24) and researcher density (354 per million) come from secondary copies of DST data (PDF 404) and are a revised series; China's 2,107 is the UNESCO/World Bank series, so the researcher comparison mixes sources; Stanford AI Index and Hurun unicorn figures were seen via ThePrint and secondary reports; WIPO 2026 figures came via press copies (WIPO page 403); stats.gov.cn was unreachable; China's R&D figures come via official-press copies; Engineering-graduate counts are omitted: no primary source found; SMIC's 7nm finding dates from 2023 (TechInsights)
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — project checker: verification: c2 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.; project checker: verification: c3 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: the largest net outflow of AI talent of any country it tracked — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.; project checker: verification: c5 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts**
 
 ---
 

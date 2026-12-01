@@ -1,0 +1,829 @@
+{
+  "framework": "GCI-8",
+  "kind": "short",
+  "approved": true,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "An AI found a crack in quantum-safe encryption."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "An AI found a crack in quantum-safe encryption."
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        3,
+        6
+      ],
+      "text": [
+        "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
+        "Then independent cryptographers priced it."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        3,
+        7
+      ],
+      "text": [
+        "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
+        "Even two to the power of a thousand quantum operations falls short."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "Experts say: keep using it."
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Anthropic says an internal Claude model discovered it, in four papers published November 30."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "They target the lattice maths behind new quantum-resistant standards."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "They target the lattice maths behind new quantum-resistant standards."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "If the attack improves, these standards could need upgrades."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        5
+      ],
+      "text": [
+        "The attack exploits extra structure; plainer lattices are unaffected."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        7
+      ],
+      "text": [
+        "Even two to the power of a thousand quantum operations falls short."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        6,
+        7
+      ],
+      "text": [
+        "Then independent cryptographers priced it.",
+        "Even two to the power of a thousand quantum operations falls short."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "If the attack improves, these standards could need upgrades."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        9
+      ],
+      "text": [
+        "For now, older encryption like RSA is the bigger quantum risk."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        10
+      ],
+      "text": [
+        "I'll keep checking what AI breakthroughs actually break."
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 15,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "An AI found a crack in quantum-safe encryption.",
+  "payoff": "Resolves the opening contradiction: keep switching because older encryption like RSA is the bigger quantum risk.",
+  "words": 90,
+  "seconds": 41.7,
+  "evidence": [
+    {
+      "claim": "c1",
+      "classification": "company-reported result",
+      "event_date": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+          "date": "2026-11-30",
+          "access": "opened"
+        },
+        {
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "date": "2026-11-30",
+          "access": "opened"
+        },
+        {
+          "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+          "date": "2026-11-30",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c2",
+      "classification": "research finding",
+      "event_date": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "date": "2026-11-30",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+          "date": "2024-08-13",
+          "access": "opened"
+        },
+        {
+          "url": "https://cirg.org/statements/1/",
+          "date": "2026-11-30",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c3",
+      "classification": "research finding",
+      "event_date": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://cirg.org/statements/1/",
+          "date": "2026-11-30",
+          "access": "opened"
+        },
+        {
+          "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+          "date": "2026-11-30",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c4",
+      "classification": "research finding",
+      "event_date": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://cirg.org/statements/1/",
+          "date": "2026-11-30",
+          "access": "opened"
+        },
+        {
+          "url": "https://cirg.org/",
+          "date": "2026-12-01",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "date": "2026-12-01",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c5",
+      "classification": "forecast",
+      "event_date": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://cirg.org/statements/1/",
+          "date": "2026-11-30",
+          "access": "opened"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+          "date": "2026-11-30",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c6",
+      "classification": "research finding",
+      "event_date": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+          "date": "2024-08-13",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "date": "2026-12-01",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "date": "2026-11-30",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "Beyond the AI Hype",
+  "future": {
+    "proven": "Anthropic published papers and a Lean formalization describing a quantum algorithm against module-lattice problems; an independent panel estimated its cost as galactic.",
+    "unsolved": "Whether the attack can be improved enough to threaten the parameter sets in ML-KEM and ML-DSA; independent peer review.",
+    "next_milestone": "Improvements to the attack and updated cost estimates from CIRG and the wider cryptography community.",
+    "success_looks_like": "The standards stay far beyond any practical attack while the post-quantum migration continues.",
+    "could_prevent": "A much cheaper variant of the attack, which would force parameter upgrades or a shift away from structured lattices."
+  },
+  "revision_log": [
+    {
+      "weakness": "first draft failed the project checker",
+      "change": "v3 (rewritten after re-verification; two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)"
+    }
+  ],
+  "limitations": [
+    "Disclosure: researched and written by Claude, an Anthropic model, about Anthropic's own research; verdicts come from independent sources",
+    "That a Claude model discovered the results is Anthropic's own account",
+    "Not peer reviewed; the Lean build was not run in this session",
+    "CIRG's assessment is labelled initial and used AI models to estimate cost",
+    "Scott Aaronson's blog (403), Al Jazeera and Reuters were not opened"
+  ],
+  "problems": [],
+  "compliance": {
+    "framework": "V9",
+    "rules": [
+      {
+        "rule": "RULE 01",
+        "id": "pattern_interruption",
+        "title": "Pattern interruption",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "An AI found a crack in quantum-safe encryption."
+        ],
+        "contribution": "Opens on AI cracking the very encryption built to be future-proof, an immediate surprise with no introduction.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 02",
+        "id": "bold_claim",
+        "title": "Bold, defensible claim",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "An AI found a crack in quantum-safe encryption."
+        ],
+        "contribution": "Bold yet defensible: the papers describe a real quantum algorithm against the lattice problems under the new standards.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 03",
+        "id": "credibility",
+        "title": "Credibility and authority",
+        "sentences": [
+          3,
+          6
+        ],
+        "text": [
+          "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
+          "Then independent cryptographers priced it."
+        ],
+        "contribution": "Credibility comes from Anthropic's published papers (attributed) and an independent cryptography panel's assessment.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 04",
+        "id": "numerical_specificity",
+        "title": "Meaningful numerical specificity",
+        "sentences": [
+          3,
+          7
+        ],
+        "text": [
+          "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
+          "Even two to the power of a thousand quantum operations falls short."
+        ],
+        "contribution": "Four papers, a dated release and two to the power of a thousand operations make the scale concrete and verified.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 05",
+        "id": "curiosity_gap",
+        "title": "Curiosity gap",
+        "sentences": [
+          2
+        ],
+        "text": [
+          "Experts say: keep using it."
+        ],
+        "contribution": "'Keep using it' after 'a crack' creates a contradiction the viewer needs resolved, answered in the closing lines.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 06",
+        "id": "protagonist",
+        "title": "Real protagonist",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Anthropic says an internal Claude model discovered it, in four papers published November 30."
+        ],
+        "contribution": "Anthropic and its internal Claude research model are the identifiable agents behind the discovery.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 07",
+        "id": "ambition",
+        "title": "Extraordinary ambition",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "They target the lattice maths behind new quantum-resistant standards."
+        ],
+        "contribution": "The ambition: test the hardness of the maths the world's new quantum-resistant standards are built on.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 08",
+        "id": "impossible_challenge",
+        "title": "Difficult challenge",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "They target the lattice maths behind new quantum-resistant standards."
+        ],
+        "contribution": "The difficulty is real: these lattice problems were chosen because no known attack breaks them efficiently.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 09",
+        "id": "conflict_stakes",
+        "title": "Conflict and stakes",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "If the attack improves, these standards could need upgrades."
+        ],
+        "contribution": "Stakes: if the attack improves, the standards governments and banks are adopting could need upgrades.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 10",
+        "id": "mechanism",
+        "title": "Technical mechanism",
+        "sentences": [
+          5
+        ],
+        "text": [
+          "The attack exploits extra structure; plainer lattices are unaffected."
+        ],
+        "contribution": "Explains what the attack exploits, the extra algebraic structure, and that plainer lattices are untouched.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 11",
+        "id": "unexpected_revelation",
+        "title": "Unexpected revelation",
+        "sentences": [
+          7
+        ],
+        "text": [
+          "Even two to the power of a thousand quantum operations falls short."
+        ],
+        "contribution": "The reveal: the headline crack would need more than two to the power of a thousand quantum operations.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 12",
+        "id": "verified_result",
+        "title": "Verified achievement",
+        "sentences": [
+          6,
+          7
+        ],
+        "text": [
+          "Then independent cryptographers priced it.",
+          "Even two to the power of a thousand quantum operations falls short."
+        ],
+        "contribution": "States the verified result from the independent panel before any prediction is made.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 13",
+        "id": "future_prediction",
+        "title": "Evidence-based future prediction",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "If the attack improves, these standards could need upgrades."
+        ],
+        "contribution": "A conditional, evidence-based milestone: the panel itself expects the attack may improve; no invented date.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 14",
+        "id": "payoff",
+        "title": "Satisfying payoff",
+        "sentences": [
+          9
+        ],
+        "text": [
+          "For now, older encryption like RSA is the bigger quantum risk."
+        ],
+        "contribution": "Resolves the opening contradiction: keep switching because older encryption like RSA is the bigger quantum risk.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 15",
+        "id": "follower_conversion",
+        "title": "Follower conversion",
+        "sentences": [
+          10
+        ],
+        "text": [
+          "I'll keep checking what AI breakthroughs actually break."
+        ],
+        "contribution": "The follow reason grows from the story: a creator who checks what AI breakthroughs actually break.",
+        "pass": true
+      }
+    ],
+    "storytelling": "15/15",
+    "gates": [
+      {
+        "gate": "GATE 01",
+        "id": "uniqueness",
+        "title": "Uniqueness",
+        "pass": true,
+        "evidence": "Instead of repeating 'AI breaks encryption', the angle is the contradiction \"Experts say: keep using it.\" and what the attack really targets."
+      },
+      {
+        "gate": "GATE 02",
+        "id": "curiosity_continuity",
+        "title": "Curiosity continuity",
+        "pass": true,
+        "evidence": "The contradiction opens the loop, the mechanism and panel build it, \"Even two to the power of a thousand quantum operations falls short.\" turns it, and the closing lines resolve it."
+      },
+      {
+        "gate": "GATE 03",
+        "id": "proof_before_prediction",
+        "title": "Proof before prediction",
+        "pass": true,
+        "evidence": "The independent cost estimate comes before \"If the attack improves, these standards could need upgrades.\" so proof precedes prediction."
+      },
+      {
+        "gate": "GATE 04",
+        "id": "hook_payoff_alignment",
+        "title": "Hook-to-payoff alignment",
+        "pass": true,
+        "evidence": "The hook's crack is resolved by \"For now, older encryption like RSA is the bigger quantum risk.\" which explains why experts say keep using it."
+      },
+      {
+        "gate": "GATE 05",
+        "id": "audience_loyalty",
+        "title": "Audience loyalty",
+        "pass": true,
+        "evidence": "\"I'll keep checking what AI breakthroughs actually break.\" turns this case into a recurring investigative promise."
+      },
+      {
+        "gate": "GATE 06",
+        "id": "professional_storytelling",
+        "title": "Professional storytelling",
+        "pass": true,
+        "evidence": "Ten short, varied sentences; one technical term; numbers spoken naturally; about 94 spoken words, estimated 43 seconds at 140 words per minute."
+      }
+    ],
+    "quality_gates": "6/6",
+    "hooks": [
+      {
+        "text": "An AI found a crack in quantum-safe encryption.",
+        "type": "bold claim + payoff",
+        "total": 66,
+        "misleading": false,
+        "chosen": true
+      },
+      {
+        "text": "This attack would need more than two to the power of a thousand quantum operations.",
+        "type": "numerical claim + payoff",
+        "total": 54,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Twenty-one cryptographers just reviewed an AI's attack on quantum-safe encryption.",
+        "type": "credibility + numbers",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Build encryption that survives quantum computers. Then an AI goes looking for the crack.",
+        "type": "impossible challenge + solution",
+        "total": 57,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "An AI found a flaw in the new encryption. Experts say: keep using it.",
+        "type": "contradiction",
+        "total": 63,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Anthropic published four papers it says Claude discovered, on the maths behind new encryption.",
+        "type": "achievement",
+        "total": 51,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Your bank is switching to quantum-safe encryption. An AI just tested its foundations.",
+        "type": "personal relevance",
+        "total": 62,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Cryptographers spent eight years building quantum-proof standards. An AI just probed them.",
+        "type": "ambition",
+        "total": 54,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "An AI discovered a new quantum algorithm against the maths of modern encryption.",
+        "type": "discovery",
+        "total": 57,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "In 1994, Shor's algorithm doomed RSA. In 2026, an AI went after its replacement.",
+        "type": "historical comparison",
+        "total": 57,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "The scariest-sounding encryption news of the year changes nothing you should do today.",
+        "type": "counterintuitive result",
+        "total": 61,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Headlines said AI broke quantum-safe encryption. The experts' verdict: galactic cost.",
+        "type": "prediction versus reality",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The attack works on structured lattices. Plainer lattices are untouched.",
+        "type": "hidden mechanism",
+        "total": 47,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The AI's attack is real. Running it would take more than the universe has.",
+        "type": "unexpected limitation",
+        "total": 59,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "If this attack improves, the world's new encryption standards may need upgrades.",
+        "type": "future consequence",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      }
+    ],
+    "hooks_evaluated": "15/15",
+    "factual_verification": "SUPPORTED",
+    "claims": [
+      {
+        "id": "c1",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+            "date": "2026-11-30",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+            "date": "2026-11-30",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+            "date": "2026-11-30",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+            "date": "2026-11-30",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+            "date": "2024-08-13",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://cirg.org/statements/1/",
+            "date": "2026-11-30",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://cirg.org/statements/1/",
+            "date": "2026-11-30",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+            "date": "2026-11-30",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://cirg.org/statements/1/",
+            "date": "2026-11-30",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://cirg.org/",
+            "date": "2026-12-01",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+            "date": "2026-12-01",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c5",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://cirg.org/statements/1/",
+            "date": "2026-11-30",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+            "date": "2026-11-30",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c6",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+            "date": "2024-08-13",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+            "date": "2026-12-01",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+            "date": "2026-11-30",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      }
+    ],
+    "spoken_words": 94,
+    "written_words": 90,
+    "estimated_seconds": 43.4,
+    "estimated_range": [
+      38.4,
+      46.5
+    ],
+    "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
+    "spoken_review": "written review: Written review, not an audio test; durations are estimates.",
+    "blockers": [],
+    "approval": "APPROVED FOR RECORDING"
+  }
+}

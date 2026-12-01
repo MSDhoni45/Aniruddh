@@ -1,0 +1,729 @@
+{
+ "kind": "short",
+ "date": "2026-12-01",
+ "slug": "v9batch-koppar-ai-modem-board",
+ "topic": "Koppar's AI-designed LTE modem board: passed every check, still had twelve problems",
+ "language": "english",
+ "creator_request": true,
+ "script": "An AI designed a 4G modem board. It passed every automatic check, yet had twelve problems. Startup Koppar wants plain English to become circuit boards. Its AI chose parts and routed the board around a bought-in modem. A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot. People fixed them and redrew the copper by hand. One of two boards now makes calls. Next, a third revision could test those lessons. Until then, rule checks make a board legal, not good. That gap is what I'll keep testing.",
+ "hook": "An AI designed a 4G modem board.",
+ "hooks": [
+  {
+   "text": "An AI designed a 4G modem board.",
+   "technique": "bold claim + payoff",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 9,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 9,
+    "payoff_compatibility": 9
+   },
+   "misleading": false
+  },
+  {
+   "text": "Twelve problems. Zero errors flagged by the checks.",
+   "technique": "numerical claim + payoff",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 9,
+    "originality": 7,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 9
+   },
+   "misleading": false
+  },
+  {
+   "text": "The design checks found zero errors. The datasheet review found twelve.",
+   "technique": "credibility + numbers",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 7,
+    "factual_defensibility": 9,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 9
+   },
+   "misleading": false
+  },
+  {
+   "text": "Turn one page of English into a working phone-network board. That's the goal.",
+   "technique": "impossible challenge + solution",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 7,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 7
+   },
+   "misleading": false
+  },
+  {
+   "text": "It passed every automatic check. It still couldn't take a SIM card properly.",
+   "technique": "contradiction",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 8,
+    "factual_defensibility": 8,
+    "curiosity": 9,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "An AI-designed board just made a phone call.",
+   "technique": "achievement",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 9,
+    "factual_defensibility": 6,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 7,
+    "spoken_naturalness": 9,
+    "payoff_compatibility": 6
+   },
+   "misleading": true,
+   "rejection_reason": "'AI-designed' alone overstates it: people fixed twelve problems and redrew the copper before it worked"
+  },
+  {
+   "text": "If AI designs hardware, who catches its mistakes?",
+   "technique": "personal relevance",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 8,
+    "factual_defensibility": 7,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 7,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "One founder wants you to describe a circuit board and get it built.",
+   "technique": "ambition",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 7,
+    "originality": 6,
+    "emotional_relevance": 7,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 7
+   },
+   "misleading": false
+  },
+  {
+   "text": "Here's what automatic checks can't see on a circuit board.",
+   "technique": "discovery",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "Chip layout went from hand-drawn to software. Now AI wants the whole board.",
+   "technique": "historical comparison",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 6,
+    "factual_defensibility": 6,
+    "curiosity": 6,
+    "originality": 6,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 6,
+    "payoff_compatibility": 6
+   },
+   "misleading": true,
+   "rejection_reason": "the history is not documented in this script's evidence register"
+  },
+  {
+   "text": "A board can be perfectly legal and still wrong.",
+   "technique": "counterintuitive result",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 8,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 9
+   },
+   "misleading": false
+  },
+  {
+   "text": "AI will replace hardware engineers, they said. This board needed twelve human fixes.",
+   "technique": "prediction versus reality",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 8,
+    "factual_defensibility": 6,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 7,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": true,
+   "rejection_reason": "'they said' attributes a prediction to no one; unsupported framing"
+  },
+  {
+   "text": "Its antenna lines were 35 ohms. They needed 50.",
+   "technique": "hidden mechanism",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 6,
+    "factual_defensibility": 9,
+    "curiosity": 7,
+    "originality": 7,
+    "emotional_relevance": 4,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "The AI chose the parts. Humans had to redraw the copper.",
+   "technique": "unexpected limitation",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 8,
+    "factual_defensibility": 9,
+    "curiosity": 7,
+    "originality": 6,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "The next AI breakthrough in hardware is reviewing its own work.",
+   "technique": "future consequence",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 7,
+    "factual_defensibility": 7,
+    "curiosity": 7,
+    "originality": 6,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "An AI designed a 4G modem board. — The board is a 4-layer, 85 x 65 mm USB-C LTE modem board built around a Quectel EC25-EUX module, with an RP2040 as a USB sound card, a USB hub and a 3.8 V buck; Koppar designed it from a one-page spec and the files are public.; Repository README: the board was designed by Koppar from spec.txt and reviewed against datasheets; rev B was manufactured and brought up; with the EC25-EUX hand-soldered and an SFR SIM, it registers on 4G (bands 3 and 20), texts, and places and answers calls (3G fallback with VoLTE off); board 1 needs its module's USB pins reflowed; open hardware under CERN-OHL-P-2.0.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-06",
+   "classification": "company-reported result",
+   "independence": "self-reported",
+   "supporting_evidence": "Koppar blog, 'It passed every check: what a review found on our LTE modem, and what we changed': The board is a USB-C LTE modem: a Quectel EC25-EUX, an RP2040 acting as a USB sound card for the call audio, a USB hub, a 3.8 V buck for the module’s transmit bursts, a nano-SIM socket and two antenna connectors, on four layers, 85 × 65 mm. Koppar designed it from a one-page spec, and the files are public | Koppar-AI/koppar-lte-modem, README.md (GitHub): - **The network:** registers on 4G (bands 3 and 20), with both antennas on the U.FL connectors. - **Texts:** sent and received, including long texts in several parts and named senders. - **Calls:** placed and answered, with two-way audio through the computer's microphone and speakers over the board's USB sound card. With VoLTE off, calls fall back to 3G. [...] Board 1 started but didn't appear on USB after a second soldering pass: its module's USB pins (U8 69 to 71) need reflowing.",
+   "corroboration": "Esuna Labs RealPCB lists the board as 4 layers, 123 parts (k10). The LTE radio itself is Quectel's module, not AI-designed.; none (RuntimeWire 28 Nov repeats Koppar's account; TechNewsReel copies the blog). No independent hands-on test found.",
+   "limitations": "'LTE modem' here means a carrier board for a pre-certified module. That the AI designed it is the company's account.; Read via raw.githubusercontent.com (GitHub HTML returned 403 for this session); the README is undated, and the date is that of the bring-up post. Self-reported bench results; photos not independently checked.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://koppar.ai/blog/lte-modem-design-review/",
+     "date": "2026-11-06",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar blog, 'It passed every check: what a review found on our LTE modem, and what we changed'"
+    },
+    {
+     "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+     "date": "2026-11-28",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar-AI/koppar-lte-modem, README.md (GitHub)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "It passed every automatic check, yet had twelve problems. — The first version passed every check Koppar runs before release (KiCad DRC 0 errors, 0 unconnected, all 71 nets connected); a 1-2 hour part-by-part review against datasheets, done with Claude Code connected over MCP plus a 3D look, found problems those checks could not see; rev B ordered 31 Oct; Koppar changed its tool 29 Oct-6 Nov and re-routed rev A from scratch on 6 Nov with 0 unconnected and 0 DRC errors.; REVIEW.md lists 12 findings in rev A, among them: 0.33 mm antenna feeds at 35 ohm (module and antennas are 50 ohm), fixed to 0.20 mm / 49.3 ohm; ANT_MAIN via hops under a +5V track; VBAT 1.37 mm vs Quectel's 2 mm; SIM socket card mouth facing into the board; LED values given as functions; RP2040 matched to a Pico board in the BOM; buck switch neck 0.1-0.24 mm on a 3 A path; inductor about 60 mm from the buck (now 4.1 mm); any-angle tracks (1427 to 1125 segments after redraw); 90 vias in SMD pads; no test points; no recovery path.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-06",
+   "classification": "company-reported result",
+   "independence": "self-reported",
+   "supporting_evidence": "Koppar blog, 'It passed every check...': The first version passed everything Koppar checks before it releases a board: KiCad’s design rule check with 0 errors and 0 unconnected items, and all 71 nets connected. By the rule we hold every board to, it was ready to order. Those checks say a board is complete and legal. They do not say it is a good board. [...] It took one to two hours. Claude Code, connected to Koppar over MCP, read the schematic, the board and the parts list against the Quectel, RP2040 and buck datasheets; a look at the board in 3D caught the SIM socket. | Koppar-AI/koppar-lte-modem, REVIEW.md: | Antenna feeds ANT_MAIN and ANT_DIV are 0.33 mm wide with a 0.20 mm gap to the top-layer ground: **35 Ω** grounded coplanar on the JLC04161H-3313 stackup (0.0994 mm prepreg to the In1 ground plane) | The module and the antennas are 50 Ω; a 35 Ω line is a mismatch at the connector | **0.20 mm with a 0.20 mm gap: 49.3 Ω.** [...] | The SIM socket's card mouth faces into the board, toward the module | A card cannot go in once the board is in an enclosure | Socket turned 180° [...] | The buck's inductor L1 sat about 60 mm from the buck U3, so the switch node crossed most of the board as a copper pour |",
+   "corroboration": "RuntimeWire headline/standfirst (k11) reports the founder's account that a review caught errors beyond clean electrical checks; not an independent re-run of the checks.; none (self-reported review). Counted by the researcher: exactly 12 rows in the 'What we changed' table. The 28 Nov blog (k8) states '12 problems'.",
+   "limitations": "'Every check' = Koppar's own release checks, not all engineering checks. The 6 Nov re-route was not built.; Impedances are closed-form estimates ('worth confirming with your fab's impedance calculator'). Two of the 12 (no test points, no recovery) follow the spec's explicit instruction (k7). No outside engineer audited the findings. File undated (repository file, November 2026).",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://koppar.ai/blog/lte-modem-design-review/",
+     "date": "2026-11-06",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar blog, 'It passed every check...'"
+    },
+    {
+     "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+     "date": "2026-11",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar-AI/koppar-lte-modem, REVIEW.md"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "Startup Koppar wants plain English to become circuit boards. — Koppar describes itself as training its own AI models for engineering work, starting with the circuit board: plain-English description in; schematic, placed and routed KiCad board, live-priced BOM and Gerbers out; Gerbers ship only at zero DRC errors; checks include electrical rules on the schematic, DRC, connectivity, courtyards and fab minimums; first three designs free; pack of 10 boards for EUR 249.",
+   "status": "CONFIRMED",
+   "event_date": "2026-12-01",
+   "classification": "announcement",
+   "independence": "independently verified",
+   "supporting_evidence": "Koppar homepage (koppar.ai) and 'Hello from Koppar' (17 Oct 2026): We train our own models for engineering work, starting with the circuit board. Most AI design tools stop at the schematic; Koppar carries the design through placement, routing and verification, and only calls it done when a fab would agree. [...] Verified before you see itElectrical rules on the schematic, KiCad DRC on the board, connectivity on every net, courtyards and fab minimums.",
+   "corroboration": "none (marketing). The Hello post (https://koppar.ai/blog/hello-koppar/, 17 Oct 2026) was also opened.",
+   "limitations": "Date is the access date. Marketing copy; 'Nobody touched the copper' applies to the homepage example boards, not the LTE modem. The homepage also says 'Your model does the thinking; Koppar does the lookups, the gates, place and route' in agent mode.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://koppar.ai/",
+     "date": "2026-12-01",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar homepage (koppar.ai) and 'Hello from Koppar' (17 Oct 2026)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Its AI chose parts and routed the board around a bought-in modem. — The board is a 4-layer, 85 x 65 mm USB-C LTE modem board built around a Quectel EC25-EUX module, with an RP2040 as a USB sound card, a USB hub and a 3.8 V buck; Koppar designed it from a one-page spec and the files are public.; The spec (spec.txt, 26 lines, about 1,004 words) asked for 50 ohm grounded coplanar antenna traces and explicitly said not to add a programming connector, test points or BOOTSEL controls; it ends with a human-answered pre-flight question substituting the flash package.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-06",
+   "classification": "company-reported result",
+   "independence": "self-reported",
+   "supporting_evidence": "Koppar blog, 'It passed every check: what a review found on our LTE modem, and what we changed': The board is a USB-C LTE modem: a Quectel EC25-EUX, an RP2040 acting as a USB sound card for the call audio, a USB hub, a 3.8 V buck for the module’s transmit bursts, a nano-SIM socket and two antenna connectors, on four layers, 85 × 65 mm. Koppar designed it from a one-page spec, and the files are public | Koppar-AI/koppar-lte-modem, spec.txt: Route EC25-EUX ANT_MAIN and ANT_DIV independently to two u.FL connectors as 50 Ω grounded coplanar-waveguide traces. [...] Do not add a separate programming connector, test points, or BOOTSEL controls. [...] ## Answers to the pre-flight questions These override anything above that disagrees with them.",
+   "corroboration": "Esuna Labs RealPCB lists the board as 4 layers, 123 parts (k10). The LTE radio itself is Quectel's module, not AI-designed.; none (the file is the primary record); the line and word counts were measured by the researcher (wc).",
+   "limitations": "'LTE modem' here means a carrier board for a pre-certified module. That the AI designed it is the company's account.; Shows that 2 of the 12 'problems' were spec choices and that the 35 ohm feeds broke an explicit spec requirement the checks did not catch. 'One-page' understates a dense 1,000-word engineering brief. Date approximate (published October 2026).",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://koppar.ai/blog/lte-modem-design-review/",
+     "date": "2026-11-06",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar blog, 'It passed every check: what a review found on our LTE modem, and what we changed'"
+    },
+    {
+     "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt",
+     "date": "2026-10",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar-AI/koppar-lte-modem, spec.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot. — REVIEW.md lists 12 findings in rev A, among them: 0.33 mm antenna feeds at 35 ohm (module and antennas are 50 ohm), fixed to 0.20 mm / 49.3 ohm; ANT_MAIN via hops under a +5V track; VBAT 1.37 mm vs Quectel's 2 mm; SIM socket card mouth facing into the board; LED values given as functions; RP2040 matched to a Pico board in the BOM; buck switch neck 0.1-0.24 mm on a 3 A path; inductor about 60 mm from the buck (now 4.1 mm); any-angle tracks (1427 to 1125 segments after redraw); 90 vias in SMD pads; no test points; no recovery path.; The spec (spec.txt, 26 lines, about 1,004 words) asked for 50 ohm grounded coplanar antenna traces and explicitly said not to add a programming connector, test points or BOOTSEL controls; it ends with a human-answered pre-flight question substituting the flash package.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-06",
+   "classification": "company-reported result",
+   "independence": "self-reported",
+   "supporting_evidence": "Koppar-AI/koppar-lte-modem, REVIEW.md: | Antenna feeds ANT_MAIN and ANT_DIV are 0.33 mm wide with a 0.20 mm gap to the top-layer ground: **35 Ω** grounded coplanar on the JLC04161H-3313 stackup (0.0994 mm prepreg to the In1 ground plane) | The module and the antennas are 50 Ω; a 35 Ω line is a mismatch at the connector | **0.20 mm with a 0.20 mm gap: 49.3 Ω.** [...] | The SIM socket's card mouth faces into the board, toward the module | A card cannot go in once the board is in an enclosure | Socket turned 180° [...] | The buck's inductor L1 sat about 60 mm from the buck U3, so the switch node crossed most of the board as a copper pour | | Koppar-AI/koppar-lte-modem, spec.txt: Route EC25-EUX ANT_MAIN and ANT_DIV independently to two u.FL connectors as 50 Ω grounded coplanar-waveguide traces. [...] Do not add a separate programming connector, test points, or BOOTSEL controls. [...] ## Answers to the pre-flight questions These override anything above that disagrees with them.",
+   "corroboration": "none (self-reported review). Counted by the researcher: exactly 12 rows in the 'What we changed' table. The 28 Nov blog (k8) states '12 problems'.; none (the file is the primary record); the line and word counts were measured by the researcher (wc).",
+   "limitations": "Impedances are closed-form estimates ('worth confirming with your fab's impedance calculator'). Two of the 12 (no test points, no recovery) follow the spec's explicit instruction (k7). No outside engineer audited the findings. File undated (repository file, November 2026).; Shows that 2 of the 12 'problems' were spec choices and that the 35 ohm feeds broke an explicit spec requirement the checks did not catch. 'One-page' understates a dense 1,000-word engineering brief. Date approximate (published October 2026).",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+     "date": "2026-11",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar-AI/koppar-lte-modem, REVIEW.md"
+    },
+    {
+     "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt",
+     "date": "2026-10",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar-AI/koppar-lte-modem, spec.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "People fixed them and redrew the copper by hand. — Repository README: the board was designed by Koppar from spec.txt and reviewed against datasheets; rev B was manufactured and brought up; with the EC25-EUX hand-soldered and an SFR SIM, it registers on 4G (bands 3 and 20), texts, and places and answers calls (3G fallback with VoLTE off); board 1 needs its module's USB pins reflowed; open hardware under CERN-OHL-P-2.0.; Bring-up post (28 Nov): rev B built by JLCPCB, modules hand-soldered; board 2 works end to end (registers on 4G bands 3 and 20, texts, calls; 3G fallback with VoLTE off); board 1's module does not show on USB; Koppar designed schematic, parts, placement and routing; review found 12 problems; every one fixed before ordering and the copper redrawn by hand; RealPCB grades 6 frontier models against rev B and 5 of 6 fell short.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "classification": "company-reported result",
+   "independence": "self-reported",
+   "supporting_evidence": "Koppar-AI/koppar-lte-modem, README.md (GitHub): - **The network:** registers on 4G (bands 3 and 20), with both antennas on the U.FL connectors. - **Texts:** sent and received, including long texts in several parts and named senders. - **Calls:** placed and answered, with two-way audio through the computer's microphone and speakers over the board's USB sound card. With VoLTE off, calls fall back to 3G. [...] Board 1 started but didn't appear on USB after a second soldering pass: its module's USB pins (U8 69 to 71) need reflowing. | Koppar blog, 'We built the LTE modem: it registers on 4G, texts and makes calls': Koppar designed the board from the spec: the schematic, the parts, the placement and the routing. It passed every check Koppar runs before release. A review against the datasheets then found 12 problems those checks don’t look for, from 35 Ω antenna feeds to a SIM socket facing into the board. Every one was fixed before ordering, and the copper was redrawn by hand. That is the board that works.",
+   "corroboration": "none (RuntimeWire 28 Nov repeats Koppar's account; TechNewsReel copies the blog). No independent hands-on test found.; none for the bench results. RealPCB data (k10) confirm the benchmark runs; RuntimeWire (k11) and TechNewsReel (k13) repeat the account.",
+   "limitations": "Read via raw.githubusercontent.com (GitHub HTML returned 403 for this session); the README is undated, and the date is that of the bring-up post. Self-reported bench results; photos not independently checked.; Self-reported; one of two boards works; hand-soldered; no EMC or compliance testing reported. 'Five of the six' was overtaken on 30 Nov when Gemini 4 Carbon passed (k10).",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+     "date": "2026-11-28",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar-AI/koppar-lte-modem, README.md (GitHub)"
+    },
+    {
+     "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+     "date": "2026-11-28",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar blog, 'We built the LTE modem: it registers on 4G, texts and makes calls'"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "One of two boards now makes calls. — Bring-up post (28 Nov): rev B built by JLCPCB, modules hand-soldered; board 2 works end to end (registers on 4G bands 3 and 20, texts, calls; 3G fallback with VoLTE off); board 1's module does not show on USB; Koppar designed schematic, parts, placement and routing; review found 12 problems; every one fixed before ordering and the copper redrawn by hand; RealPCB grades 6 frontier models against rev B and 5 of 6 fell short.; Repository README: the board was designed by Koppar from spec.txt and reviewed against datasheets; rev B was manufactured and brought up; with the EC25-EUX hand-soldered and an SFR SIM, it registers on 4G (bands 3 and 20), texts, and places and answers calls (3G fallback with VoLTE off); board 1 needs its module's USB pins reflowed; open hardware under CERN-OHL-P-2.0.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "classification": "prototype",
+   "independence": "independently verified",
+   "supporting_evidence": "Koppar blog, 'We built the LTE modem: it registers on 4G, texts and makes calls': Koppar designed the board from the spec: the schematic, the parts, the placement and the routing. It passed every check Koppar runs before release. A review against the datasheets then found 12 problems those checks don’t look for, from 35 Ω antenna feeds to a SIM socket facing into the board. Every one was fixed before ordering, and the copper was redrawn by hand. That is the board that works. | Koppar-AI/koppar-lte-modem, README.md (GitHub): - **The network:** registers on 4G (bands 3 and 20), with both antennas on the U.FL connectors. - **Texts:** sent and received, including long texts in several parts and named senders. - **Calls:** placed and answered, with two-way audio through the computer's microphone and speakers over the board's USB sound card. With VoLTE off, calls fall back to 3G. [...] Board 1 started but didn't appear on USB after a second soldering pass: its module's USB pins (U8 69 to 71) need reflowing.",
+   "corroboration": "none for the bench results. RealPCB data (k10) confirm the benchmark runs; RuntimeWire (k11) and TechNewsReel (k13) repeat the account.; none (RuntimeWire 28 Nov repeats Koppar's account; TechNewsReel copies the blog). No independent hands-on test found.",
+   "limitations": "Self-reported; one of two boards works; hand-soldered; no EMC or compliance testing reported. 'Five of the six' was overtaken on 30 Nov when Gemini 4 Carbon passed (k10).; Read via raw.githubusercontent.com (GitHub HTML returned 403 for this session); the README is undated, and the date is that of the bring-up post. Self-reported bench results; photos not independently checked.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+     "date": "2026-11-28",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar blog, 'We built the LTE modem: it registers on 4G, texts and makes calls'"
+    },
+    {
+     "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+     "date": "2026-11-28",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar-AI/koppar-lte-modem, README.md (GitHub)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "Next, a third revision could test those lessons. — REV-C.md lists next-revision changes learned at bring-up (real BOOT/RESET buttons, an EC25 UART fallback, signed firmware updates, SIM silkscreen, assembler-placed module) and describes the board faults differently from the blog: board 1's module 'didn't start at all' and board 2's 'never showed up on USB'.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "classification": "forecast",
+   "independence": "independently verified",
+   "supporting_evidence": "Koppar-AI/koppar-lte-modem, REV-C.md: Both rev B boards needed a second soldering pass: board 1's module didn't start at all (VBAT, PWRKEY or ground pads), and board 2's started but never showed up on USB (pins 69 to 71).",
+   "corroboration": "none found beyond the primary source",
+   "limitations": "Contradicts the blog/README (board 2 works; board 1 doesn't show on USB). Possibly written before rework. Do not state which board works by number.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REV-C.md",
+     "date": "2026-11",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "Koppar-AI/koppar-lte-modem, REV-C.md"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#PCBDesign",
+  "#HardwareEngineering",
+  "#AI",
+  "#KiCad"
+ ],
+ "vocal_guidance": "Open, intrigued face, like presenting a result. Medium-high, curious. Progression: Intrigue → surprise (twelve problems) → understanding (what checks miss) → respect for the human fix → clear-eyed takeaway → forward curiosity. Emphasise: every automatic check, twelve problems, 35 ohms, 50, by hand, one of two, legal, not good, review itself. Pauses: after 'twelve problems'; before 'Rule checks make a board legal, not good.'. Pace: About 145 wpm; slower on 'legal, not good'. Eye contact: On lens; glance at an imaginary board on 'antenna lines'. Close: Focused, slight nod. Steady and direct.",
+ "editorial": {
+  "framework": "V9",
+  "kind": "short",
+  "payoff": "Resolves the opening paradox in one memorable line: legal is not the same as good.",
+  "hook_promise": "How can a board pass every check and still be wrong? The review answers it.",
+  "payoff_decided_before_hook": true,
+  "layers": {
+   "pattern_interruption": {
+    "sentences": [
+     1
+    ],
+    "how": "An AI producing physical hardware is an unexpected opening that interrupts the scroll.",
+    "text": [
+     "An AI designed a 4G modem board."
+    ]
+   },
+   "bold_claim": {
+    "sentences": [
+     1,
+     2
+    ],
+    "how": "Bold but accurate: it designed a board around a bought module and passed Koppar's own checks.",
+    "text": [
+     "An AI designed a 4G modem board.",
+     "It passed every automatic check, yet had twelve problems."
+    ],
+    "claims": [
+     "c1",
+     "c2"
+    ]
+   },
+   "credibility": {
+    "sentences": [
+     5
+    ],
+    "how": "Authority comes from the published engineering review against component datasheets, not from marketing.",
+    "text": [
+     "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+    ],
+    "claims": [
+     "c5"
+    ]
+   },
+   "numerical_specificity": {
+    "sentences": [
+     2,
+     5
+    ],
+    "how": "Twelve problems and 35 versus 50 ohms show exactly how far the design was from working.",
+    "text": [
+     "It passed every automatic check, yet had twelve problems.",
+     "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+    ],
+    "claims": [
+     "c2",
+     "c5"
+    ]
+   },
+   "curiosity_gap": {
+    "sentences": [
+     2
+    ],
+    "how": "How can a board pass every check and still be wrong? The review answers it.",
+    "text": [
+     "It passed every automatic check, yet had twelve problems."
+    ]
+   },
+   "protagonist": {
+    "sentences": [
+     3
+    ],
+    "how": "A named company with a clear goal is the protagonist.",
+    "text": [
+     "Startup Koppar wants plain English to become circuit boards."
+    ]
+   },
+   "ambition": {
+    "sentences": [
+     3
+    ],
+    "how": "The ambition is concrete: describe a board in plain English, get a manufacturable design.",
+    "text": [
+     "Startup Koppar wants plain English to become circuit boards."
+    ]
+   },
+   "impossible_challenge": {
+    "sentences": [
+     4,
+     5
+    ],
+    "how": "The difficulty: routing a real radio board where rule checks cannot judge impedance or orientation.",
+    "text": [
+     "Its AI chose parts and routed the board around a bought-in modem.",
+     "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+    ]
+   },
+   "conflict_stakes": {
+    "sentences": [
+     6
+    ],
+    "how": "Stakes: without human fixes the board would not work, so 'AI-designed' is only partly true.",
+    "text": [
+     "People fixed them and redrew the copper by hand."
+    ]
+   },
+   "mechanism": {
+    "sentences": [
+     4
+    ],
+    "how": "Explains the actual process: the AI selects parts and routes copper around a ready-made modem module.",
+    "text": [
+     "Its AI chose parts and routed the board around a bought-in modem."
+    ]
+   },
+   "unexpected_revelation": {
+    "sentences": [
+     5
+    ],
+    "how": "The surprise is how basic, yet invisible to checks, the errors were.",
+    "text": [
+     "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+    ]
+   },
+   "verified_result": {
+    "sentences": [
+     7
+    ],
+    "how": "States the verified, limited result honestly: one of two assembled boards works.",
+    "text": [
+     "One of two boards now makes calls."
+    ],
+    "claims": [
+     "c7"
+    ]
+   },
+   "future_prediction": {
+    "sentences": [
+     8
+    ],
+    "how": "A conditional, evidence-based milestone: the published third-revision plan, with no invented date.",
+    "text": [
+     "Next, a third revision could test those lessons."
+    ]
+   },
+   "payoff": {
+    "sentences": [
+     9
+    ],
+    "how": "Resolves the opening paradox in one memorable line: legal is not the same as good.",
+    "text": [
+     "Until then, rule checks make a board legal, not good."
+    ]
+   },
+   "follower_conversion": {
+    "sentences": [
+     10
+    ],
+    "how": "The follow reason grows from the story: the creator keeps testing that gap.",
+    "text": [
+     "That gap is what I'll keep testing."
+    ]
+   }
+  },
+  "series": "Beyond the AI Hype",
+  "future": {
+   "proven": "A Koppar-designed LTE board, after a human review, fixes and hand-redrawn copper, registers on 4G and makes calls on one of two boards (company report).",
+   "unsolved": "Whether the AI can catch datasheet-level, impedance and mechanical problems without a person; independent hands-on testing.",
+   "next_milestone": "Rev C with the lessons from bring-up (buttons, recovery, signed firmware, assembler-placed module).",
+   "success_looks_like": "A board from a spec that works on first build with no hand redraw, confirmed by an outside engineer.",
+   "could_prevent": "Radio and mechanical issues that rule checks cannot see, and reliance on human review."
+  },
+  "curiosity_renewals": [
+   {
+    "sentence": 2,
+    "type": "result that challenges expectations"
+   },
+   {
+    "sentence": 5,
+    "type": "unexpected obstacle"
+   }
+  ],
+  "next_loop": {
+   "opens": "Rev C with the lessons from bring-up (buttons, recovery, signed firmware, assembler-placed module).",
+   "tracked": false
+  },
+  "return_reason": "The follow reason grows from the story: the creator keeps testing that gap.",
+  "gates": {
+   "uniqueness": {
+    "pass": true,
+    "evidence": "Rather than 'AI builds hardware', the angle is the gap between checks and reality: \"Until then, rule checks make a board legal, not good.\""
+   },
+   "curiosity_continuity": {
+    "pass": true,
+    "evidence": "The paradox in \"It passed every automatic check, yet had twelve problems.\" carries through the process, the review findings and the fix, then extends to the next revision."
+   },
+   "proof_before_prediction": {
+    "pass": true,
+    "evidence": "The documented review and \"One of two boards now makes calls.\" come before the conditional \"Next, a third revision could test those lessons.\""
+   },
+   "hook_payoff_alignment": {
+    "pass": true,
+    "evidence": "The opening AI-designed board that passed every check is answered by \"Until then, rule checks make a board legal, not good.\" and the human fix."
+   },
+   "audience_loyalty": {
+    "pass": true,
+    "evidence": "\"That gap is what I'll keep testing.\" gives a concrete reason to return for the follow-up."
+   },
+   "professional_storytelling": {
+    "pass": true,
+    "evidence": "Short spoken sentences, two concrete technical details, no acronyms beyond SIM and 4G; 96 spoken words, estimated 44 seconds at 140 wpm."
+   }
+  },
+  "research_brief": {
+   "what_happened": "Koppar's AI designed a four-layer LTE modem board around a Quectel module from a one-page spec; it passed KiCad checks yet a review found 12 problems; after hand fixes one of two boards works.",
+   "when": "Review 6 Nov 2026; bring-up 28 Nov 2026; RealPCB update 30 Nov 2026.",
+   "who": "Koppar (founder Abijah Kajabika); Esuna Labs' RealPCB benchmark.",
+   "why_matters": "A public, inspectable test of how far AI hardware design really goes.",
+   "surprising": "Passing every automatic check did not mean the board was good.",
+   "mechanism": "The AI selects parts from a spec and routes copper; rule checks verify legality, not intent or physics.",
+   "numbers": "12 findings; 35 vs 50 ohm antenna feeds; one of two boards works; zero DRC errors; 71 nets.",
+   "independently_verified": "RealPCB benchmark hosts the board; RuntimeWire reported the founder's account.",
+   "company_claims": "That the AI produced version one; that the working board registers on 4G and makes calls.",
+   "next_milestone": "AI doing the engineering review itself; rev C; benchmark results.",
+   "why_share": "Engineers love 'passed DRC, still wrong' stories.",
+   "why_follow": "Honest tracking of where AI engineering really stands."
+  },
+  "topic_scores": {
+   "timeliness": 8,
+   "audience_relevance": 6,
+   "novelty": 8,
+   "emotional_impact": 6,
+   "curiosity_potential": 9,
+   "human_ambition": 7,
+   "technical_depth": 8,
+   "numerical_evidence": 8,
+   "credibility": 7,
+   "shareability": 7,
+   "visual_storytelling": 8,
+   "follower_conversion": 8,
+   "creator_positioning": 9
+  },
+  "revision_log": [
+   {
+    "weakness": "first draft failed the project checker",
+    "change": "v3 (rewritten after re-verification: board around a bought-in module, one of two boards works) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)"
+   }
+  ],
+  "spoken_review": "Written review, not an audio test; durations are estimates.",
+  "spoken_review_method": "written review",
+  "limitations": [
+   "The board was designed around a bought-in Quectel EC25 module; the AI did not design the modem chip",
+   "Two of the twelve findings (no test points, no recovery) followed the spec's own instructions; parts-list errors and four open items fall outside the twelve",
+   "Only one of two boards works; its module was hand-soldered; voice calls fall back to 3G with VoLTE off; no compliance testing reported",
+   "The design review was done with Claude Code (an Anthropic tool)",
+   "Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found"
+  ],
+  "window_mode": "last_24h",
+  "window_note": "Creator-assigned backlog topic: exempt from the 24-hour discovery window, not from verification."
+ },
+ "cover_headline": "Passed every check. Still broken.",
+ "instagram_caption": "An AI designed a 4G modem board that passed every automatic check, and still had twelve problems, from 35-ohm antenna lines to a SIM slot facing the wrong way. People fixed them and redrew the copper by hand. One of two boards now makes calls. Legal isn't the same as good.",
+ "linkedin_caption": "Koppar's LTE modem board is a useful case study in AI-assisted hardware. From a one-page spec, its AI selected parts and laid out a four-layer board around a Quectel EC25 module. The first revision passed KiCad design-rule checks with zero errors, yet a datasheet review found twelve issues, including 35-ohm antenna feeds where 50 ohms was specified and a SIM slot facing into the board. All twelve were fixed and the copper redrawn by hand; one of two assembled boards registers on 4G and makes calls (voice falls back to 3G). Rule checks prove a design is legal, not that it is good: the next frontier is automating the engineering review itself."
+}

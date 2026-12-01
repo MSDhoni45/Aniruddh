@@ -51,7 +51,7 @@ CUES = ["Curious", "Controlled intensity", "Serious", "Surprised", "Investigativ
         "Inspired", "Lower voice", "Increase energy", "Brief pause", "Hold eye contact", "Emphasize", "Slow down",
         "Subtle smile", "Warm", "Confident", "Pause"]
 PAUSE_CUES = {"Brief pause": 0.5, "Pause": 0.8}
-SENTENCE_BREAK_S = 0.3
+SENTENCE_BREAK_S = 0.35            # the project standard (creatoros.scripts.v9.PAUSE_PER_SENTENCE)
 LIMITS = {"reel": {"words": (90, 105), "seconds": (40.0, 45.0), "wpm": (140, 155)},
           "youtube": {"words": (650, 850), "seconds": (300.0, 360.0), "wpm": (125, 145)}}
 GENERIC = ["did you know", "technology is changing rapidly", "today we're going to talk about", "this is incredible",
@@ -401,6 +401,16 @@ def build(docs: dict, evid: dict, results: dict) -> None:
         (out / f).write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
+def official_problems(sid: str, doc: dict, ev: dict) -> list[str]:
+    """The project's own V9/GCI-8 checker (creatoros editorial-check) is the authority: a script it rejects is BLOCKED here
+    too, whatever this tool's own checks say."""
+    import export_to_library as ex
+    from creatoros.scripts import editorial
+    briefs = json.loads((ROOT / "08_TOOLS" / "research_briefs.json").read_text(encoding="utf-8"))
+    r = editorial.check_document(ex.export(sid, doc, ev, briefs[sid]))
+    return [f"project checker: {p}" for p in r["problems"]]
+
+
 def main() -> int:
     docs, evid = load()
     results, failed = {}, False
@@ -410,6 +420,7 @@ def main() -> int:
             failed = True
             continue
         probs, m = check(docs[sid], evid[sid])
+        probs += official_problems(sid, docs[sid], evid[sid])
         results[sid] = {"problems": probs, "measure": m}
         flag = "APPROVED" if not probs else "BLOCKED"
         failed |= bool(probs)

@@ -8,8 +8,8 @@
 - **Winning hook:** "Ninety-nine percent sounds perfect. On a factory line, it's failure."
 - **Exact expanded spoken word count:** 101 (written: 93)
 - **Speaking rate:** 148 wpm
-- **Estimated pause duration:** 3.5 s
-- **Estimated recording duration:** about 44.4 s (42.6-46.8 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 4.0 s
+- **Estimated recording duration:** about 44.9 s (43.1-47.3 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
@@ -101,9 +101,9 @@ RECORDING APPROVAL REPORT
 - Written word count: 93
 - Expanded spoken word count: 101
 - Estimated speaking rate: 148 words per minute
-- Estimated pause duration: 3.5 s (1 cued pauses, 10 sentence breaks)
-- Estimated recording duration: about 44.4 s (range 42.6-46.8 s; estimate, not measured)
+- Estimated pause duration: 4.0 s (1 cued pauses, 10 sentence breaks)
+- Estimated recording duration: about 44.9 s (range 43.1-47.3 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: The humanoid demo is reported from unnamed sources (Reuters, Yonhap, Money Today); Samsung declined to comment; No name, specifications, success rate or price published; Hauser's 99.99% is a stated requirement, not a measured result of the prototype; one outlet quotes '80 percent' in his laugh line, so the script avoids it; The 37% figure is a simplified calculation that assumes independent steps; Reuters and Bloomberg were read only through TNW, Engadget and TechRepublic (blocked hosts)
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — project checker: layer future_prediction: phrase the prediction conditionally (if, could, next, aims...); project checker: editorial.curiosity_renewals: at least 2 mid-script renewals {sentence, type from ['unexpected obstacle', 'surprising number', 'contradiction', 'mechanism reveal', 'turning point', 'meaningful consequence', 'result that challenges expectations']}; project checker: editorial.future: state ['proven', 'unsolved', 'next_milestone', 'success_looks_like', 'could_prevent']**

@@ -6,10 +6,10 @@
 - **Central narrative question:** Could Musk's biggest technological impact be changing what humanity can afford to build beyond Earth?
 - **Winning opening hook:** "In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag."
 - **Event / period:** 2001-2026 (latest: Starship ship catch 14 Nov 2026; NASA Artemis update Nov 2026)
-- **Exact expanded spoken word count:** 740 (written: 694)
+- **Exact expanded spoken word count:** 741 (written: 695)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 20.8 s
-- **Estimated recording duration:** about 349.7 s (327.0-376.0 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 24.4 s
+- **Estimated recording duration:** about 353.7 s (331.0-380.1 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
@@ -24,7 +24,7 @@ So what did reuse change? A 2018 NASA analysis put the Space Shuttle at about $5
 
 Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But the booster from that flight was lost, and no caught ship has flown again yet.
 
-The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. And in February 2026, Musk said SpaceX would prioritise a city on the Moon, with Mars work starting in five to seven years.
+The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.
 
 Then comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. Engineers point to the hard part. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer estimates an orbital data centre would cost more than three times one on Earth. Musk says SpaceX already manages heat across thousands of satellites. For now, it's a proposal.
 
@@ -43,7 +43,7 @@ So, back to the question. Has Musk changed what humanity can afford to build bey
 
 [Controlled intensity] Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But the booster from that flight was lost, and no caught ship has flown again yet.
 
-[Brief pause] [Serious] The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. And in February 2026, Musk said SpaceX would prioritise a city on the Moon, with Mars work starting in five to seven years.
+[Brief pause] [Serious] The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.
 
 [Curious] Then comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. Engineers point to the hard part. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer estimates an orbital data centre would cost more than three times one on Earth. Musk says SpaceX already manages heat across thousands of satellites. For now, it's a proposal.
 
@@ -64,13 +64,13 @@ So, back to the question. Has Musk changed what humanity can afford to build bey
 ### Chapter timestamps (estimated from word position)
 
 - 00:00 Opening: a greenhouse and a price tag
-- 00:36 Falcon 1: three failures and a lifeline
-- 01:16 The mechanism: bringing the booster back
-- 02:06 The verified result: twenty times cheaper
-- 02:35 Starship: full reuse, so far
-- 03:22 The invisible obstacle: refuelling, the Moon and Mars
-- 04:06 Data centres in orbit: the heat problem
-- 04:50 The answer, and the three numbers to watch
+- 00:37 Falcon 1: three failures and a lifeline
+- 01:17 The mechanism: bringing the booster back
+- 02:07 The verified result: twenty times cheaper
+- 02:37 Starship: full reuse, so far
+- 03:24 The invisible obstacle: refuelling, the Moon and Mars
+- 04:09 Data centres in orbit: the heat problem
+- 04:54 The answer, and the three numbers to watch
 
 ### YouTube description
 
@@ -83,6 +83,7 @@ Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him
 ### Verified source references
 
 - [WIRED, Chris Anderson, 'Elon Musk's Mission to Mars' (Q&A), UNT web archive copy of wired.com/2012/10/ff-elon-musk-qa/all](https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all) — 2012-10-21; Tier 1; verified achievement; opened directly
+- [Physics Today news item 'SpaceX rocket reaches orbit after fourth attempt' (reprinting SpaceX statement + editorial)](https://physicstoday.aip.org/news/spacex-rocket-reaches-orbit-after-fourth-attempt) — 2008-09-29; Tier 2; verified achievement; opened directly
 - [Space.com, 'SpaceX Successfully Launches Falcon 1 Rocket Into Orbit'](https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html) — 2008-09-29; Tier 2; verified achievement; opened directly
 - [Space.com (Brian Berger) on CBS 60 Minutes interview, 'Why SpaceX's Elon Musk Says 2008 Was His Worst Year Ever'](https://www.space.com/25355-elon-musk-60-minutes-interview.html) — 2014-04-03; Tier 2; company-reported achievement; opened directly
 - [Space.com, 'SpaceX Successfully Launches Falcon 1 Rocket Into Orbit'](https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html) — 2008-09-29; Tier 2; verified achievement; opened directly
@@ -117,13 +118,13 @@ Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him
 | 4 | Numerical specificity | "By August 2026, one single booster had flown 37 times." / "That's roughly twenty times cheaper." | Numbers measure the central claim: reuse counts and cost per kilogram, each with a dated source. | PASS |
 | 5 | Curiosity gap | "So here's the question. Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?" | States the central question early and withholds the answer until the final chapter. | PASS |
 | 6 | Real protagonist | "In 2001, Elon Musk wanted to put a small greenhouse on Mars." / "SpaceX was founded in 2002." | A real protagonist and organisation drive every chapter, from Falcon 1 to Starship. | PASS |
-| 7 | Extraordinary ambition | "Starship is the attempt to fix that, a giant rocket where both stages come back." / "Musk said SpaceX would prioritise a city on the Moon, with Mars work starting in five to seven years." | The ambition is explicit and escalating: full reuse, then Moon and Mars settlements and orbital computers. | PASS |
+| 7 | Extraordinary ambition | "Starship is the attempt to fix that, a giant rocket where both stages come back." / "In February 2026, Musk said SpaceX would prioritise a city on the Moon." | The ambition is explicit and escalating: full reuse, then a Moon city, Mars and orbital computers. | PASS |
 | 8 | Difficult engineering challenge | "Moving super-cold propellant between two vehicles in space has never been done." / "In a vacuum, heat can only escape by radiating away, so radiators get huge." | Explains why each step is genuinely hard (cryogenic transfer in orbit, radiative cooling) rather than calling it complicated. | PASS |
 | 9 | Conflict and stakes | "Musk later said a fourth failure would have been game over." / "But the booster from that flight was lost, and no caught ship has flown again yet." | Stakes are concrete: company survival in 2008, and today the whole beyond-Earth plan rests on unproven reuse. | PASS |
 | 10 | Technical mechanism | "After separation, the booster flips around, relights its engines to slow down, unfolds its legs and lands upright." | Describes the actual landing sequence and why reuse cuts cost (materials are a small share of price). | PASS |
 | 11 | Unexpected revelation | "Now the surprising part. By August 2026, one single booster had flown 37 times." | Rewards the viewer with a figure most people do not know: one booster flying 37 missions. | PASS |
 | 12 | Verified achievement | "That's roughly twenty times cheaper." / "One caution: that's a list price, not SpaceX's internal cost." / "On November 14, 2026, the tower caught the ship itself, a world first." | States verified results precisely and labels the price caveat, separating achievement from marketing. | PASS |
-| 13 | Evidence-based future milestone | "Does a caught Starship fly again? Does refuelling in orbit work at scale? And what does a kilogram to orbit really cost?" | Three measurable milestones framed as conditions, with no invented dates for SpaceX success. | PASS |
+| 13 | Evidence-based future milestone | "If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy." | A conditional, evidence-based future: only if reflight, refuelling and cost per kilogram are proven does building beyond Earth become a budget question. | PASS |
 | 14 | Satisfying payoff | "For launch, yes. Reuse made orbit roughly twenty times cheaper, and that's on the record." / "his legacy is the one already proven: the rocket that comes back." | Answers the opening question directly, and the price-tag opening becomes the meaning of the ending. | PASS |
 | 15 | Earned follower conversion | "I'll track those three numbers flight by flight, with the sources on screen. If you want evidence before hype, subscribe." | The subscribe line is earned by a specific, evidence-based tracking promise that grows out of the story. | PASS |
 
@@ -142,17 +143,17 @@ RECORDING APPROVAL REPORT
 - Script version: v3 (two length revisions: 969 → 779 → 740 spoken words)
 - Research completed: yes — `01_RESEARCH/youtube_01_elon_musk.md`
 - Primary sources verified (opened): 6 (e1, e16, e23, e24, e25, e8)
-- Independent verification status: 18 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e30, e34, e35, e38, e4, e5, e6, e7). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
+- Independent verification status: 19 independent Tier-2 source(s) opened (e11, e12, e13, e14, e17, e20, e21, e22, e27, e28, e3, e30, e34, e35, e38, e4, e5, e6, e7). Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 694
-- Expanded spoken word count: 740
+- Written word count: 695
+- Expanded spoken word count: 741
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 20.8 s (2 cued pauses, 66 sentence breaks)
-- Estimated recording duration: about 349.7 s (range 327.0-376.0 s; estimate, not measured)
+- Estimated pause duration: 24.4 s (2 cued pauses, 67 sentence breaks)
+- Estimated recording duration: about 353.7 s (range 331.0-380.1 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — project checker: verification: c3 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: SpaceX was founded in 2002. — SpaceX was founded in 2002.; project checker: verification: c4 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. — Falcon 1's first three launches failed: March 2006 (fuel leak and fire), March 20/21 2007 (second stage roll control, ~300 km), Aug 2 2008 (stage collision).; project checker: verification: c5 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Musk later said a fourth failure would have been game over. — Musk: SpaceX had virtually no money in 2008; a fourth failure would have been 'game over'.**

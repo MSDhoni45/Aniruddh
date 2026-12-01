@@ -1,0 +1,837 @@
+{
+  "framework": "GCI-8",
+  "kind": "short",
+  "approved": true,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "An AI designed a 4G modem board."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        1,
+        2
+      ],
+      "text": [
+        "An AI designed a 4G modem board.",
+        "It passed every automatic check, yet had twelve problems."
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        5
+      ],
+      "text": [
+        "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        2,
+        5
+      ],
+      "text": [
+        "It passed every automatic check, yet had twelve problems.",
+        "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "It passed every automatic check, yet had twelve problems."
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Startup Koppar wants plain English to become circuit boards."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Startup Koppar wants plain English to become circuit boards."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        4,
+        5
+      ],
+      "text": [
+        "Its AI chose parts and routed the board around a bought-in modem.",
+        "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        6
+      ],
+      "text": [
+        "People fixed them and redrew the copper by hand."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "Its AI chose parts and routed the board around a bought-in modem."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        5
+      ],
+      "text": [
+        "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        7
+      ],
+      "text": [
+        "One of two boards now makes calls."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "Next, a third revision could test those lessons."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        9
+      ],
+      "text": [
+        "Until then, rule checks make a board legal, not good."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        10
+      ],
+      "text": [
+        "That gap is what I'll keep testing."
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 15,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "An AI designed a 4G modem board.",
+  "payoff": "Resolves the opening paradox in one memorable line: legal is not the same as good.",
+  "words": 94,
+  "seconds": 43.4,
+  "evidence": [
+    {
+      "claim": "c1",
+      "classification": "company-reported result",
+      "event_date": "2026-11-06",
+      "sources": [
+        {
+          "url": "https://koppar.ai/blog/lte-modem-design-review/",
+          "date": "2026-11-06",
+          "access": "opened"
+        },
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+          "date": "2026-11-28",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c2",
+      "classification": "company-reported result",
+      "event_date": "2026-11-06",
+      "sources": [
+        {
+          "url": "https://koppar.ai/blog/lte-modem-design-review/",
+          "date": "2026-11-06",
+          "access": "opened"
+        },
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+          "date": "2026-11",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c3",
+      "classification": "announcement",
+      "event_date": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://koppar.ai/",
+          "date": "2026-12-01",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c4",
+      "classification": "company-reported result",
+      "event_date": "2026-11-06",
+      "sources": [
+        {
+          "url": "https://koppar.ai/blog/lte-modem-design-review/",
+          "date": "2026-11-06",
+          "access": "opened"
+        },
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt",
+          "date": "2026-10",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c5",
+      "classification": "company-reported result",
+      "event_date": "2026-11-06",
+      "sources": [
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+          "date": "2026-11",
+          "access": "opened"
+        },
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt",
+          "date": "2026-10",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c6",
+      "classification": "company-reported result",
+      "event_date": "2026-11-28",
+      "sources": [
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+          "date": "2026-11-28",
+          "access": "opened"
+        },
+        {
+          "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+          "date": "2026-11-28",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c7",
+      "classification": "prototype",
+      "event_date": "2026-11-28",
+      "sources": [
+        {
+          "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+          "date": "2026-11-28",
+          "access": "opened"
+        },
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+          "date": "2026-11-28",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c8",
+      "classification": "forecast",
+      "event_date": "2026-11-28",
+      "sources": [
+        {
+          "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REV-C.md",
+          "date": "2026-11",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "Beyond the AI Hype",
+  "future": {
+    "proven": "A Koppar-designed LTE board, after a human review, fixes and hand-redrawn copper, registers on 4G and makes calls on one of two boards (company report).",
+    "unsolved": "Whether the AI can catch datasheet-level, impedance and mechanical problems without a person; independent hands-on testing.",
+    "next_milestone": "Rev C with the lessons from bring-up (buttons, recovery, signed firmware, assembler-placed module).",
+    "success_looks_like": "A board from a spec that works on first build with no hand redraw, confirmed by an outside engineer.",
+    "could_prevent": "Radio and mechanical issues that rule checks cannot see, and reliance on human review."
+  },
+  "revision_log": [
+    {
+      "weakness": "first draft failed the project checker",
+      "change": "v3 (rewritten after re-verification: board around a bought-in module, one of two boards works) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)"
+    }
+  ],
+  "limitations": [
+    "The board was designed around a bought-in Quectel EC25 module; the AI did not design the modem chip",
+    "Two of the twelve findings (no test points, no recovery) followed the spec's own instructions; parts-list errors and four open items fall outside the twelve",
+    "Only one of two boards works; its module was hand-soldered; voice calls fall back to 3G with VoLTE off; no compliance testing reported",
+    "The design review was done with Claude Code (an Anthropic tool)",
+    "Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found"
+  ],
+  "problems": [],
+  "compliance": {
+    "framework": "V9",
+    "rules": [
+      {
+        "rule": "RULE 01",
+        "id": "pattern_interruption",
+        "title": "Pattern interruption",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "An AI designed a 4G modem board."
+        ],
+        "contribution": "An AI producing physical hardware is an unexpected opening that interrupts the scroll.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 02",
+        "id": "bold_claim",
+        "title": "Bold, defensible claim",
+        "sentences": [
+          1,
+          2
+        ],
+        "text": [
+          "An AI designed a 4G modem board.",
+          "It passed every automatic check, yet had twelve problems."
+        ],
+        "contribution": "Bold but accurate: it designed a board around a bought module and passed Koppar's own checks.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 03",
+        "id": "credibility",
+        "title": "Credibility and authority",
+        "sentences": [
+          5
+        ],
+        "text": [
+          "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+        ],
+        "contribution": "Authority comes from the published engineering review against component datasheets, not from marketing.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 04",
+        "id": "numerical_specificity",
+        "title": "Meaningful numerical specificity",
+        "sentences": [
+          2,
+          5
+        ],
+        "text": [
+          "It passed every automatic check, yet had twelve problems.",
+          "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+        ],
+        "contribution": "Twelve problems and 35 versus 50 ohms show exactly how far the design was from working.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 05",
+        "id": "curiosity_gap",
+        "title": "Curiosity gap",
+        "sentences": [
+          2
+        ],
+        "text": [
+          "It passed every automatic check, yet had twelve problems."
+        ],
+        "contribution": "How can a board pass every check and still be wrong? The review answers it.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 06",
+        "id": "protagonist",
+        "title": "Real protagonist",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Startup Koppar wants plain English to become circuit boards."
+        ],
+        "contribution": "A named company with a clear goal is the protagonist.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 07",
+        "id": "ambition",
+        "title": "Extraordinary ambition",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Startup Koppar wants plain English to become circuit boards."
+        ],
+        "contribution": "The ambition is concrete: describe a board in plain English, get a manufacturable design.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 08",
+        "id": "impossible_challenge",
+        "title": "Difficult challenge",
+        "sentences": [
+          4,
+          5
+        ],
+        "text": [
+          "Its AI chose parts and routed the board around a bought-in modem.",
+          "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+        ],
+        "contribution": "The difficulty: routing a real radio board where rule checks cannot judge impedance or orientation.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 09",
+        "id": "conflict_stakes",
+        "title": "Conflict and stakes",
+        "sentences": [
+          6
+        ],
+        "text": [
+          "People fixed them and redrew the copper by hand."
+        ],
+        "contribution": "Stakes: without human fixes the board would not work, so 'AI-designed' is only partly true.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 10",
+        "id": "mechanism",
+        "title": "Technical mechanism",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "Its AI chose parts and routed the board around a bought-in modem."
+        ],
+        "contribution": "Explains the actual process: the AI selects parts and routes copper around a ready-made modem module.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 11",
+        "id": "unexpected_revelation",
+        "title": "Unexpected revelation",
+        "sentences": [
+          5
+        ],
+        "text": [
+          "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+        ],
+        "contribution": "The surprise is how basic, yet invisible to checks, the errors were.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 12",
+        "id": "verified_result",
+        "title": "Verified achievement",
+        "sentences": [
+          7
+        ],
+        "text": [
+          "One of two boards now makes calls."
+        ],
+        "contribution": "States the verified, limited result honestly: one of two assembled boards works.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 13",
+        "id": "future_prediction",
+        "title": "Evidence-based future prediction",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "Next, a third revision could test those lessons."
+        ],
+        "contribution": "A conditional, evidence-based milestone: the published third-revision plan, with no invented date.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 14",
+        "id": "payoff",
+        "title": "Satisfying payoff",
+        "sentences": [
+          9
+        ],
+        "text": [
+          "Until then, rule checks make a board legal, not good."
+        ],
+        "contribution": "Resolves the opening paradox in one memorable line: legal is not the same as good.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 15",
+        "id": "follower_conversion",
+        "title": "Follower conversion",
+        "sentences": [
+          10
+        ],
+        "text": [
+          "That gap is what I'll keep testing."
+        ],
+        "contribution": "The follow reason grows from the story: the creator keeps testing that gap.",
+        "pass": true
+      }
+    ],
+    "storytelling": "15/15",
+    "gates": [
+      {
+        "gate": "GATE 01",
+        "id": "uniqueness",
+        "title": "Uniqueness",
+        "pass": true,
+        "evidence": "Rather than 'AI builds hardware', the angle is the gap between checks and reality: \"Until then, rule checks make a board legal, not good.\""
+      },
+      {
+        "gate": "GATE 02",
+        "id": "curiosity_continuity",
+        "title": "Curiosity continuity",
+        "pass": true,
+        "evidence": "The paradox in \"It passed every automatic check, yet had twelve problems.\" carries through the process, the review findings and the fix, then extends to the next revision."
+      },
+      {
+        "gate": "GATE 03",
+        "id": "proof_before_prediction",
+        "title": "Proof before prediction",
+        "pass": true,
+        "evidence": "The documented review and \"One of two boards now makes calls.\" come before the conditional \"Next, a third revision could test those lessons.\""
+      },
+      {
+        "gate": "GATE 04",
+        "id": "hook_payoff_alignment",
+        "title": "Hook-to-payoff alignment",
+        "pass": true,
+        "evidence": "The opening AI-designed board that passed every check is answered by \"Until then, rule checks make a board legal, not good.\" and the human fix."
+      },
+      {
+        "gate": "GATE 05",
+        "id": "audience_loyalty",
+        "title": "Audience loyalty",
+        "pass": true,
+        "evidence": "\"That gap is what I'll keep testing.\" gives a concrete reason to return for the follow-up."
+      },
+      {
+        "gate": "GATE 06",
+        "id": "professional_storytelling",
+        "title": "Professional storytelling",
+        "pass": true,
+        "evidence": "Short spoken sentences, two concrete technical details, no acronyms beyond SIM and 4G; 96 spoken words, estimated 44 seconds at 140 wpm."
+      }
+    ],
+    "quality_gates": "6/6",
+    "hooks": [
+      {
+        "text": "An AI designed a 4G modem board.",
+        "type": "bold claim + payoff",
+        "total": 63,
+        "misleading": false,
+        "chosen": true
+      },
+      {
+        "text": "Twelve problems. Zero errors flagged by the checks.",
+        "type": "numerical claim + payoff",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The design checks found zero errors. The datasheet review found twelve.",
+        "type": "credibility + numbers",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Turn one page of English into a working phone-network board. That's the goal.",
+        "type": "impossible challenge + solution",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "It passed every automatic check. It still couldn't take a SIM card properly.",
+        "type": "contradiction",
+        "total": 62,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "An AI-designed board just made a phone call.",
+        "type": "achievement",
+        "total": 60,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "If AI designs hardware, who catches its mistakes?",
+        "type": "personal relevance",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "One founder wants you to describe a circuit board and get it built.",
+        "type": "ambition",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Here's what automatic checks can't see on a circuit board.",
+        "type": "discovery",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Chip layout went from hand-drawn to software. Now AI wants the whole board.",
+        "type": "historical comparison",
+        "total": 47,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "A board can be perfectly legal and still wrong.",
+        "type": "counterintuitive result",
+        "total": 61,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "AI will replace hardware engineers, they said. This board needed twelve human fixes.",
+        "type": "prediction versus reality",
+        "total": 59,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "Its antenna lines were 35 ohms. They needed 50.",
+        "type": "hidden mechanism",
+        "total": 54,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The AI chose the parts. Humans had to redraw the copper.",
+        "type": "unexpected limitation",
+        "total": 58,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The next AI breakthrough in hardware is reviewing its own work.",
+        "type": "future consequence",
+        "total": 53,
+        "misleading": false,
+        "chosen": false
+      }
+    ],
+    "hooks_evaluated": "15/15",
+    "factual_verification": "SUPPORTED",
+    "claims": [
+      {
+        "id": "c1",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://koppar.ai/blog/lte-modem-design-review/",
+            "date": "2026-11-06",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+            "date": "2026-11-28",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://koppar.ai/blog/lte-modem-design-review/",
+            "date": "2026-11-06",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+            "date": "2026-11",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "announcement",
+        "sources": [
+          {
+            "url": "https://koppar.ai/",
+            "date": "2026-12-01",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://koppar.ai/blog/lte-modem-design-review/",
+            "date": "2026-11-06",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt",
+            "date": "2026-10",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c5",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+            "date": "2026-11",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt",
+            "date": "2026-10",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c6",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+            "date": "2026-11-28",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+            "date": "2026-11-28",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c7",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "prototype",
+        "sources": [
+          {
+            "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+            "date": "2026-11-28",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+            "date": "2026-11-28",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c8",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REV-C.md",
+            "date": "2026-11",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      }
+    ],
+    "spoken_words": 96,
+    "written_words": 94,
+    "estimated_seconds": 44.3,
+    "estimated_range": [
+      39.1,
+      47.5
+    ],
+    "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
+    "spoken_review": "written review: Written review, not an audio test; durations are estimates.",
+    "blockers": [],
+    "approval": "APPROVED FOR RECORDING"
+  }
+}

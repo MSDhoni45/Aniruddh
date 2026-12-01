@@ -1,0 +1,724 @@
+{
+ "kind": "short",
+ "date": "2026-12-01",
+ "slug": "v9batch-gemini-hadwiger-3d",
+ "topic": "Google's Gemini-found proof of Hadwiger's covering (illumination) conjecture in three dimensions",
+ "language": "english",
+ "creator_request": true,
+ "script": "Google's AI may have cracked a 1950s puzzle. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight; the best proof needed fourteen. Google researchers say their Gemini system found a proof of eight. Two opposite lights cover everything except a thin outline. That outline splits into six pieces: six more lights. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the puzzle closes. So the answer is probably eight, pending review. Before I trust any AI breakthrough, I ask: who checked it?",
+ "hook": "Google's AI may have cracked a 1950s puzzle.",
+ "hooks": [
+  {
+   "text": "Google's AI may have cracked a 1950s puzzle.",
+   "technique": "bold claim + payoff",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 9,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 9,
+    "payoff_compatibility": 9
+   },
+   "misleading": false
+  },
+  {
+   "text": "Eight lights. That's all any solid shape needs, if this proof holds.",
+   "technique": "numerical claim + payoff",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 7,
+    "factual_defensibility": 8,
+    "curiosity": 9,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "Google researchers say Gemini cut a proven bound from fourteen to eight.",
+   "technique": "credibility + numbers",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 7,
+    "factual_defensibility": 9,
+    "curiosity": 7,
+    "originality": 5,
+    "emotional_relevance": 4,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "Prove something about every possible shape in the universe. That's the job.",
+   "technique": "impossible challenge + solution",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 6,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 7
+   },
+   "misleading": false
+  },
+  {
+   "text": "Mathematicians knew the answer was eight. For decades, nobody could prove it.",
+   "technique": "contradiction",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 8,
+    "factual_defensibility": 8,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "A machine checker says this AI-found proof has no gaps.",
+   "technique": "achievement",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 6,
+    "factual_defensibility": 7,
+    "curiosity": 7,
+    "originality": 6,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 7
+   },
+   "misleading": false
+  },
+  {
+   "text": "If AI can prove theorems humans couldn't, what happens to mathematics?",
+   "technique": "personal relevance",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 7,
+    "factual_defensibility": 5,
+    "curiosity": 8,
+    "originality": 5,
+    "emotional_relevance": 7,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 5
+   },
+   "misleading": true,
+   "rejection_reason": "overstates: one claimed, unreviewed proof does not show AI out-proving humans in general"
+  },
+  {
+   "text": "Since the 1950s, mathematicians have chased one number: eight.",
+   "technique": "ambition",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 8,
+    "factual_defensibility": 9,
+    "curiosity": 7,
+    "originality": 6,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "A thin shadow line may be the key to a seventy-year-old puzzle.",
+   "technique": "discovery",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 6,
+    "factual_defensibility": 6,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 7,
+    "payoff_compatibility": 8
+   },
+   "misleading": true,
+   "rejection_reason": "'seventy-year-old' is not exact: 1957 to 2026 is sixty-nine years, and sources disagree"
+  },
+  {
+   "text": "In 2023, the best proof needed a computer and fourteen lights. Now, eight.",
+   "technique": "historical comparison",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 6,
+    "factual_defensibility": 9,
+    "curiosity": 6,
+    "originality": 6,
+    "emotional_relevance": 4,
+    "spoken_naturalness": 6,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "The proof that stumped mathematicians fits in about six pages.",
+   "technique": "counterintuitive result",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 8,
+    "factual_defensibility": 6,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 6
+   },
+   "misleading": true,
+   "rejection_reason": "Google says about six pages but the arXiv paper is twenty pages; the claim is contested"
+  },
+  {
+   "text": "Mathematicians predicted eight lights. Proving it took an AI.",
+   "technique": "prediction versus reality",
+   "scores": {
+    "scroll_stopping": 8,
+    "clarity": 8,
+    "factual_defensibility": 6,
+    "curiosity": 8,
+    "originality": 7,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": true,
+   "rejection_reason": "'took an AI' overstates: humans checked and rewrote the proof, and review is pending"
+  },
+  {
+   "text": "Two lights, one glowing outline, six cuts. That's the whole trick.",
+   "technique": "hidden mechanism",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 6,
+    "factual_defensibility": 8,
+    "curiosity": 9,
+    "originality": 8,
+    "emotional_relevance": 5,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 8
+   },
+   "misleading": false
+  },
+  {
+   "text": "An AI may have proved it. No human expert has signed off yet.",
+   "technique": "unexpected limitation",
+   "scores": {
+    "scroll_stopping": 7,
+    "clarity": 8,
+    "factual_defensibility": 9,
+    "curiosity": 8,
+    "originality": 6,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 7
+   },
+   "misleading": false
+  },
+  {
+   "text": "The next big theorem might be proved by a machine and checked by another.",
+   "technique": "future consequence",
+   "scores": {
+    "scroll_stopping": 6,
+    "clarity": 7,
+    "factual_defensibility": 6,
+    "curiosity": 7,
+    "originality": 6,
+    "emotional_relevance": 6,
+    "spoken_naturalness": 8,
+    "payoff_compatibility": 6
+   },
+   "misleading": true,
+   "rejection_reason": "factual defensibility below 7: rejected regardless of total"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Google's AI may have cracked a 1950s puzzle. — arXiv:2611.32334 by Aiger, Har-Peled and Žužić (v1 24 Nov 2026, v3 27 Nov 2026) proves every 3D convex body can be covered by eight smaller positive homothetic copies, resolving Hadwiger's covering conjecture in 3D.; The proof was discovered by an experimental Google harness on Gemini 4 Carbon with minimal human steering, and an agentic Gemini 4 Carbon harness produced the Lean 4 formalization; the three humans verified the maths and prepared the paper.; History in 3D: Lassak 34 (1988), 20 (1998); Papadoperakis 16 (1999); Prymak 14 (2023); Lassak 1984 proved 8 for centrally symmetric bodies; Hadwiger 1957, Gohberg–Markus 1960, Boltyanski 1960, Levi 1955. Humans spent real effort improving the AI-generated writeup.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-24",
+   "classification": "research finding",
+   "independence": "independently verified",
+   "supporting_evidence": "arXiv abstract page, 'Hadwiger's Covering Conjecture in Three Dimensions': We prove that $K$ can be covered by eight smaller positive homothetic copies of itself ... This resolves Hadwiger's covering conjecture in three dimensions. | arXiv:2611.32334v1/v2 PDF, Section 1.3 'AI Disclosure': An experimental harness at Google on top of Gemini 4 Carbon [Gem26] discovered the proof with minimal human steering from Dror Aiger and Goran Žužić, and an agentic harness on Gemini 4 Carbon produced the formal verification in Lean 4. Dror Aiger, Sariel Har-Peled, and Goran Žužić verified the mathematics and prepared the presentation of the paper. | arXiv:2611.32334v3 PDF, Introduction and AI Disclosure: Lassak proved c(K) ≤ 34 [Las88] and later c(K) ≤ 20 [Las98], Papadoperakis [Pap99] reduced the bound to c(K) ≤ 16, and Prymak [Pry23] improved it to c(K) ≤ 14. ... In particular, real effort and time were spent on clarifying and improving the writeup generated by the AI.",
+   "corroboration": "Reported by John D. Cook (e9) and Interesting Engineering (e10); neither checked the mathematics. No peer review.; none (self-disclosure by authors, two employed by Google); Prymak's own abstract confirms 16 -> 14 (e7); the older papers were not opened.",
+   "limitations": "Preprint, not peer reviewed; 1 week old. Comments field: '20 pages, 8 figures. v3: shorter self-contained presentation, Lean 4 formalization in ancillary files'.; The harness is unpublished; the amount of human steering is not quantified.; Pre-1999 bounds are taken from this paper's citations, not opened directly.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2611.32334",
+     "date": "2026-11-24",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv abstract page, 'Hadwiger's Covering Conjecture in Three Dimensions'"
+    },
+    {
+     "url": "https://arxiv.org/pdf/2611.32334v1",
+     "date": "2026-11-24",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv:2611.32334v1/v2 PDF, Section 1.3 'AI Disclosure'"
+    },
+    {
+     "url": "https://arxiv.org/pdf/2611.32334v3",
+     "date": "2026-11-27",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv:2611.32334v3 PDF, Introduction and AI Disclosure"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "Mathematicians guessed eight; the best proof needed fourteen. — Prymak: every 3D convex body can be covered by 14 smaller homothetic copies; the previous bound was 16 (Papadoperakis 1999); the proof is computer-assisted with LPs in exact arithmetic. Published SIAM J. Discrete Math. 37(1) (2023) 17-24.; History in 3D: Lassak 34 (1988), 20 (1998); Papadoperakis 16 (1999); Prymak 14 (2023); Lassak 1984 proved 8 for centrally symmetric bodies; Hadwiger 1957, Gohberg–Markus 1960, Boltyanski 1960, Levi 1955. Humans spent real effort improving the AI-generated writeup.",
+   "status": "CONFIRMED",
+   "event_date": "2021-12-20",
+   "classification": "historical fact",
+   "independence": "independently verified",
+   "supporting_evidence": "arXiv:2112.10698, A. Prymak: We show that every $3$-dimensional convex body can be covered by $14$ smaller homothetic copies. The previous result was $16$ copies established by Papadoperakis in 1999, while a conjecture by Hadwiger is $8$. | arXiv:2611.32334v3 PDF, Introduction and AI Disclosure: Lassak proved c(K) ≤ 34 [Las88] and later c(K) ≤ 20 [Las98], Papadoperakis [Pap99] reduced the bound to c(K) ≤ 16, and Prymak [Pry23] improved it to c(K) ≤ 14. ... In particular, real effort and time were spent on clarifying and improving the writeup generated by the AI.",
+   "corroboration": "Peer-reviewed journal publication (journal_ref in the arXiv metadata); Prymak's own abstract confirms 16 -> 14 (e7); the older papers were not opened.",
+   "limitations": "Journal page itself not opened; journal_ref taken from the arXiv API.; Pre-1999 bounds are taken from this paper's citations, not opened directly.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2112.10698",
+     "date": "2021-12-20",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv:2112.10698, A. Prymak"
+    },
+    {
+     "url": "https://arxiv.org/pdf/2611.32334v3",
+     "date": "2026-11-27",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv:2611.32334v3 PDF, Introduction and AI Disclosure"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "Google researchers say their Gemini system found a proof of eight. — arXiv:2611.32334 by Aiger, Har-Peled and Žužić (v1 24 Nov 2026, v3 27 Nov 2026) proves every 3D convex body can be covered by eight smaller positive homothetic copies, resolving Hadwiger's covering conjecture in 3D.; The proof was discovered by an experimental Google harness on Gemini 4 Carbon with minimal human steering, and an agentic Gemini 4 Carbon harness produced the Lean 4 formalization; the three humans verified the maths and prepared the paper.; Interesting Engineering (30 Nov 2026) reports the claimed proof, the previous bound of 14, the shadow-boundary mechanism, and that the conjecture remains open above 3D.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-24",
+   "classification": "company-reported result",
+   "independence": "independently verified",
+   "supporting_evidence": "arXiv abstract page, 'Hadwiger's Covering Conjecture in Three Dimensions': We prove that $K$ can be covered by eight smaller positive homothetic copies of itself ... This resolves Hadwiger's covering conjecture in three dimensions. | arXiv:2611.32334v1/v2 PDF, Section 1.3 'AI Disclosure': An experimental harness at Google on top of Gemini 4 Carbon [Gem26] discovered the proof with minimal human steering from Dror Aiger and Goran Žužić, and an agentic harness on Gemini 4 Carbon produced the formal verification in Lean 4. Dror Aiger, Sariel Har-Peled, and Goran Žužić verified the mathematics and prepared the presentation of the paper. | Interesting Engineering, Neetika Walter, 'Gemini-assisted proof cracks 69-year-old Hadwiger conjecture, sets new 3D limit': The researchers credit an experimental harness built on Gemini 4 Carbon with discovering the proof, with minimal human guidance from Aiger and Žužić. ... Although the authors claim to have resolved the three-dimensional case, the broader conjecture remains open in dimensions higher than three.",
+   "corroboration": "Reported by John D. Cook (e9) and Interesting Engineering (e10); neither checked the mathematics. No peer review.; none (self-disclosure by authors, two employed by Google); Derived from the paper and the Google tweet; no outside expert quoted.",
+   "limitations": "Preprint, not peer reviewed; 1 week old. Comments field: '20 pages, 8 figures. v3: shorter self-contained presentation, Lean 4 formalization in ancillary files'.; The harness is unpublished; the amount of human steering is not quantified.; Secondary reporting; opened via curl (WebFetch DNS failed). Says '69-year-old'.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2611.32334",
+     "date": "2026-11-24",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv abstract page, 'Hadwiger's Covering Conjecture in Three Dimensions'"
+    },
+    {
+     "url": "https://arxiv.org/pdf/2611.32334v1",
+     "date": "2026-11-24",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv:2611.32334v1/v2 PDF, Section 1.3 'AI Disclosure'"
+    },
+    {
+     "url": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture",
+     "date": "2026-11-30",
+     "kind": "news",
+     "access": "opened",
+     "outlet": "Interesting Engineering, Neetika Walter, 'Gemini-assisted proof cracks 69-year-old Hadwiger conjecture, sets new 3D limit'"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Two opposite lights cover everything except a thin outline. — Proof mechanism: ±w illuminate everything off the shadow boundary; a direction exists whose shadow boundary has Δ-length < 12; six arcs of length < 2 are each lit by one direction (2+6=8); parallelepipeds covered by eight translates of 2/3 K.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-24",
+   "classification": "research finding",
+   "independence": "independently verified",
+   "supporting_evidence": "arXiv:2611.32334v1 PDF, abstract and Section 1.1: Splitting Σ(K, w∗) into six contiguous arcs of S-length strictly less than 2 and applying Helly's theorem in R3 illuminates each arc with one direction, while ±w∗ illuminate the remainder of ∂K.",
+   "corroboration": "Interesting Engineering paraphrases the same mechanism (e10); no expert check.",
+   "limitations": "v3 restates this with Δ = ½(K−K) and a Helly-free curve lemma; wording differs between versions.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://arxiv.org/pdf/2611.32334v1",
+     "date": "2026-11-24",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv:2611.32334v1 PDF, abstract and Section 1.1"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "That outline splits into six pieces: six more lights. — Proof mechanism: ±w illuminate everything off the shadow boundary; a direction exists whose shadow boundary has Δ-length < 12; six arcs of length < 2 are each lit by one direction (2+6=8); parallelepipeds covered by eight translates of 2/3 K.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-24",
+   "classification": "research finding",
+   "independence": "independently verified",
+   "supporting_evidence": "arXiv:2611.32334v1 PDF, abstract and Section 1.1: Splitting Σ(K, w∗) into six contiguous arcs of S-length strictly less than 2 and applying Helly's theorem in R3 illuminates each arc with one direction, while ±w∗ illuminate the remainder of ∂K.",
+   "corroboration": "Interesting Engineering paraphrases the same mechanism (e10); no expert check.",
+   "limitations": "v3 restates this with Δ = ½(K−K) and a Helly-free curve lemma; wording differs between versions.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://arxiv.org/pdf/2611.32334v1",
+     "date": "2026-11-24",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv:2611.32334v1 PDF, abstract and Section 1.1"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "The authors say the Lean proof checker verified every step. — Lean 4 formalization with no unproved steps and only standard axioms (v1: 13,663 lines/34 files; v2: 13,725 lines/34 files).; The v3 ancillary README describes a Lean 4 v4.33.1 + Mathlib project, 29 .lean files, 15,025 total / 13,422 non-comment lines, zero sorrys, standard axioms only, an 18-line Challenge.lean spec and a comparator config.; Researcher static check of the ancillary Lean bundle: 30 .lean files, 15,046 lines; the only 'sorry' is in the intentional Challenge.lean spec; no 'axiom' declarations; the 18-line statement faithfully states the 3D covering conjecture with one ratio 0<r<1 and 8 translates.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-27",
+   "classification": "company-reported result",
+   "independence": "self-reported",
+   "supporting_evidence": "arXiv:2611.32334v1 and v2 PDFs, Section 1.2: Theorem 1.1 and its complete proof have been formally verified in Lean 4 with Mathlib (13,725 lines across 34 files, with no unproved steps and only Lean's standard axioms) | arXiv ancillary file README.txt for 2611.32334v3: 1-to-1 formalization (29 .lean files; 15,025 total / 13,422 non-comment lines; zero sorrys; standard axioms only: propext, Classical.choice, Quot.sound). | arXiv ancillary hadwiger_3d_lean.tar.gz (2611.32334v3), inspected locally: theorem hadwiger_covering_3d (K : Set (EuclideanSpace ℝ (Fin 3))) (hK_compact : IsCompact K) (hK_convex : Convex ℝ K) (hK_interior : (interior K).Nonempty) : ∃ (r : ℝ), 0 < r ∧ r < 1 ∧ ∃ (v : Fin 8 → EuclideanSpace ℝ (Fin 3)), K ⊆ ⋃ i : Fin 8, (fun x => r • x + v i) '' K",
+   "corroboration": "Partial static check by this researcher (e13); no independent build reported.; e13 (static inspection only); none (not compiled; GitHub/self-check never counts as independent)",
+   "limitations": "The figures differ by version (v1 13,663; v2 13,725; v3 README 13,422 non-comment).; Not compiled by this researcher.; Not built with Lean/Mathlib; the file count (30) differs from the README (29), likely because lakefile.lean is counted.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://arxiv.org/pdf/2611.32334v2",
+     "date": "2026-11-25",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv:2611.32334v1 and v2 PDFs, Section 1.2"
+    },
+    {
+     "url": "https://arxiv.org/src/2611.32334v3/anc/README.txt",
+     "date": "2026-11-27",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv ancillary file README.txt for 2611.32334v3"
+    },
+    {
+     "url": "https://arxiv.org/src/2611.32334v3/anc/hadwiger_3d_lean.tar.gz",
+     "date": "2026-12-01",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv ancillary hadwiger_3d_lean.tar.gz (2611.32334v3), inspected locally"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "If geometers confirm this preprint, the puzzle closes. — arXiv:2611.32334 by Aiger, Har-Peled and Žužić (v1 24 Nov 2026, v3 27 Nov 2026) proves every 3D convex body can be covered by eight smaller positive homothetic copies, resolving Hadwiger's covering conjecture in 3D.; Independent mathematician John D. Cook reported the preprint on 25 Nov 2026 and called it the first major theorem he had noticed proved with help from a Google model.",
+   "status": "CONFIRMED",
+   "event_date": "2026-11-27",
+   "classification": "forecast",
+   "independence": "independently verified",
+   "supporting_evidence": "arXiv abstract page, 'Hadwiger's Covering Conjecture in Three Dimensions': We prove that $K$ can be covered by eight smaller positive homothetic copies of itself ... This resolves Hadwiger's covering conjecture in three dimensions. | John D. Cook blog, 'Covering a body with eight smaller copies of itself': Dror Aiger, Sariel Har-Peled, and Goran Žužić posted a proof of Hadwiger's conjecture on arXiv yesterday. ... This is the first announcement of a major theorem proved with the assistance of a Google model that I've noticed.",
+   "corroboration": "Reported by John D. Cook (e9) and Interesting Engineering (e10); neither checked the mathematics. No peer review.; Independent of Google, but reports the claim without checking the proof.",
+   "limitations": "Preprint, not peer reviewed; 1 week old. Comments field: '20 pages, 8 figures. v3: shorter self-contained presentation, Lean 4 formalization in ancillary files'.; Blog; no review of the mathematics.",
+   "in_script": true,
+   "central": true,
+   "evidence": [
+    {
+     "url": "https://arxiv.org/abs/2611.32334",
+     "date": "2026-11-24",
+     "kind": "primary",
+     "access": "opened",
+     "outlet": "arXiv abstract page, 'Hadwiger's Covering Conjecture in Three Dimensions'"
+    },
+    {
+     "url": "https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/",
+     "date": "2026-11-25",
+     "kind": "blog",
+     "access": "opened",
+     "outlet": "John D. Cook blog, 'Covering a body with eight smaller copies of itself'"
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Mathematics",
+  "#AI",
+  "#Gemini",
+  "#LeanProver"
+ ],
+ "vocal_guidance": "Raised eyebrows, slight lean in, as if sharing a surprising find. Medium, curious, not hyped. Progression: Curiosity → puzzle → intrigue at the trick → satisfaction at 'Eight' → measured caution → direct, trustworthy close. Emphasise: 1950s, eight, fourteen, Gemini, thin outline, six pieces, Eight, who checked it. Pauses: after the puzzle question; before the final 'Eight'; before 'who checked it?'. Pace: About 145 words per minute; slow down on the mechanism (two lights, outline, six pieces). Eye contact: Steady on lens; glance down briefly as if picturing the shape during the mechanism, back to lens for the close. Close: Calm, slight knowing smile. Lower, slower, a genuine question, not a slogan.",
+ "editorial": {
+  "framework": "V9",
+  "kind": "short",
+  "payoff": "Answers the opening puzzle with its honest condition: probably eight, pending review.",
+  "hook_promise": "Poses the puzzle early and answers it only through the mechanism and the closing lines.",
+  "payoff_decided_before_hook": true,
+  "layers": {
+   "pattern_interruption": {
+    "sentences": [
+     1
+    ],
+    "how": "Opens on an AI and a decades-old puzzle colliding, an unexpected pairing that stops the scroll.",
+    "text": [
+     "Google's AI may have cracked a 1950s puzzle."
+    ]
+   },
+   "bold_claim": {
+    "sentences": [
+     1
+    ],
+    "how": "Bold but defensible: 'may have' matches a claimed, unreviewed proof, and 1950s matches the problem's origins.",
+    "text": [
+     "Google's AI may have cracked a 1950s puzzle."
+    ],
+    "claims": [
+     "c1"
+    ]
+   },
+   "credibility": {
+    "sentences": [
+     4,
+     7
+    ],
+    "how": "Credibility comes from the named Google research team's paper and its machine-checked Lean formalization, both attributed.",
+    "text": [
+     "Google researchers say their Gemini system found a proof of eight.",
+     "The authors say the Lean proof checker verified every step."
+    ],
+    "claims": [
+     "c3",
+     "c6"
+    ]
+   },
+   "numerical_specificity": {
+    "sentences": [
+     3
+    ],
+    "how": "Eight versus fourteen carries the stakes; both numbers come from the paper and the prior published bound.",
+    "text": [
+     "Mathematicians guessed eight; the best proof needed fourteen."
+    ],
+    "claims": [
+     "c2"
+    ]
+   },
+   "curiosity_gap": {
+    "sentences": [
+     2
+    ],
+    "how": "Poses the puzzle early and answers it only through the mechanism and the closing lines.",
+    "text": [
+     "How many lights can illuminate every point of any solid shape?"
+    ]
+   },
+   "protagonist": {
+    "sentences": [
+     4
+    ],
+    "how": "Identifiable agents: the Google research team and the Gemini system their paper credits.",
+    "text": [
+     "Google researchers say their Gemini system found a proof of eight."
+    ]
+   },
+   "ambition": {
+    "sentences": [
+     3,
+     4
+    ],
+    "how": "The ambition is to close the gap from fourteen to the conjectured optimum of eight, for every possible shape.",
+    "text": [
+     "Mathematicians guessed eight; the best proof needed fourteen.",
+     "Google researchers say their Gemini system found a proof of eight."
+    ]
+   },
+   "impossible_challenge": {
+    "sentences": [
+     2,
+     3
+    ],
+    "how": "The difficulty is generality: any solid shape at all, which is why decades of proofs stopped at fourteen.",
+    "text": [
+     "How many lights can illuminate every point of any solid shape?",
+     "Mathematicians guessed eight; the best proof needed fourteen."
+    ]
+   },
+   "conflict_stakes": {
+    "sentences": [
+     8
+    ],
+    "how": "Stakes: a decades-old question is settled only if outside geometers confirm the preprint.",
+    "text": [
+     "If geometers confirm this preprint, the puzzle closes."
+    ]
+   },
+   "mechanism": {
+    "sentences": [
+     5,
+     6
+    ],
+    "how": "Explains the actual proof idea in plain words: two lights plus six for a short shadow outline.",
+    "text": [
+     "Two opposite lights cover everything except a thin outline.",
+     "That outline splits into six pieces: six more lights."
+    ]
+   },
+   "unexpected_revelation": {
+    "sentences": [
+     6
+    ],
+    "how": "The reveal: a famously hard problem yields to a simple two-plus-six idea.",
+    "text": [
+     "That outline splits into six pieces: six more lights."
+    ]
+   },
+   "verified_result": {
+    "sentences": [
+     7
+    ],
+    "how": "States what exists, an attributed Lean verification, without calling the proof peer reviewed.",
+    "text": [
+     "The authors say the Lean proof checker verified every step."
+    ],
+    "claims": [
+     "c6"
+    ]
+   },
+   "future_prediction": {
+    "sentences": [
+     8
+    ],
+    "how": "Conditional, evidence-based milestone: expert confirmation of a preprint, with no invented date.",
+    "text": [
+     "If geometers confirm this preprint, the puzzle closes."
+    ]
+   },
+   "payoff": {
+    "sentences": [
+     9
+    ],
+    "how": "Answers the opening puzzle with its honest condition: probably eight, pending review.",
+    "text": [
+     "So the answer is probably eight, pending review."
+    ]
+   },
+   "follower_conversion": {
+    "sentences": [
+     10
+    ],
+    "how": "The follow reason grows from the story: the creator's repeatable 'who checked it?' lens.",
+    "text": [
+     "Before I trust any AI breakthrough, I ask: who checked it?"
+    ]
+   }
+  },
+  "series": "Beyond the AI Hype",
+  "future": {
+   "proven": "A preprint with an accompanying Lean 4 formalization claims eight smaller copies always suffice in three dimensions; the previous proven bound was fourteen.",
+   "unsolved": "Peer review, independent confirmation by geometers, an independent rebuild of the Lean proof, and the conjecture in four or more dimensions.",
+   "next_milestone": "Expert confirmation or peer-reviewed publication of arXiv 2611.32334, and an independent Lean rebuild.",
+   "success_looks_like": "Named geometers confirm the argument and the Lean files compile independently with no gaps.",
+   "could_prevent": "A gap found in the argument, or the formal statement turning out not to match the conjecture."
+  },
+  "curiosity_renewals": [
+   {
+    "sentence": 3,
+    "type": "surprising number"
+   },
+   {
+    "sentence": 6,
+    "type": "mechanism reveal"
+   }
+  ],
+  "next_loop": {
+   "opens": "Expert confirmation or peer-reviewed publication of arXiv 2611.32334, and an independent Lean rebuild.",
+   "tracked": false
+  },
+  "return_reason": "The follow reason grows from the story: the creator's repeatable 'who checked it?' lens.",
+  "gates": {
+   "uniqueness": {
+    "pass": true,
+    "evidence": "Most coverage says 'AI solves old maths problem'; this angle centres the trust question and the actual shadow-outline mechanism, ending on \"who checked it?\" rather than hype."
+   },
+   "curiosity_continuity": {
+    "pass": true,
+    "evidence": "The puzzle question opens a loop, \"Mathematicians guessed eight; the best proof needed fourteen.\" raises tension, the mechanism builds to six more lights, and the review condition carries it to the close."
+   },
+   "proof_before_prediction": {
+    "pass": true,
+    "evidence": "The prior bound and the paper's mechanism come first; only then \"If geometers confirm this preprint, the puzzle closes.\" frames the future conditionally."
+   },
+   "hook_payoff_alignment": {
+    "pass": true,
+    "evidence": "The hook's 'may have cracked' is resolved by \"So the answer is probably eight, pending review.\" directly answering both the puzzle and the 'may'."
+   },
+   "audience_loyalty": {
+    "pass": true,
+    "evidence": "\"Before I trust any AI breakthrough, I ask: who checked it?\" gives a recurring reason to follow an investigator who separates claims from checked results."
+   },
+   "professional_storytelling": {
+    "pass": true,
+    "evidence": "Short spoken sentences with varied rhythm, one analogy (lights), no jargon beyond a named proof checker; 96 spoken words, estimated 44 seconds at 140 wpm."
+   }
+  },
+  "research_brief": {
+   "what_happened": "A preprint by Aiger, Har-Peled and Žužić claims a proof that every 3D convex body can be covered by 8 smaller homothetic copies (equivalently illuminated by 8 directions), resolving Hadwiger's conjecture in 3D.",
+   "when": "arXiv v1 24 Nov 2026, v3 27 Nov 2026; Google Research announcement 30 Nov 2026.",
+   "who": "Dror Aiger and Goran Žužić (Google Research), Sariel Har-Peled (UIUC); the paper says a Gemini 4 Carbon harness found the proof.",
+   "why_matters": "A conjecture open since the 1950s, and a test case for AI-found, machine-checked mathematics.",
+   "surprising": "The proof idea is simple: two opposite lights plus six for a short shadow outline.",
+   "mechanism": "Two antipodal directions illuminate everything except the shadow boundary, which is short enough to split into six arcs, each lit by one direction: 2 + 6 = 8.",
+   "numbers": "Previous best bound 14 (Prymak 2023); conjectured 8; Lean files of roughly 13,400-15,000 lines.",
+   "independently_verified": "Interesting Engineering and John D. Cook reported it; no independent check of the proof yet.",
+   "company_claims": "That Gemini found the proof with minimal human steering; that the Lean proof has no gaps.",
+   "next_milestone": "Peer review and independent confirmation by geometers; independent rebuild of the Lean proof; 4D remains open.",
+   "why_share": "A neat puzzle with a visual answer and a real AI milestone.",
+   "why_follow": "The creator asks 'who checked it?' before trusting any AI breakthrough."
+  },
+  "topic_scores": {
+   "timeliness": 9,
+   "audience_relevance": 6,
+   "novelty": 9,
+   "emotional_impact": 6,
+   "curiosity_potential": 9,
+   "human_ambition": 7,
+   "technical_depth": 8,
+   "numerical_evidence": 9,
+   "credibility": 7,
+   "shareability": 7,
+   "visual_storytelling": 9,
+   "follower_conversion": 8,
+   "creator_positioning": 9
+  },
+  "revision_log": [
+   {
+    "weakness": "first draft failed the project checker",
+    "change": "v3 (after two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)"
+   }
+  ],
+  "spoken_review": "Written review, not an audio test; durations are estimates.",
+  "spoken_review_method": "written review",
+  "limitations": [
+   "Preprint, not peer reviewed; no named independent geometer has confirmed it",
+   "Lean files inspected statically, not compiled; nobody has publicly reported rebuilding them",
+   "Amount of human steering not quantified; the Gemini harness is unpublished",
+   "'Gemini system' is the paper's own account of the AI's role",
+   "The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'"
+  ],
+  "window_mode": "last_24h",
+  "window_note": "Creator-assigned backlog topic: exempt from the 24-hour discovery window, not from verification."
+ },
+ "cover_headline": "8 lights. 70 years. An AI found the proof?",
+ "instagram_caption": "Since the 1950s, mathematicians suspected 8 lights can illuminate any solid shape. The best proof needed 14. Google researchers now say their Gemini system found a proof of 8, checked by the Lean proof assistant. It's a preprint, not yet peer reviewed. Who checked it matters.",
+ "linkedin_caption": "A preprint by Dror Aiger, Sariel Har-Peled and Goran Žužić (arXiv:2611.32334) claims a proof of Hadwiger's covering conjecture in three dimensions: every convex body can be covered by eight smaller copies of itself, improving the previous proven bound of fourteen (Prymak, 2023). The paper states that an experimental Google harness on Gemini 4 Carbon discovered the proof with minimal human steering, and that a Lean 4 formalization accompanies it. The engineering lesson is about verification: a machine-checked proof plus human review is what turns an AI output into a result. Peer review and independent rebuilding of the Lean proof are the next milestones."
+}

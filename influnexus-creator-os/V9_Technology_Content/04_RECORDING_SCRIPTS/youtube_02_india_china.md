@@ -4,17 +4,17 @@
 - **Alternative titles:** India vs China: The Chain That Turns Engineers into Technology Leaders | The 0.8% Problem: What India Must Learn from China and DeepSeek
 - **Thumbnail text:** TALENT ISN'T ENOUGH
 - **Central narrative question:** Why doesn't engineering talent automatically become technological leadership?
-- **Winning opening hook:** "India has the second-largest pool of AI researchers in the world."
+- **Winning opening hook:** "India has the world's second-largest AI talent pool."
 - **Event / period:** Data years 2022-2026; latest: China R&D communique 16 Oct 2026, ThePrint 20 Oct 2026, WIPO 18 Nov 2026
-- **Exact expanded spoken word count:** 737 (written: 623)
+- **Exact expanded spoken word count:** 738 (written: 624)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 21.7 s
-- **Estimated recording duration:** about 349.3 s (326.7-375.5 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 25.5 s
+- **Estimated recording duration:** about 353.5 s (330.9-379.7 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
 ```
-India has the second-largest pool of AI researchers in the world. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
+India has the world's second-largest AI talent pool. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. It also recorded something else: the largest net outflow of AI talent of any country it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
 
 Start with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.
 
@@ -28,16 +28,16 @@ Chips tell the same story. China's SMIC produced a 7-nanometre chip without the 
 
 So is India simply behind? Not exactly. India's private companies now fund 45.2% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But here's the catch. Researchers and students received just 0.8% of that compute subsidy. The chips exist. The labs using them don't yet.
 
-China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country has a guaranteed path.
+China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.
 
-So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India. China built every link. India has the strongest first link, and the others are under construction.
+So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.
 
-The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
+The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has the strongest first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
 ```
 
 ## Performance-annotated script
 
-[Curious] India has the second-largest pool of AI researchers in the world. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. [Brief pause] [Serious] It also recorded something else: the largest net outflow of AI talent of any country it tracked. [Hold eye contact] So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
+[Curious] India has the world's second-largest AI talent pool. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. [Brief pause] [Serious] It also recorded something else: the largest net outflow of AI talent of any country it tracked. [Hold eye contact] So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?
 
 [Investigative] Start with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. [Slow down] Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. [Emphasize] That research is the hidden ingredient.
 
@@ -51,11 +51,11 @@ The milestones to watch are measurable. Does India's research spending rise in t
 
 [Curious] So is India simply behind? Not exactly. India's private companies now fund 45.2% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. [Lower voice] But here's the catch. Researchers and students received just 0.8% of that compute subsidy. The chips exist. The labs using them don't yet.
 
-[Serious] China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country has a guaranteed path.
+[Serious] China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.
 
-[Reflective] So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India. [Controlled intensity] China built every link. India has the strongest first link, and the others are under construction.
+[Reflective] So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.
 
-[Authoritative] The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? [Inspired] If those numbers move, India's own DeepSeek becomes far more likely. [Hold eye contact] [Subtle smile] I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
+[Authoritative] The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers? [Inspired] If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. [Controlled intensity] China built every link. India has the strongest first link, and the others are under construction. [Hold eye contact] [Subtle smile] I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.
 
 ## Vocal and facial performance
 
@@ -72,15 +72,15 @@ The milestones to watch are measurable. Does India's research spending rise in t
 ### Chapter timestamps (estimated from word position)
 
 - 00:00 Opening: the talent paradox
-- 00:34 DeepSeek's hidden ingredient
-- 01:11 Research money and people
+- 00:33 DeepSeek's hidden ingredient
+- 01:10 Research money and people
 - 02:01 The patent surge and the backlog
 - 02:34 The factory floor: manufacturing, robots, batteries
 - 03:17 Chips: SMIC, Dholera and Micron
 - 03:48 India's strengths, and the 0.8% catch
-- 04:27 China's limits
-- 04:42 The answer: talent is the first link
-- 05:17 Milestones to watch
+- 04:28 China's limits
+- 04:43 The answer: talent is the first link
+- 05:11 Milestones to watch
 
 ### YouTube description
 
@@ -92,10 +92,10 @@ India has the world's second-largest pool of AI authors and inventors, and the l
 
 ### Verified source references
 
+- [DeepSeek-V3 Technical Report, section 1 and Table 1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
 - [ThePrint (20 Oct 2026), citing Stanford AI Index 2026](https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/) — 2026-10-20; Tier 2; verified achievement; opened directly
 - [ChinaTalk, 'Deepseek: The Quiet Giant Leading China's AI Race' (translation of 36Kr/An Yong interview)](https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas) — 2024-11-27; Tier 1; company-reported achievement; opened directly
 - [DeepSeek-AI, DeepSeek-V3 Technical Report (arXiv 2412.19437)](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
-- [DeepSeek-V3 Technical Report, section 1 and Table 1](https://arxiv.org/abs/2412.19437) — 2024-12-27; Tier 1; company-reported achievement; opened directly
 - [NBS/MOST/MOF, 2023 and 2025 National Science and Technology Funding Statistical Communiques (gov.cn; Xinhua reprint of 16 Oct 2026 release)](https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html) — 2026-10-16; Tier 1; verified achievement; opened directly
 - [The Policy Edge (5 Aug 2026) and ANI via The Tribune (31 Jul 2026) reporting DST data / Rajya Sabha reply](https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084) — 2026-08-05; Tier 2; verified achievement; opened directly
 - [Computed from e24 and e25](https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm) — 2026-08-05; Tier 1; verified achievement; opened directly
@@ -122,7 +122,7 @@ India has the world's second-largest pool of AI authors and inventors, and the l
 
 | # | Rule | Supporting passage | Why it satisfies the rule | Result |
 |---|---|---|---|---|
-| 1 | Pattern interruption | "India has the second-largest pool of AI researchers in the world." | Opens on a proud fact that immediately sets up a contradiction, not a generic 'India vs China' intro. | PASS |
+| 1 | Pattern interruption | "India has the world's second-largest AI talent pool." | Opens on a proud, verified fact that immediately sets up a contradiction, not a generic 'India vs China' intro. | PASS |
 | 2 | Bold, defensible claim | "If talent were enough, India would already lead." | A bold, defensible proposition that the video tests with data rather than slogans. | PASS |
 | 3 | Authority | "Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America." | Authority from Stanford, national statistics offices, WIPO, IFR and the World Bank throughout. | PASS |
 | 4 | Numerical specificity | "China spent 2.80% of its GDP on research and development in 2025." / "In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500." | Every chapter turns on paired, dated numbers that make the gap concrete. | PASS |
@@ -134,8 +134,8 @@ India has the world's second-largest pool of AI authors and inventors, and the l
 | 10 | Technical mechanism | "Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home." | Explains the actual mechanism of technological leadership as a chain, plus DeepSeek's mixture-of-experts mechanism. | PASS |
 | 11 | Unexpected revelation | "Researchers and students received just 0.8% of that compute subsidy." / "Of 217 unicorns co-founded by Indians, 156 are based outside India." | Overlooked findings that reframe the debate: the chips exist, but the links that use and keep talent are weak. | PASS |
 | 12 | Verified achievement | "Micron's packaging plant in Gujarat began commercial production in February 2026." / "In 2025, Indian applicants filed 105,163 patent applications, up 37.5%." | States what India has actually achieved, separately from targets such as Dholera's 2028 date. | PASS |
-| 13 | Evidence-based future milestone | "Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers?" | Four measurable milestones, framed as questions with no invented dates for success. | PASS |
-| 14 | Satisfying payoff | "China built every link. India has the strongest first link, and the others are under construction." | Directly answers the opening paradox: talent is real, but leadership needs the whole chain. | PASS |
+| 13 | Evidence-based future milestone | "If those numbers move, India's own DeepSeek becomes far more likely." / "Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent backlog fall? Do the GPUs reach researchers?" | Four measurable milestones and a conditional prediction, with no invented dates for success. | PASS |
+| 14 | Satisfying payoff | "That is the real answer. China built every link. India has the strongest first link, and the others are under construction." | Directly answers the opening paradox in the closing lines: talent is real, but leadership needs the whole chain. | PASS |
 | 15 | Earned follower conversion | "I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want." | The subscribe line is earned by a specific tracking promise and a clear editorial identity. | PASS |
 
 | Gate | Supporting evidence | Result |
@@ -143,7 +143,7 @@ India has the world's second-largest pool of AI authors and inventors, and the l
 | 1. Originality | The chain framing ("Because talent is only the first link in a chain.") and the 0.8% subsidy finding make this distinct from typical India-China rankings. | PASS |
 | 2. Curiosity continuity | Each chapter hands off a new question: "That research is the hidden ingredient.", "Now the surprising part.", "Then comes the factory floor, where research becomes power.", "So is India simply behind?" | PASS |
 | 3. Proof before prediction | Seven chapters of dated evidence precede the conditional future: "If those numbers move, India's own DeepSeek becomes far more likely." Targets such as Dholera's mid-2028 date are labelled as expectations. | PASS |
-| 4. Hook and payoff alignment | The opening talent paradox is resolved by "China built every link. India has the strongest first link, and the others are under construction." | PASS |
+| 4. Hook and payoff alignment | The opening talent paradox is resolved by "China built every link. India has the strongest first link, and the others are under construction." in the closing lines | PASS |
 | 5. Audience loyalty | "I'll keep tracking those numbers, from the sources, not the slogans." builds loyalty around a balanced, evidence-first identity rather than nationalism. | PASS |
 | 6. Professional spoken storytelling | Varied rhythm, paired comparisons spoken slowly, fair treatment of both countries ("China has limits too."), about 737 spoken words estimated at just under six minutes. | PASS |
 
@@ -158,12 +158,12 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 623
-- Expanded spoken word count: 737
+- Written word count: 624
+- Expanded spoken word count: 738
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 21.7 s (2 cued pauses, 69 sentence breaks)
-- Estimated recording duration: about 349.3 s (range 326.7-375.5 s; estimate, not measured)
+- Estimated pause duration: 25.5 s (2 cued pauses, 70 sentence breaks)
+- Estimated recording duration: about 353.5 s (range 330.9-379.7 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: India's 0.84% R&D share (FY2023-24) and researcher density (354 per million) come from secondary copies of DST data (PDF 404) and are a revised series; China's 2,107 is the UNESCO/World Bank series, so the researcher comparison mixes sources; Stanford AI Index and Hurun unicorn figures were seen via ThePrint and secondary reports; WIPO 2026 figures came via press copies (WIPO page 403); stats.gov.cn was unreachable; China's R&D figures come via official-press copies; Engineering-graduate counts are omitted: no primary source found; SMIC's 7nm finding dates from 2023 (TechInsights)
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — project checker: verification: c2 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.; project checker: verification: c3 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: the largest net outflow of AI talent of any country it tracked — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.; project checker: verification: c5 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts**

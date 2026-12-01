@@ -1,5 +1,5 @@
 script_id,n,category,hook,Scroll-stopping potential,Immediate clarity,Factual defensibility,Curiosity gap,Originality,Emotional relevance,Natural spoken delivery,Payoff compatibility,total_80,status
-reel_01_claude,1,Bold defensible claim,An AI found a crack in encryption built to survive quantum computers.,9,8,8,9,7,7,8,10,66,WINNER
+reel_01_claude,1,Bold defensible claim,An AI found a crack in quantum-safe encryption.,9,8,8,9,7,7,8,10,66,WINNER
 reel_01_claude,2,Numerical surprise,This attack would need more than two to the power of a thousand quantum operations.,7,6,9,7,7,4,6,8,54,
 reel_01_claude,3,Authority plus numerical evidence,Twenty-one cryptographers just reviewed an AI's attack on quantum-safe encryption.,7,7,8,8,6,5,7,8,56,
 reel_01_claude,4,Extraordinary engineering challenge,Build encryption that survives quantum computers. Then an AI goes looking for the crack.,7,6,8,8,7,6,7,8,57,
@@ -14,7 +14,7 @@ reel_01_claude,12,Prediction versus reality,Headlines said AI broke quantum-safe
 reel_01_claude,13,Hidden technical mechanism,The attack works on structured lattices. Plainer lattices are untouched.,5,5,9,6,6,3,6,7,47,
 reel_01_claude,14,Unexpected limitation,The AI's attack is real. Running it would take more than the universe has.,8,8,6,8,7,6,8,8,59,"REJECTED: 'more than the universe has' is a paraphrase of an expert's analogy, not a measured claim"
 reel_01_claude,15,Future consequence,"If this attack improves, the world's new encryption standards may need upgrades.",7,7,8,7,6,6,7,8,56,
-reel_02_gemini,1,Bold defensible claim,A Google AI may have cracked a geometry puzzle from the 1950s.,8,9,8,8,6,6,9,9,63,WINNER
+reel_02_gemini,1,Bold defensible claim,Google's AI may have cracked a 1950s puzzle.,8,9,8,8,6,6,9,9,63,WINNER
 reel_02_gemini,2,Numerical surprise,"Eight lights. That's all any solid shape needs, if this proof holds.",8,7,8,9,7,6,8,8,61,
 reel_02_gemini,3,Authority plus numerical evidence,Google researchers say Gemini cut a proven bound from fourteen to eight.,6,7,9,7,5,4,7,8,53,
 reel_02_gemini,4,Extraordinary engineering challenge,Prove something about every possible shape in the universe. That's the job.,7,6,8,8,7,6,7,7,56,
@@ -93,7 +93,7 @@ youtube_02_india_china,1,Bold defensible claim,"If talent were enough, India wou
 youtube_02_india_china,2,Numerical surprise,"India has 50,460 AI researchers and inventors, and the world's biggest AI brain drain.",8,7,9,8,7,8,7,9,63,
 youtube_02_india_china,3,Authority plus numerical evidence,Stanford counts India second in AI talent. China still spends over three times more of its GDP on research.,7,6,8,7,6,6,6,8,54,
 youtube_02_india_china,4,Extraordinary engineering challenge,"Turning engineers into chips, robots and batteries takes a chain India is still building.",6,7,8,7,6,6,7,9,56,
-youtube_02_india_china,5,Contradiction,India has the second-largest pool of AI researchers in the world.,9,9,9,9,7,8,9,10,70,WINNER
+youtube_02_india_china,5,Contradiction,India has the world's second-largest AI talent pool.,9,9,9,9,7,8,9,10,70,WINNER
 youtube_02_india_china,6,Verified achievement,"Indian inventors filed over 100,000 patent applications in 2025 for the first time.",6,8,9,6,5,7,8,6,55,
 youtube_02_india_china,7,Societal consequence,The jobs of the next decade depend on who turns research into factories.,7,7,6,7,6,8,7,8,56,REJECTED: factual defensibility below 7: rejected regardless of total
 youtube_02_india_china,8,Human ambition,A Chinese team of fresh graduates built DeepSeek. Why hasn't India built one?,8,8,7,8,7,8,8,8,62,

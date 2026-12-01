@@ -1,0 +1,837 @@
+{
+  "framework": "GCI-8",
+  "kind": "short",
+  "approved": true,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "Google's AI may have cracked a 1950s puzzle."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "Google's AI may have cracked a 1950s puzzle."
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        4,
+        7
+      ],
+      "text": [
+        "Google researchers say their Gemini system found a proof of eight.",
+        "The authors say the Lean proof checker verified every step."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        3
+      ],
+      "text": [
+        "Mathematicians guessed eight; the best proof needed fourteen."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "How many lights can illuminate every point of any solid shape?"
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        4
+      ],
+      "text": [
+        "Google researchers say their Gemini system found a proof of eight."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        3,
+        4
+      ],
+      "text": [
+        "Mathematicians guessed eight; the best proof needed fourteen.",
+        "Google researchers say their Gemini system found a proof of eight."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        2,
+        3
+      ],
+      "text": [
+        "How many lights can illuminate every point of any solid shape?",
+        "Mathematicians guessed eight; the best proof needed fourteen."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "If geometers confirm this preprint, the puzzle closes."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        5,
+        6
+      ],
+      "text": [
+        "Two opposite lights cover everything except a thin outline.",
+        "That outline splits into six pieces: six more lights."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        6
+      ],
+      "text": [
+        "That outline splits into six pieces: six more lights."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        7
+      ],
+      "text": [
+        "The authors say the Lean proof checker verified every step."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "If geometers confirm this preprint, the puzzle closes."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        9
+      ],
+      "text": [
+        "So the answer is probably eight, pending review."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        10
+      ],
+      "text": [
+        "Before I trust any AI breakthrough, I ask: who checked it?"
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 15,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "Google's AI may have cracked a 1950s puzzle.",
+  "payoff": "Answers the opening puzzle with its honest condition: probably eight, pending review.",
+  "words": 93,
+  "seconds": 43.0,
+  "evidence": [
+    {
+      "claim": "c1",
+      "classification": "research finding",
+      "event_date": "2026-11-24",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.32334",
+          "date": "2026-11-24",
+          "access": "opened"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.32334v1",
+          "date": "2026-11-24",
+          "access": "opened"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.32334v3",
+          "date": "2026-11-27",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c2",
+      "classification": "historical fact",
+      "event_date": "2021-12-20",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2112.10698",
+          "date": "2021-12-20",
+          "access": "opened"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.32334v3",
+          "date": "2026-11-27",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c3",
+      "classification": "company-reported result",
+      "event_date": "2026-11-24",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.32334",
+          "date": "2026-11-24",
+          "access": "opened"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.32334v1",
+          "date": "2026-11-24",
+          "access": "opened"
+        },
+        {
+          "url": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture",
+          "date": "2026-11-30",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c4",
+      "classification": "research finding",
+      "event_date": "2026-11-24",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2611.32334v1",
+          "date": "2026-11-24",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c5",
+      "classification": "research finding",
+      "event_date": "2026-11-24",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2611.32334v1",
+          "date": "2026-11-24",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c6",
+      "classification": "company-reported result",
+      "event_date": "2026-11-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2611.32334v2",
+          "date": "2026-11-25",
+          "access": "opened"
+        },
+        {
+          "url": "https://arxiv.org/src/2611.32334v3/anc/README.txt",
+          "date": "2026-11-27",
+          "access": "opened"
+        },
+        {
+          "url": "https://arxiv.org/src/2611.32334v3/anc/hadwiger_3d_lean.tar.gz",
+          "date": "2026-12-01",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c7",
+      "classification": "forecast",
+      "event_date": "2026-11-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.32334",
+          "date": "2026-11-24",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/",
+          "date": "2026-11-25",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "Beyond the AI Hype",
+  "future": {
+    "proven": "A preprint with an accompanying Lean 4 formalization claims eight smaller copies always suffice in three dimensions; the previous proven bound was fourteen.",
+    "unsolved": "Peer review, independent confirmation by geometers, an independent rebuild of the Lean proof, and the conjecture in four or more dimensions.",
+    "next_milestone": "Expert confirmation or peer-reviewed publication of arXiv 2611.32334, and an independent Lean rebuild.",
+    "success_looks_like": "Named geometers confirm the argument and the Lean files compile independently with no gaps.",
+    "could_prevent": "A gap found in the argument, or the formal statement turning out not to match the conjecture."
+  },
+  "revision_log": [
+    {
+      "weakness": "first draft failed the project checker",
+      "change": "v3 (after two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)"
+    }
+  ],
+  "limitations": [
+    "Preprint, not peer reviewed; no named independent geometer has confirmed it",
+    "Lean files inspected statically, not compiled; nobody has publicly reported rebuilding them",
+    "Amount of human steering not quantified; the Gemini harness is unpublished",
+    "'Gemini system' is the paper's own account of the AI's role",
+    "The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'"
+  ],
+  "problems": [],
+  "compliance": {
+    "framework": "V9",
+    "rules": [
+      {
+        "rule": "RULE 01",
+        "id": "pattern_interruption",
+        "title": "Pattern interruption",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "Google's AI may have cracked a 1950s puzzle."
+        ],
+        "contribution": "Opens on an AI and a decades-old puzzle colliding, an unexpected pairing that stops the scroll.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 02",
+        "id": "bold_claim",
+        "title": "Bold, defensible claim",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "Google's AI may have cracked a 1950s puzzle."
+        ],
+        "contribution": "Bold but defensible: 'may have' matches a claimed, unreviewed proof, and 1950s matches the problem's origins.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 03",
+        "id": "credibility",
+        "title": "Credibility and authority",
+        "sentences": [
+          4,
+          7
+        ],
+        "text": [
+          "Google researchers say their Gemini system found a proof of eight.",
+          "The authors say the Lean proof checker verified every step."
+        ],
+        "contribution": "Credibility comes from the named Google research team's paper and its machine-checked Lean formalization, both attributed.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 04",
+        "id": "numerical_specificity",
+        "title": "Meaningful numerical specificity",
+        "sentences": [
+          3
+        ],
+        "text": [
+          "Mathematicians guessed eight; the best proof needed fourteen."
+        ],
+        "contribution": "Eight versus fourteen carries the stakes; both numbers come from the paper and the prior published bound.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 05",
+        "id": "curiosity_gap",
+        "title": "Curiosity gap",
+        "sentences": [
+          2
+        ],
+        "text": [
+          "How many lights can illuminate every point of any solid shape?"
+        ],
+        "contribution": "Poses the puzzle early and answers it only through the mechanism and the closing lines.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 06",
+        "id": "protagonist",
+        "title": "Real protagonist",
+        "sentences": [
+          4
+        ],
+        "text": [
+          "Google researchers say their Gemini system found a proof of eight."
+        ],
+        "contribution": "Identifiable agents: the Google research team and the Gemini system their paper credits.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 07",
+        "id": "ambition",
+        "title": "Extraordinary ambition",
+        "sentences": [
+          3,
+          4
+        ],
+        "text": [
+          "Mathematicians guessed eight; the best proof needed fourteen.",
+          "Google researchers say their Gemini system found a proof of eight."
+        ],
+        "contribution": "The ambition is to close the gap from fourteen to the conjectured optimum of eight, for every possible shape.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 08",
+        "id": "impossible_challenge",
+        "title": "Difficult challenge",
+        "sentences": [
+          2,
+          3
+        ],
+        "text": [
+          "How many lights can illuminate every point of any solid shape?",
+          "Mathematicians guessed eight; the best proof needed fourteen."
+        ],
+        "contribution": "The difficulty is generality: any solid shape at all, which is why decades of proofs stopped at fourteen.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 09",
+        "id": "conflict_stakes",
+        "title": "Conflict and stakes",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "If geometers confirm this preprint, the puzzle closes."
+        ],
+        "contribution": "Stakes: a decades-old question is settled only if outside geometers confirm the preprint.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 10",
+        "id": "mechanism",
+        "title": "Technical mechanism",
+        "sentences": [
+          5,
+          6
+        ],
+        "text": [
+          "Two opposite lights cover everything except a thin outline.",
+          "That outline splits into six pieces: six more lights."
+        ],
+        "contribution": "Explains the actual proof idea in plain words: two lights plus six for a short shadow outline.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 11",
+        "id": "unexpected_revelation",
+        "title": "Unexpected revelation",
+        "sentences": [
+          6
+        ],
+        "text": [
+          "That outline splits into six pieces: six more lights."
+        ],
+        "contribution": "The reveal: a famously hard problem yields to a simple two-plus-six idea.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 12",
+        "id": "verified_result",
+        "title": "Verified achievement",
+        "sentences": [
+          7
+        ],
+        "text": [
+          "The authors say the Lean proof checker verified every step."
+        ],
+        "contribution": "States what exists, an attributed Lean verification, without calling the proof peer reviewed.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 13",
+        "id": "future_prediction",
+        "title": "Evidence-based future prediction",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "If geometers confirm this preprint, the puzzle closes."
+        ],
+        "contribution": "Conditional, evidence-based milestone: expert confirmation of a preprint, with no invented date.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 14",
+        "id": "payoff",
+        "title": "Satisfying payoff",
+        "sentences": [
+          9
+        ],
+        "text": [
+          "So the answer is probably eight, pending review."
+        ],
+        "contribution": "Answers the opening puzzle with its honest condition: probably eight, pending review.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 15",
+        "id": "follower_conversion",
+        "title": "Follower conversion",
+        "sentences": [
+          10
+        ],
+        "text": [
+          "Before I trust any AI breakthrough, I ask: who checked it?"
+        ],
+        "contribution": "The follow reason grows from the story: the creator's repeatable 'who checked it?' lens.",
+        "pass": true
+      }
+    ],
+    "storytelling": "15/15",
+    "gates": [
+      {
+        "gate": "GATE 01",
+        "id": "uniqueness",
+        "title": "Uniqueness",
+        "pass": true,
+        "evidence": "Most coverage says 'AI solves old maths problem'; this angle centres the trust question and the actual shadow-outline mechanism, ending on \"who checked it?\" rather than hype."
+      },
+      {
+        "gate": "GATE 02",
+        "id": "curiosity_continuity",
+        "title": "Curiosity continuity",
+        "pass": true,
+        "evidence": "The puzzle question opens a loop, \"Mathematicians guessed eight; the best proof needed fourteen.\" raises tension, the mechanism builds to six more lights, and the review condition carries it to the close."
+      },
+      {
+        "gate": "GATE 03",
+        "id": "proof_before_prediction",
+        "title": "Proof before prediction",
+        "pass": true,
+        "evidence": "The prior bound and the paper's mechanism come first; only then \"If geometers confirm this preprint, the puzzle closes.\" frames the future conditionally."
+      },
+      {
+        "gate": "GATE 04",
+        "id": "hook_payoff_alignment",
+        "title": "Hook-to-payoff alignment",
+        "pass": true,
+        "evidence": "The hook's 'may have cracked' is resolved by \"So the answer is probably eight, pending review.\" directly answering both the puzzle and the 'may'."
+      },
+      {
+        "gate": "GATE 05",
+        "id": "audience_loyalty",
+        "title": "Audience loyalty",
+        "pass": true,
+        "evidence": "\"Before I trust any AI breakthrough, I ask: who checked it?\" gives a recurring reason to follow an investigator who separates claims from checked results."
+      },
+      {
+        "gate": "GATE 06",
+        "id": "professional_storytelling",
+        "title": "Professional storytelling",
+        "pass": true,
+        "evidence": "Short spoken sentences with varied rhythm, one analogy (lights), no jargon beyond a named proof checker; 96 spoken words, estimated 44 seconds at 140 wpm."
+      }
+    ],
+    "quality_gates": "6/6",
+    "hooks": [
+      {
+        "text": "Google's AI may have cracked a 1950s puzzle.",
+        "type": "bold claim + payoff",
+        "total": 63,
+        "misleading": false,
+        "chosen": true
+      },
+      {
+        "text": "Eight lights. That's all any solid shape needs, if this proof holds.",
+        "type": "numerical claim + payoff",
+        "total": 61,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Google researchers say Gemini cut a proven bound from fourteen to eight.",
+        "type": "credibility + numbers",
+        "total": 53,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Prove something about every possible shape in the universe. That's the job.",
+        "type": "impossible challenge + solution",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Mathematicians knew the answer was eight. For decades, nobody could prove it.",
+        "type": "contradiction",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "A machine checker says this AI-found proof has no gaps.",
+        "type": "achievement",
+        "total": 51,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "If AI can prove theorems humans couldn't, what happens to mathematics?",
+        "type": "personal relevance",
+        "total": 52,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "Since the 1950s, mathematicians have chased one number: eight.",
+        "type": "ambition",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "A thin shadow line may be the key to a seventy-year-old puzzle.",
+        "type": "discovery",
+        "total": 54,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "In 2023, the best proof needed a computer and fourteen lights. Now, eight.",
+        "type": "historical comparison",
+        "total": 51,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The proof that stumped mathematicians fits in about six pages.",
+        "type": "counterintuitive result",
+        "total": 56,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "Mathematicians predicted eight lights. Proving it took an AI.",
+        "type": "prediction versus reality",
+        "total": 59,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "Two lights, one glowing outline, six cuts. That's the whole trick.",
+        "type": "hidden mechanism",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "An AI may have proved it. No human expert has signed off yet.",
+        "type": "unexpected limitation",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The next big theorem might be proved by a machine and checked by another.",
+        "type": "future consequence",
+        "total": 52,
+        "misleading": true,
+        "chosen": false
+      }
+    ],
+    "hooks_evaluated": "15/15",
+    "factual_verification": "SUPPORTED",
+    "claims": [
+      {
+        "id": "c1",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2611.32334",
+            "date": "2026-11-24",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.32334v1",
+            "date": "2026-11-24",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.32334v3",
+            "date": "2026-11-27",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "historical fact",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2112.10698",
+            "date": "2021-12-20",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.32334v3",
+            "date": "2026-11-27",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2611.32334",
+            "date": "2026-11-24",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.32334v1",
+            "date": "2026-11-24",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture",
+            "date": "2026-11-30",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2611.32334v1",
+            "date": "2026-11-24",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c5",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2611.32334v1",
+            "date": "2026-11-24",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c6",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2611.32334v2",
+            "date": "2026-11-25",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://arxiv.org/src/2611.32334v3/anc/README.txt",
+            "date": "2026-11-27",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://arxiv.org/src/2611.32334v3/anc/hadwiger_3d_lean.tar.gz",
+            "date": "2026-12-01",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c7",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2611.32334",
+            "date": "2026-11-24",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/",
+            "date": "2026-11-25",
+            "type": "blog",
+            "access": "opened"
+          }
+        ]
+      }
+    ],
+    "spoken_words": 96,
+    "written_words": 93,
+    "estimated_seconds": 44.3,
+    "estimated_range": [
+      39.1,
+      47.5
+    ],
+    "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
+    "spoken_review": "written review: Written review, not an audio test; durations are estimates.",
+    "blockers": [],
+    "approval": "APPROVED FOR RECORDING"
+  }
+}

@@ -1,0 +1,1305 @@
+{
+  "framework": "GCI-8",
+  "kind": "youtube",
+  "approved": false,
+  "layers_satisfied": 15,
+  "layers": {
+    "pattern_interruption": {
+      "sentences": [
+        1
+      ],
+      "text": [
+        "India has the world's second-largest AI talent pool."
+      ]
+    },
+    "bold_claim": {
+      "sentences": [
+        5
+      ],
+      "text": [
+        "If talent were enough, India would already lead."
+      ]
+    },
+    "credibility": {
+      "sentences": [
+        2
+      ],
+      "text": [
+        "Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America."
+      ]
+    },
+    "numerical_specificity": {
+      "sentences": [
+        14,
+        30,
+        31
+      ],
+      "text": [
+        "China spent 2.80% of its GDP on research and development in 2025.",
+        "In 2025, China installed 354,000 industrial robots, 59% of the world total.",
+        "India installed about 10,500."
+      ]
+    },
+    "curiosity_gap": {
+      "sentences": [
+        6
+      ],
+      "text": [
+        "Why doesn't engineering talent automatically become technological leadership?"
+      ]
+    },
+    "protagonist": {
+      "sentences": [
+        8
+      ],
+      "text": [
+        "DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas."
+      ]
+    },
+    "ambition": {
+      "sentences": [
+        66
+      ],
+      "text": [
+        "If those numbers move, India's own DeepSeek becomes far more likely."
+      ]
+    },
+    "impossible_challenge": {
+      "sentences": [
+        26,
+        38
+      ],
+      "text": [
+        "Ideas are arriving faster than the system can process them.",
+        "Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology."
+      ]
+    },
+    "conflict_stakes": {
+      "sentences": [
+        28,
+        29
+      ],
+      "text": [
+        "In 2024, China made 28% of the world's manufacturing output.",
+        "India made 3%."
+      ]
+    },
+    "mechanism": {
+      "sentences": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "text": [
+        "Because talent is only the first link in a chain.",
+        "Money funds the research.",
+        "Laboratories turn research into results.",
+        "Factories turn results into products.",
+        "And companies keep the people at home."
+      ]
+    },
+    "unexpected_revelation": {
+      "sentences": [
+        47,
+        60
+      ],
+      "text": [
+        "Researchers and students received just 0.8% of that compute subsidy.",
+        "Of 217 unicorns co-founded by Indians, 156 are based outside India."
+      ]
+    },
+    "verified_result": {
+      "sentences": [
+        24,
+        40
+      ],
+      "text": [
+        "In 2025, Indian applicants filed 105,163 patent applications, up 37.5%.",
+        "Micron's packaging plant in Gujarat began commercial production in February 2026."
+      ]
+    },
+    "future_prediction": {
+      "sentences": [
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "text": [
+        "Does India's research spending rise in the next official statistics?",
+        "Does Dholera ship its first wafers?",
+        "Does the patent backlog fall?",
+        "Do the GPUs reach researchers?",
+        "If those numbers move, India's own DeepSeek becomes far more likely."
+      ]
+    },
+    "payoff": {
+      "sentences": [
+        67,
+        68,
+        69
+      ],
+      "text": [
+        "That is the real answer.",
+        "China built every link.",
+        "India has the strongest first link, and the others are under construction."
+      ]
+    },
+    "follower_conversion": {
+      "sentences": [
+        70,
+        71
+      ],
+      "text": [
+        "I'll keep tracking those numbers, from the sources, not the slogans.",
+        "Subscribe if that's the India-China story you want."
+      ]
+    }
+  },
+  "gates_passed": 6,
+  "gates": {
+    "uniqueness": true,
+    "curiosity_continuity": true,
+    "proof_before_prediction": true,
+    "hook_payoff_alignment": true,
+    "audience_loyalty": true,
+    "professional_storytelling": true
+  },
+  "hooks_evaluated": 15,
+  "hook_techniques": [
+    "achievement",
+    "ambition",
+    "bold claim + payoff",
+    "contradiction",
+    "counterintuitive result",
+    "credibility + numbers",
+    "discovery",
+    "future consequence",
+    "hidden mechanism",
+    "historical comparison",
+    "impossible challenge + solution",
+    "numerical claim + payoff",
+    "personal relevance",
+    "prediction versus reality",
+    "unexpected limitation"
+  ],
+  "chosen_hook": "India has the world's second-largest AI talent pool.",
+  "payoff": "Directly answers the opening paradox in the closing lines: talent is real, but leadership needs the whole chain.",
+  "words": 624,
+  "seconds": 291.9,
+  "evidence": [
+    {
+      "claim": "c1",
+      "classification": "company-reported result",
+      "event_date": "2024-12-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c2",
+      "classification": "official statistic",
+      "event_date": "2026-10-20",
+      "sources": [
+        {
+          "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+          "date": "2026-10-20",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c3",
+      "classification": "official statistic",
+      "event_date": "2026-10-20",
+      "sources": [
+        {
+          "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+          "date": "2026-10-20",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c4",
+      "classification": "company-reported result",
+      "event_date": "2024-11-27",
+      "sources": [
+        {
+          "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+          "date": "2024-11-27",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c5",
+      "classification": "research finding",
+      "event_date": "2024-12-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c6",
+      "classification": "company-reported result",
+      "event_date": "2024-12-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2412.19437",
+          "date": "2024-12-27",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c7",
+      "classification": "official statistic",
+      "event_date": "2026-10-16",
+      "sources": [
+        {
+          "url": "https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html",
+          "date": "2026-10-16",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+          "date": "2026-08-05",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c8",
+      "classification": "official statistic",
+      "event_date": "2026-08-05",
+      "sources": [
+        {
+          "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+          "date": "2026-08-05",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c9",
+      "classification": "official statistic",
+      "event_date": "2023-12-31",
+      "sources": [
+        {
+          "url": "https://api.worldbank.org/v2/country/CHN;IND/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=4",
+          "date": "2023-12-31",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+          "date": "2026-08-05",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c10",
+      "classification": "official statistic",
+      "event_date": "2023-12-11",
+      "sources": [
+        {
+          "url": "https://ncses.nsf.gov/pubs/nsb202333/publication-output-by-region-country-or-economy-and-by-scientific-field",
+          "date": "2023-12-11",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c11",
+      "classification": "research finding",
+      "event_date": "2026-11-18",
+      "sources": [
+        {
+          "url": "https://en.people.cn/n3/2026/1119/c90000-20520801.html",
+          "date": "2026-11-18",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c12",
+      "classification": "research finding",
+      "event_date": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://www.policyedge.in/p/wipo-more-indians-seek-patents-but-indias-patent-office-grants-fewer-as-applications-pile-up",
+          "date": "2026-11-19",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c13",
+      "classification": "official statistic",
+      "event_date": "2024-12-31",
+      "sources": [
+        {
+          "url": "https://api.worldbank.org/v2/country/CHN;IND;WLD/indicator/NV.IND.MANF.CD?format=json&mrv=4",
+          "date": "2024-12-31",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c14",
+      "classification": "official statistic",
+      "event_date": "2026-09-24",
+      "sources": [
+        {
+          "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+          "date": "2026-09-24",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c15",
+      "classification": "official statistic",
+      "event_date": "2026-02-04",
+      "sources": [
+        {
+          "url": "https://cnevpost.com/2026/02/04/global-ev-battery-market-share-2025/",
+          "date": "2026-02-04",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c16",
+      "classification": "official statistic",
+      "event_date": "2026-03-27",
+      "sources": [
+        {
+          "url": "https://www.heavyindustries.gov.in/sites/default/files/2026-03/rsauq3908.pdf",
+          "date": "2026-03-27",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c17",
+      "classification": "research finding",
+      "event_date": "2023-09-04",
+      "sources": [
+        {
+          "url": "https://www.techinsights.com/blog/techinsights-finds-smic-7nm-n2-huawei-mate-60-pro",
+          "date": "2023-09-04",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c18",
+      "classification": "forecast",
+      "event_date": "2024-02-29",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2024/02/29/india-semiconductor-investments-fab-facility/",
+          "date": "2024-02-29",
+          "access": "opened"
+        },
+        {
+          "url": "https://www.trendforce.com/news/2026/07/20/news-tatas-india-fab-reportedly-to-launch-at-90nm-instead-of-28nm-commercial-production-delayed-to-mid-2028/",
+          "date": "2026-07-20",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c19",
+      "classification": "demonstrated achievement",
+      "event_date": "2026-02-28",
+      "sources": [
+        {
+          "url": "https://www.entrepreneur.com/en-in/news-and-trends/pm-narendra-modi-inaugurates-microns-semiconductor/503087",
+          "date": "2026-02-28",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c20",
+      "classification": "official statistic",
+      "event_date": "2026-07-31",
+      "sources": [
+        {
+          "url": "https://www.tribuneindia.com/news/business/private-sector-leads-indias-rd-spending-for-first-time-as-total-investment-reaches-rs-2-45-lakh-crore-in-fy24/",
+          "date": "2026-07-31",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c21",
+      "classification": "forecast",
+      "event_date": "2023-08-09",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947230",
+          "date": "2023-08-09",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c22",
+      "classification": "official statistic",
+      "event_date": "2026-02-17",
+      "sources": [
+        {
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+          "date": "2026-02-17",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c23",
+      "classification": "announcement",
+      "event_date": "2026-10-20",
+      "sources": [
+        {
+          "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+          "date": "2026-10-20",
+          "access": "opened"
+        }
+      ]
+    },
+    {
+      "claim": "c24",
+      "classification": "official statistic",
+      "event_date": "2026-06-26",
+      "sources": [
+        {
+          "url": "https://ianslive.in/india-4th-in-hurun-global-list-with-61-unicorns--20260626121623",
+          "date": "2026-06-26",
+          "access": "opened"
+        }
+      ]
+    }
+  ],
+  "series": "The Global Technology Race",
+  "future": {
+    "proven": "China leads on research intensity, researchers per million, papers, manufacturing share, robot installations, EV batteries and advanced chips; India has a large AI talent pool, rising private R&D share, fast-growing patent filings, a working chip-packaging plant and 38,000+ subsidised GPUs.",
+    "unsolved": "Whether India's research spending rises, Dholera produces wafers on schedule, the patent backlog falls and compute reaches researchers.",
+    "next_milestone": "India's next official R&D statistics, Dholera's first commercial wafers (expected mid-2028), WIPO's next patent data and IndiaAI subsidy disbursement to researchers.",
+    "success_looks_like": "Indian labs publishing efficient frontier models on Indian-made compute, with research intensity rising and talent staying.",
+    "could_prevent": "Flat research budgets, fab delays, a growing patent backlog and continued talent outflow."
+  },
+  "revision_log": [
+    {
+      "weakness": "first draft failed the project checker",
+      "change": "v2 (new script after re-verification of every figure)"
+    }
+  ],
+  "limitations": [
+    "India's 0.84% R&D share (FY2023-24) and researcher density (354 per million) come from secondary copies of DST data (PDF 404) and are a revised series; China's 2,107 is the UNESCO/World Bank series, so the researcher comparison mixes sources",
+    "Stanford AI Index and Hurun unicorn figures were seen via ThePrint and secondary reports",
+    "WIPO 2026 figures came via press copies (WIPO page 403)",
+    "stats.gov.cn was unreachable; China's R&D figures come via official-press copies",
+    "Engineering-graduate counts are omitted: no primary source found",
+    "SMIC's 7nm finding dates from 2023 (TechInsights)"
+  ],
+  "problems": [
+    "verification: c2 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.",
+    "verification: c3 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: the largest net outflow of AI talent of any country it tracked — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.",
+    "verification: c5 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts",
+    "verification: c11 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Indian applicants filed 105,163 patent applications, up 37.5%. — WIPO WIPI 2026: innovators in China filed 1.9 million patent applications in 2025; global 3.9 million (+6%); Indian applicants filed 105,163 (+37.5%), first time over 100,000.",
+    "verification: c12 (high-risk) is LOW (a single source or incomplete evidence); needs HIGH: India's patent office granted only 19,872 patents that year, down from 64,941, while pending applications rose to about 362,000. — India's patent office granted 19,872 patents in 2025, down from 64,941 in 2024; potentially pending applications rose 26.9% to 362,430; resident share of filings 67.5%.",
+    "verification: c13 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts",
+    "verification: c15 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: China's CATL and BYD together held over 55% of global usage in 2025. — SNE Research: 2025 global EV battery usage 1,187 GWh (+31.7%); CATL 39.2% (464.7 GWh), BYD 16.4% (194.8 GWh).",
+    "verification: c17 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: China's SMIC produced a 7-nanometre chip without the most advanced lithography machines. — TechInsights found SMIC 7nm (N+2) in Huawei's Mate 60 Pro Kirin 9000s (Sept 2023), achieved without EUV lithography.",
+    "verification: c18 (high-risk) is MEDIUM (2 independent reputable reports: techcrunch, 'india approves $15.2 billion in semiconductor investments...', trendforce, citing bloomberg); needs MEDIUM-HIGH: Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology. — India Semiconductor Mission: Tata Electronics-PSMC fab at Dholera approved 29 Feb 2024 (India's first commercial fab), 50,000 wafers/month planned.; Tata Dholera fab: commercial operations now expected mid-2028 (minister Vaishnaw, per Bloomberg), starting at 90nm rather than 28nm; Tata says plan is 55nm/90nm first, nodes 28-110nm.",
+    "verification: c19 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Micron's packaging plant in Gujarat began commercial production in February 2026. — Micron's Sanand ATMP (assembly, test, marking, packaging) plant was inaugurated by PM Modi on 28 Feb 2026; commercial production commenced Feb 2026 (MoU June 2023).",
+    "verification: c20 (high-risk) is LOW (a single source or incomplete evidence); needs HIGH: India's private companies now fund 45.2% of its research. — India's private industry share of GERD rose from 32.2% to 45.2% (2013-14 to 2023-24); private R&D Rs 1.27 lakh crore vs government Rs 1.18 lakh crore in 2023-24.",
+    "verification: c23 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Researchers and students received just 0.8% of that compute subsidy. — [shared with reel_03 e22] Uptake problem: Communications Today reports India's AI Mission 'can't find enough users' for its 38,000 GPUs; ThePrint (20 Oct 2026) reports 9 foundation-model builders received Rs 1,058 crore of Rs 1,275 crore committed compute subsidy, while researchers/students/fellows got Rs 10.14 crore (0.8%), and an official said 'there is not enough uptake of GPUs in India right now'.",
+    "verification: c24 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Of 217 unicorns co-founded by Indians, 156 are based outside India. — Hurun Global Unicorn Index 2026 (cutoff 1 Jan 2026): India 61 unicorns, 4th; Indians co-founded 217 unicorns worldwide, 156 of them based outside India; US 806 and China 381."
+  ],
+  "compliance": {
+    "framework": "V9",
+    "rules": [
+      {
+        "rule": "RULE 01",
+        "id": "pattern_interruption",
+        "title": "Pattern interruption",
+        "sentences": [
+          1
+        ],
+        "text": [
+          "India has the world's second-largest AI talent pool."
+        ],
+        "contribution": "Opens on a proud, verified fact that immediately sets up a contradiction, not a generic 'India vs China' intro.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 02",
+        "id": "bold_claim",
+        "title": "Bold, defensible claim",
+        "sentences": [
+          5
+        ],
+        "text": [
+          "If talent were enough, India would already lead."
+        ],
+        "contribution": "A bold, defensible proposition that the video tests with data rather than slogans.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 03",
+        "id": "credibility",
+        "title": "Credibility and authority",
+        "sentences": [
+          2
+        ],
+        "text": [
+          "Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America."
+        ],
+        "contribution": "Authority from Stanford, national statistics offices, WIPO, IFR and the World Bank throughout.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 04",
+        "id": "numerical_specificity",
+        "title": "Meaningful numerical specificity",
+        "sentences": [
+          14,
+          30,
+          31
+        ],
+        "text": [
+          "China spent 2.80% of its GDP on research and development in 2025.",
+          "In 2025, China installed 354,000 industrial robots, 59% of the world total.",
+          "India installed about 10,500."
+        ],
+        "contribution": "Every chapter turns on paired, dated numbers that make the gap concrete.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 05",
+        "id": "curiosity_gap",
+        "title": "Curiosity gap",
+        "sentences": [
+          6
+        ],
+        "text": [
+          "Why doesn't engineering talent automatically become technological leadership?"
+        ],
+        "contribution": "The central question is posed in the first 30 seconds and answered only in the final chapter.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 06",
+        "id": "protagonist",
+        "title": "Real protagonist",
+        "sentences": [
+          8
+        ],
+        "text": [
+          "DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas."
+        ],
+        "contribution": "A named founder and team anchor the story; India's missions and companies are the counterpart protagonists.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 07",
+        "id": "ambition",
+        "title": "Extraordinary ambition",
+        "sentences": [
+          66
+        ],
+        "text": [
+          "If those numbers move, India's own DeepSeek becomes far more likely."
+        ],
+        "contribution": "The ambition is explicit: India building its own frontier-level technology, with DeepSeek as the benchmark.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 08",
+        "id": "impossible_challenge",
+        "title": "Difficult challenge",
+        "sentences": [
+          26,
+          38
+        ],
+        "text": [
+          "Ideas are arriving faster than the system can process them.",
+          "Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology."
+        ],
+        "contribution": "Shows the real difficulty: institutions, fabs and factories take years to build, not just ideas.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 09",
+        "id": "conflict_stakes",
+        "title": "Conflict and stakes",
+        "sentences": [
+          28,
+          29
+        ],
+        "text": [
+          "In 2024, China made 28% of the world's manufacturing output.",
+          "India made 3%."
+        ],
+        "contribution": "Stakes: who converts research into products captures the industries and jobs that follow.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 10",
+        "id": "mechanism",
+        "title": "Technical mechanism",
+        "sentences": [
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "text": [
+          "Because talent is only the first link in a chain.",
+          "Money funds the research.",
+          "Laboratories turn research into results.",
+          "Factories turn results into products.",
+          "And companies keep the people at home."
+        ],
+        "contribution": "Explains the actual mechanism of technological leadership as a chain, plus DeepSeek's mixture-of-experts mechanism.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 11",
+        "id": "unexpected_revelation",
+        "title": "Unexpected revelation",
+        "sentences": [
+          47,
+          60
+        ],
+        "text": [
+          "Researchers and students received just 0.8% of that compute subsidy.",
+          "Of 217 unicorns co-founded by Indians, 156 are based outside India."
+        ],
+        "contribution": "Overlooked findings that reframe the debate: the chips exist, but the links that use and keep talent are weak.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 12",
+        "id": "verified_result",
+        "title": "Verified achievement",
+        "sentences": [
+          24,
+          40
+        ],
+        "text": [
+          "In 2025, Indian applicants filed 105,163 patent applications, up 37.5%.",
+          "Micron's packaging plant in Gujarat began commercial production in February 2026."
+        ],
+        "contribution": "States what India has actually achieved, separately from targets such as Dholera's 2028 date.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 13",
+        "id": "future_prediction",
+        "title": "Evidence-based future prediction",
+        "sentences": [
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "text": [
+          "Does India's research spending rise in the next official statistics?",
+          "Does Dholera ship its first wafers?",
+          "Does the patent backlog fall?",
+          "Do the GPUs reach researchers?",
+          "If those numbers move, India's own DeepSeek becomes far more likely."
+        ],
+        "contribution": "Four measurable milestones and a conditional prediction, with no invented dates for success.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 14",
+        "id": "payoff",
+        "title": "Satisfying payoff",
+        "sentences": [
+          67,
+          68,
+          69
+        ],
+        "text": [
+          "That is the real answer.",
+          "China built every link.",
+          "India has the strongest first link, and the others are under construction."
+        ],
+        "contribution": "Directly answers the opening paradox in the closing lines: talent is real, but leadership needs the whole chain.",
+        "pass": true
+      },
+      {
+        "rule": "RULE 15",
+        "id": "follower_conversion",
+        "title": "Follower conversion",
+        "sentences": [
+          70,
+          71
+        ],
+        "text": [
+          "I'll keep tracking those numbers, from the sources, not the slogans.",
+          "Subscribe if that's the India-China story you want."
+        ],
+        "contribution": "The subscribe line is earned by a specific tracking promise and a clear editorial identity.",
+        "pass": true
+      }
+    ],
+    "storytelling": "15/15",
+    "gates": [
+      {
+        "gate": "GATE 01",
+        "id": "uniqueness",
+        "title": "Uniqueness",
+        "pass": true,
+        "evidence": "The chain framing (\"Because talent is only the first link in a chain.\") and the 0.8% subsidy finding make this distinct from typical India-China rankings."
+      },
+      {
+        "gate": "GATE 02",
+        "id": "curiosity_continuity",
+        "title": "Curiosity continuity",
+        "pass": true,
+        "evidence": "Each chapter hands off a new question: \"That research is the hidden ingredient.\", \"Now the surprising part.\", \"Then comes the factory floor, where research becomes power.\", \"So is India simply behind?\""
+      },
+      {
+        "gate": "GATE 03",
+        "id": "proof_before_prediction",
+        "title": "Proof before prediction",
+        "pass": true,
+        "evidence": "Seven chapters of dated evidence precede the conditional future: \"If those numbers move, India's own DeepSeek becomes far more likely.\" Targets such as Dholera's mid-2028 date are labelled as expectations."
+      },
+      {
+        "gate": "GATE 04",
+        "id": "hook_payoff_alignment",
+        "title": "Hook-to-payoff alignment",
+        "pass": true,
+        "evidence": "The opening talent paradox is resolved by \"China built every link. India has the strongest first link, and the others are under construction.\" in the closing lines"
+      },
+      {
+        "gate": "GATE 05",
+        "id": "audience_loyalty",
+        "title": "Audience loyalty",
+        "pass": true,
+        "evidence": "\"I'll keep tracking those numbers, from the sources, not the slogans.\" builds loyalty around a balanced, evidence-first identity rather than nationalism."
+      },
+      {
+        "gate": "GATE 06",
+        "id": "professional_storytelling",
+        "title": "Professional storytelling",
+        "pass": true,
+        "evidence": "Varied rhythm, paired comparisons spoken slowly, fair treatment of both countries (\"China has limits too.\"), about 737 spoken words estimated at just under six minutes."
+      }
+    ],
+    "quality_gates": "6/6",
+    "hooks": [
+      {
+        "text": "If talent were enough, India would already lead in technology.",
+        "type": "bold claim + payoff",
+        "total": 68,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "India has 50,460 AI researchers and inventors, and the world's biggest AI brain drain.",
+        "type": "numerical claim + payoff",
+        "total": 63,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Stanford counts India second in AI talent. China still spends over three times more of its GDP on research.",
+        "type": "credibility + numbers",
+        "total": 54,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Turning engineers into chips, robots and batteries takes a chain India is still building.",
+        "type": "impossible challenge + solution",
+        "total": 56,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "India has the world's second-largest AI talent pool.",
+        "type": "contradiction",
+        "total": 70,
+        "misleading": false,
+        "chosen": true
+      },
+      {
+        "text": "Indian inventors filed over 100,000 patent applications in 2025 for the first time.",
+        "type": "achievement",
+        "total": 55,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "The jobs of the next decade depend on who turns research into factories.",
+        "type": "personal relevance",
+        "total": 56,
+        "misleading": true,
+        "chosen": false
+      },
+      {
+        "text": "A Chinese team of fresh graduates built DeepSeek. Why hasn't India built one?",
+        "type": "ambition",
+        "total": 62,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "DeepSeek's real secret wasn't a chip. It was years of uncounted research.",
+        "type": "discovery",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "In 2024, China made 28% of the world's manufacturing output. India made 3%.",
+        "type": "historical comparison",
+        "total": 59,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "India's AI problem isn't chips. Its researchers got 0.8% of the subsidy.",
+        "type": "counterintuitive result",
+        "total": 65,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "India was supposed to make chips by 2026. Its first fab now targets 2028.",
+        "type": "prediction versus reality",
+        "total": 60,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Technology leadership is a chain: money, labs, factories, companies. Talent is only the first link.",
+        "type": "hidden mechanism",
+        "total": 58,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "India filed patents 37.5% faster. Its patent office granted fewer than a third as many.",
+        "type": "unexpected limitation",
+        "total": 57,
+        "misleading": false,
+        "chosen": false
+      },
+      {
+        "text": "Four numbers will decide whether India builds its own DeepSeek.",
+        "type": "future consequence",
+        "total": 61,
+        "misleading": false,
+        "chosen": false
+      }
+    ],
+    "hooks_evaluated": "15/15",
+    "factual_verification": "NOT SUPPORTED",
+    "claims": [
+      {
+        "id": "c1",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2412.19437",
+            "date": "2024-12-27",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+            "date": "2026-10-20",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+            "date": "2026-10-20",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c4",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+            "date": "2024-11-27",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c5",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2412.19437",
+            "date": "2024-12-27",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c6",
+        "status": "CONFIRMED",
+        "independence": "self-reported",
+        "classification": "company-reported result",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2412.19437",
+            "date": "2024-12-27",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c7",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html",
+            "date": "2026-10-16",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+            "date": "2026-08-05",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c8",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+            "date": "2026-08-05",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c9",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://api.worldbank.org/v2/country/CHN;IND/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=4",
+            "date": "2023-12-31",
+            "type": "primary",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+            "date": "2026-08-05",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c10",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://ncses.nsf.gov/pubs/nsb202333/publication-output-by-region-country-or-economy-and-by-scientific-field",
+            "date": "2023-12-11",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c11",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://en.people.cn/n3/2026/1119/c90000-20520801.html",
+            "date": "2026-11-18",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c12",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://www.policyedge.in/p/wipo-more-indians-seek-patents-but-indias-patent-office-grants-fewer-as-applications-pile-up",
+            "date": "2026-11-19",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c13",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://api.worldbank.org/v2/country/CHN;IND;WLD/indicator/NV.IND.MANF.CD?format=json&mrv=4",
+            "date": "2024-12-31",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c14",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+            "date": "2026-09-24",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c15",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://cnevpost.com/2026/02/04/global-ev-battery-market-share-2025/",
+            "date": "2026-02-04",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c16",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://www.heavyindustries.gov.in/sites/default/files/2026-03/rsauq3908.pdf",
+            "date": "2026-03-27",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c17",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "research finding",
+        "sources": [
+          {
+            "url": "https://www.techinsights.com/blog/techinsights-finds-smic-7nm-n2-huawei-mate-60-pro",
+            "date": "2023-09-04",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c18",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://techcrunch.com/2024/02/29/india-semiconductor-investments-fab-facility/",
+            "date": "2024-02-29",
+            "type": "news",
+            "access": "opened"
+          },
+          {
+            "url": "https://www.trendforce.com/news/2026/07/20/news-tatas-india-fab-reportedly-to-launch-at-90nm-instead-of-28nm-commercial-production-delayed-to-mid-2028/",
+            "date": "2026-07-20",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c19",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "demonstrated achievement",
+        "sources": [
+          {
+            "url": "https://www.entrepreneur.com/en-in/news-and-trends/pm-narendra-modi-inaugurates-microns-semiconductor/503087",
+            "date": "2026-02-28",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c20",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://www.tribuneindia.com/news/business/private-sector-leads-indias-rd-spending-for-first-time-as-total-investment-reaches-rs-2-45-lakh-crore-in-fy24/",
+            "date": "2026-07-31",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c21",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "forecast",
+        "sources": [
+          {
+            "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947230",
+            "date": "2023-08-09",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c22",
+        "status": "CONFIRMED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+            "date": "2026-02-17",
+            "type": "primary",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c23",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "announcement",
+        "sources": [
+          {
+            "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+            "date": "2026-10-20",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      },
+      {
+        "id": "c24",
+        "status": "INDEPENDENTLY REPORTED",
+        "independence": "independently verified",
+        "classification": "official statistic",
+        "sources": [
+          {
+            "url": "https://ianslive.in/india-4th-in-hurun-global-list-with-61-unicorns--20260626121623",
+            "date": "2026-06-26",
+            "type": "news",
+            "access": "opened"
+          }
+        ]
+      }
+    ],
+    "spoken_words": 738,
+    "written_words": 624,
+    "estimated_seconds": 340.8,
+    "estimated_range": [
+      301.2,
+      365.1
+    ],
+    "duration_basis": "estimated: spoken words ÷ 140 wpm × 60 plus 0.35s per sentence break (range 130-160 wpm); not a measured recording",
+    "spoken_review": "written review: Written review, not an audio test; durations are estimates.",
+    "blockers": [
+      "verification: c2 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025, second only to America. — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.",
+      "verification: c3 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: the largest net outflow of AI talent of any country it tracked — Stanford AI Index 2026 (as reported by ThePrint): India had 50,460 AI authors and inventors in 2025, second only to the US, but the largest net outflow of AI talent of any country tracked.",
+      "verification: c5 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts",
+      "verification: c11 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Indian applicants filed 105,163 patent applications, up 37.5%. — WIPO WIPI 2026: innovators in China filed 1.9 million patent applications in 2025; global 3.9 million (+6%); Indian applicants filed 105,163 (+37.5%), first time over 100,000.",
+      "verification: c12 (high-risk) is LOW (a single source or incomplete evidence); needs HIGH: India's patent office granted only 19,872 patents that year, down from 64,941, while pending applications rose to about 362,000. — India's patent office granted 19,872 patents in 2025, down from 64,941 in 2024; potentially pending applications rose 26.9% to 362,430; resident share of filings 67.5%.",
+      "verification: c13 is an extraordinary claim: it needs independent confirmation opened directly (independent experts or credible reporting), not only the claimant's material or search excerpts",
+      "verification: c15 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: China's CATL and BYD together held over 55% of global usage in 2025. — SNE Research: 2025 global EV battery usage 1,187 GWh (+31.7%); CATL 39.2% (464.7 GWh), BYD 16.4% (194.8 GWh).",
+      "verification: c17 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: China's SMIC produced a 7-nanometre chip without the most advanced lithography machines. — TechInsights found SMIC 7nm (N+2) in Huawei's Mate 60 Pro Kirin 9000s (Sept 2023), achieved without EUV lithography.",
+      "verification: c18 (high-risk) is MEDIUM (2 independent reputable reports: techcrunch, 'india approves $15.2 billion in semiconductor investments...', trendforce, citing bloomberg); needs MEDIUM-HIGH: Commercial operations are now expected in mid-2028, starting with older 90-nanometre technology. — India Semiconductor Mission: Tata Electronics-PSMC fab at Dholera approved 29 Feb 2024 (India's first commercial fab), 50,000 wafers/month planned.; Tata Dholera fab: commercial operations now expected mid-2028 (minister Vaishnaw, per Bloomberg), starting at 90nm rather than 28nm; Tata says plan is 55nm/90nm first, nodes 28-110nm.",
+      "verification: c19 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Micron's packaging plant in Gujarat began commercial production in February 2026. — Micron's Sanand ATMP (assembly, test, marking, packaging) plant was inaugurated by PM Modi on 28 Feb 2026; commercial production commenced Feb 2026 (MoU June 2023).",
+      "verification: c20 (high-risk) is LOW (a single source or incomplete evidence); needs HIGH: India's private companies now fund 45.2% of its research. — India's private industry share of GERD rose from 32.2% to 45.2% (2013-14 to 2023-24); private R&D Rs 1.27 lakh crore vs government Rs 1.18 lakh crore in 2023-24.",
+      "verification: c23 (high-risk) is LOW (a single source or incomplete evidence); needs MEDIUM-HIGH: Researchers and students received just 0.8% of that compute subsidy. — [shared with reel_03 e22] Uptake problem: Communications Today reports India's AI Mission 'can't find enough users' for its 38,000 GPUs; ThePrint (20 Oct 2026) reports 9 foundation-model builders received Rs 1,058 crore of Rs 1,275 crore committed compute subsidy, while researchers/students/fellows got Rs 10.14 crore (0.8%), and an official said 'there is not enough uptake of GPUs in India right now'.",
+      "verification: c24 (low-risk) is LOW (a single source or incomplete evidence); needs MEDIUM: Of 217 unicorns co-founded by Indians, 156 are based outside India. — Hurun Global Unicorn Index 2026 (cutoff 1 Jan 2026): India 61 unicorns, 4th; Indians co-founded 217 unicorns worldwide, 156 of them based outside India; US 806 and China 381."
+    ],
+    "approval": "NOT APPROVED: RETURNED TO REVISION"
+  }
+}
