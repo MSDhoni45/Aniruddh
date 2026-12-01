@@ -1,0 +1,532 @@
+{
+ "id": "reel_05_koppar",
+ "kind": "reel",
+ "number": 5,
+ "version": "v3 (rewritten after re-verification: board around a bought-in module, one of two boards works)",
+ "topic": "Koppar's AI-designed LTE modem board: passed every check, still had twelve problems",
+ "event_date": "Design review 6 Nov 2026; bring-up post 28 Nov 2026; RealPCB benchmark update 30 Nov 2026",
+ "series": "Demo vs Deployment",
+ "cover_text": "Passed every check. Still broken.",
+ "rate_wpm": 145,
+ "clean": "An AI designed a 4G modem board. It passed every automatic check, yet had twelve problems. Startup Koppar wants plain English to become circuit boards. From a one-page spec, its AI chose parts and routed the board around a bought-in modem. But a datasheet review found antenna lines at 35 ohms instead of 50, and a SIM slot facing into the board. People fixed all twelve and redrew the copper by hand. One of two boards now makes calls. Rule checks make a board legal, not good. Next milestone: AI doing that review itself. I'm tracking it.",
+ "annotated": "[Curious] An AI designed a 4G modem board. [Emphasize] It passed every automatic check, yet had twelve problems. [Investigative] Startup Koppar wants plain English to become circuit boards. From a one-page spec, its AI chose parts and routed the board around a bought-in modem. [Serious] But a datasheet review found antenna lines at 35 ohms instead of 50, and a SIM slot facing into the board. [Lower voice] People fixed all twelve and redrew the copper by hand. [Subtle smile] One of two boards now makes calls. [Slow down] Rule checks make a board legal, not good. [Hold eye contact] Next milestone: AI doing that review itself. I'm tracking it.",
+ "topic_scores": {
+  "Timeliness": [
+   8,
+   "The working-board post is from 28 Nov and a new benchmark result landed on 30 Nov."
+  ],
+  "Audience relevance": [
+   6,
+   "Hardware design is niche, but 'can AI replace engineers?' is broadly relevant."
+  ],
+  "Novelty": [
+   8,
+   "A documented AI-designed board taken all the way to a working device is rare."
+  ],
+  "Emotional potential": [
+   6,
+   "Mild satisfaction and scepticism; the human fix-up story carries some warmth."
+  ],
+  "Curiosity potential": [
+   9,
+   "'Passed every check, still had twelve problems' is a strong, specific paradox."
+  ],
+  "Human ambition": [
+   7,
+   "A small startup aiming to turn plain English into finished circuit boards."
+  ],
+  "Technical depth": [
+   8,
+   "Antenna impedance (35 versus 50 ohms) and a reversed SIM slot are concrete engineering errors."
+  ],
+  "Numerical evidence": [
+   8,
+   "Twelve findings, 35 versus 50 ohms, one of two boards, all from Koppar's published files."
+  ],
+  "Source credibility": [
+   7,
+   "Koppar's own repository and blog are detailed and open; independent coverage is thin."
+  ],
+  "Shareability": [
+   7,
+   "Engineers love sharing 'passed DRC, still wrong' stories; general viewers less so."
+  ],
+  "Visual storytelling potential": [
+   8,
+   "Board renders, red-circled errors, a phone call on the finished board."
+  ],
+  "Follower conversion potential": [
+   8,
+   "Tracking whether AI can do the review itself is a clear recurring thread."
+  ],
+  "Creator positioning": [
+   9,
+   "Demo versus deployment and honest limits of AI engineering fit the creator exactly."
+  ]
+ },
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "An AI designed a 4G modem board.",
+   "scores": [
+    8,
+    9,
+    8,
+    8,
+    6,
+    6,
+    9,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "Twelve problems. Zero errors flagged by the checks.",
+   "scores": [
+    8,
+    7,
+    8,
+    9,
+    7,
+    5,
+    7,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "The design checks found zero errors. The datasheet review found twelve.",
+   "scores": [
+    7,
+    7,
+    9,
+    8,
+    7,
+    5,
+    7,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "Turn one page of English into a working phone-network board. That's the goal.",
+   "scores": [
+    7,
+    7,
+    8,
+    7,
+    7,
+    6,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Contradiction",
+   "text": "It passed every automatic check. It still couldn't take a SIM card properly.",
+   "scores": [
+    8,
+    8,
+    8,
+    9,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "An AI-designed board just made a phone call.",
+   "scores": [
+    8,
+    9,
+    6,
+    8,
+    7,
+    7,
+    9,
+    6
+   ],
+   "rejected": "'AI-designed' alone overstates it: people fixed twelve problems and redrew the copper before it worked"
+  },
+  {
+   "category": "Societal consequence",
+   "text": "If AI designs hardware, who catches its mistakes?",
+   "scores": [
+    7,
+    8,
+    7,
+    8,
+    6,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Human ambition",
+   "text": "One founder wants you to describe a circuit board and get it built.",
+   "scores": [
+    7,
+    7,
+    8,
+    7,
+    6,
+    7,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "Here's what automatic checks can't see on a circuit board.",
+   "scores": [
+    6,
+    7,
+    8,
+    8,
+    6,
+    5,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Historical comparison",
+   "text": "Chip layout went from hand-drawn to software. Now AI wants the whole board.",
+   "scores": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    6,
+    6
+   ],
+   "rejected": "the history is not documented in this script's evidence register"
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "A board can be perfectly legal and still wrong.",
+   "scores": [
+    7,
+    8,
+    8,
+    8,
+    7,
+    6,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "AI will replace hardware engineers, they said. This board needed twelve human fixes.",
+   "scores": [
+    8,
+    8,
+    6,
+    8,
+    6,
+    7,
+    8,
+    8
+   ],
+   "rejected": "'they said' attributes a prediction to no one; unsupported framing"
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "Its antenna lines were 35 ohms. They needed 50.",
+   "scores": [
+    6,
+    6,
+    9,
+    7,
+    7,
+    4,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "The AI chose the parts. Humans had to redraw the copper.",
+   "scores": [
+    7,
+    8,
+    9,
+    7,
+    6,
+    5,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "The next AI breakthrough in hardware is reviewing its own work.",
+   "scores": [
+    6,
+    7,
+    7,
+    7,
+    6,
+    5,
+    7,
+    8
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Top acceptable hook (63/80), one point ahead of the contradiction hook (62/80); it is accurate ('a 4G modem board', not the modem chip itself), clear in under two seconds, and the contradiction arrives in the very next sentence.",
+ "performance": {
+  "opening_expression": "Open, intrigued face, like presenting a result.",
+  "opening_energy": "Medium-high, curious.",
+  "emotional_progression": "Intrigue → surprise (twelve problems) → understanding (what checks miss) → respect for the human fix → clear-eyed takeaway → forward curiosity.",
+  "emphasis": [
+   "every automatic check",
+   "twelve problems",
+   "35 ohms",
+   "50",
+   "by hand",
+   "one of two",
+   "legal, not good",
+   "review itself"
+  ],
+  "pauses": [
+   "after 'twelve problems'",
+   "before 'Rule checks make a board legal, not good.'"
+  ],
+  "pace": "About 145 wpm; slower on 'legal, not good'.",
+  "eye_contact": "On lens; glance at an imaginary board on 'antenna lines'.",
+  "closing_expression": "Focused, slight nod.",
+  "closing_delivery": "Steady and direct."
+ },
+ "instagram": "An AI designed a 4G modem board that passed every automatic check, and still had twelve problems, from 35-ohm antenna lines to a SIM slot facing the wrong way. People fixed them and redrew the copper by hand. One of two boards now makes calls. Legal isn't the same as good.",
+ "linkedin": "Koppar's LTE modem board is a useful case study in AI-assisted hardware. From a one-page spec, its AI selected parts and laid out a four-layer board around a Quectel EC25 module. The first revision passed KiCad design-rule checks with zero errors, yet a datasheet review found twelve issues, including 35-ohm antenna feeds where 50 ohms was specified and a SIM slot facing into the board. All twelve were fixed and the copper redrawn by hand; one of two assembled boards registers on 4G and makes calls (voice falls back to 3G). Rule checks prove a design is legal, not that it is good: the next frontier is automating the engineering review itself.",
+ "hashtags": [
+  "#PCBDesign",
+  "#HardwareEngineering",
+  "#AI",
+  "#KiCad"
+ ],
+ "claims": [
+  {
+   "script_text": "An AI designed a 4G modem board.",
+   "evidence": [
+    "k1",
+    "k2"
+   ],
+   "classification": "company-reported achievement"
+  },
+  {
+   "script_text": "It passed every automatic check, yet had twelve problems.",
+   "evidence": [
+    "k3",
+    "k4"
+   ],
+   "classification": "company-reported (published review)"
+  },
+  {
+   "script_text": "Startup Koppar wants plain English to become circuit boards.",
+   "evidence": [
+    "k9"
+   ],
+   "classification": "company ambition"
+  },
+  {
+   "script_text": "From a one-page spec, its AI chose parts and routed the board around a bought-in modem.",
+   "evidence": [
+    "k1",
+    "k7"
+   ],
+   "classification": "company-reported achievement"
+  },
+  {
+   "script_text": "a datasheet review found antenna lines at 35 ohms instead of 50, and a SIM slot facing into the board",
+   "evidence": [
+    "k4"
+   ],
+   "classification": "verified from published review"
+  },
+  {
+   "script_text": "People fixed all twelve and redrew the copper by hand.",
+   "evidence": [
+    "k2",
+    "k8"
+   ],
+   "classification": "company-reported"
+  },
+  {
+   "script_text": "One of two boards now makes calls.",
+   "evidence": [
+    "k8"
+   ],
+   "classification": "laboratory demonstration (company-reported)"
+  },
+  {
+   "script_text": "Next milestone: AI doing that review itself.",
+   "evidence": [
+    "k10",
+    "k11"
+   ],
+   "classification": "future milestone"
+  }
+ ],
+ "rules": {
+  "1": {
+   "passages": [
+    "An AI designed a 4G modem board."
+   ],
+   "why": "An AI producing physical hardware is an unexpected opening that interrupts the scroll.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "An AI designed a 4G modem board."
+   ],
+   "why": "Bold but accurate: it designed the board around a bought module, as the next sentence makes clear.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "a datasheet review found antenna lines at 35 ohms instead of 50"
+   ],
+   "why": "Authority comes from the published engineering review against component datasheets, not marketing.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "twelve problems",
+    "antenna lines at 35 ohms instead of 50",
+    "One of two boards now makes calls."
+   ],
+   "why": "Specific, documented numbers show exactly how far the design was from working.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "It passed every automatic check, yet had twelve problems."
+   ],
+   "why": "How can a board pass every check and still be wrong? The answer comes with the review findings.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "Startup Koppar wants plain English to become circuit boards."
+   ],
+   "why": "A named company with a clear goal is the protagonist.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "Startup Koppar wants plain English to become circuit boards."
+   ],
+   "why": "The ambition is extraordinary and concrete: describe a board in words, get a manufacturable design.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "It passed every automatic check, yet had twelve problems."
+   ],
+   "why": "The real difficulty: automatic rules cannot judge intent, impedance or how a part is used in the real world.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "People fixed all twelve and redrew the copper by hand."
+   ],
+   "why": "Stakes: without human review the board would not work, so 'AI-designed' is only partly true.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "From a one-page spec, its AI chose parts and routed the board around a bought-in modem."
+   ],
+   "why": "Explains the actual process (spec to part selection to routing around a module) in plain words.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "antenna lines at 35 ohms instead of 50, and a SIM slot facing into the board"
+   ],
+   "why": "The surprise is how basic yet invisible-to-checks the errors were.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "One of two boards now makes calls."
+   ],
+   "why": "States the verified, limited result honestly: one of two assembled boards works.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "Next milestone: AI doing that review itself."
+   ],
+   "why": "A measurable next step (benchmarks such as RealPCB already test AI layouts), stated without a date.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "Rule checks make a board legal, not good."
+   ],
+   "why": "Resolves the opening paradox in one memorable line.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "I'm tracking it."
+   ],
+   "why": "The follow reason grows from the milestone just named, a specific thing the creator will report back on.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Rather than 'AI builds hardware', the angle is the gap between checks and reality: \"Rule checks make a board legal, not good.\"",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "The paradox in \"It passed every automatic check, yet had twelve problems.\" carries through the process, the review findings and the fix, then extends into the next milestone.",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "The documented review and \"One of two boards now makes calls.\" come before the forward-looking \"Next milestone: AI doing that review itself.\"",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The opening's AI-designed board that passed every check is answered by \"Rule checks make a board legal, not good.\" and the human fix.",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "\"Next milestone: AI doing that review itself. I'm tracking it.\" gives a concrete reason to return for the follow-up.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Short spoken sentences, two concrete technical details, no acronyms beyond SIM and 4G, estimated about 44 seconds at 145 words per minute.",
+   "result": "PASS"
+  }
+ },
+ "limitations": [
+  "The board was designed around a bought-in Quectel EC25 module; the AI did not design the modem chip",
+  "Two of the twelve findings (no test points, no recovery) followed the spec's own instructions; parts-list errors and four open items fall outside the twelve",
+  "Only one of two boards works; its module was hand-soldered; voice calls fall back to 3G with VoLTE off; no compliance testing reported",
+  "The design review was done with Claude Code (an Anthropic tool)",
+  "Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found"
+ ],
+ "independence_note": "Esuna Labs' RealPCB benchmark (Tier 2) independently hosts the board as a task; RuntimeWire reported the founder's account."
+}

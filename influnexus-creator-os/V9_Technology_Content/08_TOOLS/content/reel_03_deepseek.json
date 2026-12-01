@@ -1,0 +1,522 @@
+{
+ "id": "reel_03_deepseek",
+ "kind": "reel",
+ "number": 3,
+ "version": "v3 (rewritten after re-verification; three length revisions)",
+ "topic": "India versus China through DeepSeek's engineering: the $5.6M footnote and the research gap",
+ "event_date": "DeepSeek-V3 report 27 Dec 2024; IndiaAI GPU update 17 Feb 2026; ThePrint subsidy report 20 Oct 2026; China R&D communique 16 Oct 2026",
+ "series": "The Global Tech Race",
+ "cover_text": "DeepSeek's $5.6M had a footnote",
+ "rate_wpm": 145,
+ "clean": "DeepSeek's $5.6 million AI had a footnote. It covered only the final training run. Liang Wenfeng's young team trained it on export-restricted chips. Their trick: of 671 billion parameters, only 37 billion switch on per token. India now offers 38,000 cheap government GPUs. Yet researchers and students got 0.8% of its compute subsidy. Relative to GDP, China spends over triple India on research. Cheap AI sits on expensive research. Fund researchers, and India could build its own DeepSeek. I track that race by the numbers.",
+ "annotated": "[Investigative] DeepSeek's $5.6 million AI had a footnote. [Brief pause] It covered only the final training run. [Authoritative] Liang Wenfeng's young team trained it on export-restricted chips. [Slow down] Their trick: of 671 billion parameters, only 37 billion switch on per token. [Increase energy] India now offers 38,000 cheap government GPUs. [Surprised] Yet researchers and students got 0.8% of its compute subsidy. [Serious] Relative to GDP, China spends over triple India on research. [Emphasize] Cheap AI sits on expensive research. [Inspired] Fund researchers, and India could build its own DeepSeek. [Hold eye contact] I track that race by the numbers.",
+ "topic_scores": {
+  "Timeliness": [
+   7,
+   "DeepSeek keeps releasing (V4.1 in Sep 2026) and India's GPU uptake data is from Oct 2026."
+  ],
+  "Audience relevance": [
+   9,
+   "India-China competition and AI costs matter to the creator's core Indian and global audience."
+  ],
+  "Novelty": [
+   7,
+   "The $5.6M figure is famous; the footnote plus the 0.8% subsidy finding is the fresh angle."
+  ],
+  "Emotional potential": [
+   8,
+   "National pride and ambition, handled without nationalism, create real engagement."
+  ],
+  "Curiosity potential": [
+   8,
+   "'The famous number had a footnote' invites viewers to find out what was hidden."
+  ],
+  "Human ambition": [
+   8,
+   "A young local team beating expectations, and India's ambition to build its own model."
+  ],
+  "Technical depth": [
+   8,
+   "Mixture of experts with 671B total versus 37B active parameters is explained in one line."
+  ],
+  "Numerical evidence": [
+   10,
+   "Every number (5.576M, 671B, 37B, 38,000, 0.8%, 3.15x) is dated and sourced."
+  ],
+  "Source credibility": [
+   8,
+   "DeepSeek's own technical report, PIB, NBS and ThePrint; India's 0.84% rests on secondary copies of DST data."
+  ],
+  "Shareability": [
+   9,
+   "A myth-busting comparison Indians and tech viewers will forward and debate."
+  ],
+  "Visual storytelling potential": [
+   7,
+   "Report footnote screenshot, a parameter graphic and a split-screen India-China scoreboard."
+  ],
+  "Follower conversion potential": [
+   9,
+   "'I track that race by the numbers' is a clear, recurring franchise."
+  ],
+  "Creator positioning": [
+   9,
+   "Evidence-first India-China analysis, without slogans, is central to the creator's positioning."
+  ]
+ },
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "DeepSeek's $5.6 million AI had a footnote.",
+   "scores": [
+    9,
+    8,
+    9,
+    9,
+    8,
+    7,
+    9,
+    10
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "Of 671 billion parameters, DeepSeek wakes only 37 billion at a time.",
+   "scores": [
+    7,
+    7,
+    9,
+    8,
+    7,
+    4,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "DeepSeek's own report: $5.576 million, final run only, research excluded.",
+   "scores": [
+    7,
+    6,
+    10,
+    8,
+    6,
+    5,
+    6,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "Build a top AI model on chips your country can no longer buy.",
+   "scores": [
+    8,
+    8,
+    8,
+    8,
+    7,
+    6,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Contradiction",
+   "text": "India has thousands of AI chips sitting cheap. Researchers barely got any of the subsidy.",
+   "scores": [
+    8,
+    7,
+    9,
+    8,
+    8,
+    8,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "A young Chinese team trained a frontier-class model on 2,048 restricted chips.",
+   "scores": [
+    7,
+    7,
+    8,
+    7,
+    6,
+    6,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Societal consequence",
+   "text": "The country that funds research, not chips, may build the next DeepSeek.",
+   "scores": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Human ambition",
+   "text": "India wants its own DeepSeek. Here's what it's actually missing.",
+   "scores": [
+    8,
+    9,
+    8,
+    8,
+    6,
+    8,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "The trick behind DeepSeek: most of the model stays asleep.",
+   "scores": [
+    8,
+    8,
+    8,
+    8,
+    7,
+    5,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Historical comparison",
+   "text": "In 2023, India spent 0.84% of GDP on research. China spent 2.65%.",
+   "scores": [
+    6,
+    6,
+    7,
+    6,
+    5,
+    6,
+    6,
+    8
+   ],
+   "rejected": "India's 0.84% is fiscal 2023-24 from a revised series seen only in secondary copies; 'In 2023' overstates the match"
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "India's problem isn't AI chips anymore.",
+   "scores": [
+    8,
+    9,
+    7,
+    9,
+    8,
+    7,
+    9,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "Everyone said DeepSeek cost $5.6 million. Its own report says otherwise.",
+   "scores": [
+    8,
+    8,
+    9,
+    8,
+    7,
+    6,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "DeepSeek switches on only 37 billion of its 671 billion parameters per token.",
+   "scores": [
+    6,
+    6,
+    9,
+    7,
+    6,
+    4,
+    6,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "India bought the GPUs. Its researchers got 0.8% of the subsidy.",
+   "scores": [
+    8,
+    8,
+    9,
+    8,
+    8,
+    8,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "If India funds researchers, its own DeepSeek could follow.",
+   "scores": [
+    6,
+    8,
+    7,
+    6,
+    5,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Top acceptable hook (69/80): fully defensible (DeepSeek's report itself carries the caveat), instantly clear, and it promises a reveal that the script delivers twice (the footnote, then India's real gap).",
+ "performance": {
+  "opening_expression": "Raised eyebrow, a little conspiratorial, like pointing at fine print.",
+  "opening_energy": "Medium, investigative.",
+  "emotional_progression": "Intrigue (footnote) → respect (the engineering) → hope (India's GPUs) → surprise (0.8%) → seriousness (research gap) → constructive resolve.",
+  "emphasis": [
+   "footnote",
+   "final training run",
+   "export-restricted",
+   "37 billion",
+   "38,000",
+   "0.8%",
+   "over triple",
+   "expensive research"
+  ],
+  "pauses": [
+   "after 'had a footnote'",
+   "after '0.8% of its compute subsidy'",
+   "before the final line"
+  ],
+  "pace": "About 145 wpm; slow on the parameter numbers and on 'Cheap AI sits on expensive research.'",
+  "eye_contact": "On lens; look aside briefly as if reading the report on 'It covered only the final training run', back for the verdict.",
+  "closing_expression": "Confident, warm.",
+  "closing_delivery": "Measured, constructive, no national rhetoric."
+ },
+ "instagram": "DeepSeek's famous $5.6M covered only its final training run, not the research behind it. India now offers 38,000+ cheap government GPUs, yet researchers and students got just 0.8% of the compute subsidy. Relative to GDP, China spends over three times as much on R&D. Cheap AI sits on expensive research.",
+ "linkedin": "DeepSeek-V3's widely quoted $5.576M is, in DeepSeek's own words, the cost of the official training run only, 2.788M H800 GPU hours at an assumed $2/hour, excluding prior research and ablations. The efficiency is real: a mixture-of-experts design activates 37B of 671B parameters per token. For India the lesson is not chips. IndiaAI has made 38,000+ GPUs available at ₹65/hour, but ThePrint reports researchers, students and fellows received about 0.8% of the compute subsidy so far. And China's R&D intensity (2.65% of GDP in 2023) is over three times India's (0.84% in FY2023-24). Compute is necessary; funded research teams are what turn it into a DeepSeek.",
+ "hashtags": [
+  "#DeepSeek",
+  "#IndiaAI",
+  "#AIResearch",
+  "#TechRace"
+ ],
+ "claims": [
+  {
+   "script_text": "DeepSeek's $5.6 million AI had a footnote. It covered only the final training run.",
+   "evidence": [
+    "e4",
+    "e5"
+   ],
+   "classification": "company-reported (technical report)"
+  },
+  {
+   "script_text": "Liang Wenfeng's young team trained it on export-restricted chips.",
+   "evidence": [
+    "e10",
+    "e11",
+    "e6",
+    "e7"
+   ],
+   "classification": "verified fact / founder's own account"
+  },
+  {
+   "script_text": "Their trick: of 671 billion parameters, only 37 billion switch on per token.",
+   "evidence": [
+    "e1",
+    "e2"
+   ],
+   "classification": "verified technical fact (published report)"
+  },
+  {
+   "script_text": "India now offers 38,000 cheap government GPUs.",
+   "evidence": [
+    "e21"
+   ],
+   "classification": "government-reported deployment"
+  },
+  {
+   "script_text": "Yet researchers and students got 0.8% of its compute subsidy.",
+   "evidence": [
+    "e22"
+   ],
+   "classification": "independent reporting"
+  },
+  {
+   "script_text": "Relative to GDP, China spends over triple India on research.",
+   "evidence": [
+    "e24",
+    "e25",
+    "e26"
+   ],
+   "classification": "official statistics (India's figure via secondary copies)"
+  }
+ ],
+ "rules": {
+  "1": {
+   "passages": [
+    "DeepSeek's $5.6 million AI had a footnote."
+   ],
+   "why": "Undercuts one of the most repeated AI numbers in its first line, an immediate pattern break.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "DeepSeek's $5.6 million AI had a footnote. It covered only the final training run."
+   ],
+   "why": "Bold but defensible: DeepSeek's own report states the exclusion.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "It covered only the final training run."
+   ],
+   "why": "Authority is DeepSeek's own technical report, the primary document behind the famous figure.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "Their trick: of 671 billion parameters, only 37 billion switch on per token.",
+    "Yet researchers and students got 0.8% of its compute subsidy."
+   ],
+   "why": "Specific numbers drive each beat: model size, active share, GPU count, subsidy share, R&D ratio.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "DeepSeek's $5.6 million AI had a footnote."
+   ],
+   "why": "What was the footnote, and what does it mean for India? Both answered later.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "Liang Wenfeng's young team trained it on export-restricted chips."
+   ],
+   "why": "A named founder and his team are the protagonists; India's mission is the counterpart.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "Liang Wenfeng's young team trained it on export-restricted chips.",
+    "Fund researchers, and India could build its own DeepSeek."
+   ],
+   "why": "Two ambitions: building top AI despite restrictions, and India building its own.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "trained it on export-restricted chips"
+   ],
+   "why": "The difficulty is concrete: limited access to the best chips forced engineering efficiency.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "Relative to GDP, China spends over triple India on research."
+   ],
+   "why": "Stakes: the research gap decides whether India can produce its own frontier lab.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "Their trick: of 671 billion parameters, only 37 billion switch on per token."
+   ],
+   "why": "Explains the mixture-of-experts design (only a fraction of parameters active per token) in one accurate, accessible sentence.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "Yet researchers and students got 0.8% of its compute subsidy."
+   ],
+   "why": "The surprise: India's bottleneck is not chips but who gets to use them.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "Their trick: of 671 billion parameters, only 37 billion switch on per token.",
+    "India now offers 38,000 cheap government GPUs."
+   ],
+   "why": "Verified achievements on both sides, each from primary documents.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "Fund researchers, and India could build its own DeepSeek."
+   ],
+   "why": "A conditional, measurable milestone (research funding and subsidy reaching researchers), with no invented date.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "Cheap AI sits on expensive research."
+   ],
+   "why": "Resolves the footnote: the cheap headline sat on uncounted research, which is exactly India's gap.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "I track that race by the numbers."
+   ],
+   "why": "The follow reason comes from the story's method: sourced numbers, not slogans.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "The angle joins DeepSeek's footnote to India's subsidy data (\"Yet researchers and students got 0.8% of its compute subsidy.\"), a combination absent from standard coverage.",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "The footnote opens a loop, the mechanism sustains it, India's GPUs raise hope, the 0.8% line twists it, and \"Cheap AI sits on expensive research.\" closes it.",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "All evidence (report, PIB, ThePrint, NBS) precedes the conditional \"Fund researchers, and India could build its own DeepSeek.\"",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The hook's footnote is resolved by \"Cheap AI sits on expensive research.\" which explains why the famous number was misleading.",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "\"I track that race by the numbers.\" builds a recurring franchise around evidence-based India-China comparison.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Short sentences, one analogy-free but clear mechanism line, natural number phrasing, estimated about 44 seconds at 145 words per minute.",
+   "result": "PASS"
+  }
+ },
+ "limitations": [
+  "$5.576M is DeepSeek's notional rental cost of the final run; total costs are unpublished (SemiAnalysis estimates are estimates)",
+  "'Young team' rests on Liang's own July 2024 interview",
+  "India's 0.84% (FY2023-24) comes from secondary copies of DST data (the DST PDF returned 404); it is a revised series, not comparable with the older 0.64%",
+  "0.8% is ThePrint's report of subsidy disbursed so far (Oct 2026)",
+  "stats.gov.cn and WIPO primary pages were blocked; Chinese figures come via official-press copies"
+ ],
+ "independence_note": "ThePrint, Korea Times, Nature (peer review of R1) and SemiAnalysis are independent of DeepSeek and the Indian government; DeepSeek's cost figure is its own."
+}
