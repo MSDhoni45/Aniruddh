@@ -1,0 +1,167 @@
+{
+ "window": {
+  "start_utc": "2026-12-01T07:22:08Z",
+  "end_utc": "2026-12-02T07:22:08Z"
+ },
+ "stories": {
+  "reel_1": {
+   "published_at": "2026-12-01T17:00:00Z",
+   "timestamp_source": "Google blog datePublished meta (blog.google CellGemma page)",
+   "inside_window": true,
+   "development": "original publication on 1 Dec 2026 (primary source); not recycled coverage",
+   "traction": {
+    "hacker_news": [
+     {
+      "points": 245,
+      "comments": 71,
+      "posted_utc": "2026-12-01T17:06:27Z",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://news.ycombinator.com/item?id=50717614"
+     },
+     {
+      "points": 96,
+      "comments": 16,
+      "posted_utc": "2026-12-02T08:41:23Z",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://news.ycombinator.com/item?id=50726701"
+     }
+    ],
+    "reddit": "UNKNOWN (not retrieved: the request was denied by this environment's permission policy)",
+    "x": "UNKNOWN (not retrieved; engagement counts are not readable from this environment)",
+    "retrieved_utc": "2026-12-02T10:1x (hn.algolia.com public API)",
+    "note": "Media coverage is not social traction and is not counted here."
+   }
+  },
+  "reel_2": {
+   "published_at": "2026-12-01T18:01:30Z",
+   "timestamp_source": "BloombergNEF press-release page publish-time meta",
+   "inside_window": true,
+   "development": "original publication on 1 Dec 2026 (primary source); not recycled coverage",
+   "traction": {
+    "hacker_news": "no Hacker News submission found (search 30 Nov-2 Dec)",
+    "reddit": "UNKNOWN (not retrieved: the request was denied by this environment's permission policy)",
+    "x": "UNKNOWN (not retrieved; engagement counts are not readable from this environment)",
+    "retrieved_utc": "2026-12-02T10:1x (hn.algolia.com public API)",
+    "note": "Media coverage is not social traction and is not counted here."
+   }
+  },
+  "reel_3": {
+   "published_at": "2026-12-01T08:00:00Z",
+   "timestamp_source": "AWS What's New postDateTime",
+   "inside_window": true,
+   "development": "original publication on 1 Dec 2026 (primary source); not recycled coverage",
+   "traction": {
+    "hacker_news": [
+     {
+      "points": 4,
+      "comments": 1,
+      "posted_utc": "2026-12-01T18:21:08Z",
+      "title": "AWS Greenlight creates proven rules and boundaries that agents can't work around",
+      "url": "https://news.ycombinator.com/item?id=50718823"
+     }
+    ],
+    "reddit": "UNKNOWN (not retrieved: the request was denied by this environment's permission policy)",
+    "x": "UNKNOWN (not retrieved; engagement counts are not readable from this environment)",
+    "retrieved_utc": "2026-12-02T10:1x (hn.algolia.com public API)",
+    "note": "Media coverage is not social traction and is not counted here."
+   }
+  },
+  "reel_4": {
+   "published_at": "2026-12-01T20:00:48Z",
+   "timestamp_source": "NASA Science article publish-time meta",
+   "inside_window": true,
+   "development": "original publication on 1 Dec 2026 (primary source); not recycled coverage",
+   "traction": {
+    "hacker_news": "no Hacker News submission found (search 30 Nov-2 Dec)",
+    "reddit": "UNKNOWN (not retrieved: the request was denied by this environment's permission policy)",
+    "x": "UNKNOWN (not retrieved; engagement counts are not readable from this environment)",
+    "retrieved_utc": "2026-12-02T10:1x (hn.algolia.com public API)",
+    "note": "Media coverage is not social traction and is not counted here."
+   }
+  },
+  "reel_5": {
+   "published_at": "2026-12-01T17:45:05Z",
+   "timestamp_source": "About Amazon datePublished meta",
+   "inside_window": true,
+   "development": "original publication on 1 Dec 2026 (primary source); not recycled coverage",
+   "traction": {
+    "hacker_news": [
+     {
+      "points": 1484,
+      "comments": 595,
+      "posted_utc": "2026-12-01T17:52:30Z",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://news.ycombinator.com/item?id=50718402"
+     },
+     {
+      "points": 80,
+      "comments": 2,
+      "posted_utc": "2026-12-01T17:55:56Z",
+      "title": "Amazon Ergo",
+      "url": "https://news.ycombinator.com/item?id=50718454"
+     },
+     {
+      "points": 26,
+      "comments": 2,
+      "posted_utc": "2026-12-01T17:55:18Z",
+      "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+      "url": "https://news.ycombinator.com/item?id=50718441"
+     }
+    ],
+    "reddit": "UNKNOWN (not retrieved: the request was denied by this environment's permission policy)",
+    "x": "UNKNOWN (not retrieved; engagement counts are not readable from this environment)",
+    "retrieved_utc": "2026-12-02T10:1x (hn.algolia.com public API)",
+    "note": "Media coverage is not social traction and is not counted here."
+   }
+  },
+  "doc_1": {
+   "published_at": "2026-12-01T21:00:00Z",
+   "timestamp_source": "Space.com report datePublished (earliest verified; NVIDIA press release prints no time; NVIDIA blog 22:12:59Z)",
+   "inside_window": true,
+   "development": "original publication on 1 Dec 2026 (primary source); not recycled coverage",
+   "traction": {
+    "hacker_news": [
+     {
+      "points": 3,
+      "comments": 2,
+      "posted_utc": "2026-12-02T01:43:02Z",
+      "title": "Nvidia Launches Kyber Galaxy Space Computing Platform",
+      "url": "https://news.ycombinator.com/item?id=50723930"
+     }
+    ],
+    "reddit": "UNKNOWN (not retrieved: the request was denied by this environment's permission policy)",
+    "x": "UNKNOWN (not retrieved; engagement counts are not readable from this environment)",
+    "retrieved_utc": "2026-12-02T10:1x (hn.algolia.com public API)",
+    "note": "Media coverage is not social traction and is not counted here."
+   }
+  },
+  "doc_2": {
+   "published_at": "2026-12-01T19:01:44Z",
+   "timestamp_source": "Earliest observed appearance: Hacker News submission of the AISI post (AISI page prints no time; NCSC companion blog dated 1 Dec 12:00Z)",
+   "inside_window": true,
+   "development": "original publication on 1 Dec 2026 (primary source); not recycled coverage",
+   "traction": {
+    "hacker_news": [
+     {
+      "points": 5,
+      "comments": 2,
+      "posted_utc": "2026-12-01T19:01:44Z",
+      "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+      "url": "https://news.ycombinator.com/item?id=50719395"
+     },
+     {
+      "points": 5,
+      "comments": 2,
+      "posted_utc": "2026-12-01T19:01:44Z",
+      "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+      "url": "https://news.ycombinator.com/item?id=50719395"
+     }
+    ],
+    "reddit": "UNKNOWN (not retrieved: the request was denied by this environment's permission policy)",
+    "x": "UNKNOWN (not retrieved; engagement counts are not readable from this environment)",
+    "retrieved_utc": "2026-12-02T10:1x (hn.algolia.com public API)",
+    "note": "Media coverage is not social traction and is not counted here."
+   }
+  }
+ }
+}

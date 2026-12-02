@@ -24,7 +24,7 @@ LinkedIn: Google DeepMind released CellGemma on 1 Dec, an open model trained on 
 
 ### 2. BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
 
-APPROVED FOR RECORDING · 92 spoken words · about 42.2 s · fresh: BloombergNEF published its 2026 Battery Price Survey on 1 Dec 2026, reporting a 5% rise to $117/kWh; InsideEVs reported it at 23:02 UTC. (2026-12-01T12:00:00Z)
+APPROVED FOR RECORDING · 92 spoken words · about 42.2 s · fresh: BloombergNEF published its 2026 Battery Price Survey on 1 Dec 2026, reporting a 5% rise to $117/kWh; InsideEVs reported it at 23:02 UTC. (2026-12-01T18:01:30Z)
 
 Cover: **Batteries got MORE expensive?**
 
@@ -52,7 +52,7 @@ LinkedIn: AWS announced Greenlight in preview on 1 Dec: rules for AI agents are 
 
 ### 4. NASA's BridgeRNA: an open biology AI trained partly on space-biology data
 
-APPROVED FOR RECORDING · 96 spoken words · about 43.2 s · fresh: NASA released BridgeRNA, an open-source gene-expression foundation model, with its Hugging Face model card on 1 Dec 2026. (2026-12-01T15:00:00Z)
+APPROVED FOR RECORDING · 96 spoken words · about 43.2 s · fresh: NASA released BridgeRNA, an open-source gene-expression foundation model, with its Hugging Face model card on 1 Dec 2026. (2026-12-01T20:00:48Z)
 
 Cover: **NASA's AI learned biology from space**
 
@@ -66,7 +66,7 @@ LinkedIn: NASA released BridgeRNA on 1 Dec, an open-source gene-expression found
 
 ### 5. Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
 
-APPROVED FOR RECORDING · 92 spoken words · about 41.8 s · fresh: Amazon released the open-weights model Ergo and unveiled the Trainium3SR SRAM decode chip on 1 Dec 2026; Wired and The Register reported it. (2026-12-01T17:45:00Z)
+APPROVED FOR RECORDING · 92 spoken words · about 41.8 s · fresh: Amazon released the open-weights model Ergo and unveiled the Trainium3SR SRAM decode chip on 1 Dec 2026; Wired and The Register reported it. (2026-12-01T17:45:05Z)
 
 Cover: **Amazon's AI chip skipped HBM**
 

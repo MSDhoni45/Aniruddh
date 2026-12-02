@@ -48,5 +48,7 @@
   }
  ],
  "candidate_pool_size": 31,
+ "traction_file": "research/traction_and_timestamps.json",
+ "traction_note": "Observed public traction (Hacker News, 2 Dec): Amazon Ergo 1,484 points / 595 comments; CellGemma 245 / 71; others under 10 or none. Reddit and X engagement UNKNOWN. Ergo is ranked fifth despite the most traction because its numbers are Amazon's own and its audience is developers; traction is evidence of interest, not a ranking rule.",
  "notes": "Candidate pools: research/candidates_A.json and candidates_B.json. Scores are editorial judgements, not predictions."
 }
