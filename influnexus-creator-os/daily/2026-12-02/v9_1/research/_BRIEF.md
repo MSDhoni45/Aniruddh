@@ -1,6 +1,6 @@
 # Research brief — daily V9.1 run, 2 Dec 2026 (IST)
 
-Research window (hard freshness gate): 2026-12-01T07:22Z → 2026-12-02T07:22Z (12:52 IST 1 Dec → 12:52 IST 2 Dec).
+Research window (hard freshness gate): 2026-12-01T10:08Z → 2026-12-02T10:08Z (15:38 IST 1 Dec → 15:38 IST 2 Dec). Run 2026-12-02-scheduled-153816.
 A daily reel must be anchored to a MATERIAL, VERIFIED development published inside this window (announcement, launch,
 new paper, new data, new independent reporting of a new fact). Background facts may be older but must be labelled
 background. A documentary needs a current editorial reason (an in-window development) but may use history.
