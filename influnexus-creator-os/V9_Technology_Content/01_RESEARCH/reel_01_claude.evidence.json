@@ -222,5 +222,19 @@
   "independent_verification": "The Hacker News (e10) reports the HAWK team withdrew the scheme the day after disclosure (not checked at source).",
   "limitations": "Background only, not part of the 30 Nov story. The month (July) comes from THN; the page date was not extracted.",
   "confidence": "MEDIUM"
+ },
+ {
+  "id": "e17",
+  "claim": "CIRG: Anthropic said it found no improvement in classical attacks on mainstream lattice systems or in quantum attacks on unstructured lattices; CIRG calls this meaningful evidence for unstructured-lattice security. CIRG recommends continuing the PQC transition, the highest security level, hybrids and agile systems so schemes can be replaced quickly.",
+  "source": "Cryptography Incident Review Group, 'Initial Assessment of Anthropic’s Findings on Lattice Cryptography'",
+  "date": "2026-11-30",
+  "url": "https://cirg.org/statements/1/",
+  "tier": 1,
+  "category": "verified achievement",
+  "exact_quote": "By contrast, Anthropic said it found no improvement in classical (non-quantum) attacks on any mainstream lattice cryptosystems of either flavor, or in quantum attacks on the unstructured ones. Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices. We view this as meaningful evidence in support of the post-quantum security of mainstream unstructured-lattice systems. [...] This asymptotic improvement comes from exploiting the kind of algebraic structure used in these standards. [...] We recommend that those adopting the current NIST standards choose the highest security level each application can support. We also encourage hybrids that combine schemes based on different mathematical foundations, and we recommend designing agile systems so that individual schemes can be replaced quickly if the need arises.",
+  "access": "opened (curl, 2 Dec 2026)",
+  "independent_verification": "CIRG is the independent expert panel (e5); the no-improvement finding is Anthropic's own, which CIRG reports and assesses.",
+  "limitations": "'No improvement on unstructured lattices' is Anthropic's claim as relayed by CIRG, not an independent proof. Initial assessment.",
+  "confidence": "HIGH"
  }
 ]

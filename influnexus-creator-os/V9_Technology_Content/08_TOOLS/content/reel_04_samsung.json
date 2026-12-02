@@ -2,14 +2,14 @@
  "id": "reel_04_samsung",
  "kind": "reel",
  "number": 4,
- "version": "v4 (rebuilt on primary sources: Samsung's published plan; reported demo and the secondary-only 99.99% quote removed)",
+ "version": "v4 (rebuilt on primary sources: Samsung's published plan; reported demo and the secondary-only 99.99% quote removed) → v5 (2 Dec 2026 audit corrections: unsupported 'its 2030 plan looks realistic' narrowed to 'a big obstacle ... falls away'; first-person close turned into a viewer takeaway; rate set to the 148 wpm given in the pace guidance)",
  "topic": "Samsung's humanoid factory plan and the reliability bar it must clear",
  "event_date": "Samsung AI-Driven Factories strategy 1 Mar 2026; humanoid development leadership named 24 Nov 2026",
  "series": "The Next Engineering Challenge",
  "cover_text": "99% is a FAIL for factory robots",
- "rate_wpm": 140,
- "clean": "Ninety-nine percent sounds perfect. On a factory line, it's failure. Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030. But a factory job is a chain of steps. At 99% per step, a hundred-step job finishes cleanly only about 37% of the time. At 99.99%, it finishes about 99% of the time. If Samsung's humanoids reach that, its 2030 plan looks realistic. A demo proves it once; factories need it every time. When Samsung shows its humanoid, I'll ask its success rate.",
- "annotated": "[Controlled intensity] Ninety-nine percent sounds perfect. [Brief pause] On a factory line, it's failure. [Authoritative] Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030. [Investigative] But a factory job is a chain of steps. [Slow down] At 99% per step, a hundred-step job finishes cleanly only about 37% of the time. [Emphasize] At 99.99%, it finishes about 99% of the time. [Inspired] If Samsung's humanoids reach that, its 2030 plan looks realistic. [Serious] A demo proves it once; factories need it every time. [Hold eye contact] When Samsung shows its humanoid, I'll ask its success rate.",
+ "rate_wpm": 148,
+ "clean": "Ninety-nine percent sounds perfect. On a factory line, it's failure. Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030. A factory job is a chain of steps. At 99% per step, a hundred-step job finishes cleanly only about 37% of the time. At 99.99%, it finishes about 99% of the time. If Samsung's humanoids reach that, a big obstacle to its 2030 plan falls away. A demo proves it once; factories need it every time. Ask any humanoid demo for its success rate.",
+ "annotated": "[Controlled intensity] Ninety-nine percent sounds perfect. On a factory line, it's failure. [Authoritative] Samsung plans humanoids on its production lines, aiming for AI-driven factories by 2030. [Investigative] A factory job is a chain of steps. [Slow down] At 99% per step, a hundred-step job finishes cleanly only about 37% of the time. [Emphasize] At 99.99%, it finishes about 99% of the time. [Inspired] If Samsung's humanoids reach that, a big obstacle to its 2030 plan falls away. [Serious] A demo proves it once; factories need it every time. [Hold eye contact] Ask any humanoid demo for its success rate.",
  "topic_scores": {
   "Timeliness": [
    9,
@@ -308,14 +308,14 @@
    "ten thousand"
   ],
   "pauses": [
-   "after 'sounds perfect'",
-   "after the 37% line",
-   "before 'A demo proves it once'"
+   "after 'sounds perfect' (natural sentence break)",
+   "after 'about 37% of the time'",
+   "before the final line"
   ],
   "pace": "About 148 wpm; slow and clear on the numbers (99 percent, 37 percent, 99.99 percent).",
   "eye_contact": "On lens throughout; count steps on fingers during the chain line; hold the lens for the last line.",
   "closing_expression": "Composed, slightly raised brow.",
-  "closing_delivery": "Firm and level; a promise to check, not a sales line."
+  "closing_delivery": "Direct and practical: a question handed to the viewer, not a slogan."
  },
  "instagram": "99% sounds great. For a robot doing a 100-step job, it means finishing cleanly only about 37% of the time. Samsung plans humanoids on its production lines and AI-driven factories by 2030. The number that matters when it shows its humanoid: the success rate.",
  "linkedin": "Reliability compounds. At 99% success per action, a 100-action workflow completes on the first attempt only about 37% of the time; at 99.99%, about 99%. Samsung has published a strategy to make its manufacturing AI-driven by 2030 and to progressively introduce humanoid and task-specific robots across its production lines. For operations leaders evaluating humanoids, the question is not whether a robot can do a task in a demo, but its per-task success rate, mean time between failures and intervention count over thousands of cycles.",
@@ -355,7 +355,7 @@
    "event_date": "2025-11-01"
   },
   {
-   "script_text": "If Samsung's humanoids reach that, its 2030 plan looks realistic.",
+   "script_text": "If Samsung's humanoids reach that, a big obstacle to its 2030 plan falls away.",
    "evidence": [
     "n8",
     "e18"
@@ -419,7 +419,7 @@
   },
   "8": {
    "passages": [
-    "But a factory job is a chain of steps.",
+    "A factory job is a chain of steps.",
     "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time."
    ],
    "why": "The real difficulty: a job is many steps, and small per-step error rates multiply.",
@@ -427,15 +427,15 @@
   },
   "9": {
    "passages": [
-    "If Samsung's humanoids reach that, its 2030 plan looks realistic.",
+    "If Samsung's humanoids reach that, a big obstacle to its 2030 plan falls away.",
     "A demo proves it once; factories need it every time."
    ],
-   "why": "Stakes: below the reliability bar a humanoid stays a demo; above it, the 2030 plan becomes realistic.",
+   "why": "Stakes: below the reliability bar a humanoid stays a demo; reaching it removes one big obstacle to the 2030 plan, not every obstacle.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "But a factory job is a chain of steps.",
+    "A factory job is a chain of steps.",
     "At 99% per step, a hundred-step job finishes cleanly only about 37% of the time.",
     "At 99.99%, it finishes about 99% of the time."
    ],
@@ -459,23 +459,24 @@
   },
   "13": {
    "passages": [
-    "If Samsung's humanoids reach that, its 2030 plan looks realistic."
+    "If Samsung's humanoids reach that, a big obstacle to its 2030 plan falls away."
    ],
-   "why": "Conditional, evidence-based milestone: reaching the reliability that makes the published 2030 plan realistic.",
+   "why": "Conditional, evidence-based milestone: reaching factory-grade reliability removes one obstacle to the published 2030 plan; no date or certainty implied.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "A demo proves it once; factories need it every time."
+    "A demo proves it once; factories need it every time.",
+    "Ask any humanoid demo for its success rate."
    ],
    "why": "Resolves the opening: 99 percent is failure because factories need success every time, not once.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "When Samsung shows its humanoid, I'll ask its success rate."
+    "Ask any humanoid demo for its success rate."
    ],
-   "why": "The follow reason is concrete and story-born: the creator will ask Samsung for its success rate.",
+   "why": "Earns the follow with a question viewers can put to any humanoid demo, the evidence-first habit this series is built on.",
    "result": "PASS"
   }
  },
@@ -485,11 +486,11 @@
    "result": "PASS"
   },
   "2": {
-   "evidence": "The paradox opens the loop, \"But a factory job is a chain of steps.\" explains it, the 99.99 percent line raises the bar, and the closing lines resolve it.",
+   "evidence": "The paradox opens the loop, \"A factory job is a chain of steps.\" explains it, the 99.99 percent line raises the bar, and the closing lines resolve it.",
    "result": "PASS"
   },
   "3": {
-   "evidence": "Samsung's published plan and the arithmetic come before the conditional \"If Samsung's humanoids reach that, its 2030 plan looks realistic.\"",
+   "evidence": "Samsung's published plan and the arithmetic come before the conditional \"If Samsung's humanoids reach that, a big obstacle to its 2030 plan falls away.\"",
    "result": "PASS"
   },
   "4": {
@@ -497,11 +498,11 @@
    "result": "PASS"
   },
   "5": {
-   "evidence": "\"When Samsung shows its humanoid, I'll ask its success rate.\" gives viewers a concrete reason to return for an independent check.",
+   "evidence": "\"Ask any humanoid demo for its success rate.\" gives viewers a concrete test to apply to every humanoid video, a reason to return to this series for the next check.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Nine short sentences, one clear mechanism, numbers spoken naturally; 95 spoken words, estimated 43.5 seconds at 140 words per minute.",
+   "evidence": "Nine short sentences, one clear mechanism, numbers spoken naturally; 96 spoken words, estimated under 43 seconds at 148 words per minute.",
    "result": "PASS"
   }
  },
@@ -509,7 +510,8 @@
   "Samsung has not confirmed the reported 26 Nov board demonstration or a CES 2027 humanoid reveal; both are left out of the script",
   "The 99.99% figure attributed to Samsung's robot lab head appears only in news reports of his talk (Samsung's own pages confirm the session, not the wording); left out",
   "The 37% and 99% figures assume independent steps (a simplification)",
-  "No Samsung humanoid success rate, specification or price has been published"
+  "No Samsung humanoid success rate, specification or price has been published",
+  "'A big obstacle ... falls away' is an editorial judgement: the 2030 plan also depends on cost, speed, agentic AI and other robots, and no source ties it to a single reliability number"
  ],
  "independence_note": "All opened reporting is Tier 2 (TNW, Korea Times, Money Today, Herald, TechRepublic, Engadget); Samsung's own newsroom covers only its 2030 factory plan and the Rainbow Robotics stake.",
  "future": {
@@ -527,6 +529,24 @@
   {
    "sentence": 5,
    "type": "surprising number"
+  }
+ ],
+ "revision_log": [
+  {
+   "weakness": "Audit 2 Dec 2026: 'If Samsung's humanoids reach that, its 2030 plan looks realistic.' is an unsupported leap (the plan also covers agentic AI, logistics robots, cost and speed)",
+   "change": "Now 'If Samsung's humanoids reach that, a big obstacle to its 2030 plan falls away.'; the limitation is stated"
+  },
+  {
+   "weakness": "First-person close 'When Samsung shows its humanoid, I'll ask its success rate.'",
+   "change": "Now a viewer takeaway: 'Ask any humanoid demo for its success rate.'"
+  },
+  {
+   "weakness": "Length after the correction",
+   "change": "'But' dropped from the chain-of-steps line, the opening [Brief pause] cue removed (the sentence break remains), rate_wpm 148 as stated in the pace guidance"
+  },
+  {
+   "weakness": "Audit note: the reel does not use the reported 26 Nov board demo or the CES plan",
+   "change": "Left out deliberately: Samsung has not confirmed either (single unnamed source); recorded in limitations"
   }
  ]
 }

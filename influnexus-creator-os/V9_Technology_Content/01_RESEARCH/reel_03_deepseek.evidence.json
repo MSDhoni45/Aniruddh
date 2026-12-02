@@ -362,5 +362,47 @@
   "independent_verification": "Inputs from two independent publishers (NBS; DST via Tribune/Policy Edge)",
   "limitations": "Periods overlap by 9 months (calendar vs fiscal year); different national survey methods.",
   "confidence": "MEDIUM"
+ },
+ {
+  "id": "e27",
+  "claim": "PIB (Feb 2026): under the IndiaAI Mission the existing 38,000+ high-end GPUs have been made available at ₹65 per hour; the minister announced 20,000 more in the coming weeks, an expansion from 38,000 to more than 58,000.",
+  "source": "Press Information Bureau, Government of India (PRID 2229397)",
+  "date": "2026-02-17",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+  "tier": 1,
+  "category": "official statistic",
+  "exact_quote": "Under the Mission, the existing 38,000 plus high-end GPUs have been made available at ₹ 65 per hour , lowering compute barriers for startups, researchers, students and public institutions. [...] announced that India will expand its compute capacity beyond the existing 38,000 Graphics Processing Units (GPUs), with an additional 20,000 GPUs to be added in the coming weeks. [...] The expansion from 38,000 to more than 58,000 GPUs strengthens that foundation",
+  "access": "opened (curl, 2 Dec 2026)",
+  "independent_verification": "ThePrint (e28) describes how the GPUs are owned and subsidised.",
+  "limitations": "February 2026 figure; the release does not say who owns the GPUs.",
+  "confidence": "HIGH"
+ },
+ {
+  "id": "e28",
+  "claim": "ThePrint (Oct 2026): the IndiaAI Mission does not own GPUs; empanelled private cloud companies bought the hardware and the mission pays part of the bill when an approved user rents it; GPUs are made available at subsidised rates through a public-private configuration; researchers, students and fellows received 0.8% of the subsidy.",
+  "source": "ThePrint, 'IndiaAI Mission: 9 model builders get Rs 1,058 cr of govt's compute subsidy, researchers only Rs 10 cr'",
+  "date": "2026-10-20",
+  "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+  "tier": 2,
+  "category": "verified achievement",
+  "exact_quote": "The IndiaAI Mission uses a public-private configuration to make GPUs available at subsidised rates and democratise access to high-performance computing. [...] The mission, approved in March 2024 with an outlay of Rs 10,372 crore, does not own GPUs. Empanelled private cloud companies bought the hardware, and the mission pays part of the bill when an approved user rents it. [...] Researchers, students and fellows—for whom the scheme was also meant—have received Rs 10.14 crore between them, or 0.8 percent.",
+  "access": "opened (curl, 2 Dec 2026)",
+  "independent_verification": "Independent outlet; ownership model consistent with the 15 empanelled compute providers reported elsewhere (e23).",
+  "limitations": "First curl with a short User-Agent returned 403; opened with a full browser User-Agent.",
+  "confidence": "HIGH"
+ },
+ {
+  "id": "e29",
+  "claim": "Tom's Hardware (27 Dec 2024): DeepSeek trained DeepSeek-V3 on a cluster of 2,048 Nvidia H800 GPUs in about two months (2.8 million GPU hours, per its paper); Meta used 11 times more compute for Llama 3 405B.",
+  "source": "Tom's Hardware, Anton Shilov, 'Chinese AI company says breakthroughs enabled creating a leading-edge AI model with 11X less compute'",
+  "date": "2024-12-27",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-company-says-breakthroughs-enabled-creating-a-leading-edge-ai-model-with-11x-less-compute-deepseeks-optimizations-highlight-limits-of-us-sanctions",
+  "tier": 2,
+  "category": "company-reported achievement",
+  "exact_quote": "Deepseek trained its DeepSeek-V3 Mixture-of-Experts (MoE) language model with 671 billion parameters using a cluster containing 2,048 Nvidia H800 GPUs in just two months, which means 2.8 million GPU hours, according to its paper . For comparison, it took Meta 11 times more compute power ( 30.8 million GPU hours ) to train its Llama 3 with 405 billion parameters",
+  "access": "opened (curl, 2 Dec 2026)",
+  "independent_verification": "Repeats DeepSeek's paper (e6); not an independent measurement.",
+  "limitations": "Based on DeepSeek's own figures; 'The claims haven't been fully validated yet' (same article).",
+  "confidence": "MEDIUM-HIGH"
  }
 ]

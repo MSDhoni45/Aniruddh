@@ -2,14 +2,14 @@
  "id": "reel_01_claude",
  "kind": "reel",
  "number": 1,
- "version": "v3 (rewritten after re-verification; two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)",
+ "version": "v3 (rewritten after re-verification; two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped) → v5 (2 Dec 2026 audit corrections: 'theoretical' crack, Anthropic's no-speed-up finding attributed, 2^1000 line completed, first-person close replaced by CIRG's practical advice; rate set to the 145 wpm already given in the pace guidance)",
  "topic": "Anthropic's Claude-discovered quantum attack on structured lattices behind post-quantum encryption",
  "event_date": "Anthropic papers and CIRG statement 30 Nov 2026; NIST standards finalized 13 Aug 2024",
  "series": "Beyond the AI Hype",
- "cover_text": "AI cracked quantum-safe encryption?",
- "rate_wpm": 140,
- "clean": "An AI found a crack in quantum-safe encryption. Experts say: keep using it. Anthropic says an internal Claude model discovered it, in four papers published November 30. They target the lattice maths behind new quantum-resistant standards. The attack exploits extra structure; plainer lattices are unaffected. Then independent cryptographers priced it. Even two to the power of a thousand quantum operations falls short. If the attack improves, these standards could need upgrades. For now, older encryption like RSA is the bigger quantum risk. I'll keep checking what AI breakthroughs actually break.",
- "annotated": "[Serious] An AI found a crack in quantum-safe encryption. [Brief pause] [Subtle smile] Experts say: keep using it. [Investigative] Anthropic says an internal Claude model discovered it, in four papers published November 30. They target the lattice maths behind new quantum-resistant standards. [Slow down] The attack exploits extra structure; plainer lattices are unaffected. [Authoritative] Then independent cryptographers priced it. [Emphasize] Even two to the power of a thousand quantum operations falls short. [Serious] If the attack improves, these standards could need upgrades. [Hold eye contact] For now, older encryption like RSA is the bigger quantum risk. [Subtle smile] I'll keep checking what AI breakthroughs actually break.",
+ "cover_text": "AI found a THEORETICAL crack in quantum-safe encryption",
+ "rate_wpm": 145,
+ "clean": "AI found a theoretical crack in quantum-safe encryption. Experts say: keep using it. Anthropic says an internal Claude model discovered it, in four papers published November 30. They target the lattice maths behind new quantum-resistant standards. It exploits extra structure, and Anthropic found no speed-up on plainer lattices. Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough. Older encryption like RSA remains the bigger quantum risk. If the attack improves, these standards could need upgrades. So keep switching, and build systems that can swap algorithms fast.",
+ "annotated": "[Serious] AI found a theoretical crack in quantum-safe encryption. [Brief pause] [Subtle smile] Experts say: keep using it. [Investigative] Anthropic says an internal Claude model discovered it, in four papers published November 30. They target the lattice maths behind new quantum-resistant standards. [Slow down] It exploits extra structure, and Anthropic found no speed-up on plainer lattices. [Authoritative] [Emphasize] Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough. [Hold eye contact] Older encryption like RSA remains the bigger quantum risk. [Serious] If the attack improves, these standards could need upgrades. [Confident] So keep switching, and build systems that can swap algorithms fast.",
  "topic_scores": {
   "Timeliness": [
    10,
@@ -67,11 +67,11 @@
  "hooks": [
   {
    "category": "Bold defensible claim",
-   "text": "An AI found a crack in quantum-safe encryption.",
+   "text": "AI found a theoretical crack in quantum-safe encryption.",
    "scores": [
     9,
     8,
-    8,
+    9,
     9,
     7,
     7,
@@ -247,7 +247,7 @@
   },
   {
    "category": "Hidden technical mechanism",
-   "text": "The attack works on structured lattices. Plainer lattices are untouched.",
+   "text": "The attack works on structured lattices. Anthropic found no speed-up on plainer ones.",
    "scores": [
     5,
     5,
@@ -291,32 +291,32 @@
    "rejected": null
   }
  ],
- "winner_reason": "Top acceptable hook (66/80): defensible (Anthropic's papers, and the independent panel takes the result seriously), instantly clear, and it sets up the twist 'Experts say: keep using it' and the payoff about real risk.",
+ "winner_reason": "Top acceptable hook (67/80): 'theoretical' keeps it defensible (CIRG calls the attack galactic and asymptotic; NPR says 'in theory'), it is clear in two seconds, and it sets up the twist 'Experts say: keep using it' and the practical payoff.",
  "performance": {
   "opening_expression": "Serious, slightly furrowed brow; not alarmed.",
   "opening_energy": "Medium, calm authority.",
-  "emotional_progression": "Concern → reassurance (keep using it) → investigation → relief (galactic) → clarity (real risk) → curiosity (next) → trust.",
+  "emotional_progression": "Concern → reassurance (keep using it) → investigation → relief (wouldn't be enough) → clarity (real risk) → practical resolve (keep switching).",
   "emphasis": [
-   "crack",
+   "theoretical crack",
    "keep using it",
    "internal Claude model",
-   "special structure",
-   "galactic",
+   "extra structure",
    "two to the power of a thousand",
    "RSA",
-   "actually break"
+   "keep switching",
+   "swap algorithms fast"
   ],
   "pauses": [
-   "after 'quantum computers'",
-   "after 'galactic'",
+   "after 'theoretical crack in quantum-safe encryption'",
+   "after 'wouldn't be enough'",
    "before the final line"
   ],
   "pace": "About 145 wpm; slow down on 'two to the power of a thousand'.",
   "eye_contact": "Steady on lens; brief glance down on the technical line, back up for 'galactic'.",
   "closing_expression": "Calm, slight knowing smile.",
-  "closing_delivery": "Even and warm; a promise, not a slogan."
+  "closing_delivery": "Even and warm; practical advice, not a slogan."
  },
- "instagram": "An AI found a crack in the maths behind quantum-safe encryption. Independent cryptographers say exploiting it would cost more than 2^1000 quantum operations, and that the switch to post-quantum encryption should continue. The real quantum risk is still older encryption like RSA.",
+ "instagram": "An AI found a theoretical crack in the maths behind quantum-safe encryption; Anthropic says an internal Claude model discovered it. Independent cryptographers say even 2^1000 quantum operations would fall far short of running it, and that the switch to post-quantum encryption should continue. The bigger quantum risk is still older encryption like RSA.",
  "linkedin": "On 30 November, Anthropic published four papers, which it says were discovered by an internal Claude model, describing a quantum algorithm against module-lattice problems, the structured lattices beneath ML-KEM (FIPS 203) and ML-DSA (FIPS 204). The Cryptography Incident Review Group's initial assessment calls the cost galactic: even 2^1000 quantum operations would fall far short for the smallest parameter sets. Its guidance is unchanged: continue the post-quantum transition, prefer higher security levels and hybrids, and design for crypto-agility. The signal for security leaders is about long-term confidence in structured lattices, not an emergency.",
  "hashtags": [
   "#PostQuantum",
@@ -325,6 +325,16 @@
   "#QuantumComputing"
  ],
  "claims": [
+  {
+   "script_text": "AI found a theoretical crack in quantum-safe encryption.",
+   "evidence": [
+    "e4",
+    "e9",
+    "e2"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-11-30"
+  },
   {
    "script_text": "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
    "evidence": [
@@ -346,16 +356,16 @@
    "event_date": "2026-11-30"
   },
   {
-   "script_text": "The attack exploits extra structure; plainer lattices are unaffected.",
+   "script_text": "It exploits extra structure, and Anthropic found no speed-up on plainer lattices.",
    "evidence": [
-    "e4",
-    "e13"
+    "e17",
+    "e4"
    ],
-   "classification": "research finding",
+   "classification": "company-reported result",
    "event_date": "2026-11-30"
   },
   {
-   "script_text": "Even two to the power of a thousand quantum operations falls short.",
+   "script_text": "Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough.",
    "evidence": [
     "e4",
     "e5",
@@ -374,11 +384,20 @@
    "event_date": "2026-11-30"
   },
   {
-   "script_text": "For now, older encryption like RSA is the bigger quantum risk.",
+   "script_text": "Older encryption like RSA remains the bigger quantum risk.",
    "evidence": [
-    "e7",
+    "e4",
     "e8",
-    "e11"
+    "e17"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-11-30"
+  },
+  {
+   "script_text": "So keep switching, and build systems that can swap algorithms fast.",
+   "evidence": [
+    "e17",
+    "e4"
    ],
    "classification": "research finding",
    "event_date": "2026-11-30"
@@ -387,30 +406,30 @@
  "rules": {
   "1": {
    "passages": [
-    "An AI found a crack in quantum-safe encryption."
+    "AI found a theoretical crack in quantum-safe encryption."
    ],
-   "why": "Opens on AI cracking the very encryption built to be future-proof, an immediate surprise with no introduction.",
+   "why": "Opens on AI finding a crack in the very encryption built to be future-proof, an immediate surprise, honestly labelled theoretical.",
    "result": "PASS"
   },
   "2": {
    "passages": [
-    "An AI found a crack in quantum-safe encryption."
+    "AI found a theoretical crack in quantum-safe encryption."
    ],
-   "why": "Bold yet defensible: the papers describe a real quantum algorithm against the lattice problems under the new standards.",
+   "why": "Bold yet defensible: the papers describe a real quantum algorithm, and 'theoretical' matches CIRG's galactic, asymptotic verdict.",
    "result": "PASS"
   },
   "3": {
    "passages": [
     "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
-    "Then independent cryptographers priced it."
+    "Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough."
    ],
-   "why": "Credibility comes from Anthropic's published papers (attributed) and an independent cryptography panel's assessment.",
+   "why": "Credibility comes from Anthropic's published papers (attributed) and the independent cryptography panel's cost estimate.",
    "result": "PASS"
   },
   "4": {
    "passages": [
     "Anthropic says an internal Claude model discovered it, in four papers published November 30.",
-    "Even two to the power of a thousand quantum operations falls short."
+    "Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough."
    ],
    "why": "Four papers, a dated release and two to the power of a thousand operations make the scale concrete and verified.",
    "result": "PASS"
@@ -445,31 +464,31 @@
   },
   "9": {
    "passages": [
-    "If the attack improves, these standards could need upgrades."
+    "If the attack improves, these standards could need upgrades.",
+    "Older encryption like RSA remains the bigger quantum risk."
    ],
    "why": "Stakes: if the attack improves, the standards governments and banks are adopting could need upgrades.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "The attack exploits extra structure; plainer lattices are unaffected."
+    "It exploits extra structure, and Anthropic found no speed-up on plainer lattices."
    ],
-   "why": "Explains what the attack exploits, the extra algebraic structure, and that plainer lattices are untouched.",
+   "why": "Explains what the attack exploits, the extra algebraic structure, and attributes the no-speed-up result on plainer lattices to Anthropic.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "Even two to the power of a thousand quantum operations falls short."
+    "Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough."
    ],
-   "why": "The reveal: the headline crack would need more than two to the power of a thousand quantum operations.",
+   "why": "The reveal: even two to the power of a thousand quantum operations would fall short of running the headline crack.",
    "result": "PASS"
   },
   "12": {
    "passages": [
-    "Then independent cryptographers priced it.",
-    "Even two to the power of a thousand quantum operations falls short."
+    "Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough."
    ],
-   "why": "States the verified result from the independent panel before any prediction is made.",
+   "why": "States the independent panel's verified cost estimate before any prediction is made.",
    "result": "PASS"
   },
   "13": {
@@ -481,16 +500,17 @@
   },
   "14": {
    "passages": [
-    "For now, older encryption like RSA is the bigger quantum risk."
+    "Older encryption like RSA remains the bigger quantum risk.",
+    "So keep switching, and build systems that can swap algorithms fast."
    ],
-   "why": "Resolves the opening contradiction: keep switching because older encryption like RSA is the bigger quantum risk.",
+   "why": "Resolves the opening contradiction: RSA is the bigger risk, so keep switching and build systems that can swap algorithms.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "I'll keep checking what AI breakthroughs actually break."
+    "So keep switching, and build systems that can swap algorithms fast."
    ],
-   "why": "The follow reason grows from the story: a creator who checks what AI breakthroughs actually break.",
+   "why": "Earns the follow with a usable rule from the story, what a breakthrough changes for the viewer, not a generic call.",
    "result": "PASS"
   }
  },
@@ -500,23 +520,23 @@
    "result": "PASS"
   },
   "2": {
-   "evidence": "The contradiction opens the loop, the mechanism and panel build it, \"Even two to the power of a thousand quantum operations falls short.\" turns it, and the closing lines resolve it.",
+   "evidence": "The contradiction opens the loop, the mechanism builds it, \"Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough.\" turns it, and the closing advice resolves it.",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The independent cost estimate comes before \"If the attack improves, these standards could need upgrades.\" so proof precedes prediction.",
+   "evidence": "The independent cost estimate \"Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough.\" comes before \"If the attack improves, these standards could need upgrades.\" so proof precedes prediction.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook's crack is resolved by \"For now, older encryption like RSA is the bigger quantum risk.\" which explains why experts say keep using it.",
+   "evidence": "The hook's theoretical crack is resolved by \"Older encryption like RSA remains the bigger quantum risk.\" and \"So keep switching, and build systems that can swap algorithms fast.\" which explain why experts say keep using it.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "\"I'll keep checking what AI breakthroughs actually break.\" turns this case into a recurring investigative promise.",
+   "evidence": "\"So keep switching, and build systems that can swap algorithms fast.\" hands viewers a practical rule they can apply to the next encryption scare, the recurring promise of this series.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Ten short, varied sentences; one technical term; numbers spoken naturally; about 94 spoken words, estimated 43 seconds at 140 words per minute.",
+   "evidence": "Nine short, varied sentences; one technical term; numbers spoken naturally; about 96 spoken words, estimated about 43 seconds at 145 words per minute.",
    "result": "PASS"
   }
  },
@@ -525,7 +545,9 @@
   "That a Claude model discovered the results is Anthropic's own account",
   "Not peer reviewed; the Lean build was not run in this session",
   "CIRG's assessment is labelled initial and used AI models to estimate cost",
-  "Scott Aaronson's blog (403), Al Jazeera and Reuters were not opened"
+  "Scott Aaronson's blog (403), Al Jazeera and Reuters were not opened",
+  "'No speed-up on plainer lattices' is Anthropic's own finding, which CIRG calls meaningful evidence, not a proof",
+  "The closing advice paraphrases CIRG's recommendations (continue the transition; agile systems); it is guidance, not a measured result"
  ],
  "independence_note": "CIRG (21 named cryptographers) and MIT Technology Review, WIRED, NPR and The Next Web were opened; Anthropic's own claims are attributed.",
  "future": {
@@ -543,6 +565,28 @@
   {
    "sentence": 7,
    "type": "result that challenges expectations"
+  }
+ ],
+ "revision_log": [
+  {
+   "weakness": "Audit 2 Dec 2026: the hook 'An AI found a crack in quantum-safe encryption.' oversold a galactic, asymptotic attack",
+   "change": "Hook now 'AI found a theoretical crack in quantum-safe encryption.' (CIRG 'galactic', NPR 'in theory'); 'An' dropped to keep the opening clause at 8 words"
+  },
+  {
+   "weakness": "Audit: 'The attack exploits extra structure; plainer lattices are unaffected.' stated Anthropic's own finding as fact, with an unhearable semicolon",
+   "change": "Now 'It exploits extra structure, and Anthropic found no speed-up on plainer lattices.' (CIRG quote re-opened 2 Dec, evidence e17)"
+  },
+  {
+   "weakness": "Audit: 'Even two to the power of a thousand quantum operations falls short.' left listeners asking short of what",
+   "change": "Merged with the pricing line: 'Independent cryptographers say even two to the power of a thousand quantum operations wouldn't be enough.'"
+  },
+  {
+   "weakness": "Formulaic first-person close 'I'll keep checking what AI breakthroughs actually break.'",
+   "change": "Ends on a viewer takeaway from CIRG's recommendations: 'So keep switching, and build systems that can swap algorithms fast.' (e17)"
+  },
+  {
+   "weakness": "Length after corrections exceeded 45 s at 140 wpm",
+   "change": "rate_wpm set to 145, the pace already stated in the performance guidance; RSA line tightened; 96 spoken words"
   }
  ]
 }

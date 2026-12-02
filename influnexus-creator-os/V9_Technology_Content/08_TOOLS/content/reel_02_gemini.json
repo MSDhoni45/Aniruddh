@@ -2,14 +2,14 @@
  "id": "reel_02_gemini",
  "kind": "reel",
  "number": 2,
- "version": "v3 (after two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)",
+ "version": "v3 (after two length revisions) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped) → v5 (2 Dec 2026 audit corrections: 'any solid shape' → 'any convex solid'; Lean explained; condition and answer merged; second-person close)",
  "topic": "Google's Gemini-found proof of Hadwiger's covering (illumination) conjecture in three dimensions",
  "event_date": "arXiv:2611.32334 v1 24 Nov 2026, v3 27 Nov 2026; Google Research post 30 Nov 2026",
  "series": "Beyond the AI Hype",
- "cover_text": "8 lights. 70 years. An AI found the proof?",
- "rate_wpm": 140,
- "clean": "Google's AI may have cracked a 1950s puzzle. How many lights can illuminate every point of any solid shape? Mathematicians guessed eight; the best proof needed fourteen. Google researchers say their Gemini system found a proof of eight. Two opposite lights cover everything except a thin outline. That outline splits into six pieces: six more lights. The authors say the Lean proof checker verified every step. If geometers confirm this preprint, the puzzle closes. So the answer is probably eight, pending review. Before I trust any AI breakthrough, I ask: who checked it?",
- "annotated": "[Curious] Google's AI may have cracked a 1950s puzzle. [Brief pause] How many lights can illuminate every point of any solid shape? [Emphasize] Mathematicians guessed eight; the best proof needed fourteen. [Increase energy] Google researchers say their Gemini system found a proof of eight. [Investigative] Two opposite lights cover everything except a thin outline. [Subtle smile] That outline splits into six pieces: six more lights. [Serious] The authors say the Lean proof checker verified every step. [Slow down] If geometers confirm this preprint, the puzzle closes. So the answer is probably eight, pending review. [Hold eye contact] Before I trust any AI breakthrough, I ask: who checked it?",
+ "cover_text": "8 lights. 69 years. An AI found the proof?",
+ "rate_wpm": 145,
+ "clean": "Google's AI may have cracked a 1950s puzzle. How many lights does it take to light up the whole surface of any convex solid? Mathematicians guessed eight; the best proof needed fourteen. Google researchers say their Gemini system found a proof of eight. Two opposite lights cover everything except a thin outline. That outline splits into six pieces: six more lights. The authors say a computer proof checker called Lean verified every step. If geometers confirm this preprint, the answer is eight. Before you trust any AI breakthrough, ask: who checked it?",
+ "annotated": "[Curious] Google's AI may have cracked a 1950s puzzle. [Brief pause] How many lights does it take to light up the whole surface of any convex solid? [Emphasize] Mathematicians guessed eight; the best proof needed fourteen. [Increase energy] Google researchers say their Gemini system found a proof of eight. [Investigative] Two opposite lights cover everything except a thin outline. [Subtle smile] That outline splits into six pieces: six more lights. [Serious] The authors say a computer proof checker called Lean verified every step. [Slow down] If geometers confirm this preprint, the answer is eight. [Hold eye contact] Before you trust any AI breakthrough, ask: who checked it?",
  "topic_scores": {
   "Timeliness": [
    9,
@@ -82,7 +82,7 @@
   },
   {
    "category": "Numerical surprise",
-   "text": "Eight lights. That's all any solid shape needs, if this proof holds.",
+   "text": "Eight lights. That's all any convex shape needs, if this proof holds.",
    "scores": [
     8,
     7,
@@ -112,7 +112,7 @@
   },
   {
    "category": "Extraordinary engineering challenge",
-   "text": "Prove something about every possible shape in the universe. That's the job.",
+   "text": "Prove something about every possible convex shape. That's the job.",
    "scores": [
     7,
     6,
@@ -298,25 +298,25 @@
   "emotional_progression": "Curiosity → puzzle → intrigue at the trick → satisfaction at 'Eight' → measured caution → direct, trustworthy close.",
   "emphasis": [
    "1950s",
+   "convex",
    "eight",
    "fourteen",
    "Gemini",
    "thin outline",
    "six pieces",
-   "Eight",
    "who checked it"
   ],
   "pauses": [
    "after the puzzle question",
-   "before the final 'Eight'",
+   "before 'the answer is eight'",
    "before 'who checked it?'"
   ],
   "pace": "About 145 words per minute; slow down on the mechanism (two lights, outline, six pieces).",
   "eye_contact": "Steady on lens; glance down briefly as if picturing the shape during the mechanism, back to lens for the close.",
   "closing_expression": "Calm, slight knowing smile.",
-  "closing_delivery": "Lower, slower, a genuine question, not a slogan."
+  "closing_delivery": "Lower, slower, a genuine question handed to the viewer, not a slogan."
  },
- "instagram": "Since the 1950s, mathematicians suspected 8 lights can illuminate any solid shape. The best proof needed 14. Google researchers now say their Gemini system found a proof of 8, checked by the Lean proof assistant. It's a preprint, not yet peer reviewed. Who checked it matters.",
+ "instagram": "Since the 1950s, mathematicians suspected 8 lights can light up the whole surface of any convex solid. The best proof needed 14. Google researchers now say their Gemini system found a proof of 8, and the authors say the Lean proof checker verified it. It's a preprint, not yet peer reviewed. Who checked it matters.",
  "linkedin": "A preprint by Dror Aiger, Sariel Har-Peled and Goran Žužić (arXiv:2611.32334) claims a proof of Hadwiger's covering conjecture in three dimensions: every convex body can be covered by eight smaller copies of itself, improving the previous proven bound of fourteen (Prymak, 2023). The paper states that an experimental Google harness on Gemini 4 Carbon discovered the proof with minimal human steering, and that a Lean 4 formalization accompanies it. The engineering lesson is about verification: a machine-checked proof plus human review is what turns an AI output into a result. Peer review and independent rebuilding of the Lean proof are the next milestones.",
  "hashtags": [
   "#Mathematics",
@@ -331,6 +331,16 @@
     "e1",
     "e3",
     "e4"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-11-24"
+  },
+  {
+   "script_text": "How many lights does it take to light up the whole surface of any convex solid?",
+   "evidence": [
+    "e14",
+    "e15",
+    "e13"
    ],
    "classification": "research finding",
    "event_date": "2026-11-24"
@@ -371,7 +381,7 @@
    "event_date": "2026-11-24"
   },
   {
-   "script_text": "The authors say the Lean proof checker verified every step.",
+   "script_text": "The authors say a computer proof checker called Lean verified every step.",
    "evidence": [
     "e5",
     "e6",
@@ -381,7 +391,7 @@
    "event_date": "2026-11-27"
   },
   {
-   "script_text": "If geometers confirm this preprint, the puzzle closes.",
+   "script_text": "If geometers confirm this preprint, the answer is eight.",
    "evidence": [
     "e1",
     "e9"
@@ -408,7 +418,7 @@
   "3": {
    "passages": [
     "Google researchers say their Gemini system found a proof of eight.",
-    "The authors say the Lean proof checker verified every step."
+    "The authors say a computer proof checker called Lean verified every step."
    ],
    "why": "Credibility comes from the named Google research team's paper and its machine-checked Lean formalization, both attributed.",
    "result": "PASS"
@@ -422,7 +432,7 @@
   },
   "5": {
    "passages": [
-    "How many lights can illuminate every point of any solid shape?"
+    "How many lights does it take to light up the whole surface of any convex solid?"
    ],
    "why": "Poses the puzzle early and answers it only through the mechanism and the closing lines.",
    "result": "PASS"
@@ -439,22 +449,22 @@
     "Mathematicians guessed eight; the best proof needed fourteen.",
     "Google researchers say their Gemini system found a proof of eight."
    ],
-   "why": "The ambition is to close the gap from fourteen to the conjectured optimum of eight, for every possible shape.",
+   "why": "The ambition is to close the gap from fourteen to the conjectured optimum of eight, for every convex shape.",
    "result": "PASS"
   },
   "8": {
    "passages": [
-    "How many lights can illuminate every point of any solid shape?",
+    "How many lights does it take to light up the whole surface of any convex solid?",
     "Mathematicians guessed eight; the best proof needed fourteen."
    ],
-   "why": "The difficulty is generality: any solid shape at all, which is why decades of proofs stopped at fourteen.",
+   "why": "The difficulty is generality: every convex solid at all, which is why decades of proofs stopped at fourteen.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "If geometers confirm this preprint, the puzzle closes."
+    "If geometers confirm this preprint, the answer is eight."
    ],
-   "why": "Stakes: a decades-old question is settled only if outside geometers confirm the preprint.",
+   "why": "Stakes: a decades-old question is settled, at eight, only if outside geometers confirm the preprint.",
    "result": "PASS"
   },
   "10": {
@@ -474,30 +484,31 @@
   },
   "12": {
    "passages": [
-    "The authors say the Lean proof checker verified every step."
+    "The authors say a computer proof checker called Lean verified every step."
    ],
    "why": "States what exists, an attributed Lean verification, without calling the proof peer reviewed.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "If geometers confirm this preprint, the puzzle closes."
+    "If geometers confirm this preprint, the answer is eight."
    ],
-   "why": "Conditional, evidence-based milestone: expert confirmation of a preprint, with no invented date.",
+   "why": "Conditional, evidence-based milestone: expert confirmation of a preprint settles the answer, with no invented date.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "So the answer is probably eight, pending review."
+    "If geometers confirm this preprint, the answer is eight.",
+    "Before you trust any AI breakthrough, ask: who checked it?"
    ],
-   "why": "Answers the opening puzzle with its honest condition: probably eight, pending review.",
+   "why": "Answers the opening puzzle with its honest condition (eight, if geometers confirm) and turns it into a habit: ask who checked it.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "Before I trust any AI breakthrough, I ask: who checked it?"
+    "Before you trust any AI breakthrough, ask: who checked it?"
    ],
-   "why": "The follow reason grows from the story: the creator's repeatable 'who checked it?' lens.",
+   "why": "Earns the follow with a repeatable test the viewer keeps, 'who checked it?', the lens this series applies to every AI claim.",
    "result": "PASS"
   }
  },
@@ -511,19 +522,19 @@
    "result": "PASS"
   },
   "3": {
-   "evidence": "The prior bound and the paper's mechanism come first; only then \"If geometers confirm this preprint, the puzzle closes.\" frames the future conditionally.",
+   "evidence": "The prior bound and the paper's mechanism come first; only then \"If geometers confirm this preprint, the answer is eight.\" frames the future conditionally.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook's 'may have cracked' is resolved by \"So the answer is probably eight, pending review.\" directly answering both the puzzle and the 'may'.",
+   "evidence": "The hook's 'may have cracked' is resolved by \"If geometers confirm this preprint, the answer is eight.\" directly answering both the puzzle and the 'may'.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "\"Before I trust any AI breakthrough, I ask: who checked it?\" gives a recurring reason to follow an investigator who separates claims from checked results.",
+   "evidence": "\"Before you trust any AI breakthrough, ask: who checked it?\" hands viewers a recurring test that separates claims from checked results, the reason to return to this series.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Short spoken sentences with varied rhythm, one analogy (lights), no jargon beyond a named proof checker; 96 spoken words, estimated 44 seconds at 140 wpm.",
+   "evidence": "Short spoken sentences with varied rhythm, one analogy (lights), the proof checker named and explained; 95 spoken words, estimated about 43 seconds at 145 wpm.",
    "result": "PASS"
   }
  },
@@ -532,7 +543,9 @@
   "Lean files inspected statically, not compiled; nobody has publicly reported rebuilding them",
   "Amount of human steering not quantified; the Gemini harness is unpublished",
   "'Gemini system' is the paper's own account of the AI's role",
-  "The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'"
+  "The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'",
+  "The conjecture and the proof cover convex bodies only; 'lights' simplifies directions of parallel light on the surface",
+  "The 'no unproved steps' wording is from arXiv v2; the 2 Dec audit opened v1 and v3, and Lean checks the formal statement, whose match to the theorem is a human judgement"
  ],
  "independence_note": "Interesting Engineering (Tier 2) and John D. Cook (Tier 3) report the claim but did not check the proof; the Lean formalization is the authors' own.",
  "future": {
@@ -550,6 +563,28 @@
   {
    "sentence": 6,
    "type": "mechanism reveal"
+  }
+ ],
+ "revision_log": [
+  {
+   "weakness": "Audit 2 Dec 2026: 'How many lights can illuminate every point of any solid shape?' is wrong; the theorem covers convex bodies only",
+   "change": "Now 'How many lights does it take to light up the whole surface of any convex solid?' (arXiv abstract and Interesting Engineering re-opened 2 Dec: e14, e15); same fix in two hooks and the Instagram caption"
+  },
+  {
+   "weakness": "Audit: 'Lean' was unexplained jargon",
+   "change": "Now 'The authors say a computer proof checker called Lean verified every step.'"
+  },
+  {
+   "weakness": "Length after the corrections; 'the puzzle closes' and 'So the answer is probably eight, pending review.' said the same thing twice",
+   "change": "Merged into 'If geometers confirm this preprint, the answer is eight.'; rate_wpm 145 as in the pace guidance"
+  },
+  {
+   "weakness": "First-person close 'Before I trust any AI breakthrough, I ask: who checked it?'",
+   "change": "Turned into a viewer takeaway: 'Before you trust any AI breakthrough, ask: who checked it?'"
+  },
+  {
+   "weakness": "Cover said '70 years' (Google's rounding)",
+   "change": "Cover now '69 years' (conjecture from 1957, per Interesting Engineering e15)"
   }
  ]
 }
