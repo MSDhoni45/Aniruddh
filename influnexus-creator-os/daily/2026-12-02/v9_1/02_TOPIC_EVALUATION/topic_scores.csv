@@ -1,0 +1,92 @@
+script_id,topic,dimension,score_0_10,justification
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Timeliness,9,"Released 1 Dec 2026, inside today's research window, with a new lab result."
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Audience relevance,8,"Cancer and immunotherapy matter to a broad global audience, not only scientists."
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Novelty,8,An open cell model that pre-screens drugs for CAR T is a new combination.
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Emotional potential,8,"Cancer carries weight; the honest lab framing keeps the emotion earned, not exploited."
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Curiosity potential,8,How can a model make invisible cancer cells visible? The script answers it.
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Human ambition,7,DeepMind with Carl June's CAR T group at Penn: real people with a long ambition.
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Technical depth,8,"Perturbation prediction, antigen density and CAR T killing explained in plain words."
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Numerical evidence,8,Over a million virtual experiments; 564 million training cells; a measured lab result.
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Source credibility,7,"Primary report opened; only one Tier-2 pickup, which relays Google; not peer reviewed."
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Shareability,8,"People share hopeful health science, especially when it is framed responsibly."
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Visual storytelling potential,7,"Cells, immune attack and screening are visual; no footage is needed to explain it."
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Follower conversion potential,8,The closing promise to separate lab wins from cures is a reason to follow.
+reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Creator positioning,9,Fits the creator's position: explaining what really happened beneath health headlines.
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Timeliness,9,"BNEF's survey was published 1 Dec 2026, inside the window."
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Audience relevance,8,Battery costs shape EV prices and clean power for audiences everywhere.
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Novelty,8,"Only the second annual rise since 2010 breaks a long, well-known trend."
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Emotional potential,6,"Prices are less emotional than people, but the surprise carries it."
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Curiosity potential,8,Why would success raise prices? The script answers it in two lines.
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Human ambition,5,No single hero; the ambition is the global build-out of storage.
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Technical depth,6,Explains demand-driven price moves without getting into chemistry.
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Numerical evidence,9,"$117, 5%, 23% and $88, all from one primary survey."
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Source credibility,9,BloombergNEF primary release opened; InsideEVs independently reported it.
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Shareability,8,A myth-busting number people repeat to friends who follow EVs.
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Visual storytelling potential,6,"Charts and battery footage work, but it is mostly a numbers story."
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Follower conversion potential,7,Tracking one important number over time is a clear reason to follow.
+reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Creator positioning,8,Fits the creator: the overlooked number behind the energy headlines.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Timeliness,9,"Announced 1 Dec 2026 at 08:00 GMT, inside the window."
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Audience relevance,7,Anyone using AI tools that act on their behalf benefits from understanding guardrails.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Novelty,8,Formal logic checking agent actions at runtime is new for mainstream cloud users.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Emotional potential,6,Trust and money create mild tension; it is not an emotional story.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Curiosity potential,8,How can maths babysit an AI? The script explains the trick.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Human ambition,6,AWS's automated-reasoning team's decade-long bet is implied rather than personal.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Technical depth,9,"Plain-English rule to formal logic to pre-execution check, explained in two lines."
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Numerical evidence,7,"$1,000 example cap and tens of milliseconds of overhead."
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Source credibility,8,AWS primary opened; IEEE Spectrum and The Register independently reported it.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Shareability,7,Useful to developers and managers deploying AI agents.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Visual storytelling potential,6,"Rules, checks and blocked actions can be shown simply on screen."
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Follower conversion potential,8,Trustworthy AI is a recurring theme the creator can own.
+reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Creator positioning,9,Positions the creator beyond 'smarter AI' towards 'trustworthy AI'.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Timeliness,9,"NASA released the model on 1 Dec 2026, inside the window."
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Audience relevance,7,Space and cancer research both reach broad global audiences.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Novelty,8,A space agency releasing an open biology foundation model is unusual.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Emotional potential,6,"Cancer adds weight, but the model is an early research tool."
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Curiosity potential,8,How does space data help biology? The script explains the link.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Human ambition,6,"NASA's open-science ambition is clear, though no single person leads the story."
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Technical depth,7,Gene expression and missing-data prediction explained in plain words.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Numerical evidence,8,"70% hidden data, 21 of 32 cancer types; precise and sourced."
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Source credibility,8,NASA primary and the Hugging Face model card opened; no independent check yet.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Shareability,7,Space plus cancer is a shareable combination for curious viewers.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Visual storytelling potential,7,Space-station labs and gene maps give strong visuals.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Follower conversion potential,7,Waiting for the paper gives a concrete reason to return.
+reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Creator positioning,8,"Fits the creator: science fiction becoming real, with honest stage labels."
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Timeliness,9,"Released 1 Dec 2026 at 17:45 UTC, inside the window."
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Audience relevance,7,Faster AI replies affect everyone who uses chatbots and agents.
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Novelty,7,An SRAM-only decode chip from a hyperscaler is a notable design choice.
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Emotional potential,5,A chip-and-model story is technical and only mildly emotional.
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Curiosity potential,8,Why skip HBM? The answer leads straight into how decoding speed works.
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Human ambition,6,Amazon's push to compete in chips and open models is a clear ambition.
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Technical depth,9,"SRAM vs HBM, mixture of experts and tokens per second, explained simply."
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Numerical evidence,9,"2,200 tokens per second, five times, 1.1 trillion and 55 billion parameters."
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Source credibility,7,Amazon primary opened; Wired and The Register reported it; speeds are Amazon's own.
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Shareability,6,"Developers share speed claims, but the audience is narrower."
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Visual storytelling potential,6,"Chip shots and live token counters can be visual, with editing."
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Follower conversion potential,7,Checking the independent numbers is a credible reason to return.
+reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Creator positioning,8,Fits the creator's global race series: US vs China open models.
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Timeliness,9,"NVIDIA announced Kyber Galaxy on 1 Dec 2026, inside the window."
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Audience relevance,8,AI's energy appetite and space ambition reach a global audience.
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Novelty,8,Named orbital AI hardware with a launch target is genuinely new.
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Emotional potential,7,Ambition versus physics creates real tension and wonder.
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Curiosity potential,9,Is space better or a detour? The documentary is built on that question.
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Human ambition,9,"NVIDIA, SpaceX and Musk's stated ambition drive the story."
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Technical depth,9,"Radiative cooling, radiation tolerance and launch economics explained."
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Numerical evidence,8,"72 GPUs, 70 kW, $51 billion vs $16 billion, one million satellites."
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Source credibility,8,"NVIDIA and FCC primaries opened; Space.com, IEEE Spectrum and Astronomy independent."
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Shareability,8,Space plus AI is highly shareable when the scepticism is fair.
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Visual storytelling potential,9,"Satellites, radiators, Starship and the space station are very visual."
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Follower conversion potential,8,Following the first launch gives a concrete reason to return.
+doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Creator positioning,9,The creator as engineering explainer who checks the numbers behind big claims.
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Timeliness,9,"AISI and NCSC published on 1 Dec 2026, inside the window."
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Audience relevance,9,Every organisation and internet user depends on network security.
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Novelty,9,First government report of AI solving a hardened range with no planted route.
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Emotional potential,8,Real stakes for companies and governments create genuine tension.
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Curiosity potential,9,What can AI actually do? The documentary answers with evidence and limits.
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Human ambition,7,The institute's five-month effort and the labs' capability race drive it.
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Technical depth,8,"Cyber ranges, attack chains and safeguards explained for non-specialists."
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Numerical evidence,9,"Twelve of twelve, eleven, five hours eighteen minutes, fifty and 168 dollars."
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Source credibility,9,"AISI primary, NCSC primary and The Register opened."
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Shareability,8,"Security professionals and the curious public share sober, sourced warnings."
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Visual storytelling potential,6,Abstract network attacks need graphics to visualise.
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Follower conversion potential,8,"Reading the evaluations, not the headlines, is a clear reason to follow."
+doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Creator positioning,9,The creator as the person who reads the primary reports behind AI-risk headlines.

@@ -58,3 +58,21 @@ def test_daily_package_passes_with_fresh_ranked_scripts(tmp_path):
 def test_freshness_gate_rejects_out_of_window_developments(tmp_path):
     r = _pkg(tmp_path, window_hours_ok=False)
     assert r.returncode == 1 and "outside the research window" in r.stdout
+
+
+def test_backlog_with_a_failed_factual_audit_stays_on_hold():
+    """Software checks are not fact checks: HOLD.md blocks every script in its package until a new audit passes."""
+    assert (ROOT / "V9_Technology_Content" / "HOLD.md").exists()
+    r = subprocess.run([sys.executable, str(TOOL), "--check-only"], capture_output=True, text=True, cwd=ROOT)
+    assert r.returncode == 1 and r.stdout.count("package on HOLD") == 7
+
+
+def test_the_2_dec_daily_package_meets_the_v9_1_contract():
+    pkg = ROOT / "daily" / "2026-12-02" / "v9_1"
+    r = subprocess.run([sys.executable, str(TOOL), "--package", str(pkg), "--check-only"], capture_output=True, text=True,
+                       cwd=ROOT)
+    assert r.returncode == 0, r.stdout
+    assert r.stdout.count("APPROVED") == 7
+    meta = json.loads((pkg / "package.json").read_text(encoding="utf-8"))
+    assert meta["recommended"] == "reel_1" and meta["research_window"]["start_utc"] == "2026-12-01T07:22:08Z"
+    assert "2026-12-02/v9_1/TODAY_V9_1.md" in (ROOT / "daily" / "LATEST_V9_1.md").read_text(encoding="utf-8")

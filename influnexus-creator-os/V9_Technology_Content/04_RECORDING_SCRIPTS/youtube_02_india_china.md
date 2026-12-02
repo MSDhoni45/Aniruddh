@@ -184,4 +184,4 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Stanford's talent ranking excludes China (Zeki data identifies talent outside China); the script says 'outside China'; India's 0.84% comes from DST figures via a Government of India parliamentary reply; the DST PDF itself returned 404; China's 2023 R&D intensity was revised to 2.58% by NBS; earlier copies say 2.65%; Removed for single sourcing: researchers per million (India), the 0.8% compute-subsidy share, Dholera's mid-2028 date; CATL and BYD shares are computed from SNE Research's GWh figures; Hurun unicorn figures via press (Hurun release not found)
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**

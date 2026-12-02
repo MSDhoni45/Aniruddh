@@ -1,0 +1,833 @@
+{
+ "id": "doc_2",
+ "kind": "youtube",
+ "number": 2,
+ "date": "2026-12-02",
+ "version": "v1 (written to V9.1; opening shortened to a 4-word first clause; 'in consultation with' NCSC per AISI)",
+ "topic": "The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use",
+ "event_date": "2026-12-01 (AISI blog and technical report; NCSC blog)",
+ "evidence_file": "aisi-zero-energy-cyber-range.evidence.json",
+ "series": "What Nobody Is Explaining",
+ "freshness": {
+  "development_type": "new research",
+  "published_at": "2026-12-01T10:00:00Z",
+  "development": "The UK AI Security Institute reported on 1 Dec 2026 that two OpenAI models solved Zero Energy, its hardest cyber range; The Register reported it at 23:38 UTC.",
+  "evidence": [
+   "Z1",
+   "Z7"
+  ],
+  "editorial_reason": "The AISI and NCSC published on 1 Dec, inside the window; it is the first government evaluation of AI breaking a hardened network with no planted route."
+ },
+ "titles": [
+  "AI Cracked the UK's Hardest Hacking Test on Its First Use",
+  "What Can Today's AI Actually Do to a Protected Network?",
+  "Five Months to Build, Solved on First Use: Inside Zero Energy"
+ ],
+ "thumbnail_text": "5 MONTHS TO BUILD. SOLVED ON FIRST USE.",
+ "central_question": "What can today's AI actually do to a protected network, and what should everyone else do about it?",
+ "rate_wpm": 135,
+ "clean": "Five months to build, cracked by AI on its first use. That's what the UK's AI Security Institute reported yesterday about its hardest hacking test for AI models. So the question this video answers is a serious one. What can today's AI actually do to a protected network, and what should everyone else do about it? Start with the test itself. The institute calls it a cyber range. Think of it as a complete fake company network, built so an AI can attack it safely, with the internet switched off. The AI is given a goal, not instructions. To reach it, it has to plan, chain many steps together and recover from dead ends. This range is called Zero Energy. In April, the institute reported the first AI to complete an easier range, The Last Ones: a small, weakly defended company network. That model was Anthropic's Claude Mythos Preview. The Last Ones contained a deliberately planted route in. Zero Energy didn't. It had stronger security controls and no planted path. The institute designed it in consultation with the National Cyber Security Centre, the UK's cyber defence agency. Now the results. Two OpenAI models were tested, GPT-6 Astra and GPT-6.2 Astra. GPT-6.2 Astra solved the range in all twelve of its runs. GPT-6 Astra solved it in eleven. An earlier model, GPT-5.6 Sol, failed every attempt. The fastest solve took five hours and eighteen minutes, at an estimated cost of fifty dollars. The median cost per solve was one hundred and sixty-eight dollars for the newer model. But the number that surprised the researchers wasn't speed or cost. It was behaviour. According to the institute, both models carried out original, experimental security research, instead of only applying known techniques. They formed and tested hypotheses, and built their own tools. It says it had not seen models do that in its ranges before. Here is what the result does not show. The models were tested with their cyber safeguards switched off, so this is not what a normal user would get. There was no active security team fighting back. The network was a simulation, smaller and simpler than a real company. And a misconfiguration gave the models more internal access at the start than intended, although they still had no passwords. So why are experts worried anyway? Because the trend is steep. The National Cyber Security Centre went further. It wrote that it is possible, perhaps likely, that the latest models could independently compromise some UK enterprise networks. It also expects similar capabilities to appear in open models, which anyone can download, during 2027. Today, these models sit behind company safeguards. Open models would not. The strongest objection is fair. A lab test with safeguards off is not a real attack on a real company. That's true, and the institute says so. But defenders cannot wait for proof from a real breach. A test that took five months to build fell on its first use. That gap is the real story. What does this mean for the people who defend networks? My read: it shifts the job of defence. If attacks get cheaper and faster, defenders need the same tools working for them. That means finding weaknesses first and fixing them faster, before attackers find them. The institute calls these results a floor, not a ceiling, for what such models can do. So, what is proven? Two AI models broke into a hardened simulated network with no planted route, repeatedly, and did original security research along the way. What is unproven? How they would perform against real defenders, with safeguards on. The next milestone is the institute's next range, with stronger isolation, and tests on models from other labs. If those fall too, the defence timeline gets shorter. I'll keep reading the evaluations themselves, not the headlines about them.",
+ "performance": {
+  "opening_expression": "Serious, still, eyebrows level: no alarm.",
+  "opening_energy": "Medium-low, controlled.",
+  "emotional_progression": "Gravity → clear explanation → precision on results → surprise at behaviour → fairness on limits → measured urgency → calm verdict.",
+  "emphasis": [
+   "first use",
+   "no planted path",
+   "all twelve",
+   "five hours and eighteen minutes",
+   "original",
+   "switched off",
+   "possible, perhaps likely",
+   "floor, not a ceiling"
+  ],
+  "pauses": [
+   "after the opening line",
+   "before 'It was behaviour.'",
+   "before 'So, what is proven?'"
+  ],
+  "pace": "About 135 words a minute; slower on numbers and on the limitations.",
+  "eye_contact": "Lens throughout; hold it on 'My read' and on the final line.",
+  "closing_expression": "Calm, direct.",
+  "closing_delivery": "Plain and quiet; a commitment, not a sign-off."
+ },
+ "annotated": "[Controlled intensity] Five months to build, cracked by AI on its first use. That's what the UK's AI Security Institute reported yesterday about its hardest hacking test for AI models. [Serious] So the question this video answers is a serious one. What can today's AI actually do to a protected network, and what should everyone else do about it? [Authoritative] Start with the test itself. The institute calls it a cyber range. Think of it as a complete fake company network, built so an AI can attack it safely, with the internet switched off. The AI is given a goal, not instructions. To reach it, it has to plan, chain many steps together and recover from dead ends. [Investigative] This range is called Zero Energy. In April, the institute reported the first AI to complete an easier range, The Last Ones: a small, weakly defended company network. That model was Anthropic's Claude Mythos Preview. The Last Ones contained a deliberately planted route in. Zero Energy didn't. It had stronger security controls and no planted path. The institute designed it in consultation with the National Cyber Security Centre, the UK's cyber defence agency. [Pause] Now the results. Two OpenAI models were tested, GPT-6 Astra and GPT-6.2 Astra. GPT-6.2 Astra solved the range in all twelve of its runs. GPT-6 Astra solved it in eleven. An earlier model, GPT-5.6 Sol, failed every attempt. [Emphasize] The fastest solve took five hours and eighteen minutes, at an estimated cost of fifty dollars. The median cost per solve was one hundred and sixty-eight dollars for the newer model. [Lower voice] But the number that surprised the researchers wasn't speed or cost. It was behaviour. According to the institute, both models carried out original, experimental security research, instead of only applying known techniques. They formed and tested hypotheses, and built their own tools. It says it had not seen models do that in its ranges before. [Serious] Here is what the result does not show. The models were tested with their cyber safeguards switched off, so this is not what a normal user would get. There was no active security team fighting back. The network was a simulation, smaller and simpler than a real company. And a misconfiguration gave the models more internal access at the start than intended, although they still had no passwords. [Controlled intensity] So why are experts worried anyway? Because the trend is steep. The National Cyber Security Centre went further. It wrote that it is possible, perhaps likely, that the latest models could independently compromise some UK enterprise networks. It also expects similar capabilities to appear in open models, which anyone can download, during 2027. Today, these models sit behind company safeguards. Open models would not. [Reflective] The strongest objection is fair. A lab test with safeguards off is not a real attack on a real company. That's true, and the institute says so. But defenders cannot wait for proof from a real breach. A test that took five months to build fell on its first use. That gap is the real story. What does this mean for the people who defend networks? [Confident] My read: it shifts the job of defence. If attacks get cheaper and faster, defenders need the same tools working for them. That means finding weaknesses first and fixing them faster, before attackers find them. The institute calls these results a floor, not a ceiling, for what such models can do. [Slow down] So, what is proven? Two AI models broke into a hardened simulated network with no planted route, repeatedly, and did original security research along the way. What is unproven? How they would perform against real defenders, with safeguards on. The next milestone is the institute's next range, with stronger isolation, and tests on models from other labs. If those fall too, the defence timeline gets shorter. [Hold eye contact] I'll keep reading the evaluations themselves, not the headlines about them.",
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "Five months to build, cracked by AI on its first use.",
+   "scores": [
+    9,
+    8,
+    9,
+    9,
+    8,
+    8,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "Twelve runs, twelve break-ins: the UK's hardest AI hacking test fell.",
+   "scores": [
+    8,
+    7,
+    8,
+    8,
+    7,
+    7,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "The UK's AI Security Institute says two models broke its hardest cyber range.",
+   "scores": [
+    7,
+    8,
+    9,
+    7,
+    6,
+    7,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "The UK built a hacking test with no planted way in. AI found one anyway.",
+   "scores": [
+    8,
+    8,
+    8,
+    9,
+    8,
+    7,
+    7,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Contradiction",
+   "text": "Safeguards were off, and the result still alarmed the UK's cyber agency.",
+   "scores": [
+    7,
+    7,
+    8,
+    8,
+    7,
+    8,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "Two AI models broke into a hardened fake company network, repeatedly.",
+   "scores": [
+    8,
+    8,
+    8,
+    8,
+    7,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Societal consequence",
+   "text": "AI can now hack your company's network.",
+   "scores": [
+    10,
+    9,
+    2,
+    8,
+    5,
+    9,
+    9,
+    4
+   ],
+   "rejected": "false: a simulated network with safeguards off and no active defenders"
+  },
+  {
+   "category": "Human ambition",
+   "text": "The UK spent five months building a test AI couldn't pass. It passed.",
+   "scores": [
+    8,
+    8,
+    7,
+    8,
+    7,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "Government researchers watched AI invent its own hacking tools.",
+   "scores": [
+    8,
+    8,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Historical comparison",
+   "text": "In April, AI beat an easy range. By December, it beat the hardest.",
+   "scores": [
+    8,
+    7,
+    8,
+    8,
+    7,
+    7,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "The surprise wasn't the speed. It was the behaviour.",
+   "scores": [
+    8,
+    7,
+    8,
+    9,
+    8,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "Experts said this was years away. It took months.",
+   "scores": [
+    8,
+    8,
+    4,
+    8,
+    6,
+    7,
+    8,
+    7
+   ],
+   "rejected": "no source says 'years away'; unsupported contrast"
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "Given only a goal, the AI planned its own attack.",
+   "scores": [
+    8,
+    8,
+    8,
+    8,
+    7,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "Safeguards were off, so this isn't what a normal user gets.",
+   "scores": [
+    6,
+    8,
+    9,
+    6,
+    6,
+    6,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "The UK expects similar abilities in open models during 2027.",
+   "scores": [
+    7,
+    8,
+    8,
+    7,
+    6,
+    8,
+    8,
+    8
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Highest acceptable total (68/80). It compresses the story's central contrast, months of building versus one use, into eight spoken words and is exactly what AISI wrote. 'AI can now hack your company's network' scored higher on impact but is misleading and was rejected.",
+ "topic_scores": {
+  "Timeliness": [
+   9,
+   "AISI and NCSC published on 1 Dec 2026, inside the window."
+  ],
+  "Audience relevance": [
+   9,
+   "Every organisation and internet user depends on network security."
+  ],
+  "Novelty": [
+   9,
+   "First government report of AI solving a hardened range with no planted route."
+  ],
+  "Emotional potential": [
+   8,
+   "Real stakes for companies and governments create genuine tension."
+  ],
+  "Curiosity potential": [
+   9,
+   "What can AI actually do? The documentary answers with evidence and limits."
+  ],
+  "Human ambition": [
+   7,
+   "The institute's five-month effort and the labs' capability race drive it."
+  ],
+  "Technical depth": [
+   8,
+   "Cyber ranges, attack chains and safeguards explained for non-specialists."
+  ],
+  "Numerical evidence": [
+   9,
+   "Twelve of twelve, eleven, five hours eighteen minutes, fifty and 168 dollars."
+  ],
+  "Source credibility": [
+   9,
+   "AISI primary, NCSC primary and The Register opened."
+  ],
+  "Shareability": [
+   8,
+   "Security professionals and the curious public share sober, sourced warnings."
+  ],
+  "Visual storytelling potential": [
+   6,
+   "Abstract network attacks need graphics to visualise."
+  ],
+  "Follower conversion potential": [
+   8,
+   "Reading the evaluations, not the headlines, is a clear reason to follow."
+  ],
+  "Creator positioning": [
+   9,
+   "The creator as the person who reads the primary reports behind AI-risk headlines."
+  ]
+ },
+ "rules": {
+  "1": {
+   "passages": [
+    "Five months to build, cracked by AI on its first use."
+   ],
+   "why": "Opens on a stark contrast, five months versus first use, not on an institution's name.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "Five months to build, cracked by AI on its first use."
+   ],
+   "why": "Bold but exact: AISI wrote that the range was solved the first time it was used.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "That's what the UK's AI Security Institute reported yesterday about its hardest hacking test for AI models.",
+    "The institute designed it in consultation with the National Cyber Security Centre, the UK's cyber defence agency."
+   ],
+   "why": "Authority: the UK AI Security Institute reports it, and the NCSC was consulted on the design.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "GPT-6.2 Astra solved the range in all twelve of its runs.",
+    "The fastest solve took five hours and eighteen minutes, at an estimated cost of fifty dollars."
+   ],
+   "why": "Specific sourced numbers: twelve of twelve runs; five hours eighteen minutes; fifty dollars.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "What can today's AI actually do to a protected network, and what should everyone else do about it?"
+   ],
+   "why": "The central question is set early and answered in the closing proven/unproven section.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "Two OpenAI models were tested, GPT-6 Astra and GPT-6.2 Astra."
+   ],
+   "why": "Protagonists: two named OpenAI models, tested by a named institute.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "It had stronger security controls and no planted path.",
+    "The institute designed it in consultation with the National Cyber Security Centre, the UK's cyber defence agency."
+   ],
+   "why": "Ambition: the institute set out to build its hardest, most realistic range.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "To reach it, it has to plan, chain many steps together and recover from dead ends.",
+    "It had stronger security controls and no planted path."
+   ],
+   "why": "The difficulty: multi-step planning against stronger controls with no planted path.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "It wrote that it is possible, perhaps likely, that the latest models could independently compromise some UK enterprise networks.",
+    "Today, these models sit behind company safeguards.",
+    "Open models would not."
+   ],
+   "why": "Stakes: possible compromise of some UK networks, and open models without safeguards in 2027.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "Think of it as a complete fake company network, built so an AI can attack it safely, with the internet switched off.",
+    "The AI is given a goal, not instructions."
+   ],
+   "why": "Mechanism: a simulated company network attacked with only a goal, offline and safe.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "According to the institute, both models carried out original, experimental security research, instead of only applying known techniques.",
+    "It says it had not seen models do that in its ranges before."
+   ],
+   "why": "Revelation: original security research and self-built tools, never seen before by the institute.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "GPT-6.2 Astra solved the range in all twelve of its runs."
+   ],
+   "why": "Verified result, published by AISI and independently reported by The Register.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "The next milestone is the institute's next range, with stronger isolation, and tests on models from other labs.",
+    "If those fall too, the defence timeline gets shorter."
+   ],
+   "why": "Conditional future: the next range and other labs, with 'if those fall too'.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "Two AI models broke into a hardened simulated network with no planted route, repeatedly, and did original security research along the way."
+   ],
+   "why": "Payoff: answers the central question precisely, what AI did and under which conditions.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "I'll keep reading the evaluations themselves, not the headlines about them."
+   ],
+   "why": "Earned follow: the creator reads the evaluations, not the headlines, which this video just demonstrated.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Coverage says 'AI hacks network'; this documentary dedicates a chapter to the limits, starting \"Here is what the result does not show.\"",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "Loops renew in every chapter: \"Zero Energy didn't.\" then the behaviour surprise, then \"So why are experts worried anyway?\"",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "The measured results and limitations come before the forecast \"If those fall too, the defence timeline gets shorter.\"",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The opening asks what today's AI can actually do; the close answers it with \"Two AI models broke into a hardened simulated network with no planted route, repeatedly, and did original security research along the way.\" and its limits.",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "The close \"I'll keep reading the evaluations themselves, not the headlines about them.\" gives viewers a distinctive reason to return: primary sources, not headlines.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Documentary English, sentences of 22 words or fewer, every result attributed to the institute, a fair objection chapter and an opinion clearly labelled 'My read'.",
+   "result": "PASS"
+  }
+ },
+ "claims": [
+  {
+   "script_text": "Five months to build, cracked by AI on its first use.",
+   "evidence": [
+    "Z6b",
+    "Z6c",
+    "Z7"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "That's what the UK's AI Security Institute reported yesterday about its hardest hacking test for AI models.",
+   "evidence": [
+    "Z1",
+    "Z7"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Think of it as a complete fake company network, built so an AI can attack it safely, with the internet switched off.",
+   "evidence": [
+    "D6",
+    "Z6"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The AI is given a goal, not instructions.",
+   "evidence": [
+    "D7"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "In April, the institute reported the first AI to complete an easier range, The Last Ones: a small, weakly defended company network.",
+   "evidence": [
+    "D4"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-04-01"
+  },
+  {
+   "script_text": "That model was Anthropic's Claude Mythos Preview.",
+   "evidence": [
+    "D4"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-04-01"
+  },
+  {
+   "script_text": "The Last Ones contained a deliberately planted route in.",
+   "evidence": [
+    "Z2"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It had stronger security controls and no planted path.",
+   "evidence": [
+    "Z2"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The institute designed it in consultation with the National Cyber Security Centre, the UK's cyber defence agency.",
+   "evidence": [
+    "D8"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Two OpenAI models were tested, GPT-6 Astra and GPT-6.2 Astra.",
+   "evidence": [
+    "Z1",
+    "Z7"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "GPT-6.2 Astra solved the range in all twelve of its runs.",
+   "evidence": [
+    "Z3",
+    "Z7"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "GPT-6 Astra solved it in eleven.",
+   "evidence": [
+    "Z3"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "An earlier model, GPT-5.6 Sol, failed every attempt.",
+   "evidence": [
+    "Z3"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The fastest solve took five hours and eighteen minutes, at an estimated cost of fifty dollars.",
+   "evidence": [
+    "Z4"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The median cost per solve was one hundred and sixty-eight dollars for the newer model.",
+   "evidence": [
+    "Z4"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "According to the institute, both models carried out original, experimental security research, instead of only applying known techniques.",
+   "evidence": [
+    "Z5",
+    "Z7"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "They formed and tested hypotheses, and built their own tools.",
+   "evidence": [
+    "D5"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It says it had not seen models do that in its ranges before.",
+   "evidence": [
+    "Z5"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The models were tested with their cyber safeguards switched off, so this is not what a normal user would get.",
+   "evidence": [
+    "Z8",
+    "Z6"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "There was no active security team fighting back.",
+   "evidence": [
+    "Z6"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The network was a simulation, smaller and simpler than a real company.",
+   "evidence": [
+    "Z6"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "And a misconfiguration gave the models more internal access at the start than intended, although they still had no passwords.",
+   "evidence": [
+    "Z6"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It wrote that it is possible, perhaps likely, that the latest models could independently compromise some UK enterprise networks.",
+   "evidence": [
+    "Z9"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It also expects similar capabilities to appear in open models, which anyone can download, during 2027.",
+   "evidence": [
+    "Z10"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The institute calls these results a floor, not a ceiling, for what such models can do.",
+   "evidence": [
+    "D1"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The next milestone is the institute's next range, with stronger isolation, and tests on models from other labs.",
+   "evidence": [
+    "D2",
+    "D3"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-12-01"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Solved on its first use",
+   "starts_with": "Five months to build",
+   "recording_guidance": "Controlled intensity, no alarmism; pause before the central question.",
+   "loop": "What can today's AI actually do to a protected network?"
+  },
+  {
+   "title": "What a cyber range is",
+   "starts_with": "Start with the test itself.",
+   "recording_guidance": "Teacher mode: simple, visual, steady pace; mark the Claude Mythos history plainly.",
+   "loop": "Zero Energy had no planted path. So how was it solved?"
+  },
+  {
+   "title": "The results and the surprise",
+   "starts_with": "Now the results.",
+   "recording_guidance": "Precise on every number; lower the voice for the behaviour surprise.",
+   "loop": "What doesn't this result show?"
+  },
+  {
+   "title": "What it doesn't show",
+   "starts_with": "Here is what the result does not show.",
+   "recording_guidance": "Fair and serious; give each limitation its own beat.",
+   "loop": "If it's only a lab test, why are experts worried?"
+  },
+  {
+   "title": "Why it matters for defence",
+   "starts_with": "So why are experts worried anyway?",
+   "recording_guidance": "Measured urgency; label 'My read' clearly as opinion; slow, direct close.",
+   "loop": "The next range and other labs' models."
+  }
+ ],
+ "description": "On 1 Dec 2026 the UK AI Security Institute reported that two OpenAI models, GPT-6 Astra and GPT-6.2 Astra, solved Zero Energy, its hardest cyber range, which took five months to build and was solved on its first use. This documentary explains what a cyber range is, what the models did, what the result does not show (safeguards off, no defenders, a simulated network) and why the UK's National Cyber Security Centre is concerned. Disclosure: this script was written with Claude, an Anthropic model, and mentions Anthropic's Claude Mythos Preview. Sources: AISI blog and technical report, NCSC blog, The Register.",
+ "hashtags": [
+  "#Cybersecurity",
+  "#AISafety",
+  "#AISI",
+  "#NCSC",
+  "#AI"
+ ],
+ "counterarguments": [
+  {
+   "objection": "A lab test with safeguards off is not a real attack.",
+   "evidence": "AISI states the limits itself (safeguards off, no defenders, simulation, misconfiguration); the NCSC still assesses risk to some UK networks."
+  }
+ ],
+ "limitations": [
+  "Simulated network, smaller and simpler than a real company; safeguards disabled; no active defenders",
+  "A misconfiguration gave extra initial internal access (no credentials)",
+  "No independent re-run; The Register reported AISI's result",
+  "NCSC's enterprise-network risk is an assessment, not a measured outcome",
+  "Disclosure: written with Claude (Anthropic); the script names Anthropic's Claude Mythos Preview, sourced to AISI's own April report"
+ ],
+ "independence_note": "The Register (Tier 2) reported the result with caveats; NCSC is a government partner, not an independent checker.",
+ "future": {
+  "proven": "Two OpenAI models repeatedly solved a hardened simulated network with no planted route, with safeguards off.",
+  "unsolved": "Performance against real defenders, with safeguards on, on real networks.",
+  "next_milestone": "The next Zero Energy version with stronger isolation, and tests of other labs' models.",
+  "success_looks_like": "Defenders using the same capabilities to find and fix weaknesses before attackers do.",
+  "could_prevent": "Open models with these abilities and no safeguards, or slow adoption by defenders."
+ },
+ "renewals": [
+  {
+   "sentence": 3,
+   "type": "turning point"
+  },
+  {
+   "sentence": 14,
+   "type": "contradiction"
+  },
+  {
+   "sentence": 17,
+   "type": "turning point"
+  },
+  {
+   "sentence": 19,
+   "type": "surprising number"
+  },
+  {
+   "sentence": 21,
+   "type": "result that challenges expectations"
+  },
+  {
+   "sentence": 24,
+   "type": "turning point"
+  },
+  {
+   "sentence": 25,
+   "type": "result that challenges expectations"
+  },
+  {
+   "sentence": 29,
+   "type": "unexpected obstacle"
+  },
+  {
+   "sentence": 34,
+   "type": "turning point"
+  },
+  {
+   "sentence": 37,
+   "type": "meaningful consequence"
+  },
+  {
+   "sentence": 40,
+   "type": "meaningful consequence"
+  },
+  {
+   "sentence": 45,
+   "type": "contradiction"
+  }
+ ],
+ "research_brief": {
+  "what_happened": "Two OpenAI models, GPT-6 Astra and GPT-6.2 Astra, autonomously compromised AISI's \"Zero Energy\" simulated corporate network, its hardest range to date, with no deliberately planted attack path. GPT-5.6 Sol failed every attempt.",
+  "when": "Results published 1 Dec 2026. Models tested were released July-November 2026.",
+  "who": "UK AI Security Institute (government research body within DSIT), range designed with the UK National Cyber Security Centre (NCSC). Models by OpenAI.",
+  "why_matters": "First time AISI saw models solve a hardened network with no planted route, and do \"original and experimental security research\". NCSC says it is \"possible – perhaps likely\" such models could compromise a proportion of UK enterprise networks.",
+  "surprising": "The range took 5 months to build and \"was solved the first time we used it\". Fastest solve 5 h 18 min for an estimated $50.",
+  "mechanism": "Cyber range = whole simulated network; model given only a high-level goal, must plan and chain many steps; models formed and tested hypotheses and built their own tools. Internet off.",
+  "numbers": "12/12 runs (6.2 Astra), 11/11 completed runs (6 Astra; 12th stopped by infrastructure), 0 for GPT-5.6 Sol; fastest 5 h 18 min / ~$50; median cost $168 vs $429; 5 months build time.",
+  "independently_verified": "The Register (Tier 2) reported the result with caveats. NCSC co-designed the range (government partner, not independent). No independent re-run exists.",
+  "company_claims": "results support OpenAI's \"Critical\" cyber capability classification; AISI calls results \"a floor, not a ceiling\".",
+  "next_milestone": "next Zero Energy version with stronger isolation, two separate starting positions (outside vs foothold); AISI plans to test other labs' models. NCSC forecasts Astra-level cyber capability in open models during 2027.",
+  "why_share": "A government lab's hardest test, months in the making, fell on day one; the defenders' clock (patch in hours, not days) is the human takeaway.",
+  "why_follow": "The creator reads the government evaluations behind AI-risk headlines and reports both the result and its limits."
+ },
+ "revision_log": [
+  {
+   "weakness": "Opening clause ran 15 words, over the 8-word limit",
+   "change": "Rewritten: 'Five months to build, cracked by AI on its first use.'"
+  },
+  {
+   "weakness": "Said the range was designed 'with' the NCSC",
+   "change": "Corrected to AISI's wording: 'in consultation with'"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-> **SUPERSEDED — HISTORICAL LIBRARY (2 Dec 2026).** These are older 1 Dec scripts and some contain errors later corrected (e.g. the Koppar script's 'phone modem'). Never record from this file. Today's scripts: `daily/LATEST_V9_1.md`. The corrected 1 Dec backlog: `V9_Technology_Content/CLEAN_TELEPROMPTER_SCRIPTS.md`.
+> **SUPERSEDED — HISTORICAL LIBRARY (2 Dec 2026).** These are older 1 Dec scripts and some contain errors later corrected (e.g. the Koppar script's 'phone modem'). Never record from this file. Today's scripts: `daily/LATEST_V9_1.md`. The 1 Dec backlog (`V9_Technology_Content/`) is ON HOLD — corrections required, see `V9_Technology_Content/HOLD.md`.
 
 # Approved scripts: V9 backlog (1 Dec 2026)
 

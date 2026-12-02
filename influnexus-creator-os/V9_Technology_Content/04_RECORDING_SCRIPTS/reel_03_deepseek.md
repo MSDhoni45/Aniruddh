@@ -111,4 +111,4 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: $5.576M is DeepSeek's notional rental cost of the final run; total costs are unpublished (SemiAnalysis estimates are estimates); 'Young team' rests on Liang's own July 2024 interview; India's 0.84% (FY2023-24) comes from secondary copies of DST data (the DST PDF returned 404); it is a revised series, not comparable with the older 0.64%; 0.8% is ThePrint's report of subsidy disbursed so far (Oct 2026); stats.gov.cn and WIPO primary pages were blocked; Chinese figures come via official-press copies
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**

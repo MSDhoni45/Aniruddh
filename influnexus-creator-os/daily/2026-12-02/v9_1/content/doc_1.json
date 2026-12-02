@@ -1,0 +1,838 @@
+{
+ "id": "doc_1",
+ "kind": "youtube",
+ "number": 1,
+ "date": "2026-12-02",
+ "version": "v1 (written to V9.1; Musk claims attributed; FCC wording is 'applied', not 'approved')",
+ "topic": "NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?",
+ "event_date": "2026-12-01 (NVIDIA GTC Washington, D.C.); background Jan-Nov 2026",
+ "evidence_file": "kyber-galaxy-documentary.evidence.json",
+ "series": "The Next Engineering Challenge",
+ "freshness": {
+  "development_type": "new announcement",
+  "published_at": "2026-12-01T17:00:00Z",
+  "development": "NVIDIA unveiled Kyber Galaxy, a Vera Rubin system co-designed with SpaceX for orbital data centres, at GTC Washington, D.C. on 1 Dec 2026.",
+  "evidence": [
+   "K1",
+   "K9"
+  ],
+  "editorial_reason": "NVIDIA's 1 Dec announcement turns orbital data centres from a SpaceX filing into named hardware with a 2027 launch target, so the economics question is newly concrete today."
+ },
+ "titles": [
+  "NVIDIA's Supercomputer for Space: Genius or Expensive Detour?",
+  "Why NVIDIA and SpaceX Want AI Computers in Orbit",
+  "The Hard Part of Space Data Centres Isn't the Rocket"
+ ],
+ "thumbnail_text": "AI COMPUTERS IN ORBIT?",
+ "central_question": "Is space actually a better place for AI computers, or a very expensive detour?",
+ "rate_wpm": 135,
+ "clean": "Yesterday, NVIDIA unveiled a supercomputer that was never meant to touch the ground. It's called Kyber Galaxy, and NVIDIA designed it with SpaceX to run inside satellites. So here is the real question. Is space actually a better place for AI computers, or a very expensive detour? Start with what was announced. Kyber Galaxy connects 72 of NVIDIA's Rubin GPUs and 36 Vera CPUs as one system. That's the same family of hardware that fills AI data centres on Earth. NVIDIA says the space version delivers the same compute density in one third of the size. Buck called it an engineering challenge: put a rack in a rocket and make it work in space. To fit inside a rocket, the engineers removed the rack's heavy cable cartridges and replaced them with a single circuit board. They used radiation-tolerant materials, and NVIDIA says the system can recover when radiation flips a bit. NVIDIA says it will launch in 2027, on satellites SpaceX calls Starmind. NVIDIA says they could handle AI requests from Earth and process satellite data where it's collected. Why go to all that trouble? The answer is power. NVIDIA says these satellites will be 100% solar powered. Buck says orbit offers unlimited solar power and room to scale. NVIDIA's Ian Buck put it simply. An orbital computer takes photons in through solar panels and sends photons out through radiators. Elon Musk went further. He said the most economically compelling place to put compute will be space. That brings us to the hard part, and it isn't the rocket. It's heat. On Earth, you cool a data centre with air and water. In the vacuum of space there is no air to carry heat away. The only way out is to radiate it, like a glowing stove. That needs large surfaces. The International Space Station sheds about 70 kilowatts of heat. To do it, it uses two sets of rotating radiator wings, each made of three large panels. NVIDIA's answer is liquid cooling loops that carry heat to deployable radiators, which unfold and release it into space. Each of those panels is about twenty-three metres long. Then comes the money. In February, IEEE Spectrum reported one engineer's estimate. A one-gigawatt satellite network would cost about $51 billion over five years, including launch. A comparable system on Earth would cost about $16 billion. His current online calculator shows a smaller gap, but space is still more expensive. So the business case rests on one variable: the cost of launch. That's why SpaceX is part of this. In January, SpaceX applied to the US Federal Communications Commission to operate up to one million satellites. It calls them an orbital data centre system. Starship is the rocket meant to make that affordable. In September, Starship reached orbit for the first time. In November, the launch tower caught a returning Starship. But no caught ship has flown again yet, and full reuse is what the economics depend on. The strongest objection is simple. Why not build more solar farms and data centres on the ground, where repairs are easy? On Earth, a broken server can be repaired. In orbit, it may never be. The answer depends on launch prices, radiator mass and how long the hardware survives radiation. So what is proven today? A detailed design, a partnership and a launch target. What isn't proven? Any of it working in orbit at scale. If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could start leaving Earth. If radiators stay heavy and launches stay expensive, it stays a demo. I'll follow the first launch and the real numbers, not the renderings.",
+ "performance": {
+  "opening_expression": "Composed curiosity; a slight lean in on 'never meant to touch the ground'.",
+  "opening_energy": "Medium, documentary-calm.",
+  "emotional_progression": "Wonder → explanation → seriousness at heat → scepticism at the money → fairness on the objection → steady verdict.",
+  "emphasis": [
+   "never meant to touch the ground",
+   "one third",
+   "photons",
+   "heat",
+   "70 kilowatts",
+   "$51 billion",
+   "one million",
+   "no caught ship",
+   "If"
+  ],
+  "pauses": [
+   "after the central question",
+   "before 'It's heat.'",
+   "before 'So what is proven today?'"
+  ],
+  "pace": "About 135 words a minute; slower through the numbers and the verdict.",
+  "eye_contact": "Lens for questions and verdicts; free to glance at notes during numbers.",
+  "closing_expression": "Even, direct, a small nod.",
+  "closing_delivery": "Unhurried and plain: evidence over renderings."
+ },
+ "annotated": "[Curious] Yesterday, NVIDIA unveiled a supercomputer that was never meant to touch the ground. It's called Kyber Galaxy, and NVIDIA designed it with SpaceX to run inside satellites. [Brief pause] So here is the real question. Is space actually a better place for AI computers, or a very expensive detour? [Authoritative] Start with what was announced. Kyber Galaxy connects 72 of NVIDIA's Rubin GPUs and 36 Vera CPUs as one system. That's the same family of hardware that fills AI data centres on Earth. NVIDIA says the space version delivers the same compute density in one third of the size. Buck called it an engineering challenge: put a rack in a rocket and make it work in space. To fit inside a rocket, the engineers removed the rack's heavy cable cartridges and replaced them with a single circuit board. They used radiation-tolerant materials, and NVIDIA says the system can recover when radiation flips a bit. NVIDIA says it will launch in 2027, on satellites SpaceX calls Starmind. NVIDIA says they could handle AI requests from Earth and process satellite data where it's collected. [Curious] Why go to all that trouble? The answer is power. NVIDIA says these satellites will be 100% solar powered. Buck says orbit offers unlimited solar power and room to scale. NVIDIA's Ian Buck put it simply. An orbital computer takes photons in through solar panels and sends photons out through radiators. [Subtle smile] Elon Musk went further. He said the most economically compelling place to put compute will be space. [Serious] That brings us to the hard part, and it isn't the rocket. It's heat. On Earth, you cool a data centre with air and water. In the vacuum of space there is no air to carry heat away. The only way out is to radiate it, like a glowing stove. That needs large surfaces. [Emphasize] The International Space Station sheds about 70 kilowatts of heat. To do it, it uses two sets of rotating radiator wings, each made of three large panels. NVIDIA's answer is liquid cooling loops that carry heat to deployable radiators, which unfold and release it into space. Each of those panels is about twenty-three metres long. [Investigative] Then comes the money. In February, IEEE Spectrum reported one engineer's estimate. A one-gigawatt satellite network would cost about $51 billion over five years, including launch. A comparable system on Earth would cost about $16 billion. His current online calculator shows a smaller gap, but space is still more expensive. So the business case rests on one variable: the cost of launch. [Pause] That's why SpaceX is part of this. In January, SpaceX applied to the US Federal Communications Commission to operate up to one million satellites. It calls them an orbital data centre system. Starship is the rocket meant to make that affordable. In September, Starship reached orbit for the first time. In November, the launch tower caught a returning Starship. [Lower voice] But no caught ship has flown again yet, and full reuse is what the economics depend on. [Reflective] The strongest objection is simple. Why not build more solar farms and data centres on the ground, where repairs are easy? On Earth, a broken server can be repaired. In orbit, it may never be. The answer depends on launch prices, radiator mass and how long the hardware survives radiation. [Slow down] So what is proven today? A detailed design, a partnership and a launch target. What isn't proven? Any of it working in orbit at scale. If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could start leaving Earth. If radiators stay heavy and launches stay expensive, it stays a demo. [Hold eye contact] I'll follow the first launch and the real numbers, not the renderings.",
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "Yesterday, NVIDIA unveiled a supercomputer that was never meant to touch the ground.",
+   "scores": [
+    9,
+    8,
+    9,
+    9,
+    9,
+    7,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "72 GPUs, one third the size, built for orbit.",
+   "scores": [
+    8,
+    7,
+    8,
+    8,
+    7,
+    5,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "NVIDIA says the same AI rack now fits in a third of the space, for space.",
+   "scores": [
+    7,
+    6,
+    8,
+    7,
+    6,
+    5,
+    6,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "The hardest part of putting AI in orbit isn't the rocket. It's heat.",
+   "scores": [
+    8,
+    8,
+    9,
+    9,
+    8,
+    6,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Contradiction",
+   "text": "Space is cold, so why is cooling computers there so hard?",
+   "scores": [
+    8,
+    8,
+    8,
+    9,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "Starship reached orbit and was caught by its tower this year.",
+   "scores": [
+    6,
+    8,
+    9,
+    6,
+    5,
+    6,
+    7,
+    6
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Societal consequence",
+   "text": "Your next AI answer might be computed in orbit.",
+   "scores": [
+    8,
+    8,
+    5,
+    8,
+    7,
+    7,
+    8,
+    7
+   ],
+   "rejected": "'next answer' implies near-term reality; nothing has launched"
+  },
+  {
+   "category": "Human ambition",
+   "text": "Elon Musk says space is the best place for AI computers.",
+   "scores": [
+    8,
+    8,
+    7,
+    7,
+    6,
+    6,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "Engineers say radiators must get much lighter before orbit pays off.",
+   "scores": [
+    6,
+    7,
+    8,
+    7,
+    6,
+    5,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Historical comparison",
+   "text": "The space station sheds 70 kilowatts of heat. AI racks need far more.",
+   "scores": [
+    7,
+    7,
+    6,
+    8,
+    7,
+    5,
+    7,
+    8
+   ],
+   "rejected": "'far more' per rack is not sourced in today's register"
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "Space data centres cost three times more, by one estimate. NVIDIA is building one anyway.",
+   "scores": [
+    8,
+    7,
+    7,
+    8,
+    7,
+    6,
+    6,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "SpaceX says the cheapest AI compute will soon be in space. The maths says not yet.",
+   "scores": [
+    8,
+    7,
+    8,
+    8,
+    7,
+    6,
+    7,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "The trick to space computing: photons in, photons out.",
+   "scores": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    5,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "In orbit, a broken server may never be repaired.",
+   "scores": [
+    7,
+    8,
+    8,
+    7,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "If launches get cheap enough, AI computing could start leaving Earth.",
+   "scores": [
+    7,
+    8,
+    8,
+    7,
+    6,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Highest acceptable total (68/80, tied with the heat hook). The opening image of a supercomputer never meant to touch the ground is concrete, fresh (yesterday's announcement) and leads straight to the central question; the heat hook is used as the chapter-three turn instead.",
+ "topic_scores": {
+  "Timeliness": [
+   9,
+   "NVIDIA announced Kyber Galaxy on 1 Dec 2026, inside the window."
+  ],
+  "Audience relevance": [
+   8,
+   "AI's energy appetite and space ambition reach a global audience."
+  ],
+  "Novelty": [
+   8,
+   "Named orbital AI hardware with a launch target is genuinely new."
+  ],
+  "Emotional potential": [
+   7,
+   "Ambition versus physics creates real tension and wonder."
+  ],
+  "Curiosity potential": [
+   9,
+   "Is space better or a detour? The documentary is built on that question."
+  ],
+  "Human ambition": [
+   9,
+   "NVIDIA, SpaceX and Musk's stated ambition drive the story."
+  ],
+  "Technical depth": [
+   9,
+   "Radiative cooling, radiation tolerance and launch economics explained."
+  ],
+  "Numerical evidence": [
+   8,
+   "72 GPUs, 70 kW, $51 billion vs $16 billion, one million satellites."
+  ],
+  "Source credibility": [
+   8,
+   "NVIDIA and FCC primaries opened; Space.com, IEEE Spectrum and Astronomy independent."
+  ],
+  "Shareability": [
+   8,
+   "Space plus AI is highly shareable when the scepticism is fair."
+  ],
+  "Visual storytelling potential": [
+   9,
+   "Satellites, radiators, Starship and the space station are very visual."
+  ],
+  "Follower conversion potential": [
+   8,
+   "Following the first launch gives a concrete reason to return."
+  ],
+  "Creator positioning": [
+   9,
+   "The creator as engineering explainer who checks the numbers behind big claims."
+  ]
+ },
+ "rules": {
+  "1": {
+   "passages": [
+    "Yesterday, NVIDIA unveiled a supercomputer that was never meant to touch the ground."
+   ],
+   "why": "Opens on a supercomputer never meant to touch the ground, not on a product name.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "It's called Kyber Galaxy, and NVIDIA designed it with SpaceX to run inside satellites."
+   ],
+   "why": "Bold but sourced: NVIDIA designed it with SpaceX to run inside satellites.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "NVIDIA's Ian Buck put it simply.",
+    "In February, IEEE Spectrum reported one engineer's estimate."
+   ],
+   "why": "Authority from NVIDIA's own executive and an independent IEEE Spectrum cost estimate.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "Kyber Galaxy connects 72 of NVIDIA's Rubin GPUs and 36 Vera CPUs as one system.",
+    "A one-gigawatt satellite network would cost about $51 billion over five years, including launch."
+   ],
+   "why": "Specific numbers: 72 GPUs and 36 CPUs; $51 billion over five years.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "Is space actually a better place for AI computers, or a very expensive detour?"
+   ],
+   "why": "The central question is posed early and answered conditionally in the closing chapter.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "It's called Kyber Galaxy, and NVIDIA designed it with SpaceX to run inside satellites."
+   ],
+   "why": "Protagonists: NVIDIA and SpaceX, with Kyber Galaxy as the machine at the centre.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "He said the most economically compelling place to put compute will be space."
+   ],
+   "why": "The ambition stated in Musk's own words: space as the best place for compute.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "That brings us to the hard part, and it isn't the rocket.",
+    "In the vacuum of space there is no air to carry heat away."
+   ],
+   "why": "The real engineering obstacle: shedding heat with no air.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "So the business case rests on one variable: the cost of launch.",
+    "But no caught ship has flown again yet, and full reuse is what the economics depend on."
+   ],
+   "why": "Stakes: the economics depend on launch cost and full reuse, which is not yet proven.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "To fit inside a rocket, the engineers removed the rack's heavy cable cartridges and replaced them with a single circuit board.",
+    "NVIDIA's answer is liquid cooling loops that carry heat to deployable radiators, which unfold and release it into space."
+   ],
+   "why": "Mechanisms: a single circuit board replaces cable cartridges; liquid loops feed deployable radiators.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "It's heat.",
+    "The International Space Station sheds about 70 kilowatts of heat."
+   ],
+   "why": "Revelation: heat, not the rocket, is the hard part, made concrete by the station's 70 kW.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "In September, Starship reached orbit for the first time.",
+    "In November, the launch tower caught a returning Starship."
+   ],
+   "why": "Verified achievements: Starship's first orbit and first tower catch, both independently reported.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could start leaving Earth."
+   ],
+   "why": "Conditional future: 'if' it launches, runs for years and the numbers hold.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could start leaving Earth.",
+    "If radiators stay heavy and launches stay expensive, it stays a demo."
+   ],
+   "why": "Payoff: answers the central question with both conditions, better place or detour.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "I'll follow the first launch and the real numbers, not the renderings."
+   ],
+   "why": "Earned follow: the creator will follow the launch and the real numbers, not the renderings.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Launch coverage repeated the press release; this documentary centres the heat and cost problems, as in \"So the business case rests on one variable: the cost of launch.\"",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "Each chapter opens a new loop: \"Why go to all that trouble?\" then the heat turn, then \"Then comes the money.\" and the objection.",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "Starship's verified orbit and catch come before the closing prediction \"If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could start leaving Earth.\"",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The opening question (better place or detour?) is answered by the two final conditions, ending with \"If radiators stay heavy and launches stay expensive, it stays a demo.\"",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "The close \"I'll follow the first launch and the real numbers, not the renderings.\" promises evidence over hype, a reason to return for the launch.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Documentary English with short sentences (none over 22 words), attributed claims, a fair objection chapter and no anchor phrases or generic calls to action.",
+   "result": "PASS"
+  }
+ },
+ "claims": [
+  {
+   "script_text": "Yesterday, NVIDIA unveiled a supercomputer that was never meant to touch the ground.",
+   "evidence": [
+    "K1",
+    "K9"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It's called Kyber Galaxy, and NVIDIA designed it with SpaceX to run inside satellites.",
+   "evidence": [
+    "K1",
+    "K4",
+    "K9"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Kyber Galaxy connects 72 of NVIDIA's Rubin GPUs and 36 Vera CPUs as one system.",
+   "evidence": [
+    "K2",
+    "K9"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "NVIDIA says the space version delivers the same compute density in one third of the size.",
+   "evidence": [
+    "K3"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "To fit inside a rocket, the engineers removed the rack's heavy cable cartridges and replaced them with a single circuit board.",
+   "evidence": [
+    "K6"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "They used radiation-tolerant materials, and NVIDIA says the system can recover when radiation flips a bit.",
+   "evidence": [
+    "K3",
+    "K6"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "NVIDIA says it will launch in 2027, on satellites SpaceX calls Starmind.",
+   "evidence": [
+    "K4",
+    "K5",
+    "K9"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "NVIDIA says these satellites will be 100% solar powered.",
+   "evidence": [
+    "K13"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "An orbital computer takes photons in through solar panels and sends photons out through radiators.",
+   "evidence": [
+    "K8"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "He said the most economically compelling place to put compute will be space.",
+   "evidence": [
+    "K4",
+    "K9"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The International Space Station sheds about 70 kilowatts of heat.",
+   "evidence": [
+    "n35",
+    "e34"
+   ],
+   "classification": "historical fact",
+   "event_date": "2006-11-21"
+  },
+  {
+   "script_text": "To do it, it uses two sets of rotating radiator wings, each made of three large panels.",
+   "evidence": [
+    "n35"
+   ],
+   "classification": "historical fact",
+   "event_date": "2006-11-21"
+  },
+  {
+   "script_text": "NVIDIA's answer is liquid cooling loops that carry heat to deployable radiators, which unfold and release it into space.",
+   "evidence": [
+    "K7"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Each of those panels is about twenty-three metres long.",
+   "evidence": [
+    "n35"
+   ],
+   "classification": "historical fact",
+   "event_date": "2006-11-21"
+  },
+  {
+   "script_text": "NVIDIA says they could handle AI requests from Earth and process satellite data where it's collected.",
+   "evidence": [
+    "K15",
+    "K14"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Buck called it an engineering challenge: put a rack in a rocket and make it work in space.",
+   "evidence": [
+    "K16"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Buck says orbit offers unlimited solar power and room to scale.",
+   "evidence": [
+    "K14"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "A one-gigawatt satellite network would cost about $51 billion over five years, including launch.",
+   "evidence": [
+    "n37",
+    "n36",
+    "e35"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-02-26",
+   "domain": "finance",
+   "finance_type": "projection"
+  },
+  {
+   "script_text": "A comparable system on Earth would cost about $16 billion.",
+   "evidence": [
+    "n37",
+    "e35",
+    "n36"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-02-26",
+   "domain": "finance",
+   "finance_type": "projection"
+  },
+  {
+   "script_text": "His current online calculator shows a smaller gap, but space is still more expensive.",
+   "evidence": [
+    "n36"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-12-01",
+   "domain": "finance",
+   "finance_type": "projection"
+  },
+  {
+   "script_text": "In January, SpaceX applied to the US Federal Communications Commission to operate up to one million satellites.",
+   "evidence": [
+    "n32",
+    "n34",
+    "e28"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-01-30"
+  },
+  {
+   "script_text": "In September, Starship reached orbit for the first time.",
+   "evidence": [
+    "p1",
+    "n26"
+   ],
+   "classification": "demonstrated achievement",
+   "event_date": "2026-09-28"
+  },
+  {
+   "script_text": "In November, the launch tower caught a returning Starship.",
+   "evidence": [
+    "p3",
+    "e21",
+    "n26"
+   ],
+   "classification": "demonstrated achievement",
+   "event_date": "2026-11-14"
+  },
+  {
+   "script_text": "But no caught ship has flown again yet, and full reuse is what the economics depend on.",
+   "evidence": [
+    "p4",
+    "e21"
+   ],
+   "classification": "demonstrated achievement",
+   "event_date": "2026-11-17"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "A supercomputer built for orbit",
+   "starts_with": "Yesterday, NVIDIA unveiled",
+   "recording_guidance": "Curious and composed; land the central question slowly and hold the lens.",
+   "loop": "Is space a better place for AI computers, or a detour?"
+  },
+  {
+   "title": "Why go to space? Power",
+   "starts_with": "Why go to all that trouble?",
+   "recording_guidance": "Lift the energy on 'photons in, photons out'; a slight smile at Musk's claim.",
+   "loop": "If power is abundant, what is the catch?"
+  },
+  {
+   "title": "The hard part: heat",
+   "starts_with": "That brings us to the hard part",
+   "recording_guidance": "Serious, explanatory; slow down on the 70 kilowatts and the radiator wings.",
+   "loop": "Even if heat is solved, can it pay?"
+  },
+  {
+   "title": "The money and the rocket",
+   "starts_with": "Then comes the money.",
+   "recording_guidance": "Investigative; separate the estimate, the filing and Starship's verified flights clearly.",
+   "loop": "Will full reuse make the numbers work?"
+  },
+  {
+   "title": "The objection and the verdict",
+   "starts_with": "The strongest objection is simple.",
+   "recording_guidance": "Fair and reflective through the objection; slow and direct for the proven and unproven lists.",
+   "loop": "Watch the first launch in 2027."
+  }
+ ],
+ "description": "NVIDIA unveiled Kyber Galaxy on 1 Dec 2026: a Vera Rubin system with 72 GPUs, redesigned with SpaceX to run inside satellites, with a 2027 launch target. Is space really a better place for AI computers? This documentary explains the power argument, the hard heat problem, the cost estimates and Starship's role, and separates what is proven from what is still a plan. Sources: NVIDIA press release and blog, Space.com, IEEE Spectrum, Astronomy magazine, the FCC, NASA and SpaceX.",
+ "hashtags": [
+  "#NVIDIA",
+  "#SpaceX",
+  "#DataCenters",
+  "#AIinfrastructure",
+  "#Starship"
+ ],
+ "counterarguments": [
+  {
+   "objection": "Build more solar farms and data centres on Earth, where repairs are easy.",
+   "evidence": "Cost estimates (IEEE Spectrum, McCalip's calculator) still put orbit above Earth; the script states this and the repair problem."
+  }
+ ],
+ "limitations": [
+  "Kyber Galaxy is a design and a 2027 target; nothing has flown",
+  "Cost estimates come from one engineer's model; his current calculator shows a smaller gap than IEEE Spectrum reported",
+  "The FCC accepted SpaceX's application for filing; the script says 'applied', not 'approved' (Space.com's 'permission' wording conflicts and is not used)",
+  "Musk's and NVIDIA's statements are company claims, attributed as such",
+  "Background evidence (Jan-Nov 2026) was opened on 1 Dec 2026 for the V9 backlog and re-used here"
+ ],
+ "independence_note": "Space.com (Tier 2) independently reported the announcement; IEEE Spectrum and Astronomy magazine supply independent cost and heat analysis.",
+ "future": {
+  "proven": "A detailed design, a SpaceX partnership and a 2027 launch target; Starship has reached orbit and been caught by its tower.",
+  "unsolved": "Whether the system works in orbit at scale, survives radiation for years and costs less than ground data centres.",
+  "next_milestone": "Kyber Galaxy's first launch on SpaceX Starmind satellites, targeted for 2027.",
+  "success_looks_like": "A satellite running inference for years, with published costs approaching ground data centres.",
+  "could_prevent": "Heavy radiators, launch prices that stay high, or hardware lost to radiation and no repairs."
+ },
+ "renewals": [
+  {
+   "sentence": 14,
+   "type": "turning point"
+  },
+  {
+   "sentence": 20,
+   "type": "contradiction"
+  },
+  {
+   "sentence": 22,
+   "type": "unexpected obstacle"
+  },
+  {
+   "sentence": 28,
+   "type": "surprising number"
+  },
+  {
+   "sentence": 30,
+   "type": "mechanism reveal"
+  },
+  {
+   "sentence": 34,
+   "type": "surprising number"
+  },
+  {
+   "sentence": 36,
+   "type": "result that challenges expectations"
+  },
+  {
+   "sentence": 38,
+   "type": "turning point"
+  },
+  {
+   "sentence": 44,
+   "type": "unexpected obstacle"
+  },
+  {
+   "sentence": 46,
+   "type": "contradiction"
+  },
+  {
+   "sentence": 9,
+   "type": "unexpected obstacle"
+  },
+  {
+   "sentence": 13,
+   "type": "meaningful consequence"
+  }
+ ],
+ "research_brief": {
+  "what_happened": "NVIDIA announced \"NVIDIA Space Computing\" featuring Kyber Galaxy, a space-qualified version of its Vera Rubin NVL72 rack, co-designed with SpaceX for SpaceX's Starmind orbital-compute satellites (K1, K4).",
+  "when": "announced 1 Dec 2026 at GTC Washington, D.C.; launch targeted 2027 (K5).",
+  "who": "NVIDIA (Ian Buck, VP hyperscale and HPC), SpaceX (Elon Musk quoted).",
+  "why_matters": "moves the largest class of AI hardware off-planet, where power is solar and cooling is radiative; tests whether data centres can escape Earth's grid and water limits.",
+  "surprising": "a 72-GPU rack packed into one-third the size of its ground version, with no cables (single midplane) (K3, K6).",
+  "mechanism": "solar-powered satellites; liquid-cooling loops carry heat to deployable radiators that radiate into vacuum; radiation-tolerant materials and single-event-upset recovery (K3, K7, K8).",
+  "numbers": "72 Rubin GPUs + 36 Vera CPUs (K2); one-third the size (K3); launching 2027 (K5); SpaceX 165 orbital flights in 2025 (K10, background).",
+  "independently_verified": "Space.com reported the announcement; IEEE Spectrum and Astronomy magazine analysed heat and cost; the FCC notice confirms the January application.",
+  "company_claims": "\"same compute density ... in one-third the size\"; \"without giving up any performance\"; Musk: \"The most economically compelling place to put compute will be space.\"",
+  "next_milestone": "first Kyber Galaxy / Starmind launch (target 2027); FCC decision on SpaceX's orbital data-centre application.",
+  "why_share": "it reframes \"the cloud\" as literally in orbit; a clear engineering puzzle (how do you cool a supercomputer with no air?).",
+  "why_follow": "The creator checks the physics and the money behind the biggest technology ambitions, then follows them over time."
+ },
+ "revision_log": [
+  {
+   "weakness": "Radiator-weight view, the filing's cost argument and the Starcloud/Google line each had a single source",
+   "change": "Removed; replaced with NVIDIA primary statements and NASA's radiator panel size"
+  },
+  {
+   "weakness": "Draft said satellites run with 'no grid connection', which no source states",
+   "change": "Replaced with NVIDIA's own wording: 100% solar powered"
+  },
+  {
+   "weakness": "Earlier backlog script said reuse made orbit twenty times cheaper",
+   "change": "Dropped; only Starship's verified orbit, catch and the absence of reflight are used"
+  }
+ ]
+}

@@ -11,7 +11,8 @@
    40.0,
    43.9
   ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
  },
  "reel_02_gemini": {
   "written_words": 93,
@@ -25,7 +26,8 @@
    40.8,
    44.7
   ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
  },
  "reel_03_deepseek": {
   "written_words": 84,
@@ -39,7 +41,8 @@
    40.8,
    44.7
   ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
  },
  "reel_04_samsung": {
   "written_words": 86,
@@ -53,7 +56,8 @@
    40.1,
    44.0
   ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
  },
  "reel_05_koppar": {
   "written_words": 94,
@@ -67,7 +71,8 @@
    40.3,
    44.2
   ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (0 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (0 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
  },
  "youtube_01_elon_musk": {
   "written_words": 698,

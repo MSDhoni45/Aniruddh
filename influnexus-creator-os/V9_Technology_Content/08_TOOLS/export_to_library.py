@@ -94,7 +94,8 @@ def export(sid: str, d: dict, ev: dict, brief: dict) -> dict:
             "independence": "self-reported" if company and not tier2 else "independently verified",
             "supporting_evidence": " | ".join(f"{e['source']}: {e['claim']} Quote: {e.get('exact_quote', '')}" for e in items),
             "corroboration": "; ".join(x for x in (e.get("independent_verification", "") for e in items) if x.strip() and x.strip().lower() not in ("none", "n/a")) or "none found beyond the primary source",
-            "limitations": "; ".join(e.get("limitations", "") for e in items),
+            "limitations": "; ".join(x for x in (str(e.get("limitations", "")).strip() for e in items) if len(x.split()) > 1)
+                           or "none found in the evidence register beyond the script's stated limitations",
             "in_script": True, "central": True,
             "evidence": [{"url": e["url"], "date": e["date"], "kind": KIND[e["tier"]],
                           "access": "opened" if str(e["access"]).startswith("opened") else "search-index",

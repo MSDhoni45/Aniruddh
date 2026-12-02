@@ -398,6 +398,9 @@ def certification(doc: dict, m: dict, probs: list[str], ev: dict) -> list[str]:
 
 def build(docs: dict, evid: dict, results: dict) -> None:
     out = PKG
+    for sub in ("02_TOPIC_EVALUATION", "03_HOOK_COMPETITION", "04_RECORDING_SCRIPTS", "05_PERFORMANCE_SCRIPTS", "06_CAPTIONS",
+                "07_VALIDATION"):
+        (out / sub).mkdir(parents=True, exist_ok=True)
     # 02 topic scores
     rows = []
     for sid, d in docs.items():
@@ -550,6 +553,8 @@ def main() -> int:
         probs, m = check(docs[sid], evid[sid])
         probs += official_problems(sid, docs[sid], evid[sid])
         probs += daily.get(sid, [])
+        if (PKG / "HOLD.md").exists():           # a factual audit found errors: nothing in this package is certified
+            probs.append(f"package on HOLD: {(PKG / 'HOLD.md').read_text(encoding='utf-8').splitlines()[0].lstrip('# ')}")
         if docs[sid]["kind"] == "reel" and m.get("estimated_seconds", 0) > 43.5:
             m["timing_note"] = "above the 41-43 s comfort target; still within the 45 s maximum"
         results[sid] = {"problems": probs, "measure": m}

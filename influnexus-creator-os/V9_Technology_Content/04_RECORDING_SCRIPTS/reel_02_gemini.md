@@ -106,4 +106,4 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Preprint, not peer reviewed; no named independent geometer has confirmed it; Lean files inspected statically, not compiled; nobody has publicly reported rebuilding them; Amount of human steering not quantified; the Gemini harness is unpublished; 'Gemini system' is the paper's own account of the AI's role; The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**

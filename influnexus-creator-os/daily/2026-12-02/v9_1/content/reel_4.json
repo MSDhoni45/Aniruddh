@@ -1,0 +1,576 @@
+{
+ "id": "reel_4",
+ "kind": "reel",
+ "rank": 4,
+ "number": 4,
+ "date": "2026-12-02",
+ "version": "v1 (written to V9.1; research-tool stage and unpublished paper stated)",
+ "topic": "NASA's BridgeRNA: an open biology AI trained partly on space-biology data",
+ "event_date": "2026-12-01 (NASA Science release)",
+ "evidence_file": "nasa-bridgerna-foundation-model.evidence.json",
+ "series": "Science Fiction Becoming Reality",
+ "freshness": {
+  "development_type": "new research",
+  "published_at": "2026-12-01T15:00:00Z",
+  "development": "NASA released BridgeRNA, an open-source gene-expression foundation model, with its Hugging Face model card on 1 Dec 2026.",
+  "evidence": [
+   "N1",
+   "N5"
+  ]
+ },
+ "cover_text": "NASA's AI learned biology from space",
+ "rate_wpm": 140,
+ "clean": "NASA's new biology AI learned partly from space. It's called BridgeRNA, and it's free to download. It predicts which genes switch on or off inside cells. NASA trained it on its open space-biology data and public lab data. Even with 70% of the data hidden, its predictions closely tracked real measurements. It beat at least one rival method on 21 of 32 cancer types. But it's a research tool, and its paper isn't published yet. If outside labs confirm it, space research could feed cancer research. That paper is what I'm waiting for.",
+ "annotated": "[Curious] NASA's new biology AI learned partly from space. [Subtle smile] It's called BridgeRNA, and it's free to download. [Authoritative] It predicts which genes switch on or off inside cells. [Investigative] NASA trained it on its open space-biology data and public lab data. [Emphasize] Even with 70% of the data hidden, its predictions closely tracked real measurements. [Increase energy] It beat at least one rival method on 21 of 32 cancer types. [Brief pause] [Serious] But it's a research tool, and its paper isn't published yet. [Inspired] If outside labs confirm it, space research could feed cancer research. [Hold eye contact] That paper is what I'm waiting for.",
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "NASA's new biology AI learned partly from space.",
+   "scores": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    7,
+    9,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "Hide 70% of the data, and this NASA AI still gets close.",
+   "scores": [
+    8,
+    7,
+    8,
+    8,
+    7,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "NASA says its new AI beat a rival method on 21 of 32 cancer types.",
+   "scores": [
+    7,
+    8,
+    6,
+    7,
+    6,
+    7,
+    7,
+    7
+   ],
+   "rejected": "overstates: it beat at least one of two methods, not 'a rival' in general"
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "Predicting which genes switch on, even with most of the data missing.",
+   "scores": [
+    7,
+    7,
+    8,
+    8,
+    7,
+    5,
+    6,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Contradiction",
+   "text": "A space agency just released a cancer-research AI.",
+   "scores": [
+    8,
+    9,
+    8,
+    8,
+    7,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "NASA released a free biology AI anyone can download.",
+   "scores": [
+    7,
+    9,
+    9,
+    6,
+    6,
+    6,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Societal consequence",
+   "text": "Experiments on the space station could help cancer research on Earth.",
+   "scores": [
+    7,
+    8,
+    7,
+    7,
+    6,
+    8,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Human ambition",
+   "text": "NASA wants its space-biology data to work for every lab on Earth.",
+   "scores": [
+    6,
+    8,
+    7,
+    6,
+    6,
+    6,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "NASA trained an AI on astronaut-era biology experiments.",
+   "scores": [
+    7,
+    7,
+    6,
+    7,
+    7,
+    6,
+    7,
+    7
+   ],
+   "rejected": "'astronaut-era' is vague and not how NASA describes the data"
+  },
+  {
+   "category": "Historical comparison",
+   "text": "Space biology has run for decades; now it trains an AI.",
+   "scores": [
+    6,
+    7,
+    7,
+    6,
+    6,
+    5,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "The AI hid most of the answers from itself and still got close.",
+   "scores": [
+    7,
+    6,
+    6,
+    7,
+    7,
+    5,
+    6,
+    7
+   ],
+   "rejected": "misdescribes the test: researchers removed the data, not the model"
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "Space data was niche. It might now feed cancer research.",
+   "scores": [
+    6,
+    7,
+    7,
+    7,
+    6,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "This model reads which genes are on or off inside a cell.",
+   "scores": [
+    6,
+    8,
+    8,
+    6,
+    6,
+    5,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "Impressive results, but the paper isn't out yet.",
+   "scores": [
+    6,
+    8,
+    9,
+    6,
+    6,
+    5,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "If outside labs confirm it, space could feed cancer research.",
+   "scores": [
+    7,
+    7,
+    7,
+    7,
+    6,
+    7,
+    7,
+    8
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Highest acceptable total (70/80). The space-to-biology twist is unexpected and fully accurate ('partly'), and it sets up the payoff about space research feeding cancer research. A '21 of 32' hook was rejected because it misstated the comparison.",
+ "topic_scores": {
+  "Timeliness": [
+   9,
+   "NASA released the model on 1 Dec 2026, inside the window."
+  ],
+  "Audience relevance": [
+   7,
+   "Space and cancer research both reach broad global audiences."
+  ],
+  "Novelty": [
+   8,
+   "A space agency releasing an open biology foundation model is unusual."
+  ],
+  "Emotional potential": [
+   6,
+   "Cancer adds weight, but the model is an early research tool."
+  ],
+  "Curiosity potential": [
+   8,
+   "How does space data help biology? The script explains the link."
+  ],
+  "Human ambition": [
+   6,
+   "NASA's open-science ambition is clear, though no single person leads the story."
+  ],
+  "Technical depth": [
+   7,
+   "Gene expression and missing-data prediction explained in plain words."
+  ],
+  "Numerical evidence": [
+   8,
+   "70% hidden data, 21 of 32 cancer types; precise and sourced."
+  ],
+  "Source credibility": [
+   8,
+   "NASA primary and the Hugging Face model card opened; no independent check yet."
+  ],
+  "Shareability": [
+   7,
+   "Space plus cancer is a shareable combination for curious viewers."
+  ],
+  "Visual storytelling potential": [
+   7,
+   "Space-station labs and gene maps give strong visuals."
+  ],
+  "Follower conversion potential": [
+   7,
+   "Waiting for the paper gives a concrete reason to return."
+  ],
+  "Creator positioning": [
+   8,
+   "Fits the creator: science fiction becoming real, with honest stage labels."
+  ]
+ },
+ "rules": {
+  "1": {
+   "passages": [
+    "NASA's new biology AI learned partly from space."
+   ],
+   "why": "Opens on an AI learning from space, a surprising pairing for a biology story.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "NASA's new biology AI learned partly from space."
+   ],
+   "why": "Bold but defensible: 'partly' matches NASA's description of its mixed training data.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "NASA trained it on its open space-biology data and public lab data."
+   ],
+   "why": "Authority: NASA is named as the trainer and its open data as the source.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "Even with 70% of the data hidden, its predictions closely tracked real measurements.",
+    "It beat at least one rival method on 21 of 32 cancer types."
+   ],
+   "why": "Specific sourced numbers: 70% of data hidden; 21 of 32 cancer types.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "NASA's new biology AI learned partly from space."
+   ],
+   "why": "How does space teach biology? The answer arrives in sentence four.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "It's called BridgeRNA, and it's free to download."
+   ],
+   "why": "The protagonist is NASA's model BridgeRNA, named and made free to download.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "It predicts which genes switch on or off inside cells."
+   ],
+   "why": "The ambition: predict which genes switch on or off inside cells.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "Even with 70% of the data hidden, its predictions closely tracked real measurements."
+   ],
+   "why": "The difficulty: predicting gene activity when most of the data is missing.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "But it's a research tool, and its paper isn't published yet."
+   ],
+   "why": "Conflict: strong results but an unpublished paper and research-only status.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "It predicts which genes switch on or off inside cells.",
+    "NASA trained it on its open space-biology data and public lab data."
+   ],
+   "why": "Mechanism: learn gene-activity patterns from space-biology and public lab data, then predict.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "Even with 70% of the data hidden, its predictions closely tracked real measurements."
+   ],
+   "why": "Revelation: even with 70% of the data hidden, predictions closely tracked measurements.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "It beat at least one rival method on 21 of 32 cancer types."
+   ],
+   "why": "Verified result as reported by NASA: better than at least one rival method on 21 of 32 types.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "If outside labs confirm it, space research could feed cancer research."
+   ],
+   "why": "Conditional future: 'if outside labs confirm it', space research could feed cancer research.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "If outside labs confirm it, space research could feed cancer research."
+   ],
+   "why": "Payoff: answers why space matters, linking the opening to cancer research.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "That paper is what I'm waiting for."
+   ],
+   "why": "Earned follow: the creator will watch for the paper, a specific, honest milestone.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Coverage is sparse and technical; this angle leads on the space link and ends on the unpublished paper, \"But it's a research tool, and its paper isn't published yet.\"",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "The space hook is renewed by the free-download detail and by the surprising number \"Even with 70% of the data hidden, its predictions closely tracked real measurements.\"",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "Reported results come first; the prediction \"If outside labs confirm it, space research could feed cancer research.\" is conditional and comes after the caveat.",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The hook promises an AI that learned from space; the payoff \"If outside labs confirm it, space research could feed cancer research.\" explains why that could matter on Earth.",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "The close \"That paper is what I'm waiting for.\" names a concrete future milestone the creator is tracking for viewers.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Nine short spoken sentences, gene expression explained as genes switching on or off, no anchor tone and no forced call to action.",
+   "result": "PASS"
+  }
+ },
+ "claims": [
+  {
+   "script_text": "It's called BridgeRNA, and it's free to download.",
+   "evidence": [
+    "N1",
+    "N5"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It predicts which genes switch on or off inside cells.",
+   "evidence": [
+    "N1"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "NASA trained it on its open space-biology data and public lab data.",
+   "evidence": [
+    "N4"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Even with 70% of the data hidden, its predictions closely tracked real measurements.",
+   "evidence": [
+    "N2"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It beat at least one rival method on 21 of 32 cancer types.",
+   "evidence": [
+    "N3"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01",
+   "domain": "healthcare",
+   "stage": "laboratory research"
+  },
+  {
+   "script_text": "But it's a research tool, and its paper isn't published yet.",
+   "evidence": [
+    "N6",
+    "N7"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-12-01",
+   "domain": "healthcare",
+   "stage": "laboratory research"
+  }
+ ],
+ "performance": {
+  "pace": "About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.",
+  "eye_contact": "Lens throughout; glance down only on the number, then straight back to the lens.",
+  "opening_expression": "Curious half-smile, as if letting the viewer in on something odd.",
+  "opening_energy": "Medium, intrigued.",
+  "emotional_progression": "Curiosity → light amusement at 'free' → clarity on the mechanism → energy on the numbers → sober pause at the caveat → hopeful but careful close.",
+  "emphasis": [
+   "space",
+   "free",
+   "70%",
+   "21 of 32",
+   "research tool",
+   "confirm",
+   "paper"
+  ],
+  "pauses": [
+   "before 'But it's a research tool'",
+   "after 'its paper isn't published yet'"
+  ],
+  "closing_expression": "Calm, interested, eye contact held.",
+  "closing_delivery": "Quiet confidence; slightly slower on 'what I'm waiting for'."
+ },
+ "instagram": "NASA released BridgeRNA, a free AI model that predicts which genes switch on or off inside cells, trained partly on its open space-biology data. Even with 70% of the data hidden, its predictions closely tracked real measurements. Research tool only; the paper isn't published yet.",
+ "linkedin": "NASA released BridgeRNA on 1 Dec, an open-source gene-expression foundation model (45.6M parameters, about 15,000 genes) trained on its Open Science Data Repository of spaceflight experiments plus public NIH GEO data. NASA reports it kept close agreement with measured expression even with 70% of input data removed, and outperformed at least one of two comparison methods on 21 of 32 cancer types. It is labelled a research tool, not a diagnostic, and its manuscript is not yet published. A useful example of open space-science data compounding into tools for Earth-side biology.",
+ "hashtags": [
+  "#NASA",
+  "#Genomics",
+  "#OpenScience",
+  "#SpaceBiology"
+ ],
+ "limitations": [
+  "Laboratory research tool, not a clinical diagnostic (model card)",
+  "Manuscript not yet published; results are NASA's own",
+  "'Closely tracked' summarises a reported correlation of about 0.90; no independent replication",
+  "No Tier-2 independent report found in the window"
+ ],
+ "independence_note": "No independent (Tier 2) report found; the NASA release and the model card are primary sources from the same team.",
+ "future": {
+  "proven": "NASA released BridgeRNA openly and reports strong predictions with 70% of the data hidden.",
+  "unsolved": "Peer review, independent replication and whether it helps real cancer research.",
+  "next_milestone": "Publication of the BridgeRNA manuscript and first outside-lab uses.",
+  "success_looks_like": "Independent labs reproducing the results and using it to find gene patterns in tumours.",
+  "could_prevent": "Results that do not replicate, or data biases from small spaceflight sample sizes."
+ },
+ "renewals": [
+  {
+   "sentence": 2,
+   "type": "turning point"
+  },
+  {
+   "sentence": 5,
+   "type": "surprising number"
+  },
+  {
+   "sentence": 7,
+   "type": "unexpected obstacle"
+  }
+ ],
+ "research_brief": {
+  "what_happened": "NASA released BridgeRNA, an open-source foundation model for bulk RNA (gene-expression) data, on Hugging Face and GitHub (N1).",
+  "when": "1 Dec 2026.",
+  "who": "NASA Ames (creator Walter Alvarado), Office of the Chief Science Data Officer (Matt McClure).",
+  "why_matters": "lets researchers translate mouse spaceflight findings to humans and test drug sensitivity/survival predictions, freely.",
+  "surprising": "trained partly on ISS/spaceflight experiments; keeps ~0.90 correlation with 70% of data hidden (N2, N4).",
+  "mechanism": "45.6 M-parameter transformer, 15,165 genes, masked-gene training on ~640,000 human and mouse samples (N5).",
+  "numbers": "~0.90 correlation at 70% masked (N2); 21/32 cancer types better than at least one comparator, 8 better than both (N3); 45,593,601 parameters (N5).",
+  "independently_verified": "none yet — model card and NASA release are both NASA's own (Tier 1). No independent replication.",
+  "company_claims": "may help identify new therapies (McClure) — speculation.",
+  "next_milestone": "peer-reviewed paper; AVATAR organ-chip spaceflight investigation use.",
+  "why_share": "space research feeding back into cancer research on Earth.",
+  "why_follow": "The creator follows space science into everyday life and labels each result's stage honestly."
+ },
+ "revision_log": [
+  {
+   "weakness": "Draft said it 'beat rival methods on 21 of 32 cancers'",
+   "change": "Corrected to 'at least one rival method' to match NASA's comparison"
+  }
+ ]
+}

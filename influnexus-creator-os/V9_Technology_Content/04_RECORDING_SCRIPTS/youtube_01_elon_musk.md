@@ -199,4 +199,4 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session; Musk's heat-rejection reply (21 Mar 2026 presentation) was single-sourced and removed; The orbital data-centre cost ratio is given as two to three times because the engineer's own calculator now shows about 2.1x while IEEE Spectrum reported about 3x; 'No caught ship has flown again' rests on finding no report of one
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**

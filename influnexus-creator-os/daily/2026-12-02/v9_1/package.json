@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-02",
+ "spec": "V9.1 (editorial/v9-policy.md)",
+ "research_window": {
+  "start_utc": "2026-12-01T07:22:08Z",
+  "end_utc": "2026-12-02T07:22:08Z",
+  "start_ist": "2026-12-01 12:52 IST",
+  "end_ist": "2026-12-02 12:52 IST",
+  "run_id": "2026-12-02-manual-125208"
+ },
+ "recommended": "reel_1",
+ "recommendation_reason": "CellGemma combines a fresh, primary-sourced lab result with high human stakes and a clear mechanism; the script frames the stage honestly, which builds the creator's credibility on health stories, and it has the strongest acceptable hook of the five.",
+ "ranking": [
+  {
+   "rank": 1,
+   "id": "reel_1",
+   "why": "fresh primary research, high stakes, honest stage framing"
+  },
+  {
+   "rank": 2,
+   "id": "reel_2",
+   "why": "counterintuitive number from a top primary source, independently reported"
+  },
+  {
+   "rank": 3,
+   "id": "reel_3",
+   "why": "trust-in-AI angle with an independent expert caveat"
+  },
+  {
+   "rank": 4,
+   "id": "reel_4",
+   "why": "novel space-to-biology link, but no independent report yet"
+  },
+  {
+   "rank": 5,
+   "id": "reel_5",
+   "why": "a model launch with company-reported speeds; kept last per V9.1 domain balance"
+  }
+ ],
+ "documentaries": [
+  "doc_1",
+  "doc_2"
+ ],
+ "dropped": [
+  {
+   "slug": "eu-bev-outsell-petrol-12-months",
+   "reason": "only Tier-2 reports; Ember's primary report not found, so not verified to the gate"
+  }
+ ],
+ "candidate_pool_size": 31,
+ "notes": "Candidate pools: research/candidates_A.json and candidates_B.json. Scores are editorial judgements, not predictions."
+}

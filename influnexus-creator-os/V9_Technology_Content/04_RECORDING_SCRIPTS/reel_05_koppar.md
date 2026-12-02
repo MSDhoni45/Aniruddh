@@ -104,4 +104,4 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: The board was designed around a bought-in Quectel EC25 module; the AI did not design the modem chip; Two of the twelve findings (no test points, no recovery) followed the spec's own instructions; parts-list errors and four open items fall outside the twelve; Only one of two boards works; its module was hand-soldered; voice calls fall back to 3G with VoLTE off; no compliance testing reported; The design review was done with Claude Code (an Anthropic tool); Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**

@@ -1,0 +1,104 @@
+{
+ "reel_1": {
+  "written_words": 90,
+  "spoken_words": 96,
+  "planned_pause_cues": 1,
+  "sentence_breaks": 7,
+  "pause_seconds": 2.9,
+  "rate_wpm": 140,
+  "estimated_seconds": 44.0,
+  "estimated_range_seconds": [
+   40.1,
+   44.0
+  ],
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 7 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
+ },
+ "reel_2": {
+  "written_words": 80,
+  "spoken_words": 91,
+  "planned_pause_cues": 1,
+  "sentence_breaks": 9,
+  "pause_seconds": 3.6,
+  "rate_wpm": 140,
+  "estimated_seconds": 42.6,
+  "estimated_range_seconds": [
+   38.8,
+   42.6
+  ],
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording."
+ },
+ "reel_3": {
+  "written_words": 89,
+  "spoken_words": 97,
+  "planned_pause_cues": 1,
+  "sentence_breaks": 7,
+  "pause_seconds": 2.9,
+  "rate_wpm": 140,
+  "estimated_seconds": 44.5,
+  "estimated_range_seconds": [
+   40.4,
+   44.5
+  ],
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 7 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
+ },
+ "reel_4": {
+  "written_words": 93,
+  "spoken_words": 95,
+  "planned_pause_cues": 1,
+  "sentence_breaks": 8,
+  "pause_seconds": 3.3,
+  "rate_wpm": 140,
+  "estimated_seconds": 44.0,
+  "estimated_range_seconds": [
+   40.1,
+   44.0
+  ],
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
+ },
+ "reel_5": {
+  "written_words": 86,
+  "spoken_words": 98,
+  "planned_pause_cues": 1,
+  "sentence_breaks": 6,
+  "pause_seconds": 2.6,
+  "rate_wpm": 140,
+  "estimated_seconds": 44.6,
+  "estimated_range_seconds": [
+   40.5,
+   44.6
+  ],
+  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 6 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
+ },
+ "doc_1": {
+  "written_words": 612,
+  "spoken_words": 665,
+  "planned_pause_cues": 2,
+  "sentence_breaks": 55,
+  "pause_seconds": 20.6,
+  "rate_wpm": 135,
+  "estimated_seconds": 316.2,
+  "estimated_range_seconds": [
+   295.8,
+   339.8
+  ],
+  "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 55 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording."
+ },
+ "doc_2": {
+  "written_words": 637,
+  "spoken_words": 658,
+  "planned_pause_cues": 1,
+  "sentence_breaks": 57,
+  "pause_seconds": 20.8,
+  "rate_wpm": 135,
+  "estimated_seconds": 313.2,
+  "estimated_range_seconds": [
+   293.1,
+   336.6
+  ],
+  "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (1 cued pauses + 57 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording."
+ }
+}

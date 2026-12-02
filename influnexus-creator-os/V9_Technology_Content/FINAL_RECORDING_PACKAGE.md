@@ -79,7 +79,7 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Disclosure: researched and written by Claude, an Anthropic model, about Anthropic's own research; verdicts come from independent sources; That a Claude model discovered the results is Anthropic's own account; Not peer reviewed; the Lean build was not run in this session; CIRG's assessment is labelled initial and used AI models to estimate cost; Scott Aaronson's blog (403), Al Jazeera and Reuters were not opened
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
 
 ---
 
@@ -160,7 +160,7 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Preprint, not peer reviewed; no named independent geometer has confirmed it; Lean files inspected statically, not compiled; nobody has publicly reported rebuilding them; Amount of human steering not quantified; the Gemini harness is unpublished; 'Gemini system' is the paper's own account of the AI's role; The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
 
 ---
 
@@ -246,7 +246,7 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: $5.576M is DeepSeek's notional rental cost of the final run; total costs are unpublished (SemiAnalysis estimates are estimates); 'Young team' rests on Liang's own July 2024 interview; India's 0.84% (FY2023-24) comes from secondary copies of DST data (the DST PDF returned 404); it is a revised series, not comparable with the older 0.64%; 0.8% is ThePrint's report of subsidy disbursed so far (Oct 2026); stats.gov.cn and WIPO primary pages were blocked; Chinese figures come via official-press copies
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
 
 ---
 
@@ -322,7 +322,7 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Samsung has not confirmed the reported 26 Nov board demonstration or a CES 2027 humanoid reveal; both are left out of the script; The 99.99% figure attributed to Samsung's robot lab head appears only in news reports of his talk (Samsung's own pages confirm the session, not the wording); left out; The 37% and 99% figures assume independent steps (a simplification); No Samsung humanoid success rate, specification or price has been published
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
 
 ---
 
@@ -401,7 +401,7 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: The board was designed around a bought-in Quectel EC25 module; the AI did not design the modem chip; Two of the twelve findings (no test points, no recovery) followed the spec's own instructions; parts-list errors and four open items fall outside the twelve; Only one of two boards works; its module was hand-soldered; voice calls fall back to 3G with VoLTE off; no compliance testing reported; The design review was done with Claude Code (an Anthropic tool); Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
 
 ---
 
@@ -561,7 +561,7 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Musk's Russia, $65M and 2% figures are his own 2012 account; Falcon 9 cost per kg uses the advertised list price, not SpaceX's internal cost; No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027; The 37-flight record is the latest found (25 Aug 2026); it may have been extended since; SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked); spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session; Musk's heat-rejection reply (21 Mar 2026 presentation) was single-sourced and removed; The orbital data-centre cost ratio is given as two to three times because the engineer's own calculator now shows about 2.1x while IEEE Spectrum reported about 3x; 'No caught ship has flown again' rests on finding no report of one
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
 
 ---
 
@@ -702,7 +702,7 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Stanford's talent ranking excludes China (Zeki data identifies talent outside China); the script says 'outside China'; India's 0.84% comes from DST figures via a Government of India parliamentary reply; the DST PDF itself returned 404; China's 2023 R&D intensity was revised to 2.58% by NBS; earlier copies say 2.65%; Removed for single sourcing: researchers per million (India), the 0.8% compute-subsidy share, Dholera's mid-2028 date; CATL and BYD shares are computed from SNE Research's GWh figures; Hurun unicorn figures via press (Hurun release not found)
-- Final status: **APPROVED FOR RECORDING**
+- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
 
 ---
 

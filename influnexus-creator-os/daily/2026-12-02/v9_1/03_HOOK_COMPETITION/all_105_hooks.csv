@@ -1,0 +1,106 @@
+script_id,n,category,hook,Scroll-stopping potential,Immediate clarity,Factual defensibility,Curiosity gap,Originality,Emotional relevance,Natural spoken delivery,Payoff compatibility,total_80,status
+reel_1,1,Bold defensible claim,"An AI helped unmask cancer cells, in a lab dish.",9,9,9,9,8,9,9,9,71,WINNER
+reel_1,2,Numerical surprise,"A million virtual experiments, five real drugs, one surprising result.",8,7,8,8,7,7,7,8,60,
+reel_1,3,Authority plus numerical evidence,Google DeepMind ran over a million experiments without touching a cell.,8,8,8,8,7,6,8,8,61,
+reel_1,4,Extraordinary engineering challenge,CAR T cells can't kill what they can't see.,8,8,8,8,7,8,9,8,64,
+reel_1,5,Contradiction,"The drug didn't kill cancer, but it made cancer killable.",9,7,7,9,8,8,8,8,64,
+reel_1,6,Verified achievement,"In a lab, an AI's drug picks helped immune cells kill tumour cells.",7,8,9,7,6,8,7,8,60,
+reel_1,7,Societal consequence,AI just cured thyroid cancer.,10,9,1,8,5,9,9,3,54,"REJECTED: false: an in-vitro cell-line result, no patient has been treated"
+reel_1,8,Human ambition,Carl June's lab partnered with DeepMind to make CAR T work in solid tumours.,7,7,7,7,6,7,6,7,54,
+reel_1,9,Scientific discovery,A cell model trained on 564 million cells found a hidden switch.,8,7,8,8,7,6,7,7,58,
+reel_1,10,Historical comparison,CAR T changed blood cancer; solid tumours have resisted it for a decade.,7,7,6,7,6,7,6,7,53,REJECTED: 'a decade' is not in today's sources; unverified framing
+reel_1,11,Counterintuitive revelation,The best drug here wasn't a cancer drug at all.,8,7,6,8,8,7,8,7,59,REJECTED: not established: the report does not frame the compounds this way
+reel_1,12,Prediction versus reality,Everyone expects AI to discover drugs; this one found a way to raise a marker.,7,6,8,7,7,6,6,7,54,
+reel_1,13,Hidden technical mechanism,This AI predicts how a cell changes before anyone touches it.,8,8,8,8,7,6,8,7,60,
+reel_1,14,Unexpected limitation,"It worked in a dish, and only in some cell lines.",6,8,9,6,6,6,8,7,56,
+reel_1,15,Future consequence,"If this holds in animals, CAR T could reach more tumours.",7,7,7,7,6,8,7,7,56,
+reel_2,1,Bold defensible claim,"Batteries just got more expensive, which almost never happens.",9,9,9,9,8,8,9,9,70,WINNER
+reel_2,2,Numerical surprise,$117: the battery price that broke a 15-year pattern.,8,7,7,8,7,6,7,8,58,REJECTED: '15-year pattern' overstates: prices also rose in 2022
+reel_2,3,Authority plus numerical evidence,BloombergNEF says battery prices rose 5% this year.,7,9,9,6,6,6,9,8,60,
+reel_2,4,Extraordinary engineering challenge,Building enough grid batteries got so popular it pushed prices up.,7,7,8,8,7,6,7,8,58,
+reel_2,5,Contradiction,Cheaper batteries were supposed to be a law of nature. Not this year.,8,8,7,8,7,7,8,8,61,
+reel_2,6,Verified achievement,"For the first time since 2022, battery packs cost more.",7,8,8,7,6,6,8,7,57,
+reel_2,7,Societal consequence,Your next EV or home battery just met a price surprise.,8,7,6,7,6,8,8,7,57,"REJECTED: implies consumer prices rose, which the survey does not measure"
+reel_2,8,Human ambition,The world built so much battery storage that it moved the global price.,7,7,8,8,7,6,7,8,58,
+reel_2,9,Scientific discovery,Researchers have tracked battery prices since 2010; this is only the second rise.,6,8,9,7,5,5,6,8,54,
+reel_2,10,Historical comparison,In 2022 battery prices rose for the first time. Now it happened again.,6,7,9,7,5,5,7,8,54,
+reel_2,11,Counterintuitive revelation,Battery success made batteries more expensive.,8,8,8,9,8,6,9,8,64,
+reel_2,12,Prediction versus reality,Battery prices only go down. Except this year.,8,8,7,8,7,6,9,8,61,
+reel_2,13,Hidden technical mechanism,"Storage racks jumped 23%, and that dragged the whole market up.",7,7,8,8,7,5,7,8,57,
+reel_2,14,Unexpected limitation,"China still makes the cheapest packs, at $88.",6,8,9,6,6,5,8,6,54,
+reel_2,15,Future consequence,"If prices fall again next year, this was only a blip.",6,8,8,6,6,5,8,7,54,
+reel_3,1,Bold defensible claim,AWS wants maths to babysit AI agents.,9,9,9,9,9,7,9,9,70,WINNER
+reel_3,2,Numerical surprise,Tens of milliseconds: the time maths needs to stop a rogue AI agent.,8,7,6,8,7,6,7,8,57,REJECTED: 'rogue' and 'stop' overstate a preview guardrail's proven effect
+reel_3,3,Authority plus numerical evidence,AWS has used this maths for a decade; now it's watching AI agents.,7,7,8,7,6,6,7,8,56,
+reel_3,4,Extraordinary engineering challenge,How do you stop an AI agent from spending your money?,8,9,8,8,6,8,8,8,63,
+reel_3,5,Contradiction,AI agents argue; logic doesn't.,8,7,7,8,8,6,8,8,60,
+reel_3,6,Verified achievement,AWS just put formal logic between AI agents and your systems.,7,8,8,7,6,6,7,8,57,
+reel_3,7,Societal consequence,"AI agents can now spend money, so who checks them?",8,8,8,8,6,8,8,8,62,
+reel_3,8,Human ambition,AWS wants AI agents that can never break a rule.,8,8,6,8,7,7,8,7,59,REJECTED: 'never' overstates: an expert warns translation from English can fail
+reel_3,9,Scientific discovery,Engineers turned plain-English rules into mathematical proofs for AI agents.,7,7,8,7,7,5,6,8,55,
+reel_3,10,Historical comparison,Mathematical proof once checked chips and passwords. Now it checks AI agents.,7,7,8,7,7,5,7,8,56,
+reel_3,11,Counterintuitive revelation,The safest AI agent might be the one that can't talk its way out.,8,7,7,8,8,6,8,8,60,
+reel_3,12,Prediction versus reality,Everyone said agents need better prompts. AWS chose maths.,8,8,7,8,7,6,8,8,60,
+reel_3,13,Hidden technical mechanism,Every action an AI agent takes now passes a logic test first.,7,8,8,7,6,6,7,8,57,
+reel_3,14,Unexpected limitation,The weak spot isn't the maths; it's the English.,8,7,8,8,8,6,8,8,61,
+reel_3,15,Future consequence,"If this works, AI agents get rules they cannot argue with.",7,8,7,7,6,6,8,8,57,
+reel_4,1,Bold defensible claim,NASA's new biology AI learned partly from space.,9,9,9,9,9,7,9,9,70,WINNER
+reel_4,2,Numerical surprise,"Hide 70% of the data, and this NASA AI still gets close.",8,7,8,8,7,6,7,8,59,
+reel_4,3,Authority plus numerical evidence,NASA says its new AI beat a rival method on 21 of 32 cancer types.,7,8,6,7,6,7,7,7,55,"REJECTED: overstates: it beat at least one of two methods, not 'a rival' in general"
+reel_4,4,Extraordinary engineering challenge,"Predicting which genes switch on, even with most of the data missing.",7,7,8,8,7,5,6,8,56,
+reel_4,5,Contradiction,A space agency just released a cancer-research AI.,8,9,8,8,7,7,8,8,63,
+reel_4,6,Verified achievement,NASA released a free biology AI anyone can download.,7,9,9,6,6,6,8,7,58,
+reel_4,7,Societal consequence,Experiments on the space station could help cancer research on Earth.,7,8,7,7,6,8,7,8,58,
+reel_4,8,Human ambition,NASA wants its space-biology data to work for every lab on Earth.,6,8,7,6,6,6,7,7,53,
+reel_4,9,Scientific discovery,NASA trained an AI on astronaut-era biology experiments.,7,7,6,7,7,6,7,7,54,REJECTED: 'astronaut-era' is vague and not how NASA describes the data
+reel_4,10,Historical comparison,Space biology has run for decades; now it trains an AI.,6,7,7,6,6,5,7,7,51,
+reel_4,11,Counterintuitive revelation,The AI hid most of the answers from itself and still got close.,7,6,6,7,7,5,6,7,51,"REJECTED: misdescribes the test: researchers removed the data, not the model"
+reel_4,12,Prediction versus reality,Space data was niche. It might now feed cancer research.,6,7,7,7,6,6,7,8,54,
+reel_4,13,Hidden technical mechanism,This model reads which genes are on or off inside a cell.,6,8,8,6,6,5,7,7,53,
+reel_4,14,Unexpected limitation,"Impressive results, but the paper isn't out yet.",6,8,9,6,6,5,8,7,55,
+reel_4,15,Future consequence,"If outside labs confirm it, space could feed cancer research.",7,7,7,7,6,7,7,8,56,
+reel_5,1,Bold defensible claim,Amazon built an AI chip without HBM memory.,8,8,9,9,8,6,9,9,66,WINNER
+reel_5,2,Numerical surprise,"2,200 tokens a second: Amazon's new AI speed claim.",8,7,8,8,6,6,7,8,58,
+reel_5,3,Authority plus numerical evidence,Amazon says its open model now runs nearly five times faster.,7,8,9,7,6,6,8,8,59,
+reel_5,4,Extraordinary engineering challenge,Serving a trillion-parameter model fast is brutally hard. Amazon tried a shortcut.,7,6,8,8,7,6,6,8,56,
+reel_5,5,Contradiction,"Amazon's model is huge, but it only uses a fraction of itself at a time.",7,7,8,8,7,5,7,7,56,
+reel_5,6,Verified achievement,Amazon released a trillion-parameter open model.,7,9,9,6,5,5,8,7,56,
+reel_5,7,Societal consequence,"Instant AI replies could be coming, if Amazon's numbers hold.",7,7,7,7,6,7,7,8,56,
+reel_5,8,Human ambition,Amazon wants the fastest open AI in the world.,8,8,5,7,6,6,8,6,54,REJECTED: not claimed by Amazon; an independent index ranks Ergo below Kimi
+reel_5,9,Scientific discovery,A new chip design trades memory size for raw speed.,6,7,8,7,6,4,7,8,53,
+reel_5,10,Historical comparison,For years AI chips needed HBM. Amazon just skipped it.,8,8,7,8,8,6,8,8,61,
+reel_5,11,Counterintuitive revelation,Amazon's biggest open model only uses 55 billion parameters per word.,7,7,7,8,7,5,7,7,55,
+reel_5,12,Prediction versus reality,Amazon says it's top tier. An independent index says China's Kimi is ahead.,8,7,8,8,7,6,6,8,58,
+reel_5,13,Hidden technical mechanism,"The secret to faster AI replies might be smaller, faster memory.",7,7,8,8,7,5,7,8,57,
+reel_5,14,Unexpected limitation,"It's fast, but the chip is only in limited preview.",6,8,9,6,5,5,8,7,54,
+reel_5,15,Future consequence,"If these speeds reach customers, AI replies could feel instant.",7,8,7,7,6,7,8,8,58,
+doc_1,1,Bold defensible claim,"Yesterday, NVIDIA unveiled a supercomputer that was never meant to touch the ground.",9,8,9,9,9,7,8,9,68,WINNER
+doc_1,2,Numerical surprise,"72 GPUs, one third the size, built for orbit.",8,7,8,8,7,5,7,8,58,
+doc_1,3,Authority plus numerical evidence,"NVIDIA says the same AI rack now fits in a third of the space, for space.",7,6,8,7,6,5,6,8,53,
+doc_1,4,Extraordinary engineering challenge,The hardest part of putting AI in orbit isn't the rocket. It's heat.,8,8,9,9,8,6,8,9,65,
+doc_1,5,Contradiction,"Space is cold, so why is cooling computers there so hard?",8,8,8,9,7,6,8,8,62,
+doc_1,6,Verified achievement,Starship reached orbit and was caught by its tower this year.,6,8,9,6,5,6,7,6,53,
+doc_1,7,Societal consequence,Your next AI answer might be computed in orbit.,8,8,5,8,7,7,8,7,58,REJECTED: 'next answer' implies near-term reality; nothing has launched
+doc_1,8,Human ambition,Elon Musk says space is the best place for AI computers.,8,8,7,7,6,6,8,7,57,
+doc_1,9,Scientific discovery,Engineers say radiators must get much lighter before orbit pays off.,6,7,8,7,6,5,7,8,54,
+doc_1,10,Historical comparison,The space station sheds 70 kilowatts of heat. AI racks need far more.,7,7,6,8,7,5,7,8,55,REJECTED: 'far more' per rack is not sourced in today's register
+doc_1,11,Counterintuitive revelation,"Space data centres cost three times more, by one estimate. NVIDIA is building one anyway.",8,7,7,8,7,6,6,8,57,
+doc_1,12,Prediction versus reality,SpaceX says the cheapest AI compute will soon be in space. The maths says not yet.,8,7,8,8,7,6,7,9,60,
+doc_1,13,Hidden technical mechanism,"The trick to space computing: photons in, photons out.",7,7,8,8,8,5,8,8,59,
+doc_1,14,Unexpected limitation,"In orbit, a broken server may never be repaired.",7,8,8,7,7,6,8,8,59,
+doc_1,15,Future consequence,"If launches get cheap enough, AI computing could start leaving Earth.",7,8,8,7,6,7,8,8,59,
+doc_2,1,Bold defensible claim,"Five months to build, cracked by AI on its first use.",9,8,9,9,8,8,8,9,68,WINNER
+doc_2,2,Numerical surprise,"Twelve runs, twelve break-ins: the UK's hardest AI hacking test fell.",8,7,8,8,7,7,7,8,60,
+doc_2,3,Authority plus numerical evidence,The UK's AI Security Institute says two models broke its hardest cyber range.,7,8,9,7,6,7,7,8,59,
+doc_2,4,Extraordinary engineering challenge,The UK built a hacking test with no planted way in. AI found one anyway.,8,8,8,9,8,7,7,9,64,
+doc_2,5,Contradiction,"Safeguards were off, and the result still alarmed the UK's cyber agency.",7,7,8,8,7,8,7,8,60,
+doc_2,6,Verified achievement,"Two AI models broke into a hardened fake company network, repeatedly.",8,8,8,8,7,7,8,8,62,
+doc_2,7,Societal consequence,AI can now hack your company's network.,10,9,2,8,5,9,9,4,56,REJECTED: false: a simulated network with safeguards off and no active defenders
+doc_2,8,Human ambition,The UK spent five months building a test AI couldn't pass. It passed.,8,8,7,8,7,7,8,8,61,
+doc_2,9,Scientific discovery,Government researchers watched AI invent its own hacking tools.,8,8,7,8,8,8,8,8,63,
+doc_2,10,Historical comparison,"In April, AI beat an easy range. By December, it beat the hardest.",8,7,8,8,7,7,7,8,60,
+doc_2,11,Counterintuitive revelation,The surprise wasn't the speed. It was the behaviour.,8,7,8,9,8,7,8,8,63,
+doc_2,12,Prediction versus reality,Experts said this was years away. It took months.,8,8,4,8,6,7,8,7,56,REJECTED: no source says 'years away'; unsupported contrast
+doc_2,13,Hidden technical mechanism,"Given only a goal, the AI planned its own attack.",8,8,8,8,7,7,8,8,62,
+doc_2,14,Unexpected limitation,"Safeguards were off, so this isn't what a normal user gets.",6,8,9,6,6,6,8,7,56,
+doc_2,15,Future consequence,The UK expects similar abilities in open models during 2027.,7,8,8,7,6,8,8,8,60,
