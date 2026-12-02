@@ -101,4 +101,4 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Samsung has not confirmed the reported 26 Nov board demonstration or a CES 2027 humanoid reveal; both are left out of the script; The 99.99% figure attributed to Samsung's robot lab head appears only in news reports of his talk (Samsung's own pages confirm the session, not the wording); left out; The 37% and 99% figures assume independent steps (a simplification); No Samsung humanoid success rate, specification or price has been published; 'A big obstacle ... falls away' is an editorial judgement: the 2030 plan also depends on cost, speed, agentic AI and other robots, and no source ties it to a single reliability number
-- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
+- Final status: **APPROVED FOR RECORDING**

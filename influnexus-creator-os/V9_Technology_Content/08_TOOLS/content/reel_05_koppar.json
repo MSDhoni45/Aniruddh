@@ -8,8 +8,8 @@
  "series": "Beyond the AI Hype",
  "cover_text": "Passed every check. Still broken.",
  "rate_wpm": 145,
- "clean": "Koppar says its AI designed a 4G board. It passed every check the company runs, yet had twelve problems. The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. People fixed them and redrew the copper by hand. Koppar says one of two boards now makes calls. Next, a third revision could test those lessons. As Koppar puts it, rule checks make a board legal, not good.",
- "annotated": "[Curious] Koppar says its AI designed a 4G board. [Emphasize] It passed every check the company runs, yet had twelve problems. [Investigative] The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. [Serious] The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. [Lower voice] People fixed them and redrew the copper by hand. [Subtle smile] Koppar says one of two boards now makes calls. [Curious] Next, a third revision could test those lessons. [Slow down] [Hold eye contact] As Koppar puts it, rule checks make a board legal, not good.",
+ "clean": "Koppar says its AI designed a 4G board. It passed every check the company runs, yet had twelve problems. The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. People fixed most of them and redrew the copper by hand. Koppar says one of two boards now makes calls. Next, a third revision could test those lessons. As Koppar puts it, rule checks make a board legal, not good.",
+ "annotated": "[Curious] Koppar says its AI designed a 4G board. [Emphasize] It passed every check the company runs, yet had twelve problems. [Investigative] The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. [Serious] The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. [Lower voice] People fixed most of them and redrew the copper by hand. [Subtle smile] Koppar says one of two boards now makes calls. [Curious] Next, a third revision could test those lessons. [Slow down] [Hold eye contact] As Koppar puts it, rule checks make a board legal, not good.",
  "topic_scores": {
   "Timeliness": [
    8,
@@ -372,10 +372,11 @@
    "event_date": "2026-11-06"
   },
   {
-   "script_text": "People fixed them and redrew the copper by hand.",
+   "script_text": "People fixed most of them and redrew the copper by hand.",
    "evidence": [
     "k8",
-    "k2"
+    "k2",
+    "k16"
    ],
    "classification": "company-reported result",
    "event_date": "2026-11-28"
@@ -468,7 +469,7 @@
   },
   "9": {
    "passages": [
-    "People fixed them and redrew the copper by hand."
+    "People fixed most of them and redrew the copper by hand."
    ],
    "why": "Stakes: without human fixes the board would not have worked, so 'AI-designed' is only partly true.",
    "result": "PASS"
@@ -590,6 +591,10 @@
   {
    "weakness": "First-person close 'That gap is what I'll keep testing.' (and the creator does not test boards)",
    "change": "Removed; the reel ends on Koppar's credited lesson. Routing line tightened; rate_wpm 145 as in the pace guidance"
+  },
+  {
+   "weakness": "Independent re-audit (REAUDIT_fba910f.md) found one remaining overstatement or undated line",
+   "change": "Applied the re-audit's replacement after checking it against the opened primary source"
   }
  ]
 }

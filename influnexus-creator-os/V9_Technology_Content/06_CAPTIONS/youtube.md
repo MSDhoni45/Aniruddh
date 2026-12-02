@@ -36,7 +36,7 @@ Chapters:
 02:24 The factory floor: manufacturing, robots, batteries
 03:08 Chips: SMIC, Dholera and Micron
 03:34 India's strengths, and the compute catch
-04:12 China's limits
-04:27 The answer: talent is the first link
-04:53 Milestones to watch
+04:13 China's limits
+04:28 The answer: talent is the first link
+04:54 Milestones to watch
 

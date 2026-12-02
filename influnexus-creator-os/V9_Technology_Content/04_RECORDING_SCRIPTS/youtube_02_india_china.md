@@ -6,10 +6,10 @@
 - **Central narrative question:** Why doesn't engineering talent automatically become technological leadership?
 - **Winning opening hook:** "Outside China, India's AI talent pool trails only America's."
 - **Event / period:** Data years 2022-2026; latest: China R&D communique 16 Oct 2026, ThePrint 20 Oct 2026, WIPO 18 Nov 2026
-- **Exact expanded spoken word count:** 703 (written: 598)
+- **Exact expanded spoken word count:** 705 (written: 599)
 - **Speaking rate:** 135 wpm
 - **Estimated pause duration:** 22.3 s
-- **Estimated recording duration:** about 334.7 s (313.2-359.7 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 335.6 s (314.0-360.7 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
@@ -26,7 +26,7 @@ Next comes the factory floor, where research turns into products. In 2024, China
 
 Chips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.
 
-So is India simply behind? Not exactly. In 2023 to 2024, private companies accounted for about 45% of India's research spending. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And by February, the IndiaAI Mission was subsidising access to over 38,000 privately owned GPUs, from ₹65 an hour. But a pool of chips is not the same as research teams using them.
+So is India simply behind? Not exactly. In 2023 to 2024, private companies accounted for about 45% of India's research spending. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And by February 2026, the IndiaAI Mission was subsidising access to over 38,000 privately owned GPUs, from ₹65 an hour. But a pool of chips is not the same as research teams using them.
 
 China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.
 
@@ -49,7 +49,7 @@ The milestones to watch are measurable. Does India's research spending rise in t
 
 [Investigative] Chips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. [Subtle smile] Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.
 
-[Curious] So is India simply behind? Not exactly. In 2023 to 2024, private companies accounted for about 45% of India's research spending. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And by February, the IndiaAI Mission was subsidising access to over 38,000 privately owned GPUs, from ₹65 an hour. [Lower voice] But a pool of chips is not the same as research teams using them.
+[Curious] So is India simply behind? Not exactly. In 2023 to 2024, private companies accounted for about 45% of India's research spending. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And by February 2026, the IndiaAI Mission was subsidising access to over 38,000 privately owned GPUs, from ₹65 an hour. [Lower voice] But a pool of chips is not the same as research teams using them.
 
 [Serious] China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.
 
@@ -78,9 +78,9 @@ The milestones to watch are measurable. Does India's research spending rise in t
 - 02:24 The factory floor: manufacturing, robots, batteries
 - 03:08 Chips: SMIC, Dholera and Micron
 - 03:34 India's strengths, and the compute catch
-- 04:12 China's limits
-- 04:27 The answer: talent is the first link
-- 04:53 Milestones to watch
+- 04:13 China's limits
+- 04:28 The answer: talent is the first link
+- 04:54 Milestones to watch
 
 ### YouTube description
 
@@ -178,12 +178,12 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 598
-- Expanded spoken word count: 703
+- Written word count: 599
+- Expanded spoken word count: 705
 - Estimated speaking rate: 135 words per minute
 - Estimated pause duration: 22.3 s (2 cued pauses, 61 sentence breaks)
-- Estimated recording duration: about 334.7 s (range 313.2-359.7 s; estimate, not measured)
+- Estimated recording duration: about 335.6 s (range 314.0-360.7 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Stanford's talent ranking excludes China (Zeki data identifies talent outside China); the script says 'outside China'; India's 0.84% comes from DST figures via a Government of India parliamentary reply; the DST PDF itself returned 404; China's 2023 R&D intensity was revised to 2.58% by NBS; earlier copies say 2.65%; Removed for single sourcing: researchers per million (India), the 0.8% compute-subsidy share, Dholera's mid-2028 date; CATL and BYD shares are computed from SNE Research's GWh figures; Hurun unicorn figures via press (Hurun release not found); The GPU figure is from February 2026 (PIB); an expansion to 58,000+ was announced, and no later official total was confirmed in this revision. The mission does not own the GPUs (ThePrint); The 45% is the private sector's share of R&D expenditure by performer (Policy Edge: 45.2%), not proof that companies funded 45% of all research; Patent filings count Indian-origin applicants worldwide (WIPO) while grants are by India's office, including foreign applicants; 'ideas are arriving faster than the system can approve them' is an interpretation; 'China has built most of the links' is an editorial summary of the script's own data, which also notes China's lithography limits
-- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
+- Final status: **APPROVED FOR RECORDING**

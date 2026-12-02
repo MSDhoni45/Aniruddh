@@ -108,4 +108,4 @@ RECORDING APPROVAL REPORT
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Preprint, not peer reviewed; no named independent geometer has confirmed it; Lean files inspected statically, not compiled; nobody has publicly reported rebuilding them; Amount of human steering not quantified; the Gemini harness is unpublished; 'Gemini system' is the paper's own account of the AI's role; The problem's exact age is disputed (1955-1960 origins), so the script says 'from the 1950s'; The conjecture and the proof cover convex bodies only; 'lights' simplifies directions of parallel light on the surface; The 'no unproved steps' wording is from arXiv v2; the 2 Dec audit opened v1 and v3, and Lean checks the formal statement, whose match to the theorem is a human judgement
-- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
+- Final status: **APPROVED FOR RECORDING**

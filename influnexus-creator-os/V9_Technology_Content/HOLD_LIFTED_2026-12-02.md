@@ -16,3 +16,21 @@ Main corrections needed:
 - Both documentaries: repetitive signposting.
 
 Remove this file only after the corrected scripts pass a new independent audit.
+
+---
+
+## Hold lifted, 2 Dec 2026
+
+How the hold was cleared:
+1. All of the original audit's findings were corrected; see each content file's `revision_log`.
+2. A fresh independent re-audit (`daily/2026-12-02/v9_1/REAUDIT_fba910f.md`, about 70 source pages opened) cleared reels 1-4.
+3. The re-audit asked for four last edits. Each was checked against its primary source and applied:
+   - Koppar: "fixed most of them" (Koppar blog, "two items only partly").
+   - Musk: "beat the Shuttle twentyfold and the old average sevenfold" (NASA NTRS 20200001093).
+   - Musk: NASA "hasn't picked" a lander (NASA Artemis page, both "targeting" 2028).
+   - India-China: "February 2026".
+
+The validator passes all seven scripts. The re-audit's optional notes remain open and are listed in its report.
+
+The old library exports in `library/approved/v9batch-*` are the pre-correction versions and keep their HOLD notes.
+Record from this package: `V9_Technology_Content/CLEAN_TELEPROMPTER_SCRIPTS.md`.

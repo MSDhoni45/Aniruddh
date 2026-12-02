@@ -208,5 +208,19 @@
   "independent_verification": "none",
   "limitations": "Low reach; not trending. Metrics from the public syndication endpoint and the profile page; snapshot only.",
   "confidence": "HIGH"
+ },
+ {
+  "id": "k16",
+  "claim": "Koppar: every item on the review list was addressed in rev B, two only partly",
+  "source": "Koppar blog, LTE modem design review",
+  "date": "2026-11-06",
+  "url": "https://koppar.ai/blog/lte-modem-design-review/",
+  "tier": 1,
+  "category": "company-reported",
+  "exact_quote": "Everything on that list is addressed in rev B, which we ordered on 31 October, two items only partly.",
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "independent_verification": "none (company's own account)",
+  "limitations": "Company's own account; the 28 Nov post says every one was fixed",
+  "confidence": "HIGH that it was stated"
  }
 ]

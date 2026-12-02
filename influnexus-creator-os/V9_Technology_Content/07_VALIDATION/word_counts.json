@@ -64,51 +64,51 @@
   "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  },
  "reel_05_koppar": {
-  "written_words": 92,
-  "spoken_words": 95,
+  "written_words": 94,
+  "spoken_words": 97,
   "planned_pause_cues": 0,
   "sentence_breaks": 8,
   "pause_seconds": 2.8,
   "rate_wpm": 145,
-  "estimated_seconds": 42.1,
+  "estimated_seconds": 42.9,
   "estimated_range_seconds": [
-   39.6,
-   43.5
+   40.3,
+   44.4
   ],
   "basis": "ESTIMATE: spoken words / 145 wpm x 60 + pauses (0 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
-  "slow_delivery_seconds": 46.6,
+  "slow_delivery_seconds": 47.6,
   "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  },
  "youtube_01_elon_musk": {
-  "written_words": 697,
-  "spoken_words": 741,
+  "written_words": 696,
+  "spoken_words": 740,
   "planned_pause_cues": 2,
   "sentence_breaks": 60,
   "pause_seconds": 22.0,
   "rate_wpm": 135,
-  "estimated_seconds": 351.3,
+  "estimated_seconds": 350.9,
   "estimated_range_seconds": [
-   328.6,
-   377.7
+   328.2,
+   377.2
   ],
   "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 60 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording.",
-  "slow_delivery_seconds": 392.5,
+  "slow_delivery_seconds": 392.0,
   "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  },
  "youtube_02_india_china": {
-  "written_words": 598,
-  "spoken_words": 703,
+  "written_words": 599,
+  "spoken_words": 705,
   "planned_pause_cues": 2,
   "sentence_breaks": 61,
   "pause_seconds": 22.3,
   "rate_wpm": 135,
-  "estimated_seconds": 334.7,
+  "estimated_seconds": 335.6,
   "estimated_range_seconds": [
-   313.2,
-   359.7
+   314.0,
+   360.7
   ],
   "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 61 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording.",
-  "slow_delivery_seconds": 373.8,
+  "slow_delivery_seconds": 374.8,
   "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  }
 }

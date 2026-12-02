@@ -47,10 +47,24 @@ def test_freshness_gate_rejects_out_of_window_developments(tmp_path):
     assert r.returncode == 1 and "outside the research window" in r.stdout
 
 
-def test_backlog_with_a_failed_factual_audit_stays_on_hold():
-    """Software checks are not fact checks: HOLD.md blocks every script in its package until a new audit passes."""
-    assert (ROOT / "V9_Technology_Content" / "HOLD.md").exists()
+def test_backlog_hold_mechanism_and_the_re_audited_backlog():
+    """Software checks are not fact checks: a HOLD.md blocks every script in its package. The 1 Dec backlog's hold was
+    lifted only after corrections and an independent re-audit; it now validates, and the lift is on record."""
+    assert not (ROOT / "V9_Technology_Content" / "HOLD.md").exists()
+    assert "Hold lifted" in (ROOT / "V9_Technology_Content" / "HOLD_LIFTED_2026-12-02.md").read_text(encoding="utf-8")
     r = subprocess.run([sys.executable, str(TOOL), "--check-only"], capture_output=True, text=True, cwd=ROOT)
+    assert r.returncode == 0 and r.stdout.count("APPROVED") == 7, r.stdout[-1500:]
+
+
+def test_a_hold_file_blocks_every_script(tmp_path):
+    import shutil
+    src = ROOT / "daily" / "2026-12-02" / "v9_1"
+    for sub in ("content", "research"):
+        shutil.copytree(src / sub, tmp_path / sub)
+    shutil.copy(src / "package.json", tmp_path / "package.json")
+    (tmp_path / "HOLD.md").write_text("# CORRECTIONS REQUIRED: test\n", encoding="utf-8")
+    r = subprocess.run([sys.executable, str(TOOL), "--package", str(tmp_path), "--check-only"], capture_output=True,
+                       text=True, cwd=ROOT)
     assert r.returncode == 1 and r.stdout.count("package on HOLD") == 7
 
 

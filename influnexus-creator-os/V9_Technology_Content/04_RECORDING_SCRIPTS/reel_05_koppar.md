@@ -6,20 +6,20 @@
 - **Series:** Beyond the AI Hype
 - **Cover text:** Passed every check. Still broken.
 - **Winning hook:** "Koppar says its AI designed a 4G board."
-- **Exact expanded spoken word count:** 95 (written: 92)
+- **Exact expanded spoken word count:** 97 (written: 94)
 - **Speaking rate:** 145 wpm
 - **Estimated pause duration:** 2.8 s
-- **Estimated recording duration:** about 42.1 s (39.6-43.5 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 42.9 s (40.3-44.4 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
 ```
-Koppar says its AI designed a 4G board. It passed every check the company runs, yet had twelve problems. The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. People fixed them and redrew the copper by hand. Koppar says one of two boards now makes calls. Next, a third revision could test those lessons. As Koppar puts it, rule checks make a board legal, not good.
+Koppar says its AI designed a 4G board. It passed every check the company runs, yet had twelve problems. The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. People fixed most of them and redrew the copper by hand. Koppar says one of two boards now makes calls. Next, a third revision could test those lessons. As Koppar puts it, rule checks make a board legal, not good.
 ```
 
 ## Performance-annotated script
 
-[Curious] Koppar says its AI designed a 4G board. [Emphasize] It passed every check the company runs, yet had twelve problems. [Investigative] The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. [Serious] The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. [Lower voice] People fixed them and redrew the copper by hand. [Subtle smile] Koppar says one of two boards now makes calls. [Curious] Next, a third revision could test those lessons. [Slow down] [Hold eye contact] As Koppar puts it, rule checks make a board legal, not good.
+[Curious] Koppar says its AI designed a 4G board. [Emphasize] It passed every check the company runs, yet had twelve problems. [Investigative] The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. [Serious] The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. [Lower voice] People fixed most of them and redrew the copper by hand. [Subtle smile] Koppar says one of two boards now makes calls. [Curious] Next, a third revision could test those lessons. [Slow down] [Hold eye contact] As Koppar puts it, rule checks make a board legal, not good.
 
 ## Vocal and facial performance
 
@@ -55,6 +55,7 @@ Koppar's LTE modem board is a useful case study in AI-assisted hardware (all fig
 - [Koppar-AI/koppar-lte-modem, spec.txt](https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt) — 2026-10; Tier 1; company-reported achievement; opened directly
 - [RuntimeWire, 'Koppar founder says AI modem review caught errors beyond clean electrical checks' and 'Koppar's AI-designed LTE modem registers on 4G and makes calls from a Mac'](https://runtimewire.com/article/koppar-founder-says-ai-modem-review-caught-errors-beyond-cle-709c05) — 2026-10-31; Tier 2; company-reported achievement; opened directly
 - [Koppar-AI/koppar-lte-modem, README.md (GitHub)](https://github.com/Koppar-AI/koppar-lte-modem) — 2026-11-28; Tier 1; prototype; opened directly
+- [Koppar blog, LTE modem design review](https://koppar.ai/blog/lte-modem-design-review/) — 2026-11-06; Tier 1; company-reported; opened directly
 - [Koppar-AI/koppar-lte-modem, REV-C.md](https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REV-C.md) — 2026-11; Tier 1; future proposal; opened directly
 
 ## 15-rule compliance and six-gate audit
@@ -69,7 +70,7 @@ Koppar's LTE modem board is a useful case study in AI-assisted hardware (all fig
 | 6 | Real protagonist | "The startup wants plain English to become circuit boards." | A named company with a clear goal is the protagonist. | PASS |
 | 7 | Extraordinary ambition | "The startup wants plain English to become circuit boards." | The ambition is concrete: describe a board in plain English, get a manufacturable design. | PASS |
 | 8 | Difficult engineering challenge | "Its AI chose parts and routed copper around a bought-in modem." / "The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot." | The difficulty: routing a real radio board where rule checks cannot judge impedance or orientation. | PASS |
-| 9 | Conflict and stakes | "People fixed them and redrew the copper by hand." | Stakes: without human fixes the board would not have worked, so 'AI-designed' is only partly true. | PASS |
+| 9 | Conflict and stakes | "People fixed most of them and redrew the copper by hand." | Stakes: without human fixes the board would not have worked, so 'AI-designed' is only partly true. | PASS |
 | 10 | Technical mechanism | "Its AI chose parts and routed copper around a bought-in modem." | Explains the actual process: the AI selects parts and routes copper around a ready-made modem module. | PASS |
 | 11 | Unexpected revelation | "The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot." | The surprise is how basic, yet invisible to checks, the errors were. | PASS |
 | 12 | Verified achievement | "Koppar says one of two boards now makes calls." | States the limited, company-reported result honestly: one of two assembled boards works. | PASS |
@@ -91,18 +92,18 @@ RECORDING APPROVAL REPORT
 - Topic: Koppar's AI-designed LTE modem board: passed every check, still had twelve problems
 - Script version: v3 (rewritten after re-verification: board around a bought-in module, one of two boards works) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped) → v5 (2 Dec 2026 audit corrections: every company claim attributed to Koppar; 'every automatic check' narrowed to 'every check the company runs'; the AI-assisted review disclosed; Koppar's own 'legal, not good' line credited; first-person close removed)
 - Research completed: yes — `01_RESEARCH/reel_05_koppar.md`
-- Primary sources verified (opened): 8 (k1, k14, k2, k3, k4, k7, k8, k9)
+- Primary sources verified (opened): 9 (k1, k14, k16, k2, k3, k4, k7, k8, k9)
 - Independent verification status: 1 independent Tier-2 source(s) opened (k11). Esuna Labs' RealPCB benchmark (Tier 2) independently hosts the board as a task; RuntimeWire reported the founder's account.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 92
-- Expanded spoken word count: 95
+- Written word count: 94
+- Expanded spoken word count: 97
 - Estimated speaking rate: 145 words per minute
 - Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 42.1 s (range 39.6-43.5 s; estimate, not measured)
+- Estimated recording duration: about 42.9 s (range 40.3-44.4 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: The board was designed around a bought-in Quectel EC25 module; the AI did not design the modem chip; Two of the twelve findings (no test points, no recovery) followed the spec's own instructions; parts-list errors and four open items fall outside the twelve; Only one of two boards works; its module was hand-soldered; voice calls fall back to 3G with VoLTE off; no compliance testing reported; The design review was done with Claude Code (an Anthropic tool); Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found; Every fact is self-reported by Koppar (blog, repository, homepage); there is no independent hands-on test of the working board; The review that found the twelve problems was itself AI-assisted (Claude Code) plus the founder's visual check; Which board number works is reported inconsistently across Koppar's files, so the script names none
-- Final status: **BLOCKED — package on HOLD: CORRECTIONS REQUIRED — do not record (independent audit, 2 Dec 2026)**
+- Final status: **APPROVED FOR RECORDING**
