@@ -1,4 +1,4 @@
-Five months to build, cracked by AI on its first use. That's what the UK's AI Security Institute reported yesterday about its hardest hacking test for AI models. So the question this video answers is a serious one. What can today's AI actually do to a protected network, and what should everyone else do about it?
+Five months to build, cracked by AI on its first use. That's what the UK's AI Security Institute reported this week about its hardest hacking test for AI models. So the question this video answers is a serious one. What can today's AI actually do to a protected network, and what should everyone else do about it?
 
 Start with the test itself. The institute calls it a cyber range. Think of it as a fake company network, built so an AI can attack it safely, with the internet switched off. The AI is given a goal, not instructions. To reach it, it has to plan, chain many steps together and recover from dead ends.
 

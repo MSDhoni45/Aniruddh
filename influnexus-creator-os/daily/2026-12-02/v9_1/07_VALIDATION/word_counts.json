@@ -86,16 +86,16 @@
   "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 55 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording."
  },
  "doc_2": {
-  "written_words": 644,
-  "spoken_words": 665,
+  "written_words": 645,
+  "spoken_words": 666,
   "planned_pause_cues": 1,
   "sentence_breaks": 58,
   "pause_seconds": 21.1,
   "rate_wpm": 135,
-  "estimated_seconds": 316.7,
+  "estimated_seconds": 317.1,
   "estimated_range_seconds": [
-   296.3,
-   340.3
+   296.7,
+   340.8
   ],
   "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (1 cued pauses + 58 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording."
  }

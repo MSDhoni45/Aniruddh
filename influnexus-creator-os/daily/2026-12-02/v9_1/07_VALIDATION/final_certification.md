@@ -151,11 +151,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 644
-- Expanded spoken word count: 665
+- Written word count: 645
+- Expanded spoken word count: 666
 - Estimated speaking rate: 135 words per minute
 - Estimated pause duration: 21.1 s (1 cued pauses, 58 sentence breaks)
-- Estimated recording duration: about 316.7 s (range 296.3-340.3 s; estimate, not measured)
+- Estimated recording duration: about 317.1 s (range 296.7-340.8 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Simulated network, smaller and simpler than a real company; safeguards disabled; no active defenders; A misconfiguration gave extra initial internal access (no credentials); No independent re-run; The Register reported AISI's result; NCSC's enterprise-network risk is an assessment, not a measured outcome; Disclosure: written with Claude (Anthropic); the script names Anthropic's Claude Mythos Preview, sourced to AISI's own April report
