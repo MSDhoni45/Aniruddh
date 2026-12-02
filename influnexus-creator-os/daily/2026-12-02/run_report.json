@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "runs": {
+    "2026-12-02-manual-125208": {
+      "run_id": "2026-12-02-manual-125208",
+      "trigger": "manual",
+      "start_ist": "2026-12-02T12:52:08+05:30",
+      "end_ist": "2026-12-02T13:28:35+05:30",
+      "environment": {
+        "CLAUDE_CODE_REMOTE": "true",
+        "CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE": "cloud_default",
+        "CLAUDE_CODE_REMOTE_SESSION_ID": "cse_01D5do3MxNBrZpiCGSeFtC5d",
+        "CLAUDE_CODE_CONTAINER_ID": "container_013GtHnUXEpkWEbg6bnk8xbQ",
+        "cloud": true
+      },
+      "git_commit": "fba910f",
+      "research_window": {
+        "start_utc": "2026-12-01T07:22:08+00:00",
+        "end_utc": "2026-12-02T07:22:08+00:00",
+        "start_ist": "2026-12-01T12:52:08+05:30",
+        "end_ist": "2026-12-02T12:52:08+05:30",
+        "hours": 24
+      },
+      "status": "READY",
+      "delivery": {
+        "status": "requested",
+        "channel": "push",
+        "receipt": "none available",
+        "at_ist": "2026-12-02T13:28:35+05:30"
+      },
+      "errors": [],
+      "warnings": [],
+      "note": "V9.1 package daily/2026-12-02/v9_1: 5 reels + 2 documentaries, validator exit 0, independent audit applied; scheduler sync BLOCKED",
+      "package_status": "MISSING"
+    }
+  }
+}
