@@ -1,0 +1,563 @@
+{
+ "id": "reel_2",
+ "kind": "reel",
+ "rank": 2,
+ "number": 2,
+ "date": "2026-12-02",
+ "version": "v1 (written to V9.1; record attributed to Lucid; low average speed stated)",
+ "topic": "Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",
+ "event_date": "2026-11-21 to 2026-11-23 (drive); announced 2026-12-01",
+ "evidence_file": "lucid-gravity-1002km-suv-record.evidence.json",
+ "series": "How They Actually Did It",
+ "freshness": {
+  "development_type": "new announcement",
+  "published_at": "2026-12-01T20:46:00Z",
+  "development": "Lucid announced the Guinness World Records title for the longest journey by an electric SUV on a single charge on 1 Dec 2026 (PR Newswire, 20:46 UTC); Electrek reported it at 22:21 UTC.",
+  "evidence": [
+   "lucid-1",
+   "lucid-7",
+   "lucid-8"
+  ]
+ },
+ "cover_text": "1,000 km. One charge. The catch?",
+ "rate_wpm": 140,
+ "clean": "An electric SUV, over a thousand kilometres, and not one charging stop. Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV. So how? Mostly by driving gently. The drivers averaged just 38.5 kilometres an hour. Slow, steady driving is what stretches a battery. Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record. Records show the ceiling, not what you should expect on a normal commute.",
+ "annotated": "[Surprised] An electric SUV, over a thousand kilometres, and not one charging stop. [Authoritative] Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV. [Curious] So how? [Subtle smile] Mostly by driving gently. [Emphasize] The drivers averaged just 38.5 kilometres an hour. [Warm] Slow, steady driving is what stretches a battery. [Investigative] Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record. [Hold eye contact] Records show the ceiling, not what you should expect on a normal commute.",
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "An electric SUV, over a thousand kilometres, and not one charging stop.",
+   "scores": [
+    9,
+    9,
+    9,
+    8,
+    7,
+    8,
+    9,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "1,002.98 kilometres on one battery, in an SUV.",
+   "scores": [
+    8,
+    7,
+    9,
+    7,
+    6,
+    6,
+    6,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "Lucid says Guinness has certified its Gravity for a thousand-kilometre drive on one charge.",
+   "scores": [
+    7,
+    8,
+    8,
+    7,
+    6,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "Driving a seven-seat SUV a thousand kilometres on one charge is an engineering stunt.",
+   "scores": [
+    7,
+    7,
+    6,
+    7,
+    6,
+    6,
+    7,
+    7
+   ],
+   "rejected": "seat count not in today's register"
+  },
+  {
+   "category": "Contradiction",
+   "text": "The record-breaking EV drove slower than city traffic.",
+   "scores": [
+    8,
+    8,
+    6,
+    9,
+    8,
+    7,
+    8,
+    9
+   ],
+   "rejected": "'slower than city traffic' is not sourced"
+  },
+  {
+   "category": "Verified achievement",
+   "text": "Lucid's Gravity just beat the electric SUV distance record by 67 kilometres.",
+   "scores": [
+    7,
+    8,
+    9,
+    7,
+    6,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Societal consequence",
+   "text": "Range anxiety just got a new headline number.",
+   "scores": [
+    7,
+    7,
+    7,
+    7,
+    6,
+    8,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Human ambition",
+   "text": "Two drivers, 27 hours at the wheel, and no charger.",
+   "scores": [
+    8,
+    7,
+    6,
+    8,
+    7,
+    7,
+    8,
+    7
+   ],
+   "rejected": "number of drivers not verified"
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "The trick to extreme EV range isn't the battery. It's the speed.",
+   "scores": [
+    8,
+    8,
+    7,
+    8,
+    7,
+    6,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Historical comparison",
+   "text": "The old electric SUV record was 935 kilometres.",
+   "scores": [
+    5,
+    8,
+    9,
+    5,
+    5,
+    5,
+    7,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "The car that went furthest did it by going slowest.",
+   "scores": [
+    8,
+    7,
+    7,
+    9,
+    8,
+    6,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "Your EV could do a thousand kilometres too.",
+   "scores": [
+    8,
+    8,
+    3,
+    7,
+    5,
+    8,
+    8,
+    4
+   ],
+   "rejected": "misleading: the record needed 38.5 km/h average speed"
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "How do you stretch one charge past a thousand kilometres?",
+   "scores": [
+    7,
+    8,
+    8,
+    8,
+    6,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "The rated range is 739 kilometres; the record is far beyond it.",
+   "scores": [
+    6,
+    8,
+    9,
+    7,
+    6,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "Records like this tell you the ceiling, not your commute.",
+   "scores": [
+    6,
+    8,
+    8,
+    6,
+    6,
+    7,
+    8,
+    8
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Highest acceptable total (68/80). It is concrete, true as stated and sets up the 'how' the script answers. 'Your EV could do it too' was rejected as misleading; the 'slowest' hooks became the middle reveal instead.",
+ "topic_scores": {
+  "Timeliness": [
+   8,
+   "The record was announced on 1 Dec 2026, inside the window; the drive itself was 21-23 Nov."
+  ],
+  "Audience relevance": [
+   8,
+   "Range is the question every EV buyer asks, worldwide."
+  ],
+  "Novelty": [
+   7,
+   "A new category record, though distance stunts are a familiar format."
+  ],
+  "Emotional potential": [
+   7,
+   "Records carry a sense of achievement and a little playfulness."
+  ],
+  "Curiosity potential": [
+   9,
+   "How do you go a thousand kilometres? The script answers it in two lines."
+  ],
+  "Human ambition": [
+   6,
+   "Lucid's team is the protagonist; no individual is central."
+  ],
+  "Technical depth": [
+   7,
+   "Explains why slow, steady driving stretches range, without jargon."
+  ],
+  "Numerical evidence": [
+   8,
+   "1,002.98 km, 38.5 km/h average and a 739 km rated range, from the primary release."
+  ],
+  "Source credibility": [
+   7,
+   "Lucid's release opened; Electrek reports it; the Guinness page was not opened."
+  ],
+  "Shareability": [
+   8,
+   "Easy to share with anyone who argues about EV range."
+  ],
+  "Visual storytelling potential": [
+   8,
+   "Mountains to the Atlantic coast is a very visual route."
+  ],
+  "Follower conversion potential": [
+   8,
+   "Teaches viewers to read record claims against real use, a reason to follow."
+  ],
+  "Creator positioning": [
+   8,
+   "Fits the creator: what a headline number actually means."
+  ]
+ },
+ "rules": {
+  "1": {
+   "passages": [
+    "An electric SUV, over a thousand kilometres, and not one charging stop."
+   ],
+   "why": "Opens on a thousand kilometres without charging, which breaks the usual range-anxiety story.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "An electric SUV, over a thousand kilometres, and not one charging stop."
+   ],
+   "why": "Bold but true: the release reports 1,002.98 km without a charging stop.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV."
+   ],
+   "why": "Authority: the Guinness World Records title, attributed to Lucid as the source.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV.",
+    "The drivers averaged just 38.5 kilometres an hour."
+   ],
+   "why": "Precise numbers: 1,002.98 kilometres and an average of 38.5 kilometres an hour.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "So how?"
+   ],
+   "why": "The spoken question 'So how?' holds the viewer until the speed is revealed.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV."
+   ],
+   "why": "The protagonist is Lucid and its Gravity, a named company and car.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "An electric SUV, over a thousand kilometres, and not one charging stop.",
+    "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV."
+   ],
+   "why": "The ambition is a distance on one charge that beats every other electric SUV.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "Slow, steady driving is what stretches a battery."
+   ],
+   "why": "The challenge is physics: a battery only goes this far when driven slowly and steadily.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record."
+   ],
+   "why": "Conflict: the record sits well above the car's own rated range, which is what buyers get.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "The drivers averaged just 38.5 kilometres an hour.",
+    "Slow, steady driving is what stretches a battery."
+   ],
+   "why": "Mechanism: a low, steady average speed cuts the energy used per kilometre.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "Mostly by driving gently."
+   ],
+   "why": "Revelation: the record came mostly from gentle driving, not a special battery.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV."
+   ],
+   "why": "Verified result: the distance and title published in Lucid's release and reported by Electrek.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record.",
+    "Records show the ceiling, not what you should expect on a normal commute."
+   ],
+   "why": "Future meaning stated conditionally: records mark a ceiling, not what daily driving will deliver.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "Records show the ceiling, not what you should expect on a normal commute."
+   ],
+   "why": "Payoff answers 'how': slow driving, and it tells viewers what that means for them.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "Records show the ceiling, not what you should expect on a normal commute."
+   ],
+   "why": "Earned follow: a reusable rule for reading every range record.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Coverage repeated the distance; this angle explains the speed behind it and ends on \"Records show the ceiling, not what you should expect on a normal commute.\"",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "The distance hook is renewed by the spoken question So how, and then by the reveal \"Mostly by driving gently.\"",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "The measured distance and speed come first; the meaning for drivers follows in \"Records show the ceiling, not what you should expect on a normal commute.\"",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The hook promises a thousand kilometres; \"Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record.\" squares it with what the car is rated to do.",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "The close gives viewers a rule of thumb for every range claim, the kind of insight they come back for.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Short and long sentences mixed, one natural question, numbers attributed to Lucid, no hype words or generic follow call.",
+   "result": "PASS"
+  }
+ },
+ "claims": [
+  {
+   "script_text": "An electric SUV, over a thousand kilometres, and not one charging stop.",
+   "evidence": [
+    "lucid-1",
+    "lucid-8"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-11-23"
+  },
+  {
+   "script_text": "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV.",
+   "evidence": [
+    "lucid-1",
+    "lucid-3",
+    "lucid-8"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-11-23"
+  },
+  {
+   "script_text": "The drivers averaged just 38.5 kilometres an hour.",
+   "evidence": [
+    "lucid-4"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-11-23"
+  },
+  {
+   "script_text": "Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record.",
+   "evidence": [
+    "lucid-6"
+   ],
+   "classification": "official statistic",
+   "event_date": "2026-12-01"
+  }
+ ],
+ "performance": {
+  "pace": "About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.",
+  "eye_contact": "Lens throughout; glance down only on the number, then straight back to the lens.",
+  "opening_expression": "Eyebrows up, open face: genuinely impressed.",
+  "opening_energy": "Medium-high, upbeat.",
+  "emotional_progression": "Surprise → authority on the record → playful 'So how?' → small smile at the reveal → practical seriousness on the rated range → friendly, grounded close.",
+  "emphasis": [
+   "over a thousand",
+   "without a charging stop",
+   "gently",
+   "38.5",
+   "well short",
+   "ceiling"
+  ],
+  "pauses": [
+   "after 'So how?'",
+   "after 'Mostly by driving gently.'",
+   "before the last line"
+  ],
+  "closing_expression": "Relaxed half-smile.",
+  "closing_delivery": "Conversational and level, like advice to a friend."
+ },
+ "instagram": "Lucid says its Gravity SUV covered 1,002.98 km across France without a charging stop, earning a Guinness World Records title for an electric SUV. The secret was mostly patience: an average of 38.5 km/h. The car's rated range is up to 739 km. Records show the ceiling, not your commute.",
+ "linkedin": "Lucid announced on 1 Dec that a Gravity Grand Touring drove 1,002.98 km from the Massif Central to the Atlantic coast without charging, beating the previous electric SUV record of 935.44 km. The detail that matters is in the release itself: an average speed of 38.5 km/h and consumption of 8.43 km per kWh over 27 hours of driving. The car's rated WLTP range is up to 739 km. Distance records are useful engineering signals about efficiency, but they are run at speeds that look nothing like motorway driving.",
+ "hashtags": [
+  "#EV",
+  "#Lucid",
+  "#ElectricCars",
+  "#BatteryTech"
+ ],
+ "limitations": [
+  "Record attributed to Lucid's release; the Guinness World Records page was not opened",
+  "Average speed of 38.5 km/h is far below motorway speeds; the result does not reflect normal driving",
+  "The drive took place 21-23 Nov; only the announcement is inside the window"
+ ],
+ "independence_note": "Electrek (Tier 2) independently reported the announcement; it relays Lucid's figures and did not observe the drive.",
+ "future": {
+  "proven": "Lucid reports 1,002.98 km on one charge at a 38.5 km/h average, a Guinness title for an electric SUV.",
+  "unsolved": "How close everyday drivers can get at normal speeds and in winter.",
+  "next_milestone": "Independent range tests of the Gravity in Europe at motorway speed.",
+  "success_looks_like": "Independent tests showing strong real-world range close to the rated figure.",
+  "could_prevent": "Tests at higher speed or in cold weather that fall well short of the rated range."
+ },
+ "renewals": [
+  {
+   "sentence": 3,
+   "type": "turning point"
+  },
+  {
+   "sentence": 4,
+   "type": "result that challenges expectations"
+  },
+  {
+   "sentence": 7,
+   "type": "unexpected obstacle"
+  }
+ ],
+ "research_brief": {
+  "what_happened": "A Lucid Gravity Grand Touring drove 1,002.98 km without a charging stop; Lucid says this set the GUINNESS WORLD RECORDS title for the longest journey by an electric SUV on a single charge [lucid-1].",
+  "when": "Driven 21-23 Nov 2026 in France; announced 1 Dec 2026 [lucid-3, lucid-7].",
+  "who": "Lucid Group; driver Umit Sabanci (multiple GWR title holder) and team; Lawrence Hamilton, President of Europe at Lucid [lucid-9].",
+  "why_matters": "Range anxiety remains a barrier to EV adoption; a seven-seat SUV beating 1,000 km shows how far efficiency has moved — but under special conditions.",
+  "surprising": "A large three-row SUV went further than its own official WLTP rating (up to 739 km) by ~264 km [lucid-1, lucid-6] — because of a very low average speed.",
+  "mechanism": "Low average speed (38.5 km/h) cuts aerodynamic drag, the dominant loss at highway speed; efficiency of 8.43 km/kWh x ~123 kWh pack ≈ the distance achieved; regenerative braking on 2,872 m of climbing/descending [lucid-4, lucid-5, lucid-6]. (The arithmetic is our inference, label it as such.)",
+  "numbers": "1,002.98 km; previous 935.44 km; margin 67.54 km [lucid-2]; 27:06:56 driving time; 38.5 km/h; 8.43 km/kWh [lucid-4]; 2,872 m elevation; 3-14 °C [lucid-5]; 123 kWh, WLTP up to 739 km, 400 kW, 400 km in ~14 min [lucid-6]; Dienne → Beauvoir-sur-Mer [lucid-3].",
+  "independently_verified": "Electrek (opened) reports the same figures (it relies on Lucid material). Guinness World Records' own page NOT opened. So: company-reported record with one Tier-2 corroboration.",
+  "company_claims": "GWR title; the run was in difficult autumn conditions; marks the brand's 2027 France launch [lucid-9].",
+  "next_milestone": "Lucid Gravity France launch in 2027 (prices from €95,900 per Electrek); whether an independent highway test (e.g. 120 km/h) approaches the WLTP figure.",
+  "why_share": "A clean, visual \"how is this possible\" physics story — speed vs drag — with a built-in honesty twist.",
+  "why_follow": "The creator explains what headline numbers really mean for the people buying the technology."
+ },
+ "revision_log": [
+  {
+   "weakness": "Draft said 'Not with some giant battery', which could mislead: the Gravity's 123 kWh pack is large",
+   "change": "Replaced with 'Mostly by driving gently.'"
+  },
+  {
+   "weakness": "Draft said 'That's why' the rated range is lower, a reversed causal link",
+   "change": "Rewritten as a plain comparison with the rated range"
+  }
+ ]
+}

@@ -2,39 +2,40 @@
  "date": "2026-12-02",
  "spec": "V9.1 (editorial/v9-policy.md)",
  "research_window": {
-  "start_utc": "2026-12-01T07:22:08Z",
-  "end_utc": "2026-12-02T07:22:08Z",
-  "start_ist": "2026-12-01 12:52 IST",
-  "end_ist": "2026-12-02 12:52 IST",
-  "run_id": "2026-12-02-manual-125208"
+  "start_utc": "2026-12-01T10:08:16Z",
+  "end_utc": "2026-12-02T10:08:16Z",
+  "start_ist": "2026-12-01 15:38 IST",
+  "end_ist": "2026-12-02 15:38 IST",
+  "run_id": "2026-12-02-scheduled-153816"
  },
+ "test_run": "Isolated end-to-end test of config/scheduled_task_prompt.md on branch claude/v9-1-e2e-test; replaces the earlier 2 Dec package on this branch only",
  "recommended": "reel_1",
- "recommendation_reason": "CellGemma combines a fresh, primary-sourced lab result with high human stakes and a clear mechanism; the script frames the stage honestly, which builds the creator's credibility on health stories, and it has the strongest acceptable hook of the five.",
+ "recommendation_reason": "The Canada breach is the best-corroborated story of the day (government primary plus three independent outlets), it is squarely about AI's real-world impact, and the script models the creator's strongest habit: separating what AI is suspected of from what is proven.",
  "ranking": [
   {
    "rank": 1,
    "id": "reel_1",
-   "why": "fresh primary research, high stakes, honest stage framing"
+   "why": "three independent outlets plus a government primary; AI-security angle with honest limits"
   },
   {
    "rank": 2,
    "id": "reel_2",
-   "why": "counterintuitive number from a top primary source, independently reported"
+   "why": "clear, visual record with a useful twist (the low speed); company-reported"
   },
   {
    "rank": 3,
    "id": "reel_3",
-   "why": "trust-in-AI angle with an independent expert caveat"
+   "why": "strong reframing of AI's power bottleneck; primary-only, tenant unnamed"
   },
   {
    "rank": 4,
    "id": "reel_4",
-   "why": "novel space-to-biology link, but no independent report yet"
+   "why": "battery deal with honest target framing; partner unnamed, no timeline"
   },
   {
    "rank": 5,
    "id": "reel_5",
-   "why": "a model launch with company-reported speeds; kept last per V9.1 domain balance"
+   "why": "vendor speed claim at a prepared site; approximate timestamp, same event as the earlier Kyber story"
   }
  ],
  "documentaries": [
@@ -43,10 +44,14 @@
  ],
  "dropped": [
   {
-   "slug": "eu-bev-outsell-petrol-12-months",
-   "reason": "only Tier-2 reports; Ember's primary report not found, so not verified to the gate"
+   "slug": "tyvak-lide-5g-cubesat",
+   "reason": "company-only claims, no numbers, publication time uncertain (page shows date only)"
+  },
+  {
+   "slug": "proception-pro-1",
+   "reason": "single trade outlet; company pages do not show the figures; not verified"
   }
  ],
- "candidate_pool_size": 31,
+ "candidate_pool_size": 29,
  "notes": "Candidate pools: research/candidates_A.json and candidates_B.json. Scores are editorial judgements, not predictions."
 }

@@ -1,0 +1,563 @@
+{
+ "id": "reel_3",
+ "kind": "reel",
+ "rank": 3,
+ "number": 3,
+ "date": "2026-12-02",
+ "version": "v1 (written to V9.1; figures attributed to Hut 8; tenant unnamed)",
+ "topic": "Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",
+ "event_date": "2026-12-01 (Hut 8 press release)",
+ "evidence_file": "hut8-7-2b-frontier-ai-lease.evidence.json",
+ "series": "The Global Technology Race",
+ "freshness": {
+  "development_type": "new announcement",
+  "published_at": "2026-12-01T11:30:00Z",
+  "development": "Hut 8 announced an 18-year, $7.2 billion lease with a developer of frontier AI models on 1 Dec 2026 at 06:30 ET (11:30 UTC) via PR Newswire.",
+  "evidence": [
+   "hut-1",
+   "hut-2"
+  ]
+ },
+ "cover_text": "Bitcoin miners' real asset? Power.",
+ "rate_wpm": 140,
+ "clean": "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years. Why a bitcoin miner? Because frontier labs need power now, and a new grid connection could take far longer. This site has about 200 megawatts already wired to the grid, the company says. Mining machines can be moved. That grid connection can't. The miners' real asset was never the coins themselves. It was the plug.",
+ "annotated": "[Surprised] A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. [Authoritative] Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years. [Curious] Why a bitcoin miner? [Investigative] Because frontier labs need power now, and a new grid connection could take far longer. [Emphasize] This site has about 200 megawatts already wired to the grid, the company says. [Confident] Mining machines can be moved. [Brief pause] That grid connection can't. [Subtle smile] The miners' real asset was never the coins themselves. [Hold eye contact] It was the plug.",
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease.",
+   "scores": [
+    9,
+    9,
+    9,
+    9,
+    8,
+    7,
+    9,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "$7.2 billion, 18 years, and the tenant has no name.",
+   "scores": [
+    8,
+    7,
+    9,
+    8,
+    7,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "Hut 8 says its frontier AI lease is worth $7.2 billion over 18 years.",
+   "scores": [
+    6,
+    8,
+    9,
+    6,
+    5,
+    5,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "Turning a bitcoin mine into an AI data centre is a rebuild, not a repaint.",
+   "scores": [
+    7,
+    7,
+    6,
+    7,
+    7,
+    5,
+    7,
+    7
+   ],
+   "rejected": "build scope not detailed in the register"
+  },
+  {
+   "category": "Contradiction",
+   "text": "Bitcoin miners are becoming AI landlords.",
+   "scores": [
+    8,
+    8,
+    7,
+    8,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "A miner just locked in an AI customer for 18 years.",
+   "scores": [
+    8,
+    8,
+    9,
+    7,
+    6,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Societal consequence",
+   "text": "The AI boom is being plugged into old bitcoin sites.",
+   "scores": [
+    7,
+    7,
+    6,
+    7,
+    6,
+    6,
+    8,
+    7
+   ],
+   "rejected": "generalises from one deal"
+  },
+  {
+   "category": "Human ambition",
+   "text": "Somebody building frontier AI wanted this site badly enough to sign for 18 years.",
+   "scores": [
+    7,
+    7,
+    7,
+    8,
+    7,
+    7,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "The scarce resource in AI isn't chips. It's connected power.",
+   "scores": [
+    8,
+    8,
+    6,
+    8,
+    7,
+    6,
+    8,
+    9
+   ],
+   "rejected": "a general claim not sourced in today's register"
+  },
+  {
+   "category": "Historical comparison",
+   "text": "Bitcoin miners spent years chasing cheap power. Now AI wants it.",
+   "scores": [
+    8,
+    8,
+    7,
+    8,
+    7,
+    6,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "The most valuable thing a bitcoin miner owns isn't bitcoin.",
+   "scores": [
+    8,
+    8,
+    7,
+    9,
+    8,
+    6,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "This AI deal will make Hut 8 rich.",
+   "scores": [
+    7,
+    8,
+    3,
+    6,
+    5,
+    6,
+    8,
+    4
+   ],
+   "rejected": "future returns are not established"
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "200 megawatts already wired to the grid is what this deal is really about.",
+   "scores": [
+    6,
+    7,
+    8,
+    7,
+    6,
+    5,
+    6,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "Nobody outside Hut 8 has named the tenant.",
+   "scores": [
+    6,
+    8,
+    9,
+    7,
+    6,
+    5,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "If AI keeps needing power this fast, every bitcoin mine becomes a target.",
+   "scores": [
+    7,
+    7,
+    5,
+    7,
+    6,
+    6,
+    7,
+    7
+   ],
+   "rejected": "speculative"
+  }
+ ],
+ "winner_reason": "Highest acceptable total (69/80). The contrast between bitcoin and a $7.2 billion AI lease is concrete and fully sourced; the 'isn't bitcoin' idea is kept as the payoff, and a hook implying future riches was rejected.",
+ "topic_scores": {
+  "Timeliness": [
+   9,
+   "Hut 8 announced the lease at 11:30 UTC on 1 Dec 2026, inside the window."
+  ],
+  "Audience relevance": [
+   7,
+   "Explains where AI's power comes from, a question with global reach."
+  ],
+  "Novelty": [
+   8,
+   "A miner becoming a long-term AI landlord is a fresh turn in a familiar story."
+  ],
+  "Emotional potential": [
+   6,
+   "Business story; the emotion comes from surprise rather than people."
+  ],
+  "Curiosity potential": [
+   8,
+   "Why would an AI lab pick a bitcoin miner? The script answers it."
+  ],
+  "Human ambition": [
+   6,
+   "Hut 8 is the protagonist; the AI tenant is anonymous."
+  ],
+  "Technical depth": [
+   7,
+   "Grid interconnection explained as the bottleneck, in plain words."
+  ],
+  "Numerical evidence": [
+   8,
+   "$7.2 billion, 18 years and 200 megawatts, all from the primary release."
+  ],
+  "Source credibility": [
+   6,
+   "Primary release opened; no independent Tier-2 report opened."
+  ],
+  "Shareability": [
+   8,
+   "A clever reframing of bitcoin mining people like to share."
+  ],
+  "Visual storytelling potential": [
+   7,
+   "Data-centre and power-line visuals are easy to film or source."
+  ],
+  "Follower conversion potential": [
+   8,
+   "Following AI's power supply over time is a strong recurring thread."
+  ],
+  "Creator positioning": [
+   8,
+   "Fits the creator: the overlooked physical constraint behind AI."
+  ]
+ },
+ "rules": {
+  "1": {
+   "passages": [
+    "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease."
+   ],
+   "why": "Opens on a bitcoin miner signing an AI lease, an unexpected pairing.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease."
+   ],
+   "why": "Bold but sourced: the $7.2 billion figure is the release's stated total contract value.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "This site has about 200 megawatts already wired to the grid, the company says."
+   ],
+   "why": "Authority is the company's own filing-style release, attributed with 'the company says'.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease.",
+    "Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years.",
+    "This site has about 200 megawatts already wired to the grid, the company says."
+   ],
+   "why": "Specific numbers: $7.2 billion, 18 years and about 200 megawatts.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years.",
+    "Why a bitcoin miner?"
+   ],
+   "why": "Who is the unnamed developer, and why choose a miner? The question is answered next.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years."
+   ],
+   "why": "The protagonist is Hut 8, a named company changing what it is for.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years."
+   ],
+   "why": "The ambition is an 18-year AI build-out, Hut 8's first in-house one.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "Because frontier labs need power now, and a new grid connection could take far longer."
+   ],
+   "why": "The challenge for AI labs: new grid connections take time they do not want to wait.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "Because frontier labs need power now, and a new grid connection could take far longer.",
+    "That grid connection can't."
+   ],
+   "why": "Stakes: power that is connected now versus power that may come years later.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "This site has about 200 megawatts already wired to the grid, the company says.",
+    "Mining machines can be moved.",
+    "That grid connection can't."
+   ],
+   "why": "Mechanism: the site's value is its existing grid connection, which cannot be moved like machines.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "The miners' real asset was never the coins themselves.",
+    "It was the plug."
+   ],
+   "why": "Revelation: the miner's real asset was the connection to the grid, not the coins.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years.",
+    "This site has about 200 megawatts already wired to the grid, the company says."
+   ],
+   "why": "Verified result: the signed lease terms and site capacity, stated in the primary release.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "Because frontier labs need power now, and a new grid connection could take far longer."
+   ],
+   "why": "Forward-looking line framed as a need and a constraint, not a forecast of returns.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "The miners' real asset was never the coins themselves.",
+    "It was the plug."
+   ],
+   "why": "Payoff answers 'why a bitcoin miner': it owned the plug.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "It was the plug."
+   ],
+   "why": "Earned follow: a memorable lens for every AI infrastructure story.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Financial coverage leads with the dollar figure; this angle explains why a miner wins it, ending on \"It was the plug.\"",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "The surprise is renewed by \"Why a bitcoin miner?\" and by the contrast \"Mining machines can be moved.\" \"That grid connection can't.\"",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "The signed terms and site capacity come first; the interpretation \"The miners' real asset was never the coins themselves.\" follows them.",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The hook sets up a mystery (why a miner?) and \"The miners' real asset was never the coins themselves.\" \"It was the plug.\" resolves it directly.",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "Viewers leave with a lens (look for the power connection) that applies to every AI data-centre deal.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Varied rhythm with very short lines at the turn, attributed numbers and an ending that is a statement, not a follow request.",
+   "result": "PASS"
+  }
+ },
+ "claims": [
+  {
+   "script_text": "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease.",
+   "evidence": [
+    "hut-1",
+    "hut-2"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01",
+   "domain": "finance",
+   "finance_type": "projection"
+  },
+  {
+   "script_text": "Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years.",
+   "evidence": [
+    "hut-2",
+    "hut-8"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01",
+   "domain": "finance",
+   "finance_type": "projection"
+  },
+  {
+   "script_text": "This site has about 200 megawatts already wired to the grid, the company says.",
+   "evidence": [
+    "hut-3"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  }
+ ],
+ "performance": {
+  "pace": "About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.",
+  "eye_contact": "Lens throughout; glance down only on the number, then straight back to the lens.",
+  "opening_expression": "Raised eyebrow, half-smile: an odd pairing.",
+  "opening_energy": "Medium-high, brisk.",
+  "emotional_progression": "Surprise → authority on the terms → curiosity at the question → explanatory confidence → a beat of silence → a satisfied reveal.",
+  "emphasis": [
+   "bitcoin",
+   "$7.2 billion",
+   "unnamed",
+   "now",
+   "already wired",
+   "the plug"
+  ],
+  "pauses": [
+   "after 'Why a bitcoin miner?'",
+   "before 'That grid connection can't.'",
+   "before 'It was the plug.'"
+  ],
+  "closing_expression": "Small knowing smile.",
+  "closing_delivery": "Short, landed, no rush."
+ },
+ "instagram": "Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Machines can move. Grid connections can't.",
+ "linkedin": "Hut 8 announced on 1 Dec an 18-year lease with a developer of frontier AI models, with a total contract value of $7.2 billion and about 200 MW of energised, interconnected utility capacity; the company aims to complete its first in-house AI build-out in Q2 2027. Renewal options could lift the potential value to about $21.3 billion. The tenant is unnamed and the figures are company-reported. The broader point: for AI developers, power that is already connected can be worth more than the hardware that used it before.",
+ "hashtags": [
+  "#AI",
+  "#DataCenters",
+  "#Bitcoin",
+  "#Energy"
+ ],
+ "limitations": [
+  "All figures are from Hut 8's own release; no independent outlet opened",
+  "The tenant is unnamed; contract terms cannot be independently checked",
+  "The point that grid connections take time is general context, not a figure from today's sources",
+  "Contract value is spread over 18 years and includes a rent escalator"
+ ],
+ "independence_note": "No Tier-2 report was opened; AI.info (Tier 3) summarises the release. The script attributes every figure to the company.",
+ "future": {
+  "proven": "A signed 18-year lease with a stated $7.2 billion total contract value and a site with about 200 MW connected.",
+  "unsolved": "Who the tenant is, and whether the build finishes on schedule.",
+  "next_milestone": "Completion of the build-out, targeted for the second quarter of 2027.",
+  "success_looks_like": "The data centre delivered on time and the tenant named.",
+  "could_prevent": "Construction delays, equipment shortages, or a change in the tenant's plans."
+ },
+ "renewals": [
+  {
+   "sentence": 3,
+   "type": "turning point"
+  },
+  {
+   "sentence": 6,
+   "type": "contradiction"
+  },
+  {
+   "sentence": 8,
+   "type": "result that challenges expectations"
+  }
+ ],
+ "research_brief": {
+  "what_happened": "Hut 8, a company best known for bitcoin mining, signed an 18-year lease worth $7.2 billion with an unnamed developer of frontier AI models and will build the data centre itself for the first time (hut-2, hut-8).",
+  "when": "announced 1 Dec 2026, 06:30 ET (hut-1); build-out targeted for Q2 2027 (hut-4).",
+  "who": "Hut 8 (CEO Asher Genoot) as landlord via a project subsidiary; tenant not named (hut-8, hut-9).",
+  "why_matters": "AI labs are now locking up already-energised grid capacity for close to two decades; power, not chips, is the bottleneck.",
+  "surprising": "a former crypto miner is now a long-term AI landlord with a contracted base-term portfolio of about $35.4B (company figure); the tenant chose a company with no prior in-house AI build of this kind.",
+  "mechanism": "Hut 8 already holds ~200 MW of energised, interconnected utility capacity (hut-3); triple-net lease, 3.0% annual escalator (hut-5); funding at project level.",
+  "numbers": "$7.2B, 18 years (hut-2); ~200 MW (hut-3); Q2 2027 (hut-4); 3.0% (hut-5); up to ~$21.3B with two 10-year renewals (hut-6); $400M expected average annual NOI (hut-7).",
+  "independently_verified": "none opened beyond the release; AI.info (tier 3) repeats the release. No Tier-2 outlet opened.",
+  "company_claims": "rapid delivery of AI capacity; NOI and portfolio values are company projections.",
+  "next_milestone": "build-out completion in Q2 2027; tenant identity disclosure; Hut 8 quarterly filing.",
+  "why_share": "shows where AI money is really going — 18-year bets on electricity and buildings.",
+  "why_follow": "The creator follows the physical bottlenecks of AI, power above all, across every deal."
+ },
+ "revision_log": [
+  {
+   "weakness": "Draft called it a '$7.2 billion AI deal', vaguer than the source",
+   "change": "Changed to 'AI lease'"
+  },
+  {
+   "weakness": "Draft said investors were 'taking the deal on trust', an unsourced judgement",
+   "change": "Removed the line from the script"
+  }
+ ]
+}

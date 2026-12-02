@@ -1,0 +1,577 @@
+{
+ "id": "reel_4",
+ "kind": "reel",
+ "rank": 4,
+ "number": 4,
+ "date": "2026-12-02",
+ "version": "v1 (written to V9.1; energy density framed as a target; no production timeline claimed)",
+ "topic": "Factorial Energy signs a sixth top-ten carmaker for its solid-state battery",
+ "event_date": "2026-12-01 (Factorial release)",
+ "evidence_file": "factorial-solid-state-six-of-top-ten.evidence.json",
+ "series": "Technology That Could Change Your Life",
+ "freshness": {
+  "development_type": "new announcement",
+  "published_at": "2026-12-01T12:45:00Z",
+  "development": "Factorial Energy announced a joint development agreement with an unnamed top-10 automaker on 1 Dec 2026 (GlobeNewswire, 12:45 UTC); electrive reported it on 2 Dec.",
+  "evidence": [
+   "fac-1",
+   "fac-7",
+   "fac-8"
+  ]
+ },
+ "cover_text": "6 of the top 10 carmakers. One battery bet.",
+ "rate_wpm": 140,
+ "clean": "Six of the world's ten biggest carmakers, now working with one battery startup. Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it. The prize is a solid-state battery, with no liquid inside. Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product. It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge. But nobody has said when the new partner will test cars. Until production starts, a deal is only a promise.",
+ "annotated": "[Curious] Six of the world's ten biggest carmakers, now working with one battery startup. [Authoritative] Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it. [Increase energy] The prize is a solid-state battery, with no liquid inside. [Emphasize] Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product. [Confident] It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge. [Serious] But nobody has said when the new partner will test cars. [Hold eye contact] Until production starts, a deal is only a promise.",
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "Six of the world's ten biggest carmakers, now working with one battery startup.",
+   "scores": [
+    9,
+    9,
+    8,
+    9,
+    8,
+    7,
+    9,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "6 of the top 10 carmakers, and none has said when it will sell the battery.",
+   "scores": [
+    8,
+    7,
+    8,
+    8,
+    7,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "Factorial says its partners make up about half the EV market in the US and Europe.",
+   "scores": [
+    7,
+    7,
+    8,
+    7,
+    6,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "Making a battery with no liquid inside is one of the hardest problems in EVs.",
+   "scores": [
+    7,
+    8,
+    6,
+    7,
+    6,
+    6,
+    8,
+    7
+   ],
+   "rejected": "'one of the hardest' is not sourced"
+  },
+  {
+   "category": "Contradiction",
+   "text": "Carmakers compete on everything, yet six are backing the same battery startup.",
+   "scores": [
+    8,
+    8,
+    8,
+    8,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "Mercedes says road tests with these cells passed 1,200 kilometres on a charge.",
+   "scores": [
+    7,
+    8,
+    7,
+    7,
+    6,
+    6,
+    7,
+    7
+   ],
+   "rejected": "attribution: the figure is in Factorial's release, not a Mercedes statement opened today"
+  },
+  {
+   "category": "Societal consequence",
+   "text": "Your next EV battery might not have any liquid in it.",
+   "scores": [
+    8,
+    8,
+    6,
+    8,
+    6,
+    8,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Human ambition",
+   "text": "A Boston startup is trying to replace the battery in every EV.",
+   "scores": [
+    7,
+    7,
+    5,
+    7,
+    6,
+    7,
+    8,
+    7
+   ],
+   "rejected": "overstates the company's stated goal"
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "Solid-state batteries could store far more energy for their weight.",
+   "scores": [
+    6,
+    8,
+    7,
+    6,
+    5,
+    6,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Historical comparison",
+   "text": "Solid-state batteries have been 'five years away' for a long time.",
+   "scores": [
+    7,
+    8,
+    5,
+    7,
+    6,
+    6,
+    8,
+    7
+   ],
+   "rejected": "the 'five years away' framing is not sourced today"
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "The most important battery deal this week has no name attached.",
+   "scores": [
+    8,
+    8,
+    8,
+    8,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "Solid-state batteries are finally here.",
+   "scores": [
+    9,
+    9,
+    2,
+    8,
+    5,
+    8,
+    9,
+    3
+   ],
+   "rejected": "false: no production timeline has been given"
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "The secret of solid-state: replace the liquid with a solid.",
+   "scores": [
+    6,
+    8,
+    8,
+    7,
+    5,
+    5,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "Nobody has said when the new partner will test cars.",
+   "scores": [
+    5,
+    8,
+    9,
+    6,
+    5,
+    5,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "If production follows, EV range could jump.",
+   "scores": [
+    6,
+    8,
+    6,
+    6,
+    5,
+    7,
+    8,
+    7
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Highest acceptable total (68/80). It states the surprising fact plainly and it is in the release. 'Solid-state batteries are finally here' scored high on curiosity but is false and was rejected.",
+ "topic_scores": {
+  "Timeliness": [
+   9,
+   "Factorial announced the agreement on 1 Dec 2026 at 12:45 UTC, inside the window."
+  ],
+  "Audience relevance": [
+   8,
+   "Battery breakthroughs decide EV prices and range for drivers everywhere."
+  ],
+  "Novelty": [
+   7,
+   "A sixth major carmaker is new; solid-state itself is a long-running story."
+  ],
+  "Emotional potential": [
+   6,
+   "The emotion is hope tempered by the missing timeline."
+  ],
+  "Curiosity potential": [
+   8,
+   "Who is the unnamed carmaker, and when will cars use it? The script handles both."
+  ],
+  "Human ambition": [
+   6,
+   "Factorial is the protagonist; its partners are a cast, not a person."
+  ],
+  "Technical depth": [
+   7,
+   "Explains solid-state in one plain line; enough for a reel."
+  ],
+  "Numerical evidence": [
+   7,
+   "Six of ten, 450 Wh/kg target, 1,200 km test, all from the primary release."
+  ],
+  "Source credibility": [
+   7,
+   "Primary release opened (via Yahoo copy); electrive and Electrek report it."
+  ],
+  "Shareability": [
+   7,
+   "Battery news is shared widely by EV enthusiasts."
+  ],
+  "Visual storytelling potential": [
+   6,
+   "Batteries are hard to show; logos and test cars help."
+  ],
+  "Follower conversion potential": [
+   8,
+   "Tracking when deals become production is a clear reason to follow."
+  ],
+  "Creator positioning": [
+   8,
+   "Fits the creator: separating deals from products."
+  ]
+ },
+ "rules": {
+  "1": {
+   "passages": [
+    "Six of the world's ten biggest carmakers, now working with one battery startup."
+   ],
+   "why": "Opens on rivals backing the same startup, which breaks the expected competitive story.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "Six of the world's ten biggest carmakers, now working with one battery startup."
+   ],
+   "why": "Bold but sourced: the release says its partner network now includes six top-ten automakers.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it."
+   ],
+   "why": "Authority comes from Factorial's own announcement, attributed to the company with 'says' every time.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product.",
+    "It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge."
+   ],
+   "why": "Specific numbers: a 450 watt-hours per kilogram target and a 1,200-kilometre road test.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it."
+   ],
+   "why": "The partner is unnamed, which opens a question the script then reframes.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it."
+   ],
+   "why": "The protagonist is Factorial Energy, the named startup.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "The prize is a solid-state battery, with no liquid inside.",
+    "Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product."
+   ],
+   "why": "The ambition: a solid-state battery that stores more energy for its weight.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "The prize is a solid-state battery, with no liquid inside."
+   ],
+   "why": "The challenge is replacing the liquid inside the cell, a different kind of battery.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "But nobody has said when the new partner will test cars."
+   ],
+   "why": "Stakes: no one has said when cars will be tested, so the deal may not reach roads soon.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "The prize is a solid-state battery, with no liquid inside."
+   ],
+   "why": "Mechanism: solid-state means a solid replaces the liquid inside the cell.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product."
+   ],
+   "why": "Revelation: the headline energy figure is a target, not a product.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge."
+   ],
+   "why": "Verified result reported by Factorial: Mercedes-Benz road tests passed 1,200 kilometres on a charge.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "But nobody has said when the new partner will test cars.",
+    "Until production starts, a deal is only a promise."
+   ],
+   "why": "Future framed conditionally: production, not the deal, is what will prove it.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "Until production starts, a deal is only a promise."
+   ],
+   "why": "Payoff answers why six carmakers matter: they are promises until production.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "Until production starts, a deal is only a promise."
+   ],
+   "why": "Earned follow: a reusable test for every battery headline.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Coverage counted the partners; this angle separates deals from products and ends on \"Until production starts, a deal is only a promise.\"",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "The six-carmaker surprise is renewed by the target reveal \"Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product.\" and then by \"But nobody has said when the new partner will test cars.\"",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "The road-test result \"It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge.\" comes before the forward-looking close \"Until production starts, a deal is only a promise.\"",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The hook asks why six carmakers back one startup; \"Until production starts, a deal is only a promise.\" tells viewers what that backing is worth.",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "The creator's distinctive habit, separating a promise from a product, gives viewers a reason to check back for production news.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Seven spoken sentences of mixed length, every figure attributed, a plain-language mechanism and no generic call to action.",
+   "result": "PASS"
+  }
+ },
+ "claims": [
+  {
+   "script_text": "Six of the world's ten biggest carmakers, now working with one battery startup.",
+   "evidence": [
+    "fac-2",
+    "fac-1"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it.",
+   "evidence": [
+    "fac-1",
+    "fac-7",
+    "fac-8"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The prize is a solid-state battery, with no liquid inside.",
+   "evidence": [
+    "fac-4"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product.",
+   "evidence": [
+    "fac-4"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge.",
+   "evidence": [
+    "fac-6"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "But nobody has said when the new partner will test cars.",
+   "evidence": [
+    "fac-8"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-02"
+  }
+ ],
+ "performance": {
+  "pace": "About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.",
+  "eye_contact": "Lens throughout; glance down only on the number, then straight back to the lens.",
+  "opening_expression": "Curious frown, as if counting on fingers.",
+  "opening_energy": "Medium, intrigued.",
+  "emotional_progression": "Intrigue → authority on the deal → energy at the mechanism → caution at the target → confidence at the road test → seriousness at the missing date → steady close.",
+  "emphasis": [
+   "Six",
+   "one battery startup",
+   "no liquid",
+   "a goal, not a product",
+   "1,200",
+   "nobody",
+   "production"
+  ],
+  "pauses": [
+   "after the first sentence",
+   "before 'But nobody has said'",
+   "before the last line"
+  ],
+  "closing_expression": "Level gaze, slight nod.",
+  "closing_delivery": "Calm and firm."
+ },
+ "instagram": "Factorial Energy says a sixth top-ten carmaker has signed a joint development deal for its solid-state battery, without naming it. The design targets up to 450 Wh/kg, a goal, not a product. No timeline for testing or production has been given. A deal is a promise; production proves it.",
+ "linkedin": "Factorial Energy announced on 1 Dec a joint development agreement with an unnamed top-10 automaker for Solstice, its sulfide-based all-solid-state battery. It says its strategic partners now include six automakers (with Mercedes-Benz, Stellantis, Hyundai, Kia and VW Group's PowerCo), together about 49% of the US and European EV market by its own estimate. Solstice is designed for a potential 450 Wh/kg. electrive notes that no timeline for vehicle testing or series production was given. The signal is strong industry interest; the proof will be production.",
+ "hashtags": [
+  "#SolidStateBattery",
+  "#EV",
+  "#BatteryTech",
+  "#Factorial"
+ ],
+ "limitations": [
+  "The new partner is unnamed; the 'six of ten' count is Factorial's own description of its network",
+  "450 Wh/kg is a design target, not a measured production cell",
+  "The 1,200 km Mercedes-Benz test is reported in Factorial's release (background), not opened from Mercedes",
+  "GlobeNewswire returned 403; the release was read via Yahoo Finance's copy",
+  "No timeline for testing or production (electrive)"
+ ],
+ "independence_note": "electrive and Electrek independently reported the announcement; Electrek's partner list differs from the release, so the release is used.",
+ "future": {
+  "proven": "A new joint development agreement and an existing road test passing 1,200 km, both reported by Factorial.",
+  "unsolved": "Who the partner is and when, or whether, cars will use the battery.",
+  "next_milestone": "A vehicle test or production date from the new partner.",
+  "success_looks_like": "A production car on sale with a Factorial solid-state pack.",
+  "could_prevent": "Manufacturing cost, cell durability or scale-up problems."
+ },
+ "renewals": [
+  {
+   "sentence": 2,
+   "type": "unexpected obstacle"
+  },
+  {
+   "sentence": 4,
+   "type": "result that challenges expectations"
+  },
+  {
+   "sentence": 6,
+   "type": "unexpected obstacle"
+  }
+ ],
+ "research_brief": {
+  "what_happened": "Factorial signed a joint development agreement (JDA) with an unnamed top-10 global automaker for its Solstice all-solid-state battery platform [fac-1].",
+  "when": "1 Dec 2026 [fac-7].",
+  "who": "Factorial Energy (Boston area), CEO Siyu Huang; partners Mercedes-Benz, Stellantis, Hyundai, Kia, PowerCo (VW Group) and the new unnamed automaker [fac-2, fac-5].",
+  "why_matters": "Solid-state cells promise more range and safety than liquid-electrolyte lithium-ion; six of the ten biggest carmakers now testing one supplier's platform signals industry convergence on the technology.",
+  "surprising": "Half of the world's ten biggest carmakers plus one more are working with a single US start-up; partners together represent ~49% of US+Europe EV sales (company figure) [fac-3].",
+  "mechanism": "Solstice replaces the flammable liquid electrolyte with a sulfide solid electrolyte, designed for up to 450 Wh/kg and better thermal stability [fac-4]. Under the JDA, Factorial delivers cells; the automaker tests them against automotive requirements; both evaluate pack integration [search-index summary of release; core verified fact = JDA, fac-1].",
+  "numbers": "6 of top 10 OEMs [fac-2]; ~49% of US+Europe EV market [fac-3, company-claimed]; up to 450 Wh/kg (target) [fac-4]; two top-10 OEMs moved MoU→JDA this year [fac-5]; Mercedes test >1,200 km (background) [fac-6].",
+  "independently_verified": "electrive (opened) and Electrek (opened) report the deal and partner list; both derive from the release (count once for numbers).",
+  "company_claims": "progress and growing industry interest (Huang quote) [fac-5].",
+  "next_milestone": "Naming of the partner; Solstice B-sample deliveries / vehicle tests; Factorial Q4 2026 results.",
+  "why_share": "A clean explainer on why \"solid-state\" is the battery everyone is chasing — with an honest \"not in your car yet\" ending.",
+  "why_follow": "The creator separates battery deals from batteries in cars, which is rare and useful."
+ },
+ "revision_log": [
+  {
+   "weakness": "Hook draft was 22 words and added 'none of them sells its battery yet', which is unsourced",
+   "change": "Cut to a 13-word hook that states only the sourced fact"
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "id": "reel_5",
+ "kind": "reel",
+ "rank": 5,
+ "number": 5,
+ "date": "2026-12-02",
+ "version": "v1 (written to V9.1; '14 days' attributed to Nvidia as a claim at a prepared site)",
+ "topic": "Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",
+ "event_date": "2026-12-01 (NVIDIA GTC Washington, D.C.)",
+ "evidence_file": "nvidia-foxconn-dsx-pod-14-days.evidence.json",
+ "series": "The Next Engineering Challenge",
+ "freshness": {
+  "development_type": "new announcement",
+  "published_at": "2026-12-01T17:00:00Z",
+  "development": "NVIDIA announced on 1 Dec 2026 at GTC Washington, D.C. that Foxconn in Houston will be the first to manufacture DSX POD containers (release dated 1 Dec, time not printed; 17:00 UTC is an approximate US-daytime timestamp).",
+  "evidence": [
+   "dsx-1",
+   "dsx-7"
+  ]
+ },
+ "cover_text": "An AI data centre in a box?",
+ "rate_wpm": 140,
+ "clean": "A whole AI data centre, shipped in a container, running in two weeks? That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. Each arrives with Nvidia's computers installed and tested. Why bother? Nvidia says the faster computing power comes online, the sooner it earns money. It claims fourteen days, but only at a prepared site, where crews still connect power and cooling. The first ones are expected in early 2027. Until a customer confirms it, fourteen days is a target, not a result.",
+ "annotated": "[Curious] A whole AI data centre, shipped in a container, running in two weeks? [Authoritative] That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. [Increase energy] Each arrives with Nvidia's computers installed and tested. [Subtle smile] Why bother? [Confident] Nvidia says the faster computing power comes online, the sooner it earns money. [Investigative] It claims fourteen days, but only at a prepared site, where crews still connect power and cooling. [Serious] The first ones are expected in early 2027. [Hold eye contact] Until a customer confirms it, fourteen days is a target, not a result.",
+ "hooks": [
+  {
+   "category": "Bold defensible claim",
+   "text": "A whole AI data centre, shipped in a container, running in two weeks?",
+   "scores": [
+    9,
+    9,
+    8,
+    9,
+    8,
+    7,
+    8,
+    9
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Numerical surprise",
+   "text": "Fourteen days from delivery to computing, says Nvidia.",
+   "scores": [
+    8,
+    8,
+    8,
+    8,
+    6,
+    6,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Authority plus numerical evidence",
+   "text": "Nvidia says Foxconn will build the first AI data centres that ship as containers.",
+   "scores": [
+    6,
+    8,
+    9,
+    6,
+    6,
+    5,
+    7,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Extraordinary engineering challenge",
+   "text": "Fitting an AI data centre's computers into a shipping container is the easy part.",
+   "scores": [
+    7,
+    7,
+    6,
+    8,
+    7,
+    5,
+    7,
+    8
+   ],
+   "rejected": "'easy part' is unsourced"
+  },
+  {
+   "category": "Contradiction",
+   "text": "The fastest data centre build may be no build at all.",
+   "scores": [
+    8,
+    7,
+    7,
+    8,
+    7,
+    5,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Verified achievement",
+   "text": "Foxconn will be first to build Nvidia's container data centres, in Houston.",
+   "scores": [
+    6,
+    8,
+    9,
+    6,
+    6,
+    5,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Societal consequence",
+   "text": "AI computing could arrive like a delivery.",
+   "scores": [
+    7,
+    7,
+    6,
+    7,
+    7,
+    6,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Human ambition",
+   "text": "Nvidia wants AI capacity online before a building could even be framed.",
+   "scores": [
+    7,
+    7,
+    5,
+    8,
+    7,
+    6,
+    7,
+    8
+   ],
+   "rejected": "construction-time comparison not sourced"
+  },
+  {
+   "category": "Scientific discovery",
+   "text": "Each box arrives with Nvidia's newest computers already tested.",
+   "scores": [
+    7,
+    8,
+    8,
+    7,
+    6,
+    5,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Historical comparison",
+   "text": "Data centres used to take years. Nvidia says two weeks.",
+   "scores": [
+    8,
+    8,
+    5,
+    8,
+    6,
+    6,
+    8,
+    8
+   ],
+   "rejected": "'years' comparison not sourced"
+  },
+  {
+   "category": "Counterintuitive revelation",
+   "text": "The two-week data centre still needs a crew and a power line.",
+   "scores": [
+    7,
+    8,
+    8,
+    8,
+    7,
+    6,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Prediction versus reality",
+   "text": "Nvidia just made building AI data centres instant.",
+   "scores": [
+    9,
+    8,
+    2,
+    7,
+    5,
+    6,
+    8,
+    3
+   ],
+   "rejected": "false: 14 days at a prepared site is a claim, nothing has been delivered"
+  },
+  {
+   "category": "Hidden technical mechanism",
+   "text": "The secret is factory testing before the box ever leaves.",
+   "scores": [
+    6,
+    8,
+    8,
+    7,
+    6,
+    5,
+    8,
+    7
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Unexpected limitation",
+   "text": "Fourteen days only counts at a site that's already prepared.",
+   "scores": [
+    6,
+    8,
+    9,
+    7,
+    6,
+    5,
+    8,
+    8
+   ],
+   "rejected": null
+  },
+  {
+   "category": "Future consequence",
+   "text": "If this works, AI capacity could appear wherever there's power.",
+   "scores": [
+    7,
+    8,
+    6,
+    7,
+    6,
+    6,
+    8,
+    7
+   ],
+   "rejected": null
+  }
+ ],
+ "winner_reason": "Highest acceptable total (67/80). Posed as a question, it carries the claim without endorsing it, and the script answers with the 'prepared site' condition. 'Instant' was rejected as false.",
+ "topic_scores": {
+  "Timeliness": [
+   8,
+   "Announced at GTC Washington, D.C. on 1 Dec 2026, inside the window; exact time approximate."
+  ],
+  "Audience relevance": [
+   7,
+   "AI capacity and the speed of building it affect costs worldwide."
+  ],
+  "Novelty": [
+   7,
+   "Factory-built, containerised AI data centres are a new step, though modular centres exist."
+  ],
+  "Emotional potential": [
+   5,
+   "An engineering story with modest emotional pull."
+  ],
+  "Curiosity potential": [
+   8,
+   "Can a data centre really run in two weeks? The script tests the claim."
+  ],
+  "Human ambition": [
+   6,
+   "Nvidia and Foxconn are institutional protagonists."
+  ],
+  "Technical depth": [
+   7,
+   "Explains factory integration and site preparation simply."
+  ],
+  "Numerical evidence": [
+   6,
+   "Fourteen days and early 2027; few, all from the primary release."
+  ],
+  "Source credibility": [
+   7,
+   "Nvidia release opened; Data Phoenix and Analytics India Magazine report it."
+  ],
+  "Shareability": [
+   7,
+   "AI infrastructure stories are shared among tech professionals."
+  ],
+  "Visual storytelling potential": [
+   8,
+   "Containers, factories and data-centre sites are highly visual."
+  ],
+  "Follower conversion potential": [
+   7,
+   "Following whether the first deployment hits 14 days is a natural follow-up."
+  ],
+  "Creator positioning": [
+   8,
+   "Fits the creator: checking an engineering promise against the fine print."
+  ]
+ },
+ "rules": {
+  "1": {
+   "passages": [
+    "A whole AI data centre, shipped in a container, running in two weeks?"
+   ],
+   "why": "Opens on a data centre that ships in a box, posed as a question rather than a press line.",
+   "result": "PASS"
+  },
+  "2": {
+   "passages": [
+    "A whole AI data centre, shipped in a container, running in two weeks?",
+    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling."
+   ],
+   "why": "Bold claim, then fenced: 'It claims fourteen days, but only at a prepared site'.",
+   "result": "PASS"
+  },
+  "3": {
+   "passages": [
+    "That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston."
+   ],
+   "why": "Authority: Nvidia's own pitch and Foxconn as the named manufacturer.",
+   "result": "PASS"
+  },
+  "4": {
+   "passages": [
+    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling.",
+    "The first ones are expected in early 2027."
+   ],
+   "why": "Specific figures: fourteen days and early 2027, both from Nvidia.",
+   "result": "PASS"
+  },
+  "5": {
+   "passages": [
+    "A whole AI data centre, shipped in a container, running in two weeks?",
+    "Why bother?"
+   ],
+   "why": "Will it really run in two weeks, and why bother? Both are answered in the script.",
+   "result": "PASS"
+  },
+  "6": {
+   "passages": [
+    "That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston."
+   ],
+   "why": "Protagonists: Nvidia and Foxconn, with the Houston factory as the place.",
+   "result": "PASS"
+  },
+  "7": {
+   "passages": [
+    "Nvidia says the faster computing power comes online, the sooner it earns money."
+   ],
+   "why": "The ambition: bring computing online sooner so it earns money sooner.",
+   "result": "PASS"
+  },
+  "8": {
+   "passages": [
+    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling."
+   ],
+   "why": "The challenge: power and cooling still have to be connected on site.",
+   "result": "PASS"
+  },
+  "9": {
+   "passages": [
+    "Nvidia says the faster computing power comes online, the sooner it earns money.",
+    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling."
+   ],
+   "why": "Stakes: speed is money, but the claim depends on a prepared site.",
+   "result": "PASS"
+  },
+  "10": {
+   "passages": [
+    "Each arrives with Nvidia's computers installed and tested."
+   ],
+   "why": "Mechanism: computers installed and tested in the factory before shipping.",
+   "result": "PASS"
+  },
+  "11": {
+   "passages": [
+    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling."
+   ],
+   "why": "Revelation: 'fourteen days' only applies at a prepared site, with crews still at work.",
+   "result": "PASS"
+  },
+  "12": {
+   "passages": [
+    "That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston.",
+    "Each arrives with Nvidia's computers installed and tested."
+   ],
+   "why": "Verified announcement: Foxconn will build the first units; units arrive integrated and tested.",
+   "result": "PASS"
+  },
+  "13": {
+   "passages": [
+    "The first ones are expected in early 2027."
+   ],
+   "why": "Future milestone stated as an expectation: the first units in early 2027.",
+   "result": "PASS"
+  },
+  "14": {
+   "passages": [
+    "Until a customer confirms it, fourteen days is a target, not a result."
+   ],
+   "why": "Payoff answers the opening question: fourteen days is a target until a customer confirms it.",
+   "result": "PASS"
+  },
+  "15": {
+   "passages": [
+    "Until a customer confirms it, fourteen days is a target, not a result."
+   ],
+   "why": "Earned follow: viewers learn to treat a vendor speed claim as a target until proven.",
+   "result": "PASS"
+  }
+ },
+ "gates": {
+  "1": {
+   "evidence": "Coverage repeated the 14-day line; this angle reads the condition behind it and ends on \"Until a customer confirms it, fourteen days is a target, not a result.\"",
+   "result": "PASS"
+  },
+  "2": {
+   "evidence": "The opening question is renewed by the spoken Why bother, and then by the condition \"It claims fourteen days, but only at a prepared site, where crews still connect power and cooling.\"",
+   "result": "PASS"
+  },
+  "3": {
+   "evidence": "The announced facts \"Each arrives with Nvidia's computers installed and tested.\" come before the expectation \"The first ones are expected in early 2027.\"",
+   "result": "PASS"
+  },
+  "4": {
+   "evidence": "The hook asks whether two weeks is real; \"Until a customer confirms it, fourteen days is a target, not a result.\" gives the honest answer.",
+   "result": "PASS"
+  },
+  "5": {
+   "evidence": "The script models a habit viewers can reuse: separate a vendor's best-case number from a measured deployment.",
+   "result": "PASS"
+  },
+  "6": {
+   "evidence": "Natural rhythm with a two-word question, attributed claims, no jargon beyond the product name and no generic call to action.",
+   "result": "PASS"
+  }
+ },
+ "claims": [
+  {
+   "script_text": "That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston.",
+   "evidence": [
+    "dsx-1",
+    "dsx-7"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Each arrives with Nvidia's computers installed and tested.",
+   "evidence": [
+    "dsx-2",
+    "dsx-8"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Nvidia says the faster computing power comes online, the sooner it earns money.",
+   "evidence": [
+    "dsx-4"
+   ],
+   "classification": "announcement",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling.",
+   "evidence": [
+    "dsx-3",
+    "dsx-7"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "The first ones are expected in early 2027.",
+   "evidence": [
+    "dsx-4",
+    "dsx-7"
+   ],
+   "classification": "forecast",
+   "event_date": "2026-12-01"
+  }
+ ],
+ "performance": {
+  "pace": "About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.",
+  "eye_contact": "Lens throughout; glance down only on the number, then straight back to the lens.",
+  "opening_expression": "Skeptical half-smile, eyebrows up on the question.",
+  "opening_energy": "Medium, curious.",
+  "emotional_progression": "Curiosity → authority on who builds it → energy on factory testing → playful 'Why bother?' → investigative on the condition → level close.",
+  "emphasis": [
+   "two weeks",
+   "Foxconn",
+   "installed and tested",
+   "fourteen days",
+   "prepared site",
+   "target"
+  ],
+  "pauses": [
+   "after the opening question",
+   "after 'Why bother?'",
+   "before the last line"
+  ],
+  "closing_expression": "Neutral, direct.",
+  "closing_delivery": "Measured; a verdict, not a dismissal."
+ },
+ "instagram": "Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Crews still connect power and cooling. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.",
+ "linkedin": "At GTC Washington, D.C. on 1 Dec, NVIDIA said Foxconn in Houston will be first to manufacture containers built on its DSX POD reference design, arriving with Vera Rubin-based infrastructure integrated and tested and deployable 'in as little as 14 days' at a prepared site. Availability is expected in early 2027. The condition is the story: site power, cooling and networking still have to be in place. Factory integration can shift a lot of risk off the construction site; the first customer deployment will show how much.",
+ "hashtags": [
+  "#Nvidia",
+  "#Foxconn",
+  "#DataCenters",
+  "#AIinfrastructure"
+ ],
+ "limitations": [
+  "'As little as 14 days' is NVIDIA's claim at a prepared site; nothing has been delivered",
+  "Release shows the date but not the time; 17:00 UTC is an approximate in-window timestamp",
+  "Production volumes and the Houston start date were not announced",
+  "Same GTC event as the Kyber Galaxy story in the earlier 2 Dec package; a distinct product and angle"
+ ],
+ "independence_note": "Data Phoenix and Analytics India Magazine reported the announcement; both relay NVIDIA and add no independent test.",
+ "future": {
+  "proven": "An announcement that Foxconn will manufacture DSX POD containers in Houston, arriving integrated and tested.",
+  "unsolved": "Whether a real customer site goes live in about 14 days.",
+  "next_milestone": "First units, expected in early 2027.",
+  "success_looks_like": "A customer reporting a container running in about two weeks after delivery.",
+  "could_prevent": "Site power and cooling delays, supply limits or integration problems."
+ },
+ "renewals": [
+  {
+   "sentence": 4,
+   "type": "turning point"
+  },
+  {
+   "sentence": 6,
+   "type": "unexpected obstacle"
+  },
+  {
+   "sentence": 8,
+   "type": "result that challenges expectations"
+  }
+ ],
+ "research_brief": {
+  "what_happened": "Nvidia said Foxconn will be the first to manufacture DSX POD containers in Houston — modular AI data-centre units shipped with Vera Rubin systems integrated and tested (dsx-1, dsx-2).",
+  "when": "announced 1 Dec 2026; expected early 2027 (dsx-4).",
+  "who": "Nvidia; Foxconn (chairman Young Liu) (dsx-6).",
+  "why_matters": "building AI data centres takes months; moving integration into a factory could turn construction into delivery.",
+  "surprising": "Nvidia claims a prepared site can be running in as little as 14 days (dsx-3).",
+  "mechanism": "partners pre-cable racks, wire power and install liquid-cooling plumbing in the factory; on site, crews connect power, cooling and networking (dsx-2, dsx-5, dsx-7).",
+  "numbers": "14 days (company claim, dsx-3); early 2027 (dsx-4); 800 VDC architecture (dsx-5). Seven racks per POD and 1,000+ racks/month are secondhand only (dsx-8, NOT VERIFIED).",
+  "independently_verified": "Data Phoenix, Venture Atlas (small Tier-2 outlets restating the release); no independent test.",
+  "company_claims": "faster time to revenue for AI capacity.",
+  "next_milestone": "first Houston-built container delivered (early 2027).",
+  "why_share": "\"a data centre in a box\" is a vivid engineering idea showing how AI infrastructure is industrialising.",
+  "why_follow": "The creator reads the fine print behind AI infrastructure promises, which saves viewers from the hype."
+ },
+ "revision_log": [
+  {
+   "weakness": "Hook draft said 'runs within two weeks' as fact and ran 15 words",
+   "change": "Rewritten as a 12-word question; the condition follows in sentence six"
+  },
+  {
+   "weakness": "Ending repeated reel 4's 'promise and proof' pattern",
+   "change": "New ending: 'Until a customer confirms it, fourteen days is a target, not a result.'"
+  }
+ ]
+}
