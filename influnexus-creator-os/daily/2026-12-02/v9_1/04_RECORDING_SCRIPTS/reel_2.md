@@ -1,106 +1,104 @@
-# REEL 2: BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
+# REEL 2: Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV
 
 - **Reel number:** 2
-- **Topic:** BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
-- **Event / publication date:** 2026-12-01 (BNEF 2026 Battery Price Survey)
-- **Series:** What Nobody Is Explaining
-- **Cover text:** Batteries got MORE expensive?
-- **Winning hook:** "Batteries just got more expensive, which almost never happens."
-- **Exact expanded spoken word count:** 92 (written: 85)
+- **Topic:** Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV
+- **Event / publication date:** 2026-11-21 to 2026-11-23 (drive); announced 2026-12-01
+- **Series:** How They Actually Did It
+- **Cover text:** 1,000 km. One charge. The catch?
+- **Winning hook:** "An electric SUV, over a thousand kilometres, and not one charging stop."
+- **Exact expanded spoken word count:** 95 (written: 82)
 - **Speaking rate:** 140 wpm
-- **Estimated pause duration:** 2.8 s
-- **Estimated recording duration:** about 42.2 s (38.4-42.2 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 2.4 s
+- **Estimated recording duration:** about 43.1 s (39.2-43.1 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
 ```
-Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. It's only the second rise since 2010. Why? Storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. BloombergNEF expects prices to fall again next year. If it's right, this is a speed bump, not a U-turn. Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.
+An electric SUV, over a thousand kilometres, and not one charging stop. Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV. So how? Mostly by driving gently. The drivers averaged just 38.5 kilometres an hour. Slow, steady driving is what stretches a battery. Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record. Records show the ceiling, not what you should expect on a normal commute.
 ```
 
 ## Performance-annotated script
 
-[Surprised] Batteries just got more expensive, which almost never happens. [Authoritative] BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. [Emphasize] It's only the second rise since 2010. [Curious] Why? Storage demand beat expectations, and policy changes added costs. [Increase energy] Storage rack prices jumped 23%, the most of any segment. [Reflective] BloombergNEF expects prices to fall again next year. [Subtle smile] If it's right, this is a speed bump, not a U-turn. [Hold eye contact] Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.
+[Surprised] An electric SUV, over a thousand kilometres, and not one charging stop. [Authoritative] Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV. [Curious] So how? [Subtle smile] Mostly by driving gently. [Emphasize] The drivers averaged just 38.5 kilometres an hour. [Warm] Slow, steady driving is what stretches a battery. [Investigative] Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record. [Hold eye contact] Records show the ceiling, not what you should expect on a normal commute.
 
 ## Vocal and facial performance
 
-- **Opening facial expression:** Genuine surprise: eyebrows up, a half-beat pause before speaking.
-- **Opening vocal energy:** Medium-high, conversational.
-- **Emotional progression:** Surprise → authority on the numbers → amused curiosity at the twist → energy on the 23% → reflective on the forecast → serious on why it matters.
-- **Words to emphasise:** more expensive, 5%, second, beat expectations, 23%, blip, number
-- **Strategic pauses:** after 'The twist:'; before 'If so'
+- **Opening facial expression:** Eyebrows up, open face: genuinely impressed.
+- **Opening vocal energy:** Medium-high, upbeat.
+- **Emotional progression:** Surprise → authority on the record → playful 'So how?' → small smile at the reveal → practical seriousness on the rated range → friendly, grounded close.
+- **Words to emphasise:** over a thousand, without a charging stop, gently, 38.5, well short, ceiling
+- **Strategic pauses:** after 'So how?'; after 'Mostly by driving gently.'; before the last line
 - **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
 - **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
-- **Closing expression:** Direct, calm, slight nod.
-- **Closing vocal delivery:** Even and confident, not salesy.
+- **Closing expression:** Relaxed half-smile.
+- **Closing vocal delivery:** Conversational and level, like advice to a friend.
 
 ### Instagram caption
 
-Battery packs got more expensive this year. BloombergNEF says prices rose 5% to $117/kWh, only the second rise since 2010. The cause? Booming demand for grid storage. BNEF expects prices to fall again next year.
+Lucid says its Gravity SUV covered 1,002.98 km across France without a charging stop, earning a Guinness World Records title for an electric SUV. The secret was mostly patience: an average of 38.5 km/h. The car's rated range is up to 739 km. Records show the ceiling, not your commute.
 
 ### LinkedIn caption
 
-BloombergNEF's 2026 Battery Price Survey (1 Dec) reports that average pack prices rose 5% in real terms to $117/kWh, only the second annual increase since its tracking began in 2010. Stationary-storage rack prices rose 23% to $89/kWh as grid-storage demand surged, while China remained the cheapest region at $88/kWh. BNEF expects the increase to be short-lived, with prices declining again in 2027. Worth watching: when demand growth itself moves the global price, procurement timing starts to matter as much as chemistry.
+Lucid announced on 1 Dec that a Gravity Grand Touring drove 1,002.98 km from the Massif Central to the Atlantic coast without charging, beating the previous electric SUV record of 935.44 km. The detail that matters is in the release itself: an average speed of 38.5 km/h and consumption of 8.43 km per kWh over 27 hours of driving. The car's rated WLTP range is up to 739 km. Distance records are useful engineering signals about efficiency, but they are run at speeds that look nothing like motorway driving.
 
 ### Hashtags
 
-#Batteries #EnergyStorage #EVs #BNEF
+#EV #Lucid #ElectricCars #BatteryTech
 
 ### Verified source references
 
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; survey data (research firm); opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; historical comparison; opened directly
-- [InsideEVs](https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report/) — 2026-12-01; Tier 2; independent reporting; opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; official statistic; opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; official statistic; opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; survey data; opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; forecast; opened directly
+- [Lucid Group (PR Newswire release, Paris dateline)](https://www.prnewswire.com/news-releases/lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-302954519.html) — 2026-12-01; Tier 1; company-reported record; opened directly
+- [Electrek](https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/) — 2026-12-01; Tier 2; historical background; opened directly
+- [Lucid Group (PR Newswire)](https://www.prnewswire.com/news-releases/lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-302954519.html) — 2026-12-01; Tier 1; company-reported; opened directly
+- [Lucid Group (PR Newswire)](https://www.prnewswire.com/news-releases/lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-302954519.html) — 2026-12-01; Tier 1; company-reported; opened directly
+- [Lucid Group (PR Newswire)](https://www.prnewswire.com/news-releases/lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-302954519.html) — 2026-12-01; Tier 1; specification; opened directly
 
 ## 15-rule compliance and six-gate audit
 
 | # | Rule | Supporting passage | Why it satisfies the rule | Result |
 |---|---|---|---|---|
-| 1 | Pattern interruption | "Batteries just got more expensive, which almost never happens." | Opens on a reversal of something most viewers assume: batteries always get cheaper. | PASS |
-| 2 | Bold, defensible claim | "Batteries just got more expensive, which almost never happens." | Bold but defensible: 'almost never' is exactly two rises since tracking began in 2010. | PASS |
-| 3 | Authority | "BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour." | Authority: BloombergNEF, the industry's standard price survey, is named as the source. | PASS |
-| 4 | Numerical specificity | "BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour." / "It's only the second rise since 2010." | Specific sourced numbers: a 5% rise to $117 per kilowatt-hour, the second rise since 2010. | PASS |
-| 5 | Curiosity gap | "Batteries just got more expensive, which almost never happens." / "Why? Storage demand beat expectations, and policy changes added costs." | Why did prices rise? The opening withholds the cause; the spoken 'Why?' then answers it. | PASS |
-| 6 | Real protagonist | "BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour." | BloombergNEF's survey team is the protagonist that measured and explains the turn. | PASS |
-| 7 | Extraordinary ambition | "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump." | The ambition behind the number: affordable EVs and home batteries. | PASS |
-| 8 | Difficult engineering challenge | "Storage rack prices jumped 23%, the most of any segment." | The difficulty: storage rack prices rose fastest, 23%, the most of any segment. | PASS |
-| 9 | Conflict and stakes | "Why? Storage demand beat expectations, and policy changes added costs." / "Storage rack prices jumped 23%, the most of any segment." | Conflict: booming demand and policy costs pushed against a long downward trend. | PASS |
-| 10 | Technical mechanism | "Why? Storage demand beat expectations, and policy changes added costs." | Mechanism: stronger-than-expected storage demand plus policy changes added costs. | PASS |
-| 11 | Unexpected revelation | "Why? Storage demand beat expectations, and policy changes added costs." | Revelation: the rise came partly from demand beating expectations, not from a failing industry. | PASS |
-| 12 | Verified achievement | "BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour." / "It's only the second rise since 2010." | Verified result: BNEF's published survey figures, independently reported by InsideEVs. | PASS |
-| 13 | Evidence-based future milestone | "BloombergNEF expects prices to fall again next year." / "If it's right, this is a speed bump, not a U-turn." | Conditional future: BNEF expects a fall; 'if it's right' keeps it a forecast, not a fact. | PASS |
-| 14 | Satisfying payoff | "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump." | Payoff: which number to watch, and why it matters to what viewers pay. | PASS |
-| 15 | Earned follower conversion | "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump." | Earned follow: a practical lens on energy news, the kind of explanation viewers return for. | PASS |
+| 1 | Pattern interruption | "An electric SUV, over a thousand kilometres, and not one charging stop." | Opens on a thousand kilometres without charging, which breaks the usual range-anxiety story. | PASS |
+| 2 | Bold, defensible claim | "An electric SUV, over a thousand kilometres, and not one charging stop." | Bold but true: the release reports 1,002.98 km without a charging stop. | PASS |
+| 3 | Authority | "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV." | Authority: the Guinness World Records title, attributed to Lucid as the source. | PASS |
+| 4 | Numerical specificity | "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV." / "The drivers averaged just 38.5 kilometres an hour." | Precise numbers: 1,002.98 kilometres and an average of 38.5 kilometres an hour. | PASS |
+| 5 | Curiosity gap | "So how?" | The spoken question 'So how?' holds the viewer until the speed is revealed. | PASS |
+| 6 | Real protagonist | "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV." | The protagonist is Lucid and its Gravity, a named company and car. | PASS |
+| 7 | Extraordinary ambition | "An electric SUV, over a thousand kilometres, and not one charging stop." / "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV." | The ambition is a distance on one charge that beats every other electric SUV. | PASS |
+| 8 | Difficult engineering challenge | "Slow, steady driving is what stretches a battery." | The challenge is physics: a battery only goes this far when driven slowly and steadily. | PASS |
+| 9 | Conflict and stakes | "Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record." | Conflict: the record sits well above the car's own rated range, which is what buyers get. | PASS |
+| 10 | Technical mechanism | "The drivers averaged just 38.5 kilometres an hour." / "Slow, steady driving is what stretches a battery." | Mechanism: a low, steady average speed cuts the energy used per kilometre. | PASS |
+| 11 | Unexpected revelation | "Mostly by driving gently." | Revelation: the record came mostly from gentle driving, not a special battery. | PASS |
+| 12 | Verified achievement | "Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV." | Verified result: the distance and title published in Lucid's release and reported by Electrek. | PASS |
+| 13 | Evidence-based future milestone | "Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record." / "Records show the ceiling, not what you should expect on a normal commute." | Future meaning stated conditionally: records mark a ceiling, not what daily driving will deliver. | PASS |
+| 14 | Satisfying payoff | "Records show the ceiling, not what you should expect on a normal commute." | Payoff answers 'how': slow driving, and it tells viewers what that means for them. | PASS |
+| 15 | Earned follower conversion | "Records show the ceiling, not what you should expect on a normal commute." | Earned follow: a reusable rule for reading every range record. | PASS |
 
 | Gate | Supporting evidence | Result |
 |---|---|---|
-| 1. Originality | Coverage reports the rise; this angle explains the cause and ends on what to watch, "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump." | PASS |
-| 2. Curiosity continuity | The opening surprise is renewed by "It's only the second rise since 2010." and then by the 23% storage jump. | PASS |
-| 3. Proof before prediction | The measured survey figures come first, and only then the forecast "BloombergNEF expects prices to fall again next year." | PASS |
-| 4. Hook and payoff alignment | The hook asks why prices rose; the ending "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump." turns the answer into something useful. | PASS |
-| 5. Audience loyalty | The close teaches viewers to read a price headline against the forecast, a reason to come back for the next number. | PASS |
-| 6. Professional spoken storytelling | Short spoken sentences with one natural question, numbers attributed to BloombergNEF, no anchor tone and no generic call to action. | PASS |
+| 1. Originality | Coverage repeated the distance; this angle explains the speed behind it and ends on "Records show the ceiling, not what you should expect on a normal commute." | PASS |
+| 2. Curiosity continuity | The distance hook is renewed by the spoken question So how, and then by the reveal "Mostly by driving gently." | PASS |
+| 3. Proof before prediction | The measured distance and speed come first; the meaning for drivers follows in "Records show the ceiling, not what you should expect on a normal commute." | PASS |
+| 4. Hook and payoff alignment | The hook promises a thousand kilometres; "Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record." squares it with what the car is rated to do. | PASS |
+| 5. Audience loyalty | The close gives viewers a rule of thumb for every range claim, the kind of insight they come back for. | PASS |
+| 6. Professional spoken storytelling | Short and long sentences mixed, one natural question, numbers attributed to Lucid, no hype words or generic follow call. | PASS |
 
 RECORDING APPROVAL REPORT
 
-- Topic: BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
-- Script version: v1 (written to V9.1; 'BloombergNEF says' attribution on every figure)
+- Topic: Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV
+- Script version: v1 (written to V9.1; record attributed to Lucid; low average speed stated)
 - Research completed: yes — `01_RESEARCH/reel_2.md`
-- Primary sources verified (opened): 6 (B1, B10, B2, B3, B6, B9)
-- Independent verification status: 1 independent Tier-2 source(s) opened (B7). InsideEVs (Tier 2) independently reported the survey with a BNEF interview; the figures themselves come from BNEF.
+- Primary sources verified (opened): 4 (lucid-1, lucid-3, lucid-4, lucid-6)
+- Independent verification status: 1 independent Tier-2 source(s) opened (lucid-8). Electrek (Tier 2) independently reported the announcement; it relays Lucid's figures and did not observe the drive.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 85
-- Expanded spoken word count: 92
+- Written word count: 82
+- Expanded spoken word count: 95
 - Estimated speaking rate: 140 words per minute
-- Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 42.2 s (range 38.4-42.2 s; estimate, not measured)
+- Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
+- Estimated recording duration: about 43.1 s (range 39.2-43.1 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Figures are BNEF's survey averages (real terms); they are not retail or consumer prices; The 2027 decline is BNEF's forecast, not an outcome; Publication time inferred from the release date and the InsideEVs report (23:02 UTC)
+- Outstanding factual limitations: Record attributed to Lucid's release; the Guinness World Records page was not opened; Average speed of 38.5 km/h is far below motorway speeds; the result does not reflect normal driving; The drive took place 21-23 Nov; only the announcement is inside the window
 - Final status: **APPROVED FOR RECORDING**

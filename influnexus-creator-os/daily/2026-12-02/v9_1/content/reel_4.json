@@ -19,22 +19,22 @@
    "fac-8"
   ]
  },
- "cover_text": "6 of the top 10 carmakers. One battery bet.",
+ "cover_text": "6 of the top 10 carmakers? Factorial says so.",
  "rate_wpm": 140,
- "clean": "Six of the world's ten biggest carmakers, now working with one battery startup. Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it. The prize is a solid-state battery, with no liquid inside. Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product. It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge. But nobody has said when the new partner will test cars. Until production starts, a deal is only a promise.",
- "annotated": "[Curious] Six of the world's ten biggest carmakers, now working with one battery startup. [Authoritative] Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it. [Increase energy] The prize is a solid-state battery, with no liquid inside. [Emphasize] Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product. [Confident] It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge. [Serious] But nobody has said when the new partner will test cars. [Hold eye contact] Until production starts, a deal is only a promise.",
+ "clean": "Six of the world's top ten carmakers, Factorial says, now work with its battery. Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it. The prize is a solid-state battery, with no liquid inside. Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product. It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge. But nobody has said when the new partner will test cars. Until production starts, a deal is only a promise.",
+ "annotated": "[Curious] Six of the world's top ten carmakers, Factorial says, now work with its battery. [Authoritative] Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it. [Increase energy] The prize is a solid-state battery, with no liquid inside. [Emphasize] Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product. [Confident] It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge. [Serious] But nobody has said when the new partner will test cars. [Hold eye contact] Until production starts, a deal is only a promise.",
  "hooks": [
   {
    "category": "Bold defensible claim",
-   "text": "Six of the world's ten biggest carmakers, now working with one battery startup.",
+   "text": "Six of the world's top ten carmakers, Factorial says, now work with its battery.",
    "scores": [
     9,
-    9,
+    8,
     8,
     9,
     8,
     7,
-    9,
+    8,
     9
    ],
    "rejected": null
@@ -308,14 +308,14 @@
  "rules": {
   "1": {
    "passages": [
-    "Six of the world's ten biggest carmakers, now working with one battery startup."
+    "Six of the world's top ten carmakers, Factorial says, now work with its battery."
    ],
    "why": "Opens on rivals backing the same startup, which breaks the expected competitive story.",
    "result": "PASS"
   },
   "2": {
    "passages": [
-    "Six of the world's ten biggest carmakers, now working with one battery startup."
+    "Six of the world's top ten carmakers, Factorial says, now work with its battery."
    ],
    "why": "Bold but sourced: the release says its partner network now includes six top-ten automakers.",
    "result": "PASS"
@@ -443,7 +443,7 @@
  },
  "claims": [
   {
-   "script_text": "Six of the world's ten biggest carmakers, now working with one battery startup.",
+   "script_text": "Six of the world's top ten carmakers, Factorial says, now work with its battery.",
    "evidence": [
     "fac-2",
     "fac-1"
@@ -527,7 +527,7 @@
   "#Factorial"
  ],
  "limitations": [
-  "The new partner is unnamed; the 'six of ten' count is Factorial's own description of its network",
+  "The new partner is unnamed; the 'six of ten' count is Factorial's own (it counts VW Group's PowerCo, and Hyundai and Kia separately)",
   "450 Wh/kg is a design target, not a measured production cell",
   "The 1,200 km Mercedes-Benz test is reported in Factorial's release (background), not opened from Mercedes",
   "GlobeNewswire returned 403; the release was read via Yahoo Finance's copy",

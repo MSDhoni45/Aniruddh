@@ -1,92 +1,92 @@
 script_id,topic,dimension,score_0_10,justification
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Timeliness,9,"Released 1 Dec 2026, inside today's research window, with a new lab result."
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Audience relevance,8,"Cancer and immunotherapy matter to a broad global audience, not only scientists."
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Novelty,8,An open cell model that pre-screens drugs for CAR T is a new combination.
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Emotional potential,8,"Cancer carries weight; the honest lab framing keeps the emotion earned, not exploited."
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Curiosity potential,8,How can a model make invisible cancer cells visible? The script answers it.
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Human ambition,7,DeepMind with Carl June's CAR T group at Penn: real people with a long ambition.
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Technical depth,8,"Perturbation prediction, antigen density and CAR T killing explained in plain words."
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Numerical evidence,8,Over a million virtual experiments; 564 million training cells; a measured lab result.
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Source credibility,7,"Primary report opened; only one Tier-2 pickup, which relays Google; not peer reviewed."
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Shareability,8,"People share hopeful health science, especially when it is framed responsibly."
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Visual storytelling potential,7,"Cells, immune attack and screening are visual; no footage is needed to explain it."
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Follower conversion potential,8,The closing promise to separate lab wins from cures is a reason to follow.
-reel_1,Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab,Creator positioning,9,Fits the creator's position: explaining what really happened beneath health headlines.
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Timeliness,9,"BNEF's survey was published 1 Dec 2026, inside the window."
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Audience relevance,8,Battery costs shape EV prices and clean power for audiences everywhere.
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Novelty,8,"Only the second annual rise since 2010 breaks a long, well-known trend."
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Emotional potential,6,"Prices are less emotional than people, but the surprise carries it."
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Curiosity potential,8,Why would success raise prices? The script answers it in two lines.
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Human ambition,5,No single hero; the ambition is the global build-out of storage.
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Technical depth,6,Explains demand-driven price moves without getting into chemistry.
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Numerical evidence,9,"$117, 5%, 23% and $88, all from one primary survey."
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Source credibility,9,BloombergNEF primary release opened; InsideEVs independently reported it.
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Shareability,8,A myth-busting number people repeat to friends who follow EVs.
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Visual storytelling potential,6,"Charts and battery footage work, but it is mostly a numbers story."
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Follower conversion potential,7,Tracking one important number over time is a clear reason to follow.
-reel_2,"BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010",Creator positioning,8,Fits the creator: the overlooked number behind the energy headlines.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Timeliness,9,"Announced 1 Dec 2026 at 08:00 GMT, inside the window."
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Audience relevance,7,Anyone using AI tools that act on their behalf benefits from understanding guardrails.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Novelty,8,Formal logic checking agent actions at runtime is new for mainstream cloud users.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Emotional potential,6,Trust and money create mild tension; it is not an emotional story.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Curiosity potential,8,How can maths babysit an AI? The script explains the trick.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Human ambition,6,AWS's automated-reasoning team's decade-long bet is implied rather than personal.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Technical depth,9,"Plain-English rule to formal logic to pre-execution check, explained in two lines."
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Numerical evidence,7,"$1,000 example cap and tens of milliseconds of overhead."
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Source credibility,8,AWS primary opened; IEEE Spectrum and The Register independently reported it.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Shareability,7,Useful to developers and managers deploying AI agents.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Visual storytelling potential,6,"Rules, checks and blocked actions can be shown simply on screen."
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Follower conversion potential,8,Trustworthy AI is a recurring theme the creator can own.
-reel_3,AWS Greenlight: formal logic that checks every AI agent action before it runs (preview),Creator positioning,9,Positions the creator beyond 'smarter AI' towards 'trustworthy AI'.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Timeliness,9,"NASA released the model on 1 Dec 2026, inside the window."
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Audience relevance,7,Space and cancer research both reach broad global audiences.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Novelty,8,A space agency releasing an open biology foundation model is unusual.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Emotional potential,6,"Cancer adds weight, but the model is an early research tool."
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Curiosity potential,8,How does space data help biology? The script explains the link.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Human ambition,6,"NASA's open-science ambition is clear, though no single person leads the story."
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Technical depth,7,Gene expression and missing-data prediction explained in plain words.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Numerical evidence,8,"70% hidden data, 21 of 32 cancer types; precise and sourced."
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Source credibility,8,NASA primary and the Hugging Face model card opened; no independent check yet.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Shareability,7,Space plus cancer is a shareable combination for curious viewers.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Visual storytelling potential,7,Space-station labs and gene maps give strong visuals.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Follower conversion potential,7,Waiting for the paper gives a concrete reason to return.
-reel_4,NASA's BridgeRNA: an open biology AI trained partly on space-biology data,Creator positioning,8,"Fits the creator: science fiction becoming real, with honest stage labels."
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Timeliness,9,"Released 1 Dec 2026 at 17:45 UTC, inside the window."
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Audience relevance,7,Faster AI replies affect everyone who uses chatbots and agents.
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Novelty,7,An SRAM-only decode chip from a hyperscaler is a notable design choice.
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Emotional potential,5,A chip-and-model story is technical and only mildly emotional.
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Curiosity potential,8,Why skip HBM? The answer leads straight into how decoding speed works.
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Human ambition,6,Amazon's push to compete in chips and open models is a clear ambition.
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Technical depth,9,"SRAM vs HBM, mixture of experts and tokens per second, explained simply."
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Numerical evidence,9,"2,200 tokens per second, five times, 1.1 trillion and 55 billion parameters."
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Source credibility,7,Amazon primary opened; Wired and The Register reported it; speeds are Amazon's own.
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Shareability,6,"Developers share speed claims, but the audience is narrower."
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Visual storytelling potential,6,"Chip shots and live token counters can be visual, with editing."
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Follower conversion potential,7,Checking the independent numbers is a credible reason to return.
-reel_5,"Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures",Creator positioning,8,Fits the creator's global race series: US vs China open models.
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Timeliness,9,"NVIDIA announced Kyber Galaxy on 1 Dec 2026, inside the window."
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Audience relevance,8,AI's energy appetite and space ambition reach a global audience.
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Novelty,8,Named orbital AI hardware with a launch target is genuinely new.
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Emotional potential,7,Ambition versus physics creates real tension and wonder.
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Curiosity potential,9,Is space better or a detour? The documentary is built on that question.
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Human ambition,9,"NVIDIA, SpaceX and Musk's stated ambition drive the story."
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Technical depth,9,"Radiative cooling, radiation tolerance and launch economics explained."
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Numerical evidence,8,"72 GPUs, 70 kW, $51 billion vs $16 billion, one million satellites."
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Source credibility,8,"NVIDIA and FCC primaries opened; Space.com, IEEE Spectrum and Astronomy independent."
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Shareability,8,Space plus AI is highly shareable when the scepticism is fair.
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Visual storytelling potential,9,"Satellites, radiators, Starship and the space station are very visual."
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Follower conversion potential,8,Following the first launch gives a concrete reason to return.
-doc_1,NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?,Creator positioning,9,The creator as engineering explainer who checks the numbers behind big claims.
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Timeliness,9,"AISI and NCSC published on 1 Dec 2026, inside the window."
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Audience relevance,9,Every organisation and internet user depends on network security.
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Novelty,9,First government report of AI solving a hardened range with no planted route.
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Emotional potential,8,Real stakes for companies and governments create genuine tension.
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Curiosity potential,9,What can AI actually do? The documentary answers with evidence and limits.
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Human ambition,7,The institute's five-month effort and the labs' capability race drive it.
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Technical depth,8,"Cyber ranges, attack chains and safeguards explained for non-specialists."
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Numerical evidence,9,"Twelve of twelve, eleven, five hours eighteen minutes, fifty and 168 dollars."
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Source credibility,9,"AISI primary, NCSC primary and The Register opened."
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Shareability,8,"Security professionals and the curious public share sober, sourced warnings."
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Visual storytelling potential,6,Abstract network attacks need graphics to visualise.
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Follower conversion potential,8,"Reading the evaluations, not the headlines, is a clear reason to follow."
-doc_2,The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use,Creator positioning,9,The creator as the person who reads the primary reports behind AI-risk headlines.
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Timeliness,9,"The breach figures were disclosed on 1 Dec 2026, inside the research window."
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Audience relevance,8,Anyone whose data sits in a government system has a stake in AI-assisted attacks.
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Novelty,8,A national government publicly linking a real breach to AI-enabled tools is rare.
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Emotional potential,7,Stolen files about weapons exports carry real weight without needing drama.
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Curiosity potential,8,How does AI change an attack? The script answers with the cyber centre's own description.
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Human ambition,6,"The protagonists are defenders and an unnamed attacker, so the human angle is thinner."
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Technical depth,7,"Explains chaining and automating attack stages in plain words, without jargon."
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Numerical evidence,8,"Around 125,000 files reported by three independent outlets; the discovery date from the minister."
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Source credibility,8,"Government primary statement opened; Engadget, BNN Bloomberg and Al Jazeera opened independently."
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Shareability,8,Security stories with a clear AI twist are widely shared among professionals.
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Visual storytelling potential,6,Mostly abstract; works with simple graphics of linked attack steps.
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Follower conversion potential,8,"The creator separates what AI did from what is suspected, a reason to follow."
+reel_1,"Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",Creator positioning,9,Squarely the creator's lens: the real story beneath an AI headline.
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Timeliness,8,"The record was announced on 1 Dec 2026, inside the window; the drive itself was 21-23 Nov."
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Audience relevance,8,"Range is the question every EV buyer asks, worldwide."
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Novelty,7,"A new category record, though distance stunts are a familiar format."
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Emotional potential,7,Records carry a sense of achievement and a little playfulness.
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Curiosity potential,9,How do you go a thousand kilometres? The script answers it in two lines.
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Human ambition,6,Lucid's team is the protagonist; no individual is central.
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Technical depth,7,"Explains why slow, steady driving stretches range, without jargon."
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Numerical evidence,8,"1,002.98 km, 38.5 km/h average and a 739 km rated range, from the primary release."
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Source credibility,7,Lucid's release opened; Electrek reports it; the Guinness page was not opened.
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Shareability,8,Easy to share with anyone who argues about EV range.
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Visual storytelling potential,8,Mountains to the Atlantic coast is a very visual route.
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Follower conversion potential,8,"Teaches viewers to read record claims against real use, a reason to follow."
+reel_2,"Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV",Creator positioning,8,Fits the creator: what a headline number actually means.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Timeliness,9,"Hut 8 announced the lease at 11:30 UTC on 1 Dec 2026, inside the window."
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Audience relevance,7,"Explains where AI's power comes from, a question with global reach."
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Novelty,8,A miner becoming a long-term AI landlord is a fresh turn in a familiar story.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Emotional potential,6,Business story; the emotion comes from surprise rather than people.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Curiosity potential,8,Why would an AI lab pick a bitcoin miner? The script answers it.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Human ambition,6,Hut 8 is the protagonist; the AI tenant is anonymous.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Technical depth,7,"Grid interconnection explained as the bottleneck, in plain words."
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Numerical evidence,8,"$7.2 billion, 18 years and 200 megawatts, all from the primary release."
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Source credibility,8,Primary release and SEC exhibit opened; The Block reported it independently.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Shareability,8,A clever reframing of bitcoin mining people like to share.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Visual storytelling potential,7,Data-centre and power-line visuals are easy to film or source.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Follower conversion potential,8,Following AI's power supply over time is a strong recurring thread.
+reel_3,"Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer",Creator positioning,8,Fits the creator: the overlooked physical constraint behind AI.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Timeliness,9,"Factorial announced the agreement on 1 Dec 2026 at 12:45 UTC, inside the window."
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Audience relevance,8,Battery breakthroughs decide EV prices and range for drivers everywhere.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Novelty,7,A sixth major carmaker is new; solid-state itself is a long-running story.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Emotional potential,6,The emotion is hope tempered by the missing timeline.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Curiosity potential,8,"Who is the unnamed carmaker, and when will cars use it? The script handles both."
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Human ambition,6,"Factorial is the protagonist; its partners are a cast, not a person."
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Technical depth,7,Explains solid-state in one plain line; enough for a reel.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Numerical evidence,7,"Six of ten, 450 Wh/kg target, 1,200 km test, all from the primary release."
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Source credibility,7,Primary release opened (via Yahoo copy); electrive and Electrek report it.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Shareability,7,Battery news is shared widely by EV enthusiasts.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Visual storytelling potential,6,Batteries are hard to show; logos and test cars help.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Follower conversion potential,8,Tracking when deals become production is a clear reason to follow.
+reel_4,Factorial Energy signs a sixth top-ten carmaker for its solid-state battery,Creator positioning,8,Fits the creator: separating deals from products.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Timeliness,8,"Announced at GTC Washington, D.C. on 1 Dec 2026, inside the window; exact time approximate."
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Audience relevance,7,AI capacity and the speed of building it affect costs worldwide.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Novelty,7,"Factory-built, containerised AI data centres are a new step, though modular centres exist."
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Emotional potential,5,An engineering story with modest emotional pull.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Curiosity potential,8,Can a data centre really run in two weeks? The script tests the claim.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Human ambition,6,Nvidia and Foxconn are institutional protagonists.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Technical depth,7,Explains factory integration and site preparation simply.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Numerical evidence,6,"Fourteen days and early 2027; few, all from the primary release."
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Source credibility,7,Nvidia release opened; Data Phoenix and Analytics India Magazine report it.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Shareability,7,AI infrastructure stories are shared among tech professionals.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Visual storytelling potential,8,"Containers, factories and data-centre sites are highly visual."
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Follower conversion potential,7,Following whether the first deployment hits 14 days is a natural follow-up.
+reel_5,"Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days",Creator positioning,8,Fits the creator: checking an engineering promise against the fine print.
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Timeliness,9,"Ford announced the decision on 1 Dec 2026 at 10:45 UTC, inside the window."
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Audience relevance,8,"Car-making jobs and Chinese competition matter in Europe, India and beyond."
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Novelty,8,A plant converted to EVs ending car production is a genuine twist.
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Emotional potential,8,"About 2,300 jobs and almost a century of history carry real human weight."
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Curiosity potential,9,Why did the electric bet not save it? The documentary is built on that question.
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Human ambition,7,Ford and its Europe president are the protagonists; workers are the stakes.
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Technical depth,7,"Fixed costs, platform sharing and wind-down charges explained in plain words."
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Numerical evidence,8,"June 2028, 2,300 jobs, up to $2.2 billion in charges and a $2 billion EV conversion."
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Source credibility,9,"Ford release, 8-K, 10-Q and 2024 plant page opened; CNBC, Electrek and electrive independently."
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Shareability,8,Industrial turning points with a China angle are widely shared.
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Visual storytelling potential,8,"Factory lines, archive photos and the Rhine site are strongly visual."
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Follower conversion potential,8,Watching the next European factory decision gives a reason to return.
+doc_1,Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost,Creator positioning,9,Fits the creator: the economics beneath an industry headline.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Timeliness,8,Announced at re:Invent on 1 Dec 2026; TNW's in-window report 09:47 UTC 2 Dec.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Audience relevance,8,AI moving from text to physical experiments affects science and industry worldwide.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Novelty,8,A cloud giant funding autonomous materials labs is new.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Emotional potential,7,"Wonder at machine-run science, balanced by scepticism."
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Curiosity potential,9,Can a machine discover? The documentary is built on that question.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Human ambition,7,Lila's CEO and Amazon's chief scientist give human voices to the ambition.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Technical depth,8,The propose-test-learn loop explained step by step.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Numerical evidence,7,"Up to $100 million, four targets, $550 million raised, second half of 2027."
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Source credibility,8,Amazon's announcement opened; TNW independently reported it.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Shareability,8,'Robots doing science' is highly shareable when framed honestly.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Visual storytelling potential,8,"Robotic labs, samples and data centres are very visual."
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Follower conversion potential,8,The first real discovery is a natural follow-up to promise viewers.
+doc_2,Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment,Creator positioning,9,Fits the creator: separating AI ambition from AI results.

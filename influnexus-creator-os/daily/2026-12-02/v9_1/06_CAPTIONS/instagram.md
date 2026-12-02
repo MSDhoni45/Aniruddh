@@ -1,32 +1,32 @@
 # Instagram captions
 
-## REEL 1: Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab
+## REEL 1: Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools
 
-Google DeepMind's new open model, CellGemma, ran over a million virtual experiments to find drugs that make thyroid cancer cells easier for CAR T immune cells to spot. In the lab, it worked in some cell lines. No patient has been treated. Lab win, not a cure.
+Around 125,000 files were taken from NEXCOL, the system Canada uses for permits to export military and strategic goods. The breach was discovered on 25 November, while Canada was responding to cyber activity that appears to use AI-enabled tools. The government says such tools can link, automate and repeat attack steps across many targets. It has not said AI was used in this breach, and no forensics are public.
 
-#CellGemma #CARTcells #CancerResearch #AIinScience
+#CyberSecurity #AIsecurity #DataBreach #Canada
 
-## REEL 2: BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
+## REEL 2: Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV
 
-Battery packs got more expensive this year. BloombergNEF says prices rose 5% to $117/kWh, only the second rise since 2010. The cause? Booming demand for grid storage. BNEF expects prices to fall again next year.
+Lucid says its Gravity SUV covered 1,002.98 km across France without a charging stop, earning a Guinness World Records title for an electric SUV. The secret was mostly patience: an average of 38.5 km/h. The car's rated range is up to 739 km. Records show the ceiling, not your commute.
 
-#Batteries #EnergyStorage #EVs #BNEF
+#EV #Lucid #ElectricCars #BatteryTech
 
-## REEL 3: AWS Greenlight: formal logic that checks every AI agent action before it runs (preview)
+## REEL 3: Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer
 
-AWS launched Greenlight in preview: write a rule for your AI agent in plain English, like a $1,000 monthly spending cap, and it turns that into formal logic that checks every action before it runs. The catch: translating English into logic can go wrong.
+Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Machines can move. Grid connections can't.
 
-#AIagents #AWS #FormalMethods #AISafety
+#AI #DataCenters #Bitcoin #Energy
 
-## REEL 4: NASA's BridgeRNA: an open biology AI trained partly on space-biology data
+## REEL 4: Factorial Energy signs a sixth top-ten carmaker for its solid-state battery
 
-NASA released BridgeRNA, a free AI model that predicts which genes switch on or off inside cells, trained partly on its open space-biology data. Even with 70% of the data hidden, its predictions closely tracked real measurements. Research tool only; the paper isn't published yet.
+Factorial Energy says a sixth top-ten carmaker has signed a joint development deal for its solid-state battery, without naming it. The design targets up to 450 Wh/kg, a goal, not a product. No timeline for testing or production has been given. A deal is a promise; production proves it.
 
-#NASA #Genomics #OpenScience #SpaceBiology
+#SolidStateBattery #EV #BatteryTech #Factorial
 
-## REEL 5: Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
+## REEL 5: Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days
 
-Amazon unveiled Trainium3SR, an AI chip that uses fast on-chip SRAM instead of HBM memory. Paired with Trainium3, Amazon says its open model Ergo hits 2,200 tokens a second. Those are Amazon's figures, the chip is in limited preview, and an independent index ranks Kimi higher.
+Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Crews still connect power and cooling. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
 
-#AIchips #OpenSourceAI #AWS #Semiconductors
+#Nvidia #Foxconn #DataCenters #AIinfrastructure
 

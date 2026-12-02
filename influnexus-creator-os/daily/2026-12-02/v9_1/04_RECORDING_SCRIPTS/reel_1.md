@@ -1,106 +1,109 @@
-# REEL 1: Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab
+# REEL 1: Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools
 
 - **Reel number:** 1
-- **Topic:** Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab
-- **Event / publication date:** 2026-12-01 (Google blog and CellGemma technical report)
-- **Series:** The Future of Healthcare
-- **Cover text:** AI unmasked cancer cells. In a dish.
-- **Winning hook:** "An AI helped unmask cancer cells, in a lab dish."
-- **Exact expanded spoken word count:** 94 (written: 88)
+- **Topic:** Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools
+- **Event / publication date:** 2026-11-25 (breach discovered); figures disclosed 2026-12-01
+- **Series:** Beyond the AI Hype
+- **Cover text:** 125,000 files. An AI-era breach?
+- **Winning hook:** "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks."
+- **Exact expanded spoken word count:** 94 (written: 84)
 - **Speaking rate:** 140 wpm
-- **Estimated pause duration:** 2.8 s
-- **Estimated recording duration:** about 43.1 s (39.2-43.1 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 2.4 s
+- **Estimated recording duration:** about 42.7 s (38.8-42.7 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
 ```
-An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. But some tumour cells show too little of it. DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. In thyroid cancer cells, some did, and CAR T killed more of them. No patient has been treated, and animal tests come next. Not a cure, then. A shortcut to the right experiment. Next time AI "beats cancer", ask: dish, mouse or person?
+Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks. This was not a random database. It was NEXCOL, Canada's permit system for exporting military and strategic goods. The breach itself was discovered on the twenty-fifth of November. Why does AI matter here? Canada's government says these tools can link, automate and repeat the stages of an attack across many targets. No forensic evidence linking AI to this breach has been published. But defenders may now be racing software, not just people.
 ```
 
 ## Performance-annotated script
 
-[Curious] An AI helped unmask cancer cells, in a lab dish. [Authoritative] CAR T cells are immune cells built to hunt one tumour marker. [Serious] But some tumour cells show too little of it. [Increase energy] DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. [Emphasize] In thyroid cancer cells, some did, and CAR T killed more of them. [Serious] No patient has been treated, and animal tests come next. [Slow down] Not a cure, then. [Warm] A shortcut to the right experiment. [Subtle smile] [Hold eye contact] Next time AI "beats cancer", ask: dish, mouse or person?
+[Serious] Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks. [Lower voice] This was not a random database. [Investigative] It was NEXCOL, Canada's permit system for exporting military and strategic goods. [Emphasize] The breach itself was discovered on the twenty-fifth of November. [Curious] Why does AI matter here? [Authoritative] Canada's government says these tools can link, automate and repeat the stages of an attack across many targets. [Slow down] No forensic evidence linking AI to this breach has been published. [Hold eye contact] But defenders may now be racing software, not just people.
 
 ## Vocal and facial performance
 
-- **Opening facial expression:** Slight lean in, eyebrows up, as if sharing a careful surprise.
-- **Opening vocal energy:** Medium, curious, never hyped.
-- **Emotional progression:** Curiosity → clarity on CAR T → energy at the million experiments → measured pride at the lab result → seriousness at 'nothing has reached patients' → calm conviction at the close.
-- **Words to emphasise:** unmask, lab dish, over a million, killed more, Nothing, narrowed
-- **Strategic pauses:** after 'in a lab dish'; before 'Nothing has reached patients yet'; after 'it narrowed the search'
+- **Opening facial expression:** Still, serious face; no smile; a slight lean toward the lens.
+- **Opening vocal energy:** Low-medium, controlled; let the number carry it.
+- **Emotional progression:** Concern → sharper focus on the target → curiosity at the question → authority on the mechanism → restraint at 'no forensic evidence' → quiet conviction at the close.
+- **Words to emphasise:** 125,000, AI-assisted, not a random, twenty-fifth, link, automate and repeat, yet, software
+- **Strategic pauses:** after the first sentence; before 'Why does AI matter here?'; before the last line
 - **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
 - **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
-- **Closing expression:** Steady, small nod, no smile on 'cures'.
-- **Closing vocal delivery:** Slower, lower, sincere: a promise rather than a call to action.
+- **Closing expression:** Direct, level, a small nod.
+- **Closing vocal delivery:** Slower and lower; a fact, not a scare.
 
 ### Instagram caption
 
-Google DeepMind's new open model, CellGemma, ran over a million virtual experiments to find drugs that make thyroid cancer cells easier for CAR T immune cells to spot. In the lab, it worked in some cell lines. No patient has been treated. Lab win, not a cure.
+Around 125,000 files were taken from NEXCOL, the system Canada uses for permits to export military and strategic goods. The breach was discovered on 25 November, while Canada was responding to cyber activity that appears to use AI-enabled tools. The government says such tools can link, automate and repeat attack steps across many targets. It has not said AI was used in this breach, and no forensics are public.
 
 ### LinkedIn caption
 
-Google DeepMind released CellGemma on 1 Dec, an open model trained on more than 564 million single-cell profiles that predicts how cells respond to drugs, gene edits and immune signals. With University of Pennsylvania collaborators, it screened about 15,000 compounds virtually for ways to raise GPNMB, the marker a CAR T therapy targets, on thyroid cancer cells. In cell-line tests, pre-treatment increased CAR T killing, with effects varying by line. The stage matters: in vitro, not peer reviewed, no animal or human data. The interesting shift is from screening drugs in the lab to screening hypotheses in a model first.
+Canada disclosed on 1 Dec that attackers obtained around 125,000 files from NEXCOL, its export-permit system for military and strategic goods; BNN Bloomberg and Al Jazeera report that about 4,600 individuals and organisations were affected and contacted. The breach was discovered on 25 Nov and the system was back online on 28 Nov. The minister says it was found while responding to government-network activity that appears to use AI-enabled tools; the government describes such tools as linking, automating and repeating attack stages across many targets. Canada has not said AI was used in the NEXCOL breach itself, and attribution and forensics are not public. For security teams the practical question is response time when reconnaissance and exploitation can be automated.
 
 ### Hashtags
 
-#CellGemma #CARTcells #CancerResearch #AIinScience
+#CyberSecurity #AIsecurity #DataBreach #Canada
 
 ### Verified source references
 
-- [CellGemma technical report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) — 2026-12-01; Tier 1; lab demo (in vitro, preclinical); opened directly
-- [CellGemma technical report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) — 2026-12-01; Tier 1; authorship; opened directly
-- [Google blog (CellGemma)](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) — 2026-12-01; Tier 1; research context; opened directly
-- [Google blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) — 2026-12-01; Tier 1; lab demo (in silico); opened directly
-- [Google blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) — 2026-12-01; Tier 1; new announcement / open release; opened directly
-- [The Deep View](https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research) — 2026-12-01; Tier 2; secondary reporting (relays company); opened directly
-- [CellGemma technical report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) — 2026-12-01; Tier 1; lab demo (in vitro); opened directly
+- [Engadget](https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/) — 2026-12-01; Tier 2; breach scale; opened directly
+- [BNN Bloomberg (updated 1 Dec 18:33 EST = 23:33Z)](https://www.bnnbloomberg.ca/business/politics/2026/12/01/canada-targeted-in-cyberattack-pm-carney-says-some-data-compromised/) — 2026-12-01; Tier 2; breach scale; opened directly
+- [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks) — 2026-12-02; Tier 2; breach scale (corroboration); opened directly
+- [Anand statement (mirror on espritdecorps.ca)](https://www.espritdecorps.ca/industry-updates/statement-by-minister-of-foreign-affairs-on-cyber-security-breach) — 2026-12-01; Tier 1; primary statement (mirror); opened directly
+- [Statement by the Minister of Foreign Affairs (republished by Esprit de Corps)](https://www.espritdecorps.ca/industry-updates/statement-by-minister-of-foreign-affairs-on-cyber-security-breach) — 2026-12-01; Tier 1; official statement; opened directly
+- [Global Affairs Canada, Export Controls page (international.gc.ca)](https://www.international.gc.ca/controls-controles/about-a_propos/expor/before-avant.aspx) — 2026-07-27; Tier 1; context (system description); opened directly
+- [Engadget](https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/) — 2026-12-01; Tier 2; background (system profile); opened directly
+- [Engadget](https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/) — 2026-12-01; Tier 2; timeline; opened directly
+- [Treasury Board of Canada Secretariat](https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html) — 2026-11-30; Tier 1; mechanism (general); opened directly
+- [Treasury Board of Canada Secretariat (OCIO statement)](https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html) — 2026-11-30; Tier 1; attribution of method (government assessment); opened directly
 
 ## 15-rule compliance and six-gate audit
 
 | # | Rule | Supporting passage | Why it satisfies the rule | Result |
 |---|---|---|---|---|
-| 1 | Pattern interruption | "An AI helped unmask cancer cells, in a lab dish." | Opens on an AI 'unmasking' cancer cells, an image that breaks the usual launch-news pattern. | PASS |
-| 2 | Bold, defensible claim | "An AI helped unmask cancer cells, in a lab dish." | Bold but defensible: it says 'helped' and limits the claim to a lab dish in the same sentence. | PASS |
-| 3 | Authority | "DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it." | Authority comes from naming DeepMind and its model, CellGemma, as the source of the work. | PASS |
-| 4 | Numerical specificity | "DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it." | One specific, sourced number: over a million virtual experiments, from DeepMind's blog. | PASS |
-| 5 | Curiosity gap | "An AI helped unmask cancer cells, in a lab dish." / "But some tumour cells show too little of it." | Unmask how, and why are they hidden? Sentence three names the problem; four and five resolve it. | PASS |
-| 6 | Real protagonist | "DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it." | The protagonist is DeepMind's CellGemma, a named actor whose search drives the story. | PASS |
-| 7 | Extraordinary ambition | "DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it." | The ambition is to search a huge space of drugs virtually before any real cell is touched. | PASS |
-| 8 | Difficult engineering challenge | "CAR T cells are immune cells built to hunt one tumour marker." / "But some tumour cells show too little of it." | The difficulty: CAR T cells hunt one marker, and some tumour cells show too little of it to be caught. | PASS |
-| 9 | Conflict and stakes | "But some tumour cells show too little of it." / "No patient has been treated, and animal tests come next." | Stakes: cells that hide escape the therapy, and nothing has reached patients yet. | PASS |
-| 10 | Technical mechanism | "DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it." | Mechanism: simulate experiments, then pick drugs predicted to raise the marker on tumour cells. | PASS |
-| 11 | Unexpected revelation | "In thyroid cancer cells, some did, and CAR T killed more of them." | Revelation: some of the picked drugs made thyroid cancer cells killable by CAR T cells. | PASS |
-| 12 | Verified achievement | "In thyroid cancer cells, some did, and CAR T killed more of them." | Verified result in the technical report: the marker rose and CAR T killing increased in some lines. | PASS |
-| 13 | Evidence-based future milestone | "No patient has been treated, and animal tests come next." | Next milestone stated plainly: animal tests come next; no date or outcome is promised. | PASS |
-| 14 | Satisfying payoff | "Not a cure, then." / "A shortcut to the right experiment." | Payoff resolves 'unmask': not a cure, a shortcut to the right experiment. | PASS |
-| 15 | Earned follower conversion | "Next time AI "beats cancer", ask: dish, mouse or person?" | Earned follow: the viewer leaves with a three-word test for every AI-cancer headline, the creator's lens. | PASS |
+| 1 | Pattern interruption | "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks." | Opens on stolen government files and an AI-era investigation, not on a ministry press statement. | PASS |
+| 2 | Bold, defensible claim | "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks." | Bold but defensible: it links the discovery to the AI-assisted activity, exactly as the minister did, not the breach itself. | PASS |
+| 3 | Authority | "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets." | Authority comes from the Government of Canada's own statement on how these AI-enabled tools work. | PASS |
+| 4 | Numerical specificity | "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks." / "The breach itself was discovered on the twenty-fifth of November." | Specific numbers: around 125,000 files, independently reported, and the 25 November discovery date. | PASS |
+| 5 | Curiosity gap | "This was not a random database." / "Why does AI matter here?" | Why does the target matter, and why does AI matter? Both questions are answered within two lines. | PASS |
+| 6 | Real protagonist | "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets." / "But defenders may now be racing software, not just people." | The protagonists are Canada's government defenders, facing an unnamed attacker and new AI-enabled tools. | PASS |
+| 7 | Extraordinary ambition | "But defenders may now be racing software, not just people." | The defenders' ambition is to keep pace with attacks that software can now repeat at scale. | PASS |
+| 8 | Difficult engineering challenge | "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets." | The challenge: tools that link and repeat attack stages across many targets at once. | PASS |
+| 9 | Conflict and stakes | "It was NEXCOL, Canada's permit system for exporting military and strategic goods." | Stakes: the breached system handles permits for exporting military and strategic goods. | PASS |
+| 10 | Technical mechanism | "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets." | Mechanism: AI-enabled tools chain, automate and repeat the stages of an attack. | PASS |
+| 11 | Unexpected revelation | "This was not a random database." / "It was NEXCOL, Canada's permit system for exporting military and strategic goods." | Revelation: the target was not a random database but the export-permit system itself. | PASS |
+| 12 | Verified achievement | "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks." / "The breach itself was discovered on the twenty-fifth of November." | Verified facts: the breach scale from three independent outlets and the discovery date from the minister. | PASS |
+| 13 | Evidence-based future milestone | "No forensic evidence linking AI to this breach has been published." / "But defenders may now be racing software, not just people." | Conditional future: 'may' keeps the shift to software-speed attacks a possibility, not a claim. | PASS |
+| 14 | Satisfying payoff | "But defenders may now be racing software, not just people." | Payoff answers 'why does AI matter': the race is now against software, not only people. | PASS |
+| 15 | Earned follower conversion | "No forensic evidence linking AI to this breach has been published." / "But defenders may now be racing software, not just people." | Earned follow: the viewer learns to separate a suspected AI attack from a proven one. | PASS |
 
 | Gate | Supporting evidence | Result |
 |---|---|---|
-| 1. Originality | Launch coverage says 'AI model released'; this angle follows one lab result end to end and lands on "A shortcut to the right experiment." | PASS |
-| 2. Curiosity continuity | The unmasking image is renewed by the problem "But some tumour cells show too little of it." and then by the stage warning "No patient has been treated, and animal tests come next." | PASS |
-| 3. Proof before prediction | The lab result "In thyroid cancer cells, some did, and CAR T killed more of them." comes before the next step "No patient has been treated, and animal tests come next.", so proof precedes prediction. | PASS |
-| 4. Hook and payoff alignment | The hook promises an unmasking in a lab dish; "Not a cure, then." "A shortcut to the right experiment." tells viewers exactly what the AI achieved. | PASS |
-| 5. Audience loyalty | The close "Next time AI "beats cancer", ask: dish, mouse or person?" hands viewers a reusable test for health headlines, which is the creator's distinctive value. | PASS |
-| 6. Professional spoken storytelling | Nine spoken sentences of varied length, fragments where a person would use them, no anchor phrases, CAR T explained the moment it appears. | PASS |
+| 1. Originality | Coverage reported the file count; this angle explains why AI tooling changes defence, ending on "But defenders may now be racing software, not just people." | PASS |
+| 2. Curiosity continuity | The opening suspicion is renewed by "This was not a random database." and by the spoken question "Why does AI matter here?" | PASS |
+| 3. Proof before prediction | The verified scale comes first; the forward-looking line "But defenders may now be racing software, not just people." follows the stated limit "No forensic evidence linking AI to this breach has been published." | PASS |
+| 4. Hook and payoff alignment | The hook asks whether AI helped; the close "But defenders may now be racing software, not just people." answers what that would mean, with the evidence gap stated. | PASS |
+| 5. Audience loyalty | The script models the creator's habit of separating suspicion from proof, which viewers can reuse on every AI-hacking headline. | PASS |
+| 6. Professional spoken storytelling | Eight spoken sentences of varied length, one natural question, no anchor phrasing, no political framing and no generic call to action. | PASS |
 
 RECORDING APPROVAL REPORT
 
-- Topic: Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab
-- Script version: v1 (written to V9.1; first clause 6 words; lab-stage framing throughout)
+- Topic: Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools
+- Script version: v2 (fact-check: Canada has not attributed NEXCOL itself to AI; hook now says the breach was found while investigating AI-assisted attacks)
 - Research completed: yes — `01_RESEARCH/reel_1.md`
-- Primary sources verified (opened): 6 (C1, C10, C4, C5, C6, C9)
-- Independent verification status: 1 independent Tier-2 source(s) opened (C8). The Deep View (Tier 2) reported the launch but did not check the result; the University of Pennsylvania is a co-author, not an independent checker.
+- Primary sources verified (opened): 5 (nexcol-10, nexcol-11, nexcol-6, nexcol-7, nexcol-8)
+- Independent verification status: 5 independent Tier-2 source(s) opened (nexcol-1, nexcol-2, nexcol-3, nexcol-4, nexcol-5). Engadget, BNN Bloomberg and Al Jazeera independently reported the figures; all relay the government's disclosure, and none had independent forensic access.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 88
+- Written word count: 84
 - Expanded spoken word count: 94
 - Estimated speaking rate: 140 words per minute
-- Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 43.1 s (range 39.2-43.1 s; estimate, not measured)
+- Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
+- Estimated recording duration: about 42.7 s (range 38.8-42.7 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Laboratory research only: thyroid cancer cell lines in vitro; only some picked compounds raised the marker, and extra killing showed in some lines only; Technical report, not peer reviewed; benchmarks chosen by the authors; The only Tier-2 pickup (The Deep View) relays Google; no independent replication; Exact blog publication time not printed; first external pickup 17:00 UTC 1 Dec
+- Outstanding factual limitations: Canada has not attributed the NEXCOL breach itself to AI: the minister says it was found while responding to activity that appears to use AI-enabled tools; the OCIO statement does not mention NEXCOL; About 4,600 affected people and organisations is reported by BNN Bloomberg and Al Jazeera only (Tier 2); kept out of the script, attributed in the LinkedIn caption; AI involvement is the government's assessment ('appears to'); no technical forensics or attribution published; File count is reported as 'at least', 'about' or 'as many as' 125,000 by different outlets; the script says 'around'; The 30 Nov Treasury Board statement predates the window; the in-window development is the 1 Dec disclosure of scale; Contents of the stolen files have not been disclosed
 - Final status: **APPROVED FOR RECORDING**

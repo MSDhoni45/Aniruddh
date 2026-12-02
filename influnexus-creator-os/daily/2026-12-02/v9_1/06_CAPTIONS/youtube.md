@@ -1,34 +1,34 @@
 # YouTube metadata
 
-## YOUTUBE VIDEO 1: NVIDIA's Supercomputer for Space: Genius or Expensive Detour?
+## YOUTUBE VIDEO 1: Ford Rebuilt This Factory for EVs. Now It's Shutting the Line.
 
-Titles: NVIDIA's Supercomputer for Space: Genius or Expensive Detour? | Why NVIDIA and SpaceX Want AI Computers in Orbit | The Hard Part of Space Data Centres Isn't the Rocket
-Thumbnail: AI COMPUTERS IN ORBIT?
+Titles: Ford Rebuilt This Factory for EVs. Now It's Shutting the Line. | Why Ford Is Ending Almost a Century of Car-Making in Cologne | The Real Reason Ford Is Leaving Its Electric Factory
+Thumbnail: REBUILT FOR EVs. THEN CLOSED.
 
-NVIDIA unveiled Kyber Galaxy on 1 Dec 2026: a Vera Rubin system with 72 GPUs, redesigned with SpaceX to run inside satellites, with a 2027 launch target. Is space really a better place for AI computers? This documentary explains the power argument, the hard heat problem, the cost estimates and Starship's role, and separates what is proven from what is still a plan. Sources: NVIDIA press release and blog, Space.com, IEEE Spectrum, Astronomy magazine, the FCC, NASA and SpaceX.
+Ford announced on 1 Dec 2026 that it will end vehicle production at its Cologne Niehl plant in June 2028, affecting about 2,300 jobs, after converting the plant to build electric cars. Why didn't the electric bet save it? This documentary walks through Ford's own reasons (European losses, labour, energy and regulatory costs, and lower-cost Chinese rivals), the economics of fixed costs, the expected charges, what stays in Cologne, the strongest objection and what to watch next. Sources: Ford, CNBC, Electrek.
 
-#NVIDIA #SpaceX #DataCenters #AIinfrastructure #Starship
-
-Chapters:
-00:00 A supercomputer built for orbit
-01:39 Why go to space? Power
-02:15 The hard part: heat
-03:07 The money and the rocket
-04:16 The objection and the verdict
-
-## YOUTUBE VIDEO 2: AI Cracked the UK's Hardest Hacking Test on Its First Use
-
-Titles: AI Cracked the UK's Hardest Hacking Test on Its First Use | What Can Today's AI Actually Do to a Protected Network? | Five Months to Build, Solved on First Use: Inside Zero Energy
-Thumbnail: 5 MONTHS TO BUILD. SOLVED ON FIRST USE.
-
-On 1 Dec 2026 the UK AI Security Institute reported that two OpenAI models, GPT-6 Astra and GPT-6.2 Astra, solved Zero Energy, its hardest cyber range, which took five months to build and was solved on its first use. This documentary explains what a cyber range is, what the models did, what the result does not show (safeguards off, no defenders, a simulated network) and why the UK's National Cyber Security Centre is concerned. Disclosure: this script was written with Claude, an Anthropic model, and mentions Anthropic's Claude Mythos Preview. Sources: AISI blog and technical report, NCSC blog, The Register.
-
-#Cybersecurity #AISafety #AISI #NCSC #AI
+#Ford #AutoIndustry #ElectricVehicles #Manufacturing #Germany
 
 Chapters:
-00:00 Solved on its first use
-00:28 What a cyber range is
-01:31 The results and the surprise
-02:39 What it doesn't show
-03:11 Why it matters for defence
+00:00 A factory rebuilt for the future
+00:52 What Ford actually said
+01:45 Why the electric bet didn't save it
+02:46 The bill and what stays
+03:53 The objection and the verdict
+
+## YOUTUBE VIDEO 2: Amazon Is Paying Robots to Do Science. Will It Work?
+
+Titles: Amazon Is Paying Robots to Do Science. Will It Work? | Inside Amazon's $100 Million Bet on Self-Driving Labs | Can an AI-Run Lab Discover a New Material?
+Thumbnail: ROBOTS DOING SCIENCE?
+
+Amazon announced Amazon Discovery Labs at AWS re:Invent on 1 Dec 2026: up to $100 million for labs where an AI proposes the next experiment and Lila Sciences' robots run it. This documentary explains why materials discovery is slow, how the propose-test-learn loop works, the four launch targets (data-centre cooling, lower-carbon fuels, heat-sealable packaging coatings and quantum-computer material flaws), who Lila is, what counts as success, the strongest objection and the test to apply. Sources: Amazon, Lila Sciences, TNW, Reuters.
+
+#AI #Amazon #MaterialsScience #Robotics #AutonomousLabs
+
+Chapters:
+00:00 An AI that chooses the experiment
+00:43 Why discovery is slow
+01:21 The loop and the targets
+02:38 Lila and the rules of success
+03:45 The objection and the test
 

@@ -20,15 +20,15 @@
  },
  "cover_text": "An AI data centre in a box?",
  "rate_wpm": 140,
- "clean": "A whole AI data centre, shipped in a container, running in two weeks? That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. Each arrives with Nvidia's computers installed and tested. Why bother? Nvidia says the faster computing power comes online, the sooner it earns money. It claims fourteen days, but only at a prepared site, where crews still connect power and cooling. The first ones are expected in early 2027. Until a customer confirms it, fourteen days is a target, not a result.",
- "annotated": "[Curious] A whole AI data centre, shipped in a container, running in two weeks? [Authoritative] That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. [Increase energy] Each arrives with Nvidia's computers installed and tested. [Subtle smile] Why bother? [Confident] Nvidia says the faster computing power comes online, the sooner it earns money. [Investigative] It claims fourteen days, but only at a prepared site, where crews still connect power and cooling. [Serious] The first ones are expected in early 2027. [Hold eye contact] Until a customer confirms it, fourteen days is a target, not a result.",
+ "clean": "An AI data centre module, shipped in a container, running in two weeks? That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. Each arrives with Nvidia's computers installed and tested. Why bother? Nvidia says that means customers start earning from it sooner. It claims as little as fourteen days, but only at a site already prepared with power and cooling. The first ones are expected in early 2027. Until a customer confirms it, fourteen days is a target, not a result.",
+ "annotated": "[Curious] An AI data centre module, shipped in a container, running in two weeks? [Authoritative] That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. [Increase energy] Each arrives with Nvidia's computers installed and tested. [Subtle smile] Why bother? [Confident] Nvidia says that means customers start earning from it sooner. [Investigative] It claims as little as fourteen days, but only at a site already prepared with power and cooling. [Serious] The first ones are expected in early 2027. [Hold eye contact] Until a customer confirms it, fourteen days is a target, not a result.",
  "hooks": [
   {
    "category": "Bold defensible claim",
-   "text": "A whole AI data centre, shipped in a container, running in two weeks?",
+   "text": "An AI data centre module, shipped in a container, running in two weeks?",
    "scores": [
     9,
-    9,
+    8,
     8,
     9,
     8,
@@ -307,15 +307,15 @@
  "rules": {
   "1": {
    "passages": [
-    "A whole AI data centre, shipped in a container, running in two weeks?"
+    "An AI data centre module, shipped in a container, running in two weeks?"
    ],
    "why": "Opens on a data centre that ships in a box, posed as a question rather than a press line.",
    "result": "PASS"
   },
   "2": {
    "passages": [
-    "A whole AI data centre, shipped in a container, running in two weeks?",
-    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling."
+    "An AI data centre module, shipped in a container, running in two weeks?",
+    "It claims as little as fourteen days, but only at a site already prepared with power and cooling."
    ],
    "why": "Bold claim, then fenced: 'It claims fourteen days, but only at a prepared site'.",
    "result": "PASS"
@@ -329,7 +329,7 @@
   },
   "4": {
    "passages": [
-    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling.",
+    "It claims as little as fourteen days, but only at a site already prepared with power and cooling.",
     "The first ones are expected in early 2027."
    ],
    "why": "Specific figures: fourteen days and early 2027, both from Nvidia.",
@@ -337,7 +337,7 @@
   },
   "5": {
    "passages": [
-    "A whole AI data centre, shipped in a container, running in two weeks?",
+    "An AI data centre module, shipped in a container, running in two weeks?",
     "Why bother?"
    ],
    "why": "Will it really run in two weeks, and why bother? Both are answered in the script.",
@@ -352,22 +352,22 @@
   },
   "7": {
    "passages": [
-    "Nvidia says the faster computing power comes online, the sooner it earns money."
+    "Nvidia says that means customers start earning from it sooner."
    ],
    "why": "The ambition: bring computing online sooner so it earns money sooner.",
    "result": "PASS"
   },
   "8": {
    "passages": [
-    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling."
+    "It claims as little as fourteen days, but only at a site already prepared with power and cooling."
    ],
    "why": "The challenge: power and cooling still have to be connected on site.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "Nvidia says the faster computing power comes online, the sooner it earns money.",
-    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling."
+    "Nvidia says that means customers start earning from it sooner.",
+    "It claims as little as fourteen days, but only at a site already prepared with power and cooling."
    ],
    "why": "Stakes: speed is money, but the claim depends on a prepared site.",
    "result": "PASS"
@@ -381,7 +381,7 @@
   },
   "11": {
    "passages": [
-    "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling."
+    "It claims as little as fourteen days, but only at a site already prepared with power and cooling."
    ],
    "why": "Revelation: 'fourteen days' only applies at a prepared site, with crews still at work.",
    "result": "PASS"
@@ -422,7 +422,7 @@
    "result": "PASS"
   },
   "2": {
-   "evidence": "The opening question is renewed by the spoken Why bother, and then by the condition \"It claims fourteen days, but only at a prepared site, where crews still connect power and cooling.\"",
+   "evidence": "The opening question is renewed by the spoken Why bother, and then by the condition \"It claims as little as fourteen days, but only at a site already prepared with power and cooling.\"",
    "result": "PASS"
   },
   "3": {
@@ -462,7 +462,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Nvidia says the faster computing power comes online, the sooner it earns money.",
+   "script_text": "Nvidia says that means customers start earning from it sooner.",
    "evidence": [
     "dsx-4"
    ],
@@ -470,9 +470,10 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "It claims fourteen days, but only at a prepared site, where crews still connect power and cooling.",
+   "script_text": "It claims as little as fourteen days, but only at a site already prepared with power and cooling.",
    "evidence": [
     "dsx-3",
+    "dsx-5",
     "dsx-7"
    ],
    "classification": "company-reported result",

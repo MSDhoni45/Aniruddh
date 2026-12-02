@@ -4,37 +4,37 @@
  "rank": 1,
  "number": 1,
  "date": "2026-12-02",
- "version": "v1 (written to V9.1; AI involvement framed as the government's assessment, not a proven fact)",
- "topic": "Canada's NEXCOL export-permit breach: around 125,000 files taken in an attack the government says appears to involve AI-enabled tools",
+ "version": "v2 (fact-check: Canada has not attributed NEXCOL itself to AI; hook now says the breach was found while investigating AI-assisted attacks)",
+ "topic": "Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools",
  "event_date": "2026-11-25 (breach discovered); figures disclosed 2026-12-01",
  "evidence_file": "canada-nexcol-ai-enabled-breach.evidence.json",
  "series": "Beyond the AI Hype",
  "freshness": {
   "development_type": "newly published independent reporting",
   "published_at": "2026-12-01T19:53:00Z",
-  "development": "On 1 Dec 2026 Canada's foreign minister disclosed the scale of the NEXCOL breach (around 125,000 files, about 4,600 people and organisations affected); Engadget reported it at 19:53 UTC, BNN Bloomberg and Al Jazeera followed.",
+  "development": "On 1 Dec 2026 the scale of the NEXCOL breach was reported (around 125,000 files; about 4,600 people and organisations affected per BNN Bloomberg and Al Jazeera); Engadget at 19:53 UTC, then BNN Bloomberg and Al Jazeera.",
   "evidence": [
    "nexcol-1",
    "nexcol-2",
    "nexcol-3"
   ]
  },
- "cover_text": "125,000 files. AI suspected.",
+ "cover_text": "125,000 files. An AI-era breach?",
  "rate_wpm": 140,
- "clean": "Hackers took around 125,000 government files, and Canada suspects AI helped them. This was not a random database. It was NEXCOL, Canada's permit system for exporting military and strategic goods. The breach itself was discovered on the twenty-fifth of November. Why does AI matter here? Canada's cyber centre says these tools can link, automate and repeat the stages of an attack across many targets. No forensic evidence has been published yet. But defenders may now be racing software, not just people.",
- "annotated": "[Serious] Hackers took around 125,000 government files, and Canada suspects AI helped them. [Lower voice] This was not a random database. [Investigative] It was NEXCOL, Canada's permit system for exporting military and strategic goods. [Emphasize] The breach itself was discovered on the twenty-fifth of November. [Curious] Why does AI matter here? [Authoritative] Canada's cyber centre says these tools can link, automate and repeat the stages of an attack across many targets. [Slow down] No forensic evidence has been published yet. [Hold eye contact] But defenders may now be racing software, not just people.",
+ "clean": "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks. This was not a random database. It was NEXCOL, Canada's permit system for exporting military and strategic goods. The breach itself was discovered on the twenty-fifth of November. Why does AI matter here? Canada's government says these tools can link, automate and repeat the stages of an attack across many targets. No forensic evidence linking AI to this breach has been published. But defenders may now be racing software, not just people.",
+ "annotated": "[Serious] Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks. [Lower voice] This was not a random database. [Investigative] It was NEXCOL, Canada's permit system for exporting military and strategic goods. [Emphasize] The breach itself was discovered on the twenty-fifth of November. [Curious] Why does AI matter here? [Authoritative] Canada's government says these tools can link, automate and repeat the stages of an attack across many targets. [Slow down] No forensic evidence linking AI to this breach has been published. [Hold eye contact] But defenders may now be racing software, not just people.",
  "hooks": [
   {
    "category": "Bold defensible claim",
-   "text": "Hackers took around 125,000 government files, and Canada suspects AI helped them.",
+   "text": "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks.",
    "scores": [
     9,
-    9,
-    8,
-    9,
     8,
     8,
     9,
+    8,
+    8,
+    8,
     9
    ],
    "rejected": null
@@ -250,7 +250,7 @@
    "rejected": null
   }
  ],
- "winner_reason": "Highest acceptable total (69/80). It gives the concrete scale and the AI angle in twelve words, and 'suspects' keeps the AI link at the level the government itself uses ('appears'). 'AI hacked Canada' was more scroll-stopping but is not established and was rejected.",
+ "winner_reason": "Highest acceptable total (67/80). It gives the concrete scale and the AI context in thirteen words without claiming that AI caused this breach: the minister says it was found while responding to activity that appears to use AI-enabled tools. 'AI hacked Canada' was more scroll-stopping but is not established and was rejected.",
  "topic_scores": {
   "Timeliness": [
    9,
@@ -308,28 +308,28 @@
  "rules": {
   "1": {
    "passages": [
-    "Hackers took around 125,000 government files, and Canada suspects AI helped them."
+    "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks."
    ],
-   "why": "Opens on stolen government files and an AI suspicion, not on a ministry press statement.",
+   "why": "Opens on stolen government files and an AI-era investigation, not on a ministry press statement.",
    "result": "PASS"
   },
   "2": {
    "passages": [
-    "Hackers took around 125,000 government files, and Canada suspects AI helped them."
+    "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks."
    ],
-   "why": "Bold but defensible: 'suspects' matches the government's own 'appears to' wording.",
+   "why": "Bold but defensible: it links the discovery to the AI-assisted activity, exactly as the minister did, not the breach itself.",
    "result": "PASS"
   },
   "3": {
    "passages": [
-    "Canada's cyber centre says these tools can link, automate and repeat the stages of an attack across many targets."
+    "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets."
    ],
-   "why": "Authority comes from Canada's national cyber centre, quoted on how these tools work.",
+   "why": "Authority comes from the Government of Canada's own statement on how these AI-enabled tools work.",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "Hackers took around 125,000 government files, and Canada suspects AI helped them.",
+    "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks.",
     "The breach itself was discovered on the twenty-fifth of November."
    ],
    "why": "Specific numbers: around 125,000 files, independently reported, and the 25 November discovery date.",
@@ -345,10 +345,10 @@
   },
   "6": {
    "passages": [
-    "Canada's cyber centre says these tools can link, automate and repeat the stages of an attack across many targets.",
+    "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets.",
     "But defenders may now be racing software, not just people."
    ],
-   "why": "The protagonists are Canada's defenders, led by its cyber centre, facing an unnamed attacker.",
+   "why": "The protagonists are Canada's government defenders, facing an unnamed attacker and new AI-enabled tools.",
    "result": "PASS"
   },
   "7": {
@@ -360,7 +360,7 @@
   },
   "8": {
    "passages": [
-    "Canada's cyber centre says these tools can link, automate and repeat the stages of an attack across many targets."
+    "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets."
    ],
    "why": "The challenge: tools that link and repeat attack stages across many targets at once.",
    "result": "PASS"
@@ -374,7 +374,7 @@
   },
   "10": {
    "passages": [
-    "Canada's cyber centre says these tools can link, automate and repeat the stages of an attack across many targets."
+    "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets."
    ],
    "why": "Mechanism: AI-enabled tools chain, automate and repeat the stages of an attack.",
    "result": "PASS"
@@ -389,7 +389,7 @@
   },
   "12": {
    "passages": [
-    "Hackers took around 125,000 government files, and Canada suspects AI helped them.",
+    "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks.",
     "The breach itself was discovered on the twenty-fifth of November."
    ],
    "why": "Verified facts: the breach scale from three independent outlets and the discovery date from the minister.",
@@ -397,7 +397,7 @@
   },
   "13": {
    "passages": [
-    "No forensic evidence has been published yet.",
+    "No forensic evidence linking AI to this breach has been published.",
     "But defenders may now be racing software, not just people."
    ],
    "why": "Conditional future: 'may' keeps the shift to software-speed attacks a possibility, not a claim.",
@@ -412,7 +412,7 @@
   },
   "15": {
    "passages": [
-    "No forensic evidence has been published yet.",
+    "No forensic evidence linking AI to this breach has been published.",
     "But defenders may now be racing software, not just people."
    ],
    "why": "Earned follow: the viewer learns to separate a suspected AI attack from a proven one.",
@@ -429,7 +429,7 @@
    "result": "PASS"
   },
   "3": {
-   "evidence": "The verified scale comes first; the forward-looking line \"But defenders may now be racing software, not just people.\" follows the stated limit \"No forensic evidence has been published yet.\"",
+   "evidence": "The verified scale comes first; the forward-looking line \"But defenders may now be racing software, not just people.\" follows the stated limit \"No forensic evidence linking AI to this breach has been published.\"",
    "result": "PASS"
   },
   "4": {
@@ -447,12 +447,13 @@
  },
  "claims": [
   {
-   "script_text": "Hackers took around 125,000 government files, and Canada suspects AI helped them.",
+   "script_text": "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks.",
    "evidence": [
     "nexcol-1",
     "nexcol-2",
     "nexcol-3",
-    "nexcol-8"
+    "nexcol-8",
+    "nexcol-11"
    ],
    "classification": "official statistic",
    "event_date": "2026-12-01",
@@ -480,7 +481,7 @@
    "event_date": "2026-11-25"
   },
   {
-   "script_text": "Canada's cyber centre says these tools can link, automate and repeat the stages of an attack across many targets.",
+   "script_text": "Canada's government says these tools can link, automate and repeat the stages of an attack across many targets.",
    "evidence": [
     "nexcol-7",
     "nexcol-6"
@@ -489,7 +490,7 @@
    "event_date": "2026-11-30"
   },
   {
-   "script_text": "No forensic evidence has been published yet.",
+   "script_text": "No forensic evidence linking AI to this breach has been published.",
    "evidence": [
     "nexcol-6",
     "nexcol-1"
@@ -506,7 +507,7 @@
   "emotional_progression": "Concern → sharper focus on the target → curiosity at the question → authority on the mechanism → restraint at 'no forensic evidence' → quiet conviction at the close.",
   "emphasis": [
    "125,000",
-   "suspects",
+   "AI-assisted",
    "not a random",
    "twenty-fifth",
    "link, automate and repeat",
@@ -521,8 +522,8 @@
   "closing_expression": "Direct, level, a small nod.",
   "closing_delivery": "Slower and lower; a fact, not a scare."
  },
- "instagram": "Around 125,000 files were taken from NEXCOL, the system Canada uses for permits to export military and strategic goods. The breach was discovered on 25 November. Canada says the attack appears to involve AI-enabled tools, which its cyber centre says can link, automate and repeat attack steps across many targets. No forensic evidence has been published yet.",
- "linkedin": "Canada disclosed on 1 Dec that attackers obtained around 125,000 files from NEXCOL, its export-permit system for military and strategic goods; BNN Bloomberg and Al Jazeera report that about 4,600 individuals and organisations were affected and contacted. The breach was discovered on 25 Nov and the system was back online on 28 Nov. The government's chief information officer says the activity appears to involve AI-enabled tools, and the Canadian Centre for Cyber Security describes such tools as linking, automating and repeating attack stages across many targets. What is not public: attribution and technical forensics. For security teams the practical question is response time when reconnaissance and exploitation can be automated.",
+ "instagram": "Around 125,000 files were taken from NEXCOL, the system Canada uses for permits to export military and strategic goods. The breach was discovered on 25 November, while Canada was responding to cyber activity that appears to use AI-enabled tools. The government says such tools can link, automate and repeat attack steps across many targets. It has not said AI was used in this breach, and no forensics are public.",
+ "linkedin": "Canada disclosed on 1 Dec that attackers obtained around 125,000 files from NEXCOL, its export-permit system for military and strategic goods; BNN Bloomberg and Al Jazeera report that about 4,600 individuals and organisations were affected and contacted. The breach was discovered on 25 Nov and the system was back online on 28 Nov. The minister says it was found while responding to government-network activity that appears to use AI-enabled tools; the government describes such tools as linking, automating and repeating attack stages across many targets. Canada has not said AI was used in the NEXCOL breach itself, and attribution and forensics are not public. For security teams the practical question is response time when reconnaissance and exploitation can be automated.",
  "hashtags": [
   "#CyberSecurity",
   "#AIsecurity",
@@ -530,6 +531,7 @@
   "#Canada"
  ],
  "limitations": [
+  "Canada has not attributed the NEXCOL breach itself to AI: the minister says it was found while responding to activity that appears to use AI-enabled tools; the OCIO statement does not mention NEXCOL",
   "About 4,600 affected people and organisations is reported by BNN Bloomberg and Al Jazeera only (Tier 2); kept out of the script, attributed in the LinkedIn caption",
   "AI involvement is the government's assessment ('appears to'); no technical forensics or attribution published",
   "File count is reported as 'at least', 'about' or 'as many as' 125,000 by different outlets; the script says 'around'",
@@ -539,7 +541,7 @@
  "independence_note": "Engadget, BNN Bloomberg and Al Jazeera independently reported the figures; all relay the government's disclosure, and none had independent forensic access.",
  "future": {
   "proven": "A breach of NEXCOL, discovered 25 Nov and restored 28 Nov, with around 125,000 files taken (about 4,600 affected, per BNN Bloomberg and Al Jazeera).",
-  "unsolved": "Who did it, and whether AI tools were actually used and how.",
+  "unsolved": "Who did it, and whether AI tools were used in this breach at all.",
   "next_milestone": "A technical advisory from the Canadian Centre for Cyber Security, attribution, or further notifications.",
   "success_looks_like": "Published forensics that show the attack chain, so other defenders can block it.",
   "could_prevent": "Classified findings that are never published, or an attribution without technical detail."

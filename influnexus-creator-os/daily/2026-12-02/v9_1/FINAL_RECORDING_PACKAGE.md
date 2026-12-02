@@ -2,68 +2,223 @@
 
 Scripts, vocal guidance, captions, titles, covers, thumbnails and recording certifications. Research, hook competition and audits are in the numbered folders.
 
-## REEL 1: Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab
+## REEL 1: Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools
 
 - **Reel number:** 1
-- **Topic:** Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab
-- **Event / publication date:** 2026-12-01 (Google blog and CellGemma technical report)
-- **Series:** The Future of Healthcare
-- **Cover text:** AI unmasked cancer cells. In a dish.
-- **Winning hook:** "An AI helped unmask cancer cells, in a lab dish."
-- **Exact expanded spoken word count:** 94 (written: 88)
+- **Topic:** Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools
+- **Event / publication date:** 2026-11-25 (breach discovered); figures disclosed 2026-12-01
+- **Series:** Beyond the AI Hype
+- **Cover text:** 125,000 files. An AI-era breach?
+- **Winning hook:** "Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks."
+- **Exact expanded spoken word count:** 94 (written: 84)
 - **Speaking rate:** 140 wpm
-- **Estimated pause duration:** 2.8 s
-- **Estimated recording duration:** about 43.1 s (39.2-43.1 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 2.4 s
+- **Estimated recording duration:** about 42.7 s (38.8-42.7 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. But some tumour cells show too little of it. DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. In thyroid cancer cells, some did, and CAR T killed more of them. No patient has been treated, and animal tests come next. Not a cure, then. A shortcut to the right experiment. Next time AI "beats cancer", ask: dish, mouse or person?
+Hackers took around 125,000 government files, found while Canada investigated AI-assisted attacks. This was not a random database. It was NEXCOL, Canada's permit system for exporting military and strategic goods. The breach itself was discovered on the twenty-fifth of November. Why does AI matter here? Canada's government says these tools can link, automate and repeat the stages of an attack across many targets. No forensic evidence linking AI to this breach has been published. But defenders may now be racing software, not just people.
 ```
 
 ### Vocal guidance
 
-- **Opening facial expression:** Slight lean in, eyebrows up, as if sharing a careful surprise.
-- **Opening vocal energy:** Medium, curious, never hyped.
-- **Emotional progression:** Curiosity → clarity on CAR T → energy at the million experiments → measured pride at the lab result → seriousness at 'nothing has reached patients' → calm conviction at the close.
-- **Words to emphasise:** unmask, lab dish, over a million, killed more, Nothing, narrowed
-- **Strategic pauses:** after 'in a lab dish'; before 'Nothing has reached patients yet'; after 'it narrowed the search'
+- **Opening facial expression:** Still, serious face; no smile; a slight lean toward the lens.
+- **Opening vocal energy:** Low-medium, controlled; let the number carry it.
+- **Emotional progression:** Concern → sharper focus on the target → curiosity at the question → authority on the mechanism → restraint at 'no forensic evidence' → quiet conviction at the close.
+- **Words to emphasise:** 125,000, AI-assisted, not a random, twenty-fifth, link, automate and repeat, yet, software
+- **Strategic pauses:** after the first sentence; before 'Why does AI matter here?'; before the last line
 - **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
 - **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
-- **Closing expression:** Steady, small nod, no smile on 'cures'.
-- **Closing vocal delivery:** Slower, lower, sincere: a promise rather than a call to action.
+- **Closing expression:** Direct, level, a small nod.
+- **Closing vocal delivery:** Slower and lower; a fact, not a scare.
 
 ### Instagram caption
 
-Google DeepMind's new open model, CellGemma, ran over a million virtual experiments to find drugs that make thyroid cancer cells easier for CAR T immune cells to spot. In the lab, it worked in some cell lines. No patient has been treated. Lab win, not a cure.
+Around 125,000 files were taken from NEXCOL, the system Canada uses for permits to export military and strategic goods. The breach was discovered on 25 November, while Canada was responding to cyber activity that appears to use AI-enabled tools. The government says such tools can link, automate and repeat attack steps across many targets. It has not said AI was used in this breach, and no forensics are public.
 
 ### LinkedIn caption
 
-Google DeepMind released CellGemma on 1 Dec, an open model trained on more than 564 million single-cell profiles that predicts how cells respond to drugs, gene edits and immune signals. With University of Pennsylvania collaborators, it screened about 15,000 compounds virtually for ways to raise GPNMB, the marker a CAR T therapy targets, on thyroid cancer cells. In cell-line tests, pre-treatment increased CAR T killing, with effects varying by line. The stage matters: in vitro, not peer reviewed, no animal or human data. The interesting shift is from screening drugs in the lab to screening hypotheses in a model first.
+Canada disclosed on 1 Dec that attackers obtained around 125,000 files from NEXCOL, its export-permit system for military and strategic goods; BNN Bloomberg and Al Jazeera report that about 4,600 individuals and organisations were affected and contacted. The breach was discovered on 25 Nov and the system was back online on 28 Nov. The minister says it was found while responding to government-network activity that appears to use AI-enabled tools; the government describes such tools as linking, automating and repeating attack stages across many targets. Canada has not said AI was used in the NEXCOL breach itself, and attribution and forensics are not public. For security teams the practical question is response time when reconnaissance and exploitation can be automated.
 
 ### Hashtags
 
-#CellGemma #CARTcells #CancerResearch #AIinScience
+#CyberSecurity #AIsecurity #DataBreach #Canada
 
 ### Sources
 
-- [CellGemma technical report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) — 2026-12-01; Tier 1; lab demo (in vitro, preclinical); opened directly
-- [CellGemma technical report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) — 2026-12-01; Tier 1; authorship; opened directly
-- [Google blog (CellGemma)](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) — 2026-12-01; Tier 1; research context; opened directly
-- [Google blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) — 2026-12-01; Tier 1; lab demo (in silico); opened directly
-- [Google blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) — 2026-12-01; Tier 1; new announcement / open release; opened directly
-- [The Deep View](https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research) — 2026-12-01; Tier 2; secondary reporting (relays company); opened directly
-- [CellGemma technical report](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf) — 2026-12-01; Tier 1; lab demo (in vitro); opened directly
+- [Engadget](https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/) — 2026-12-01; Tier 2; breach scale; opened directly
+- [BNN Bloomberg (updated 1 Dec 18:33 EST = 23:33Z)](https://www.bnnbloomberg.ca/business/politics/2026/12/01/canada-targeted-in-cyberattack-pm-carney-says-some-data-compromised/) — 2026-12-01; Tier 2; breach scale; opened directly
+- [Al Jazeera](https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks) — 2026-12-02; Tier 2; breach scale (corroboration); opened directly
+- [Anand statement (mirror on espritdecorps.ca)](https://www.espritdecorps.ca/industry-updates/statement-by-minister-of-foreign-affairs-on-cyber-security-breach) — 2026-12-01; Tier 1; primary statement (mirror); opened directly
+- [Statement by the Minister of Foreign Affairs (republished by Esprit de Corps)](https://www.espritdecorps.ca/industry-updates/statement-by-minister-of-foreign-affairs-on-cyber-security-breach) — 2026-12-01; Tier 1; official statement; opened directly
+- [Global Affairs Canada, Export Controls page (international.gc.ca)](https://www.international.gc.ca/controls-controles/about-a_propos/expor/before-avant.aspx) — 2026-07-27; Tier 1; context (system description); opened directly
+- [Engadget](https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/) — 2026-12-01; Tier 2; background (system profile); opened directly
+- [Engadget](https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/) — 2026-12-01; Tier 2; timeline; opened directly
+- [Treasury Board of Canada Secretariat](https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html) — 2026-11-30; Tier 1; mechanism (general); opened directly
+- [Treasury Board of Canada Secretariat (OCIO statement)](https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html) — 2026-11-30; Tier 1; attribution of method (government assessment); opened directly
 
 ### Certification
 
 RECORDING APPROVAL REPORT
 
-- Topic: Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab
-- Script version: v1 (written to V9.1; first clause 6 words; lab-stage framing throughout)
+- Topic: Canada's NEXCOL export-permit breach: around 125,000 files taken, discovered while Canada investigated cyber activity that appears to use AI-enabled tools
+- Script version: v2 (fact-check: Canada has not attributed NEXCOL itself to AI; hook now says the breach was found while investigating AI-assisted attacks)
 - Research completed: yes — `01_RESEARCH/reel_1.md`
-- Primary sources verified (opened): 6 (C1, C10, C4, C5, C6, C9)
-- Independent verification status: 1 independent Tier-2 source(s) opened (C8). The Deep View (Tier 2) reported the launch but did not check the result; the University of Pennsylvania is a co-author, not an independent checker.
+- Primary sources verified (opened): 5 (nexcol-10, nexcol-11, nexcol-6, nexcol-7, nexcol-8)
+- Independent verification status: 5 independent Tier-2 source(s) opened (nexcol-1, nexcol-2, nexcol-3, nexcol-4, nexcol-5). Engadget, BNN Bloomberg and Al Jazeera independently reported the figures; all relay the government's disclosure, and none had independent forensic access.
+- Topic dimensions evaluated: 13/13 (editorial judgements)
+- Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
+- Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
+- Editorial quality gates passed: 6/6 (editorial audit)
+- Written word count: 84
+- Expanded spoken word count: 94
+- Estimated speaking rate: 140 words per minute
+- Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
+- Estimated recording duration: about 42.7 s (range 38.8-42.7 s; estimate, not measured)
+- Vocal instructions completed: yes
+- Captions completed: yes
+- Outstanding factual limitations: Canada has not attributed the NEXCOL breach itself to AI: the minister says it was found while responding to activity that appears to use AI-enabled tools; the OCIO statement does not mention NEXCOL; About 4,600 affected people and organisations is reported by BNN Bloomberg and Al Jazeera only (Tier 2); kept out of the script, attributed in the LinkedIn caption; AI involvement is the government's assessment ('appears to'); no technical forensics or attribution published; File count is reported as 'at least', 'about' or 'as many as' 125,000 by different outlets; the script says 'around'; The 30 Nov Treasury Board statement predates the window; the in-window development is the 1 Dec disclosure of scale; Contents of the stolen files have not been disclosed
+- Final status: **APPROVED FOR RECORDING**
+
+---
+
+## REEL 2: Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV
+
+- **Reel number:** 2
+- **Topic:** Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV
+- **Event / publication date:** 2026-11-21 to 2026-11-23 (drive); announced 2026-12-01
+- **Series:** How They Actually Did It
+- **Cover text:** 1,000 km. One charge. The catch?
+- **Winning hook:** "An electric SUV, over a thousand kilometres, and not one charging stop."
+- **Exact expanded spoken word count:** 95 (written: 82)
+- **Speaking rate:** 140 wpm
+- **Estimated pause duration:** 2.4 s
+- **Estimated recording duration:** about 43.1 s (39.2-43.1 s across the realistic rate range; estimate)
+
+### Script (clean)
+
+```
+An electric SUV, over a thousand kilometres, and not one charging stop. Lucid says its Gravity covered 1,002.98 kilometres across France, a Guinness World Records title for an electric SUV. So how? Mostly by driving gently. The drivers averaged just 38.5 kilometres an hour. Slow, steady driving is what stretches a battery. Lucid's own rated range for the Gravity is up to 739 kilometres, well short of the record. Records show the ceiling, not what you should expect on a normal commute.
+```
+
+### Vocal guidance
+
+- **Opening facial expression:** Eyebrows up, open face: genuinely impressed.
+- **Opening vocal energy:** Medium-high, upbeat.
+- **Emotional progression:** Surprise → authority on the record → playful 'So how?' → small smile at the reveal → practical seriousness on the rated range → friendly, grounded close.
+- **Words to emphasise:** over a thousand, without a charging stop, gently, 38.5, well short, ceiling
+- **Strategic pauses:** after 'So how?'; after 'Mostly by driving gently.'; before the last line
+- **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
+- **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
+- **Closing expression:** Relaxed half-smile.
+- **Closing vocal delivery:** Conversational and level, like advice to a friend.
+
+### Instagram caption
+
+Lucid says its Gravity SUV covered 1,002.98 km across France without a charging stop, earning a Guinness World Records title for an electric SUV. The secret was mostly patience: an average of 38.5 km/h. The car's rated range is up to 739 km. Records show the ceiling, not your commute.
+
+### LinkedIn caption
+
+Lucid announced on 1 Dec that a Gravity Grand Touring drove 1,002.98 km from the Massif Central to the Atlantic coast without charging, beating the previous electric SUV record of 935.44 km. The detail that matters is in the release itself: an average speed of 38.5 km/h and consumption of 8.43 km per kWh over 27 hours of driving. The car's rated WLTP range is up to 739 km. Distance records are useful engineering signals about efficiency, but they are run at speeds that look nothing like motorway driving.
+
+### Hashtags
+
+#EV #Lucid #ElectricCars #BatteryTech
+
+### Sources
+
+- [Lucid Group (PR Newswire release, Paris dateline)](https://www.prnewswire.com/news-releases/lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-302954519.html) — 2026-12-01; Tier 1; company-reported record; opened directly
+- [Electrek](https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/) — 2026-12-01; Tier 2; historical background; opened directly
+- [Lucid Group (PR Newswire)](https://www.prnewswire.com/news-releases/lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-302954519.html) — 2026-12-01; Tier 1; company-reported; opened directly
+- [Lucid Group (PR Newswire)](https://www.prnewswire.com/news-releases/lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-302954519.html) — 2026-12-01; Tier 1; company-reported; opened directly
+- [Lucid Group (PR Newswire)](https://www.prnewswire.com/news-releases/lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-302954519.html) — 2026-12-01; Tier 1; specification; opened directly
+
+### Certification
+
+RECORDING APPROVAL REPORT
+
+- Topic: Lucid Gravity drives 1,002.98 km without a charging stop, a Guinness World Records title for an electric SUV
+- Script version: v1 (written to V9.1; record attributed to Lucid; low average speed stated)
+- Research completed: yes — `01_RESEARCH/reel_2.md`
+- Primary sources verified (opened): 4 (lucid-1, lucid-3, lucid-4, lucid-6)
+- Independent verification status: 1 independent Tier-2 source(s) opened (lucid-8). Electrek (Tier 2) independently reported the announcement; it relays Lucid's figures and did not observe the drive.
+- Topic dimensions evaluated: 13/13 (editorial judgements)
+- Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
+- Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
+- Editorial quality gates passed: 6/6 (editorial audit)
+- Written word count: 82
+- Expanded spoken word count: 95
+- Estimated speaking rate: 140 words per minute
+- Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
+- Estimated recording duration: about 43.1 s (range 39.2-43.1 s; estimate, not measured)
+- Vocal instructions completed: yes
+- Captions completed: yes
+- Outstanding factual limitations: Record attributed to Lucid's release; the Guinness World Records page was not opened; Average speed of 38.5 km/h is far below motorway speeds; the result does not reflect normal driving; The drive took place 21-23 Nov; only the announcement is inside the window
+- Final status: **APPROVED FOR RECORDING**
+
+---
+
+## REEL 3: Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer
+
+- **Reel number:** 3
+- **Topic:** Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer
+- **Event / publication date:** 2026-12-01 (Hut 8 press release)
+- **Series:** The Global Technology Race
+- **Cover text:** Bitcoin miners' real asset? Power.
+- **Winning hook:** "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease."
+- **Exact expanded spoken word count:** 94 (written: 88)
+- **Speaking rate:** 140 wpm
+- **Estimated pause duration:** 3.3 s
+- **Estimated recording duration:** about 43.6 s (39.7-43.6 s across the realistic rate range; estimate)
+
+### Script (clean)
+
+```
+A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years. Why a bitcoin miner? Because a frontier lab would rather plug in soon than wait for new power later. This site has about 200 megawatts already wired to the grid, the company says. Chips can be shipped. A live grid connection can't. For a company like Hut 8, the real asset isn't the coins. It's the plug.
+```
+
+### Vocal guidance
+
+- **Opening facial expression:** Raised eyebrow, half-smile: an odd pairing.
+- **Opening vocal energy:** Medium-high, brisk.
+- **Emotional progression:** Surprise → authority on the terms → curiosity at the question → explanatory confidence → a beat of silence → a satisfied reveal.
+- **Words to emphasise:** bitcoin, $7.2 billion, unnamed, now, already wired, the plug
+- **Strategic pauses:** after 'Why a bitcoin miner?'; before 'A live grid connection can't.'; before 'It's the plug.'
+- **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
+- **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
+- **Closing expression:** Small knowing smile.
+- **Closing vocal delivery:** Short, landed, no rush.
+
+### Instagram caption
+
+Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Machines can move. Grid connections can't.
+
+### LinkedIn caption
+
+Hut 8 announced on 1 Dec an 18-year lease with a developer of frontier AI models, with a total contract value of $7.2 billion and about 200 MW of energised, interconnected utility capacity; the company aims to complete its first in-house AI build-out in Q2 2027. Renewal options could lift the potential value to about $21.3 billion. The tenant is unnamed and the figures are company-reported. The broader point: for AI developers, power that is already connected can be worth more than the hardware that used it before.
+
+### Hashtags
+
+#AI #DataCenters #Bitcoin #Energy
+
+### Sources
+
+- [Hut 8 press release (PR Newswire)](https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html) — 2026-12-01; Tier 1; timestamp; opened directly
+- [Hut 8 press release](https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html) — 2026-12-01; Tier 1; finance (contract value, company-reported); opened directly
+- [Hut 8 Corp. Exhibit 99.1, SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm) — 2026-12-01; Tier 1; primary filing; opened directly
+- [The Block (James Hunt)](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) — 2026-12-01; Tier 2; deal terms (independent report); opened directly
+- [Hut 8 press release](https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html) — 2026-12-01; Tier 1; capacity; opened directly
+
+### Certification
+
+RECORDING APPROVAL REPORT
+
+- Topic: Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer
+- Script version: v1 (written to V9.1; figures attributed to Hut 8; tenant unnamed)
+- Research completed: yes — `01_RESEARCH/reel_3.md`
+- Primary sources verified (opened): 4 (hut-1, hut-11, hut-2, hut-3)
+- Independent verification status: 1 independent Tier-2 source(s) opened (hut-10). The Block (Tier 2) independently reported the lease terms; the SEC exhibit confirms the filing. The tenant is unnamed, so the terms cannot be checked against the customer.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
@@ -71,520 +226,341 @@ RECORDING APPROVAL REPORT
 - Written word count: 88
 - Expanded spoken word count: 94
 - Estimated speaking rate: 140 words per minute
-- Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 43.1 s (range 39.2-43.1 s; estimate, not measured)
+- Estimated pause duration: 3.3 s (1 cued pauses, 8 sentence breaks)
+- Estimated recording duration: about 43.6 s (range 39.7-43.6 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Laboratory research only: thyroid cancer cell lines in vitro; only some picked compounds raised the marker, and extra killing showed in some lines only; Technical report, not peer reviewed; benchmarks chosen by the authors; The only Tier-2 pickup (The Deep View) relays Google; no independent replication; Exact blog publication time not printed; first external pickup 17:00 UTC 1 Dec
+- Outstanding factual limitations: Figures are Hut 8's; The Block (Tier 2) independently reported them but did not see the contract; The tenant is unnamed; contract terms cannot be independently checked; Sentence four is the creator's reading of why a lab would choose an energised site, not a sourced fact; the release does not describe the site's past use; Contract value is spread over 18 years and includes a rent escalator
 - Final status: **APPROVED FOR RECORDING**
 
 ---
 
-## REEL 2: BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
-
-- **Reel number:** 2
-- **Topic:** BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
-- **Event / publication date:** 2026-12-01 (BNEF 2026 Battery Price Survey)
-- **Series:** What Nobody Is Explaining
-- **Cover text:** Batteries got MORE expensive?
-- **Winning hook:** "Batteries just got more expensive, which almost never happens."
-- **Exact expanded spoken word count:** 92 (written: 85)
-- **Speaking rate:** 140 wpm
-- **Estimated pause duration:** 2.8 s
-- **Estimated recording duration:** about 42.2 s (38.4-42.2 s across the realistic rate range; estimate)
-
-### Script (clean)
-
-```
-Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. It's only the second rise since 2010. Why? Storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. BloombergNEF expects prices to fall again next year. If it's right, this is a speed bump, not a U-turn. Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.
-```
-
-### Vocal guidance
-
-- **Opening facial expression:** Genuine surprise: eyebrows up, a half-beat pause before speaking.
-- **Opening vocal energy:** Medium-high, conversational.
-- **Emotional progression:** Surprise → authority on the numbers → amused curiosity at the twist → energy on the 23% → reflective on the forecast → serious on why it matters.
-- **Words to emphasise:** more expensive, 5%, second, beat expectations, 23%, blip, number
-- **Strategic pauses:** after 'The twist:'; before 'If so'
-- **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
-- **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
-- **Closing expression:** Direct, calm, slight nod.
-- **Closing vocal delivery:** Even and confident, not salesy.
-
-### Instagram caption
-
-Battery packs got more expensive this year. BloombergNEF says prices rose 5% to $117/kWh, only the second rise since 2010. The cause? Booming demand for grid storage. BNEF expects prices to fall again next year.
-
-### LinkedIn caption
-
-BloombergNEF's 2026 Battery Price Survey (1 Dec) reports that average pack prices rose 5% in real terms to $117/kWh, only the second annual increase since its tracking began in 2010. Stationary-storage rack prices rose 23% to $89/kWh as grid-storage demand surged, while China remained the cheapest region at $88/kWh. BNEF expects the increase to be short-lived, with prices declining again in 2027. Worth watching: when demand growth itself moves the global price, procurement timing starts to matter as much as chemistry.
-
-### Hashtags
-
-#Batteries #EnergyStorage #EVs #BNEF
-
-### Sources
-
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; survey data (research firm); opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; historical comparison; opened directly
-- [InsideEVs](https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report/) — 2026-12-01; Tier 2; independent reporting; opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; official statistic; opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; official statistic; opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; survey data; opened directly
-- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; forecast; opened directly
-
-### Certification
-
-RECORDING APPROVAL REPORT
-
-- Topic: BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
-- Script version: v1 (written to V9.1; 'BloombergNEF says' attribution on every figure)
-- Research completed: yes — `01_RESEARCH/reel_2.md`
-- Primary sources verified (opened): 6 (B1, B10, B2, B3, B6, B9)
-- Independent verification status: 1 independent Tier-2 source(s) opened (B7). InsideEVs (Tier 2) independently reported the survey with a BNEF interview; the figures themselves come from BNEF.
-- Topic dimensions evaluated: 13/13 (editorial judgements)
-- Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
-- Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
-- Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 85
-- Expanded spoken word count: 92
-- Estimated speaking rate: 140 words per minute
-- Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 42.2 s (range 38.4-42.2 s; estimate, not measured)
-- Vocal instructions completed: yes
-- Captions completed: yes
-- Outstanding factual limitations: Figures are BNEF's survey averages (real terms); they are not retail or consumer prices; The 2027 decline is BNEF's forecast, not an outcome; Publication time inferred from the release date and the InsideEVs report (23:02 UTC)
-- Final status: **APPROVED FOR RECORDING**
-
----
-
-## REEL 3: AWS Greenlight: formal logic that checks every AI agent action before it runs (preview)
-
-- **Reel number:** 3
-- **Topic:** AWS Greenlight: formal logic that checks every AI agent action before it runs (preview)
-- **Event / publication date:** 2026-12-01 (AWS What's New, 08:00 GMT)
-- **Series:** Beyond the AI Hype
-- **Cover text:** Maths as an AI agent's babysitter
-- **Winning hook:** "AWS wants maths to babysit AI agents."
-- **Exact expanded spoken word count:** 96 (written: 89)
-- **Speaking rate:** 140 wpm
-- **Estimated pause duration:** 2.4 s
-- **Estimated recording duration:** about 43.5 s (39.6-43.5 s across the realistic rate range; estimate)
-
-### Script (clean)
-
-```
-AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. So what stops one from blowing your budget? With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month. It turns that rule into formal logic and checks every action before it runs. AWS already uses this maths to check its own cloud. The weak spot is translating English into logic, so a person still checks it. If that's right, the agent can't sweet-talk its way past the rule.
-```
-
-### Vocal guidance
-
-- **Opening facial expression:** A small, knowing smile on 'babysit'.
-- **Opening vocal energy:** Medium, light.
-- **Emotional progression:** Playful → serious about real money → curious about the rule → investigative on the mechanism → caution at the catch → confident close.
-- **Words to emphasise:** babysit, spend money, $1,000, every action, its own cloud, right logic, trustworthy
-- **Strategic pauses:** after 'The catch:'; before 'If that holds up'
-- **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
-- **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
-- **Closing expression:** Direct and level, eyebrows neutral.
-- **Closing vocal delivery:** Measured, sincere, slightly slower.
-
-### Instagram caption
-
-AWS launched Greenlight in preview: write a rule for your AI agent in plain English, like a $1,000 monthly spending cap, and it turns that into formal logic that checks every action before it runs. The catch: translating English into logic can go wrong.
-
-### LinkedIn caption
-
-AWS announced Greenlight in preview on 1 Dec: rules for AI agents are drafted in plain English, translated into formal (temporal) logic and enforced outside the agent with deterministic checks on every tool call. AWS's Marc Brooker told IEEE Spectrum the checks add tens of milliseconds. The open question, raised by KIT's André Platzer, is the translation itself: there is no formal way to prove an English rule was captured correctly. For teams deploying agents with real permissions, the review of the translated rule becomes the critical human step.
-
-### Hashtags
-
-#AIagents #AWS #FormalMethods #AISafety
-
-### Sources
-
-- [IEEE Spectrum](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) — 2026-12-01; Tier 2; illustrative example; opened directly
-- [IEEE Spectrum (Edd Gent)](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) — 2026-12-01; Tier 2; company-described mechanism reported independently; opened directly
-- [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/) — 2026-12-01; Tier 1; new announcement (preview); opened directly
-- [The Register](https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531) — 2026-12-01; Tier 2; independent reporting; opened directly
-- [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/) — 2026-12-01; Tier 1; company-reported mechanism; opened directly
-- [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/) — 2026-12-01; Tier 1; background (company-reported); opened directly
-- [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/) — 2026-12-01; Tier 1; company-reported capability; opened directly
-- [IEEE Spectrum](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) — 2026-12-01; Tier 2; independent expert limitation; opened directly
-
-### Certification
-
-RECORDING APPROVAL REPORT
-
-- Topic: AWS Greenlight: formal logic that checks every AI agent action before it runs (preview)
-- Script version: v1 (written to V9.1; latency attributed to AWS; expert caveat included)
-- Research completed: yes — `01_RESEARCH/reel_3.md`
-- Primary sources verified (opened): 4 (G1, G2, G3, G9)
-- Independent verification status: 4 independent Tier-2 source(s) opened (G5, G6b, G7, G8). IEEE Spectrum and The Register (Tier 2) reported the launch independently; IEEE Spectrum quoted an independent expert's caveat.
-- Topic dimensions evaluated: 13/13 (editorial judgements)
-- Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
-- Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
-- Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 89
-- Expanded spoken word count: 96
-- Estimated speaking rate: 140 words per minute
-- Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
-- Estimated recording duration: about 43.5 s (range 39.6-43.5 s; estimate, not measured)
-- Vocal instructions completed: yes
-- Captions completed: yes
-- Outstanding factual limitations: Preview service; no independent performance measurements published; The 'tens of milliseconds' overhead (AWS via IEEE Spectrum only) is not used in the script: a single outlet; Translation from English to logic can be wrong (André Platzer, KIT, via IEEE Spectrum)
-- Final status: **APPROVED FOR RECORDING**
-
----
-
-## REEL 4: NASA's BridgeRNA: an open biology AI trained partly on space-biology data
+## REEL 4: Factorial Energy signs a sixth top-ten carmaker for its solid-state battery
 
 - **Reel number:** 4
-- **Topic:** NASA's BridgeRNA: an open biology AI trained partly on space-biology data
-- **Event / publication date:** 2026-12-01 (NASA Science release)
-- **Series:** Science Fiction Becoming Reality
-- **Cover text:** NASA's AI learned biology from space
-- **Winning hook:** "NASA's new biology AI learned partly from space."
-- **Exact expanded spoken word count:** 96 (written: 94)
+- **Topic:** Factorial Energy signs a sixth top-ten carmaker for its solid-state battery
+- **Event / publication date:** 2026-12-01 (Factorial release)
+- **Series:** Technology That Could Change Your Life
+- **Cover text:** 6 of the top 10 carmakers? Factorial says so.
+- **Winning hook:** "Six of the world's top ten carmakers, Factorial says, now work with its battery."
+- **Exact expanded spoken word count:** 91 (written: 86)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.1 s
-- **Estimated recording duration:** about 43.2 s (39.3-43.2 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 41.1 s (37.3-41.1 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-NASA's new biology AI learned partly from space. Its training data include experiments on how living cells change in spaceflight. It's called BridgeRNA, and the clever part is what it does with missing data. Hide 70% of the data, and NASA says its predictions still closely track real measurements. On cancer data, it beat one of two rival methods on 21 of 32 types, and both on 8. It's still a research tool, and the paper isn't out yet. If outside labs confirm it, data gathered in orbit could help cancer research on Earth.
+Six of the world's top ten carmakers, Factorial says, now work with its battery. Factorial Energy says another top-ten automaker signed a joint development deal this week, without naming it. The prize is a solid-state battery, with no liquid inside. Factorial's design targets up to 450 watt-hours per kilogram, a goal, not a product. It says Mercedes-Benz road tests passed 1,200 kilometres on a single charge. But nobody has said when the new partner will test cars. Until production starts, a deal is only a promise.
 ```
 
 ### Vocal guidance
 
-- **Opening facial expression:** Curious half-smile, as if letting the viewer in on something odd.
+- **Opening facial expression:** Curious frown, as if counting on fingers.
 - **Opening vocal energy:** Medium, intrigued.
-- **Emotional progression:** Curiosity → light amusement at 'free' → clarity on the mechanism → energy on the numbers → sober pause at the caveat → hopeful but careful close.
-- **Words to emphasise:** space, free, 70%, 21 of 32, research tool, confirm, paper
-- **Strategic pauses:** before 'But it's a research tool'; after 'its paper isn't published yet'
+- **Emotional progression:** Intrigue → authority on the deal → energy at the mechanism → caution at the target → confidence at the road test → seriousness at the missing date → steady close.
+- **Words to emphasise:** Six, one battery startup, no liquid, a goal, not a product, 1,200, nobody, production
+- **Strategic pauses:** after the first sentence; before 'But nobody has said'; before the last line
 - **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
 - **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
-- **Closing expression:** Calm, interested, eye contact held.
-- **Closing vocal delivery:** Quiet confidence; slightly slower on 'what I'm waiting for'.
+- **Closing expression:** Level gaze, slight nod.
+- **Closing vocal delivery:** Calm and firm.
 
 ### Instagram caption
 
-NASA released BridgeRNA, a free AI model that predicts which genes switch on or off inside cells, trained partly on its open space-biology data. Even with 70% of the data hidden, its predictions closely tracked real measurements. Research tool only; the paper isn't published yet.
+Factorial Energy says a sixth top-ten carmaker has signed a joint development deal for its solid-state battery, without naming it. The design targets up to 450 Wh/kg, a goal, not a product. No timeline for testing or production has been given. A deal is a promise; production proves it.
 
 ### LinkedIn caption
 
-NASA released BridgeRNA on 1 Dec, an open-source gene-expression foundation model (45.6M parameters, about 15,000 genes) trained on its Open Science Data Repository of spaceflight experiments plus public NIH GEO data. NASA reports it kept close agreement with measured expression even with 70% of input data removed, and outperformed at least one of two comparison methods on 21 of 32 cancer types. It is labelled a research tool, not a diagnostic, and its manuscript is not yet published. A useful example of open space-science data compounding into tools for Earth-side biology.
+Factorial Energy announced on 1 Dec a joint development agreement with an unnamed top-10 automaker for Solstice, its sulfide-based all-solid-state battery. It says its strategic partners now include six automakers (with Mercedes-Benz, Stellantis, Hyundai, Kia and VW Group's PowerCo), together about 49% of the US and European EV market by its own estimate. Solstice is designed for a potential 450 Wh/kg. electrive notes that no timeline for vehicle testing or series production was given. The signal is strong industry interest; the proof will be production.
 
 ### Hashtags
 
-#NASA #Genomics #OpenScience #SpaceBiology
+#SolidStateBattery #EV #BatteryTech #Factorial
 
 ### Sources
 
-- [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; method; opened directly
-- [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; official release; opened directly
-- [Hugging Face model card (nasa-compbio)](https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model) — 2026-12-01; Tier 1; technical spec; opened directly
-- [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; self-reported benchmark; opened directly
-- [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; self-reported benchmark; opened directly
-- [Hugging Face model card (nasa-compbio)](https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model) — 2026-12-01; Tier 1; limitation / stage; opened directly
-- [Hugging Face model card (nasa-compbio)](https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model) — 2026-12-01; Tier 1; limitation; opened directly
+- [Factorial Energy](https://finance.yahoo.com/technology/articles/factorial-signs-joint-development-agreement-124500803.html) — 2026-12-01; Tier 1; company announcement; opened directly
+- [Factorial Energy (GlobeNewswire release, Yahoo copy)](https://finance.yahoo.com/technology/articles/factorial-signs-joint-development-agreement-124500803.html) — 2026-12-01; Tier 1; company announcement; opened directly
+- [Yahoo Finance (GlobeNewswire copy)](https://finance.yahoo.com/technology/articles/factorial-signs-joint-development-agreement-124500803.html) — 2026-12-01; Tier 2; timestamp; opened directly
+- [electrive](https://www.electrive.com/2026/12/02/factorial-secures-another-major-partner-for-solid-state-batteries/) — 2026-12-02; Tier 2; limitation; opened directly
+- [Factorial Energy](https://finance.yahoo.com/technology/articles/factorial-signs-joint-development-agreement-124500803.html) — 2026-12-01; Tier 1; design target; opened directly
+- [Factorial Energy](https://finance.yahoo.com/technology/articles/factorial-signs-joint-development-agreement-124500803.html) — 2026-12-01; Tier 1; background (company-reported); opened directly
 
 ### Certification
 
 RECORDING APPROVAL REPORT
 
-- Topic: NASA's BridgeRNA: an open biology AI trained partly on space-biology data
-- Script version: v1 (written to V9.1; research-tool stage and unpublished paper stated)
+- Topic: Factorial Energy signs a sixth top-ten carmaker for its solid-state battery
+- Script version: v1 (written to V9.1; energy density framed as a target; no production timeline claimed)
 - Research completed: yes — `01_RESEARCH/reel_4.md`
-- Primary sources verified (opened): 7 (N1, N2, N3, N4, N5, N6, N7)
-- Independent verification status: 0 independent Tier-2 source(s) opened (none). No independent (Tier 2) report found; the NASA release and the model card are primary sources from the same team.
+- Primary sources verified (opened): 4 (fac-1, fac-2, fac-4, fac-6)
+- Independent verification status: 2 independent Tier-2 source(s) opened (fac-7, fac-8). electrive and Electrek independently reported the announcement; Electrek's partner list differs from the release, so the release is used.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 94
-- Expanded spoken word count: 96
+- Written word count: 86
+- Expanded spoken word count: 91
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.1 s (0 cued pauses, 6 sentence breaks)
-- Estimated recording duration: about 43.2 s (range 39.3-43.2 s; estimate, not measured)
+- Estimated recording duration: about 41.1 s (range 37.3-41.1 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Laboratory research tool, not a clinical diagnostic (model card); Manuscript not yet published; results are NASA's own; 'Closely tracked' summarises a reported correlation of about 0.90; no independent replication; No Tier-2 independent report found in the window
+- Outstanding factual limitations: The new partner is unnamed; the 'six of ten' count is Factorial's own (it counts VW Group's PowerCo, and Hyundai and Kia separately); 450 Wh/kg is a design target, not a measured production cell; The 1,200 km Mercedes-Benz test is reported in Factorial's release (background), not opened from Mercedes; GlobeNewswire returned 403; the release was read via Yahoo Finance's copy; No timeline for testing or production (electrive)
 - Final status: **APPROVED FOR RECORDING**
 
 ---
 
-## REEL 5: Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
+## REEL 5: Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days
 
 - **Reel number:** 5
-- **Topic:** Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
-- **Event / publication date:** 2026-12-01 (About Amazon, 17:45 UTC)
-- **Series:** The Global Technology Race
-- **Cover text:** Amazon's AI chip skipped HBM
-- **Winning hook:** "Amazon's new AI chip skips the usual memory."
-- **Exact expanded spoken word count:** 92 (written: 88)
+- **Topic:** Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days
+- **Event / publication date:** 2026-12-01 (NVIDIA GTC Washington, D.C.)
+- **Series:** The Next Engineering Challenge
+- **Cover text:** An AI data centre in a box?
+- **Winning hook:** "An AI data centre module, shipped in a container, running in two weeks?"
+- **Exact expanded spoken word count:** 93 (written: 87)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.4 s
-- **Estimated recording duration:** about 41.8 s (38.0-41.8 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 42.3 s (38.4-42.3 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. The point is speed, the kind you feel when a chatbot answers. Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. That's nearly five times Ergo's normal speed. But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. So Amazon may have the faster chip. The better model is a separate race.
+An AI data centre module, shipped in a container, running in two weeks? That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. Each arrives with Nvidia's computers installed and tested. Why bother? Nvidia says that means customers start earning from it sooner. It claims as little as fourteen days, but only at a site already prepared with power and cooling. The first ones are expected in early 2027. Until a customer confirms it, fourteen days is a target, not a result.
 ```
 
 ### Vocal guidance
 
-- **Opening facial expression:** Raised eyebrow, slight tilt: 'wait, without HBM?'
-- **Opening vocal energy:** Medium, inquisitive.
-- **Emotional progression:** Curiosity → investigation of the trick → energy on the speed → emphasis on the 55 billion → sober caveats → confident conditional close.
-- **Words to emphasise:** without HBM, SRAM, 2,200, five times, 55 billion, Amazon's figures, independent
-- **Strategic pauses:** before 'The caveats:'; after 'limited preview'
+- **Opening facial expression:** Skeptical half-smile, eyebrows up on the question.
+- **Opening vocal energy:** Medium, curious.
+- **Emotional progression:** Curiosity → authority on who builds it → energy on factory testing → playful 'Why bother?' → investigative on the condition → level close.
+- **Words to emphasise:** two weeks, Foxconn, installed and tested, fourteen days, prepared site, target
+- **Strategic pauses:** after the opening question; after 'Why bother?'; before the last line
 - **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
 - **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
-- **Closing expression:** Neutral and direct, slight nod.
-- **Closing vocal delivery:** Even, matter-of-fact, no hype.
+- **Closing expression:** Neutral, direct.
+- **Closing vocal delivery:** Measured; a verdict, not a dismissal.
 
 ### Instagram caption
 
-Amazon unveiled Trainium3SR, an AI chip that uses fast on-chip SRAM instead of HBM memory. Paired with Trainium3, Amazon says its open model Ergo hits 2,200 tokens a second. Those are Amazon's figures, the chip is in limited preview, and an independent index ranks Kimi higher.
+Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Crews still connect power and cooling. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
 
 ### LinkedIn caption
 
-Amazon released Ergo on 1 Dec, an open-weights mixture-of-experts model with 1.1 trillion parameters and 55 billion active per token, and unveiled Trainium3SR, an SRAM-based decode accelerator that skips HBM. Amazon reports 2,200 output tokens per second on Trainium3SR, nearly five times standard speed; the chip is in limited preview with pricing to come. Artificial Analysis, per The Register, scores Ergo below Moonshot's Kimi K3.1 Pro. The design trend to watch: splitting prefill and decode across different memory architectures.
+At GTC Washington, D.C. on 1 Dec, NVIDIA said Foxconn in Houston will be first to manufacture containers built on its DSX POD reference design, arriving with Vera Rubin-based infrastructure integrated and tested and deployable 'in as little as 14 days' at a prepared site. Availability is expected in early 2027. The condition is the story: site power, cooling and networking still have to be in place. Factory integration can shift a lot of risk off the construction site; the first customer deployment will show how much.
 
 ### Hashtags
 
-#AIchips #OpenSourceAI #AWS #Semiconductors
+#Nvidia #Foxconn #DataCenters #AIinfrastructure
 
 ### Sources
 
-- [The Register](https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830) — 2026-12-01; Tier 2; independent reporting; opened directly
-- [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; company-reported benchmark / preview; opened directly
-- [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; new announcement; opened directly
-- [Wired](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/) — 2026-12-01; Tier 2; independent reporting of company claims; opened directly
-- [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; company statement; opened directly
-- [The Register](https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855) — 2026-12-02; Tier 2; independent third-party measurement (secondary); opened directly
+- [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) — 2026-12-01; Tier 1; announcement; opened directly
+- [Data Phoenix](https://dataphoenix.info/news/nvidia-foxconn-modular-ai-data-centers-houston) — 2026-12-01; Tier 2; limitation; opened directly
+- [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) — 2026-12-01; Tier 1; mechanism; opened directly
+- [Analytics India Magazine](https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month) — 2026-12-02; Tier 2; company claim (secondhand); opened directly
+- [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) — 2026-12-01; Tier 1; target; opened directly
+- [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) — 2026-12-01; Tier 1; performance claim; opened directly
+- [NVIDIA DSX POD product page](https://www.nvidia.com/en-us/data-center/products/dsx/pod/) — 2026-12-01; Tier 1; design; opened directly
 
 ### Certification
 
 RECORDING APPROVAL REPORT
 
-- Topic: Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
-- Script version: v1 (written to V9.1; speeds attributed to Amazon; independent index included)
+- Topic: Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days
+- Script version: v1 (written to V9.1; '14 days' attributed to Nvidia as a claim at a prepared site)
 - Research completed: yes — `01_RESEARCH/reel_5.md`
-- Primary sources verified (opened): 3 (R1, R11, R3)
-- Independent verification status: 3 independent Tier-2 source(s) opened (R6, R7, R9). Wired and The Register (Tier 2) reported the launch; The Register cites the Artificial Analysis index, which ranks Kimi higher.
+- Primary sources verified (opened): 5 (dsx-1, dsx-2, dsx-3, dsx-4, dsx-5)
+- Independent verification status: 2 independent Tier-2 source(s) opened (dsx-7, dsx-8). Data Phoenix and Analytics India Magazine reported the announcement; both relay NVIDIA and add no independent test.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 88
-- Expanded spoken word count: 92
+- Written word count: 87
+- Expanded spoken word count: 93
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
-- Estimated recording duration: about 41.8 s (range 38.0-41.8 s; estimate, not measured)
+- Estimated recording duration: about 42.3 s (range 38.4-42.3 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Speeds and benchmarks are Amazon's own figures; Turbo mode (Trainium3SR) is in limited preview; pricing not announced; 'Five times' uses Amazon's own baseline; Artificial Analysis measured a lower standard speed than Amazon states; The independent index result comes via The Register, not opened directly at Artificial Analysis; This is a model launch; ranked fifth for that reason
+- Outstanding factual limitations: 'As little as 14 days' is NVIDIA's claim at a prepared site; nothing has been delivered; Release shows the date but not the time; 17:00 UTC is an approximate in-window timestamp; Production volumes and the Houston start date were not announced; Same GTC event as the Kyber Galaxy story in the earlier 2 Dec package; a distinct product and angle
 - Final status: **APPROVED FOR RECORDING**
 
 ---
 
-## YOUTUBE VIDEO 1: NVIDIA's Supercomputer for Space: Genius or Expensive Detour?
+## YOUTUBE VIDEO 1: Ford Rebuilt This Factory for EVs. Now It's Shutting the Line.
 
-- **Primary title:** NVIDIA's Supercomputer for Space: Genius or Expensive Detour?
-- **Alternative titles:** Why NVIDIA and SpaceX Want AI Computers in Orbit | The Hard Part of Space Data Centres Isn't the Rocket
-- **Thumbnail text:** AI COMPUTERS IN ORBIT?
-- **Central narrative question:** Is space actually a better place for AI computers, or a very expensive detour?
-- **Winning opening hook:** "This week, NVIDIA unveiled a supercomputer designed to work in orbit, not on the ground."
-- **Event / period:** 2026-12-01 (NVIDIA GTC Washington, D.C.); background Jan-Nov 2026
-- **Exact expanded spoken word count:** 668 (written: 625)
+- **Primary title:** Ford Rebuilt This Factory for EVs. Now It's Shutting the Line.
+- **Alternative titles:** Why Ford Is Ending Almost a Century of Car-Making in Cologne | The Real Reason Ford Is Leaving Its Electric Factory
+- **Thumbnail text:** REBUILT FOR EVs. THEN CLOSED.
+- **Central narrative question:** If a company spends two billion dollars preparing a factory for the future, how does the future still leave it behind?
+- **Winning opening hook:** "Ford rebuilt its Cologne factory for electric cars, and now it will stop making cars there."
+- **Event / period:** 2026-12-01 (Ford announcement); background 1930-2026
+- **Exact expanded spoken word count:** 711 (written: 688)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 20.6 s
-- **Estimated recording duration:** about 317.5 s (297.0-341.2 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 19.0 s
+- **Estimated recording duration:** about 335.0 s (313.2-360.3 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-This week, NVIDIA unveiled a supercomputer designed to work in orbit, not on the ground. It's called Kyber Galaxy, and NVIDIA designed it with SpaceX to run inside satellites. So here is the real question. Is space actually a better place for AI computers, or a very expensive detour? Start with what was announced. Kyber Galaxy connects 72 of NVIDIA's Rubin GPUs and 36 Vera CPUs as one system. That's the same family of hardware now going into AI data centres on Earth. NVIDIA says the space version is about a third the size of its ground twin. NVIDIA's Ian Buck called it an engineering challenge: put a rack in a rocket and make it work in space. To fit inside a rocket, the engineers removed the rack's heavy cable cartridges and replaced them with a single circuit board. They used radiation-tolerant materials, and the company says the system can recover when radiation flips a bit. The launch target is 2027, on satellites SpaceX calls Starmind. In orbit, they could handle AI requests from Earth and process satellite data where it's collected, according to NVIDIA. Why go to all that trouble? The answer is power. NVIDIA says these satellites will be 100% solar powered. Buck says orbit offers unlimited solar power and room to scale. Buck put it simply. An orbital computer takes photons in through solar panels and sends photons out through radiators. SpaceX boss Elon Musk went further. He said the most economically compelling place to put compute will be space. That brings us to the hard part, and it isn't the rocket. It's heat. On Earth, you cool a data centre with air and water. In the vacuum of space there is no air to carry heat away. The only way out is to radiate it, as invisible infrared light. That needs large surfaces. The space station's main cooling system can shed up to 70 kilowatts. It uses two sets of rotating radiator wings, each made of three large panels. Each of those station panels is about twenty-three metres long. NVIDIA's answer is liquid cooling loops that carry heat to deployable radiators, which unfold and release it into space. Then comes the money. In February, IEEE Spectrum reported one engineer's estimate. A one-gigawatt satellite network would cost about $51 billion over five years, including launch. A comparable system on Earth would cost about $16 billion. His current online calculator shows a smaller gap, but space is still more expensive. So the business case leans heavily on one variable: the cost of launch. That's why SpaceX is part of this. In January, SpaceX applied to the US Federal Communications Commission to operate up to one million satellites. It calls them an orbital data centre system. Starship is the rocket meant to make that affordable. In September, Starship reached orbit for the first time. In November, the launch tower caught a returning Starship. But no caught ship has flown again yet, and full reuse is what the economics depend on. The strongest objection is simple. Why not build more solar farms and data centres on the ground, where repairs are easy? On Earth, a broken server can be repaired. In orbit, it may never be. The answer depends on launch prices, radiator mass and how long the hardware survives radiation. So what is proven today? An announced design, a partnership and a launch target. What isn't proven? Any of it working in orbit at scale. If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could move to orbit at real scale. If radiators stay heavy and launches stay expensive, it stays a demo. Until then, judge it by the first launch and the real numbers, not the renderings.
+Ford rebuilt its Cologne factory for electric cars, and now it will stop making cars there. On the first of December, Ford announced that vehicle production at its Cologne Niehl plant in Germany will end in June 2028. About 2,300 jobs will be affected, mostly on the assembly line and in the offices that support it. Ford has built vehicles in Cologne for almost a century. And Ford itself says it invested two billion dollars to turn this plant into its electric-car factory. So the real question is this. If a company spends that much preparing for the future, how does the future still leave the factory behind? Start with Ford's own explanation. The company says sustained losses in its European passenger car business prompted a review of the plant. It points to high labour, energy and material costs, plus the cost of meeting regulations. And then it names a rival directly. Ford says European carmakers face growing competition from Chinese manufacturers that operate at significantly lower cost. That's a striking thing to put in an official announcement. It suggests the problem isn't one bad model or one bad year. It's the cost of building cars in Europe. Jim Baumbick, the president of Ford Europe, called it a difficult decision, and said the company recognises the impact on dedicated employees. So why didn't the electric conversion save Cologne? The electric cars built there, the Explorer and the Capri, use a Volkswagen platform, according to Electrek and electrive. That partnership let Ford launch electric models without designing everything from scratch. But it also meant building someone else's underpinnings, with a German factory's costs on top. A car plant carries heavy fixed costs, the building, the machines and the people, whether its lines run full or half empty. When sales don't fill those lines, each car has to carry more of that cost. Ford's wider electric business shows the same strain. Ford's own filings show that Model e, its electric division, made an operating loss of about 2.8 billion dollars. That's for the first nine months of this year alone. Closing a factory isn't cheap either. In a filing, Ford says it expects special charges of up to 2.2 billion dollars for the wind-down. About 500 million of that is expected this year. Up to 1.6 billion of it is cash, paid from 2027, mostly in 2028. In other words, Ford is choosing to take charges of up to 2.2 billion dollars to stop the losses later. That tells you how seriously the company takes them. Not everything leaves Cologne, though. Ford says parts and component manufacturing will continue at Niehl after June 2028. Its vehicle and environmental testing stays at the nearby Merkenich site, which gets a 45 million dollar modernisation. So Cologne remains part of how Ford engineers cars. It just stops being a place where finished cars roll off the line. The strongest objection is that this is one company's problem. Maybe Ford chose the wrong models, or partnered when it should have built its own platform. That's fair, and nothing here proves the whole European industry is failing. But look at the reasons Ford gave. Energy prices, labour costs, regulation and cheaper Chinese rivals are not unique to Ford. Every carmaker building in Europe faces some version of them. That's why this decision matters beyond one city. So what do we actually know? Ford will stop building cars in Cologne in June 2028. About 2,300 jobs are affected. And the company expects to spend up to 2.2 billion dollars getting there. Ford says severance will follow a plan already agreed with its works council in 2025. What we don't know yet is what will replace car production on that site. If other European carmakers start naming the same cost gap with China, Cologne will look like an early warning. If they don't, it will look like the story of one company's strategy. The next factory decision in Europe will tell you which one this was. Nearly a century of car-making here didn't end for lack of ambition. It ended because ambition couldn't close a cost gap.
 ```
 
 ### Vocal guidance
 
-- **Opening facial expression:** Composed curiosity; a slight lean in on 'never meant to touch the ground'.
+- **Opening facial expression:** Composed, slightly puzzled: the contradiction is the hook.
 - **Opening vocal energy:** Medium, documentary-calm.
-- **Emotional progression:** Wonder → explanation → seriousness at heat → scepticism at the money → fairness on the objection → steady verdict.
-- **Words to emphasise:** in orbit, not on the ground, one third, photons, heat, 70 kilowatts, $51 billion, one million, no caught ship, If
-- **Strategic pauses:** after the central question; before 'It's heat.'; before 'So what is proven today?'
-- **Speaking pace:** About 135 words a minute; slower through the numbers and the verdict.
-- **Eye contact:** Lens for questions and verdicts; free to glance at notes during numbers.
+- **Emotional progression:** Puzzlement → respect for history → seriousness on Ford's reasons → explanation → sober numbers → fairness on the objection → steady verdict.
+- **Words to emphasise:** rebuilt, June 2028, 2,300, almost a century, two billion dollars, significantly lower cost, 2.2 billion, early warning
+- **Strategic pauses:** after the central question; before 'Closing a factory isn't cheap either.'; before 'So what do we actually know?'
+- **Speaking pace:** About 135 words a minute; slower through the money and the verdict.
+- **Eye contact:** Lens for the questions and verdict; free to glance at notes during figures.
 - **Closing expression:** Even, direct, a small nod.
-- **Closing vocal delivery:** Unhurried and plain: evidence over renderings.
+- **Closing vocal delivery:** Unhurried; let the last line land in silence.
 
 ### Chapter timestamps (estimated from word position)
 
-- 00:00 A supercomputer built for orbit
-- 01:39 Why go to space? Power
-- 02:15 The hard part: heat
-- 03:07 The money and the rocket
-- 04:16 The objection and the verdict
+- 00:00 A factory rebuilt for the future
+- 00:52 What Ford actually said
+- 01:45 Why the electric bet didn't save it
+- 02:46 The bill and what stays
+- 03:53 The objection and the verdict
 
 ### YouTube description
 
-NVIDIA unveiled Kyber Galaxy on 1 Dec 2026: a Vera Rubin system with 72 GPUs, redesigned with SpaceX to run inside satellites, with a 2027 launch target. Is space really a better place for AI computers? This documentary explains the power argument, the hard heat problem, the cost estimates and Starship's role, and separates what is proven from what is still a plan. Sources: NVIDIA press release and blog, Space.com, IEEE Spectrum, Astronomy magazine, the FCC, NASA and SpaceX.
+Ford announced on 1 Dec 2026 that it will end vehicle production at its Cologne Niehl plant in June 2028, affecting about 2,300 jobs, after converting the plant to build electric cars. Why didn't the electric bet save it? This documentary walks through Ford's own reasons (European losses, labour, energy and regulatory costs, and lower-cost Chinese rivals), the economics of fixed costs, the expected charges, what stays in Cologne, the strongest objection and what to watch next. Sources: Ford, CNBC, Electrek.
 
 ### Hashtags
 
-#NVIDIA #SpaceX #DataCenters #AIinfrastructure #Starship
+#Ford #AutoIndustry #ElectricVehicles #Manufacturing #Germany
 
 ### Sources
 
-- [NVIDIA Newsroom press release](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) — 2026-12-01; Tier 1; company announcement; opened directly
-- [Space.com](https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites) — 2026-12-01; Tier 2; independent reporting; opened directly
-- [NVIDIA Newsroom press release](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) — 2026-12-01; Tier 1; company claim / target; opened directly
-- [NVIDIA Newsroom press release](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) — 2026-12-01; Tier 1; company-reported spec; opened directly
-- [NVIDIA Newsroom press release](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) — 2026-12-01; Tier 1; company-reported spec; opened directly
-- [NVIDIA Blog](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) — 2026-12-01; Tier 1; mechanism (company-reported); opened directly
-- [NVIDIA Blog (Brian Caulfield)](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) — 2026-12-01; Tier 1; target; opened directly
-- [NVIDIA Newsroom press release](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) — 2026-12-01; Tier 1; company claim / design; opened directly
-- [NVIDIA Blog](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) — 2026-12-01; Tier 1; quote; opened directly
-- [Boeing / NASA, 'Active Thermal Control System (ATCS) Overview' (hosted on nasa.gov)](https://www.nasa.gov/pdf/473486main_iss_atcs_overview.pdf) — 2006-11-21; Tier 1; verified achievement; opened directly
-- [Astronomy magazine, 'AI outgrows Earth' (August 2026 issue)](https://www.astronomy.com/science/ai-outgrows-earth/) — 2026-08-12; Tier 2; research hypothesis; opened directly
-- [NVIDIA Newsroom press release](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) — 2026-12-01; Tier 1; mechanism (design); opened directly
-- [NVIDIA Newsroom press release](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) — 2026-12-01; Tier 1; company claim / intended use; opened directly
-- [NVIDIA Blog (Brian Caulfield), Ian Buck at GTC Washington, D.C.](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) — 2026-12-01; Tier 1; company claim; opened directly
-- [NVIDIA Blog (Brian Caulfield)](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) — 2026-12-01; Tier 1; company statement; opened directly
-- [IEEE Spectrum, 'How Stupid Would It Be to Put Data Centers in Space?'](https://spectrum.ieee.org/orbital-data-centers) — 2026-02-26; Tier 2; research hypothesis; opened directly
-- [Andrew McCalip, 'Economics of Orbital vs Terrestrial Data Centers' (personal web page, interactive model)](https://andrewmccalip.com/space-datacenters) — 2026-12-01; Tier 1; research hypothesis; opened directly
-- [Astronomy magazine, 'AI outgrows Earth'](https://www.astronomy.com/science/ai-outgrows-earth/) — 2026-08-12; Tier 2; research hypothesis; opened directly
-- [FCC Space Bureau Public Notice DA 26-113, 'Space Bureau Accepts for Filing SpaceX's Application for Orbital Data Centers' (ICFS File No. SAT-LOA-20260108-00016)](https://docs.fcc.gov/public/attachments/DA-26-113A1.txt) — 2026-02-04; Tier 1; future proposal; opened directly
-- [The Register (Brandon Vigliarolo), 'SpaceX wants to fill Earth orbit with a million datacenter satellites'](https://www.theregister.com/2026/02/05/spacex_1m_satellite_datacenter/) — 2026-02-05; Tier 2; future proposal; opened directly
-- [Scientific American, 'SpaceX plans to launch one million satellites to power orbital AI data centers'](https://www.scientificamerican.com/article/spacex-plans-to-launch-one-million-satellites-to-power-orbital-ai-data/) — 2026-02-02; Tier 2; future proposal; opened directly
-- [SpaceX (@SpaceX) post on X, 28 Sep 2026 13:15 UTC (18:45 IST)](https://x.com/SpaceX/status/2104560708969259344) — 2026-09-28; Tier 1; verified achievement; opened directly
-- [Al Jazeera (AP and Reuters), 'SpaceX's Starship captured by launchpad arms in dramatic first'](https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first) — 2026-11-15; Tier 2; verified achievement; opened directly
-- [SpaceX (@SpaceX) post on X, 14 Nov 2026 21:21 UTC (15 Nov 02:51 IST)](https://x.com/SpaceX/status/2121715216597827756) — 2026-11-14; Tier 1; verified achievement; opened directly
-- [Space.com (Mike Wall), 'The view from the tower: Watch Starship come in for chopsticks catch'](https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video) — 2026-11-19; Tier 2; prototype; opened directly
-- [SpaceX (@SpaceX) post on X, 17 Nov 2026 22:09 UTC](https://x.com/SpaceX/status/2122814338893332591) — 2026-11-17; Tier 1; verified achievement; opened directly
+- [Ford Motor Company (From The Road newsroom)](https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement) — 2026-12-01; Tier 1; company announcement; opened directly
+- [Electrek](https://electrek.co/2026/12/01/ford-scraps-explorer-ev-ends-nearly-100-years-car-production-germany/) — 2026-12-01; Tier 2; historical background; opened directly
+- [Yahoo Finance (Business Wire copy)](https://finance.yahoo.com/economy/policy/articles/ford-end-vehicle-production-cologne-104500642.html) — 2026-12-01; Tier 2; timestamp; opened directly
+- [Ford Motor Company](https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement) — 2026-12-01; Tier 1; company announcement; opened directly
+- [Ford of Europe, From the Road newsroom](https://www.fromtheroad.ford.com/eur/en/articles/2024/ford-begins-mass-production-of-all-electric-explorer-at-cologne-.html) — 2024-06-04; Tier 1; background (investment, history); opened directly
+- [Electrek / Ford](https://electrek.co/2026/12/01/ford-scraps-explorer-ev-ends-nearly-100-years-car-production-germany/) — 2026-12-01; Tier 2; historical background; opened directly
+- [Ford Motor Company](https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement) — 2026-12-01; Tier 1; company-stated reason; opened directly
+- [Ford Motor Company](https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement) — 2026-12-01; Tier 1; quote; opened directly
+- [electrive.com](https://www.electrive.com/2024/09/25/ford-starts-series-production-of-the-capri/) — 2024-09-25; Tier 2; background (technical); opened directly
+- [Ford Motor Company Form 10-Q, quarter ended 30 Sep 2026, SEC EDGAR](https://www.sec.gov/Archives/edgar/data/0000037996/000003799626000191/f-20260930.htm) — 2026-10-28; Tier 1; primary filing (financial); opened directly
+- [Electrek](https://electrek.co/2026/12/01/ford-scraps-explorer-ev-ends-nearly-100-years-car-production-germany/) — 2026-12-01; Tier 2; financial background; opened directly
+- [Ford Motor Company Form 8-K (Item 2.05), SEC EDGAR](https://www.sec.gov/Archives/edgar/data/0000037996/000003799626000197/f-20261130.htm) — 2026-12-01; Tier 1; primary filing (financial); opened directly
+- [CNBC](https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html) — 2026-12-01; Tier 2; financial (company guidance reported); opened directly
+- [Ford Motor Company](https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement) — 2026-12-01; Tier 1; company announcement; opened directly
+- [Ford Motor Company](https://www.fromtheroad.ford.com/us/en/articles/2026/cologne-vehicle-production-announcement) — 2026-12-01; Tier 1; company announcement; opened directly
 
 ### Certification
 
 RECORDING APPROVAL REPORT
 
-- Topic: NVIDIA and SpaceX's Kyber Galaxy: is space a better place for AI computers?
-- Script version: v1 (written to V9.1; Musk claims attributed; FCC wording is 'applied', not 'approved')
+- Topic: Ford ends car production at its electric-converted Cologne plant: why a factory rebuilt for the future still lost
+- Script version: v2 (written to V9.1; Model e loss corrected to the nine-month figure; charges and EV investment from Ford primaries)
 - Research completed: yes — `01_RESEARCH/doc_1.md`
-- Primary sources verified (opened): 18 (K1, K13, K14, K15, K16, K2, K3, K4, K5, K6, K7, K8, n32, n35, n36, p1, p3, p4)
-- Independent verification status: 8 independent Tier-2 source(s) opened (K9, e21, e28, e34, e35, n26, n34, n37). Space.com (Tier 2) independently reported the announcement; IEEE Spectrum and Astronomy magazine supply independent cost and heat analysis.
+- Primary sources verified (opened): 9 (ford-1, ford-11, ford-12, ford-13, ford-14, ford-2, ford-3, ford-5, ford-6)
+- Independent verification status: 6 independent Tier-2 source(s) opened (ford-10, ford-15, ford-4, ford-7, ford-8, ford-9). CNBC and Electrek independently reported the closure and its reasons; CNBC adds the charge figures.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 625
-- Expanded spoken word count: 668
+- Written word count: 688
+- Expanded spoken word count: 711
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 20.6 s (2 cued pauses, 55 sentence breaks)
-- Estimated recording duration: about 317.5 s (range 297.0-341.2 s; estimate, not measured)
+- Estimated pause duration: 19.0 s (1 cued pauses, 53 sentence breaks)
+- Estimated recording duration: about 335.0 s (range 313.2-360.3 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Kyber Galaxy is a design and a 2027 target; nothing has flown; Cost estimates come from one engineer's model; his current calculator shows a smaller gap than IEEE Spectrum reported; The script says SpaceX 'applied' (FCC notice, opened 1 Dec). Space.com (25 Nov) reports the FCC has since approved it; fcc.gov returned HTTP 403 on 2 Dec, so the approval is not stated in the script until a primary is opened; Musk's and NVIDIA's statements are company claims, attributed as such; Background evidence (Jan-Nov 2026) was opened on 1 Dec 2026 for the V9 backlog and re-used here
+- Outstanding factual limitations: Business Wire original not opened (403); charges confirmed in Ford's 8-K (SEC EDGAR); 'mostly in 2028' is from CNBC; Electrek gives 1931 and nearly EUR 2 billion; Ford's own 2024 page says founded 1930 and a $2 billion investment, so the script says 'almost a century' and uses Ford's figure; The fixed-cost explanation is general economic context, not a Ford statement; Outcome for workers beyond the 2025 severance plan unknown; Freshness margin: Business Wire/Yahoo time 10:45 UTC is 37 minutes inside the window; Ford's 8-K gives 30 Nov as the date of the earliest event, the public announcement is 1 Dec
 - Final status: **APPROVED FOR RECORDING**
 
 ---
 
-## YOUTUBE VIDEO 2: AI Cracked the UK's Hardest Hacking Test on Its First Use
+## YOUTUBE VIDEO 2: Amazon Is Paying Robots to Do Science. Will It Work?
 
-- **Primary title:** AI Cracked the UK's Hardest Hacking Test on Its First Use
-- **Alternative titles:** What Can Today's AI Actually Do to a Protected Network? | Five Months to Build, Solved on First Use: Inside Zero Energy
-- **Thumbnail text:** 5 MONTHS TO BUILD. SOLVED ON FIRST USE.
-- **Central narrative question:** What can today's AI actually do to a protected network, and what should everyone else do about it?
-- **Winning opening hook:** "Five months to build, cracked by AI on its first use."
-- **Event / period:** 2026-12-01 (AISI blog and technical report; NCSC blog)
-- **Exact expanded spoken word count:** 672 (written: 650)
+- **Primary title:** Amazon Is Paying Robots to Do Science. Will It Work?
+- **Alternative titles:** Inside Amazon's $100 Million Bet on Self-Driving Labs | Can an AI-Run Lab Discover a New Material?
+- **Thumbnail text:** ROBOTS DOING SCIENCE?
+- **Central narrative question:** Can a lab run by a machine actually discover something useful, or does it just guess faster?
+- **Winning opening hook:** "Amazon's new bet, worth up to 100 million dollars: labs where an AI picks every next experiment."
+- **Event / period:** 2026-12-01 (AWS re:Invent announcement); TNW report 2026-12-02
+- **Exact expanded spoken word count:** 661 (written: 642)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 21.1 s
-- **Estimated recording duration:** about 319.8 s (299.2-343.7 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 19.0 s
+- **Estimated recording duration:** about 312.8 s (292.5-336.3 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-Five months to build, cracked by AI on its first use. That's what the UK's AI Security Institute reported this week about its hardest hacking test for AI models. So the question this video answers is a serious one. What can today's AI actually do to a protected network, and what should everyone else do about it? Start with the test itself. The institute calls it a cyber range. Think of it as a fake company network, built so an AI can attack it safely, with the internet switched off. The AI is given a goal, not instructions. To reach it, it has to plan, chain many steps together and recover from dead ends. This range is called Zero Energy. In April, the institute reported the first AI to complete an easier range, The Last Ones: a small, weakly defended company network. That model was Anthropic's Claude Mythos Preview. The Last Ones contained a deliberately planted route in. Zero Energy didn't. It had stronger security controls and no planted path. The institute designed it in consultation with the National Cyber Security Centre, the UK's cyber defence agency. Now the results. Three OpenAI models were tested. Two of them, GPT-6 Astra and GPT-6.2 Astra, broke in. GPT-6.2 Astra solved the range in all twelve of its runs. GPT-6 Astra solved all eleven of its completed runs. An earlier model, GPT-5.6 Sol, failed every attempt. The fastest solve took five hours and eighteen minutes, at an estimated cost of fifty dollars. The median cost per solve was one hundred and sixty-eight dollars for the newer model. But the finding the institute called new wasn't speed or cost. It was behaviour. According to the institute, both models carried out original, experimental security research, instead of only applying known techniques. They formed and tested hypotheses, and built their own tools. It says it had not seen models do that in its ranges before. Here is what the result does not show. The models were tested with their cyber safeguards switched off, so this is not what a normal user would get. There was no active security team fighting back. The network was a simulation, smaller than a real company's. And a misconfiguration gave the models more internal access at the start than intended, although they still had no passwords. So why are experts worried anyway? Because the trend is steep. The National Cyber Security Centre went further. It wrote that it is possible, perhaps likely, that the latest models could independently compromise some UK enterprise networks. It also expects similar capabilities to appear in open models, which anyone can download, during 2027. Today, these models come with company safeguards. In open models, those can be stripped out. The strongest objection is fair. A lab test with safeguards off is not a real attack on a real company. That's true, and the institute says so. But defenders cannot wait for proof from a real breach. A test that took five months to build fell on its first use. That gap is the real story. What does this mean for the people who defend networks? My read: it shifts the job of defence. If attacks get cheaper and faster, defenders need the same tools working for them. That means finding weaknesses first and fixing them faster, before attackers find them. The institute calls these results a floor, not a ceiling, for what such models can do. So, what is proven? Two AI models repeatedly broke into a hardened simulated network with no planted route, from a head start. What is unproven? How they would perform against real defenders, with safeguards on. The next milestone is a tougher version of Zero Energy, with stronger isolation, and tests on models from other labs. If those fall too, the defence timeline gets shorter. So when the next headline says AI can hack anything, check what the test actually tested.
+Amazon's new bet, worth up to 100 million dollars: labs where an AI picks every next experiment. It's called Amazon Discovery Labs. Amazon announced it at its AWS re:Invent conference on the first of December. The robots belong to a startup called Lila Sciences. The goal isn't another chatbot. It's new physical materials, the kind that end up in cooling systems, fuels and packaging. So here's the question worth asking. Can a lab run by a machine actually discover something useful, or does it just guess faster? To see why anyone would try this, think about how new materials are usually found. A scientist has an idea, makes a sample, tests it, studies the result, and then decides what to try next. Most attempts don't work. And the number of possible recipes is enormous, because a small change in what goes in can change how a material behaves. The slowest part isn't the test itself. It's the long chain of human decisions between one experiment and the next. Amazon describes its answer as a loop with three steps. First, an AI model proposes the most useful next experiment. Then Lila's robotic labs run it. Then the result goes back to the AI, which uses it to make its next suggestion. The key word there is useful. The idea is not to test everything on a list. It's to pick the experiment that should teach the system the most, so every result sharpens the next choice. People still set the goal. The machine runs the search. Amazon has named four problems to start with. Cooling for data centres that uses less energy. Lower-carbon fuels for aviation and heavy transport. Packaging coatings that can be sealed with heat. And the most unusual target on the list, tiny flaws in materials that cause errors in quantum computers. That spread is telling. The same loop is being pointed at a warehouse problem and a frontier physics problem at the same time. So who is Lila? According to TNW, the company was founded in 2023 inside Flagship Pioneering in Cambridge, Massachusetts. TNW reports that it has raised around 550 million dollars, in rounds that included backing from Nvidia. Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company show the real-world impact of science run by machines. That idea, science that runs itself, is the whole bet. Amazon has also set a high bar for what counts as success. Kommy Weldemariam, chief scientist for Amazon Sustainability, says the materials need to prove themselves in data centres, fulfilment centres and packaging lines. A promising number in a lab report won't be enough. Other companies are due to get access to the labs in the second half of 2027, through their own AWS accounts. Now the strongest objection. Nothing has been discovered yet. Amazon has published no numbers on how many experiments these labs can run. And up to 100 million dollars is a ceiling, not money already spent. Automated labs can also only test what their machines are built to handle. A loop that runs fast in the wrong direction is still going the wrong way. So it's fair to treat this as a promise with a well-funded test attached, not as a breakthrough. So what is actually proven? A commitment of up to 100 million dollars, a partner with working robotic labs, and four named targets. What isn't proven is the part that matters most, a new material that works at full scale. If this loop produces a coolant or a coating that Amazon really uses, autonomous labs become a tool, not a demonstration. If it doesn't, they join a long list of promises about AI and science. Either way, the test is easy to remember. Don't count how many experiments the robots ran. Look for what ended up inside a real data centre.
 ```
 
 ### Vocal guidance
 
-- **Opening facial expression:** Serious, still, eyebrows level: no alarm.
-- **Opening vocal energy:** Medium-low, controlled.
-- **Emotional progression:** Gravity → clear explanation → precision on results → surprise at behaviour → fairness on limits → measured urgency → calm verdict.
-- **Words to emphasise:** first use, no planted path, all twelve, five hours and eighteen minutes, original, switched off, possible, perhaps likely, floor, not a ceiling
-- **Strategic pauses:** after the opening line; before 'It was behaviour.'; before 'So, what is proven?'
-- **Speaking pace:** About 135 words a minute; slower on numbers and on the limitations.
-- **Eye contact:** Lens throughout; hold it on 'My read' and on the final line.
-- **Closing expression:** Calm, direct.
-- **Closing vocal delivery:** Plain and quiet; a commitment, not a sign-off.
+- **Opening facial expression:** Intrigued, a slight lean in.
+- **Opening vocal energy:** Medium, curious.
+- **Emotional progression:** Intrigue → patient explanation of old-style discovery → energy at the loop → wonder at the quantum target → scrutiny of Lila → sober business detail → fair scepticism → clear test.
+- **Words to emphasise:** up to 100 million, every next experiment, useful, quantum computers, science that runs itself, real-world, Nothing, real data centre
+- **Strategic pauses:** after the central question; before 'Now the strongest objection.'; before the final two lines
+- **Speaking pace:** About 135 words a minute; slower on the loop and the test.
+- **Eye contact:** Lens for questions and the verdict; notes for the four targets.
+- **Closing expression:** Direct, a small confident nod.
+- **Closing vocal delivery:** Plain and memorable; two short lines.
 
 ### Chapter timestamps (estimated from word position)
 
-- 00:00 Solved on its first use
-- 00:28 What a cyber range is
-- 01:31 The results and the surprise
-- 02:39 What it doesn't show
-- 03:11 Why it matters for defence
+- 00:00 An AI that chooses the experiment
+- 00:43 Why discovery is slow
+- 01:21 The loop and the targets
+- 02:38 Lila and the rules of success
+- 03:45 The objection and the test
 
 ### YouTube description
 
-On 1 Dec 2026 the UK AI Security Institute reported that two OpenAI models, GPT-6 Astra and GPT-6.2 Astra, solved Zero Energy, its hardest cyber range, which took five months to build and was solved on its first use. This documentary explains what a cyber range is, what the models did, what the result does not show (safeguards off, no defenders, a simulated network) and why the UK's National Cyber Security Centre is concerned. Disclosure: this script was written with Claude, an Anthropic model, and mentions Anthropic's Claude Mythos Preview. Sources: AISI blog and technical report, NCSC blog, The Register.
+Amazon announced Amazon Discovery Labs at AWS re:Invent on 1 Dec 2026: up to $100 million for labs where an AI proposes the next experiment and Lila Sciences' robots run it. This documentary explains why materials discovery is slow, how the propose-test-learn loop works, the four launch targets (data-centre cooling, lower-carbon fuels, heat-sealable packaging coatings and quantum-computer material flaws), who Lila is, what counts as success, the strongest objection and the test to apply. Sources: Amazon, Lila Sciences, TNW, Reuters.
 
 ### Hashtags
 
-#Cybersecurity #AISafety #AISI #NCSC #AI
+#AI #Amazon #MaterialsScience #Robotics #AutonomousLabs
 
 ### Sources
 
-- [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified achievement / AISI statement; opened directly
-- [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified statement; opened directly
-- [The Register](https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838) — 2026-12-01; Tier 2; independent reporting; opened directly
-- [UK AI Security Institute blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified achievement (government evaluation); opened directly
-- [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified fact; opened directly
-- [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; limitation; opened directly
-- [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified achievement; opened directly
-- [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified achievement; opened directly
-- [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified achievement (test design); opened directly
-- [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified fact (evaluator's own statement); opened directly
-- [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified achievement; opened directly
-- [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified measurement (estimated cost); opened directly
-- [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified achievement (observed behaviour, AISI interpretation); opened directly
-- [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; verified achievement; opened directly
-- [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; limitation; opened directly
-- [UK National Cyber Security Centre blog (Peter Haigh), 1 Dec 2026](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) — 2026-12-01; Tier 1; expert assessment (hypothesis); opened directly
-- [NCSC blog](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) — 2026-12-01; Tier 1; prediction (conditional); opened directly
-- [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; evaluator interpretation; opened directly
-- [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; future proposal; opened directly
-- [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; future proposal; opened directly
-- [UK National Cyber Security Centre blog](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) — 2026-12-01; Tier 1; assessment; opened directly
+- [About Amazon](https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research) — 2026-12-01; Tier 1; announcement / budget (commitment); opened directly
+- [TNW](https://thenextweb.com/news/amazon-lila-sciences-100m-ai-labs-materials) — 2026-12-02; Tier 2; timestamp / independent report; opened directly
+- [About Amazon](https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research) — 2026-12-01; Tier 1; programme scope; opened directly
+- [About Amazon](https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research) — 2026-12-01; Tier 1; mechanism; opened directly
+- [TNW](https://thenextweb.com/news/amazon-lila-sciences-100m-ai-labs-materials) — 2026-12-02; Tier 2; background (company); opened directly
+- [Reuters (Krystal Hu), via Yahoo Finance](https://finance.yahoo.com/news/exclusive-ai-lab-lila-sciences-101645837.html) — 2025-10-14; Tier 2; background (company funding); opened directly
+- [Lila Sciences news page](https://www.lila.ai/news) — 2025-10-10; Tier 1; background (company funding); opened directly
+- [About Amazon](https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research) — 2026-12-01; Tier 1; quote; opened directly
+- [About Amazon](https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research) — 2026-12-01; Tier 1; quote / success criterion; opened directly
+- [About Amazon](https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research) — 2026-12-01; Tier 1; target; opened directly
 
 ### Certification
 
 RECORDING APPROVAL REPORT
 
-- Topic: The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use
-- Script version: v1 (written to V9.1; opening shortened to a 4-word first clause; 'in consultation with' NCSC per AISI)
+- Topic: Amazon Discovery Labs: up to $100 million for robot labs where AI chooses the next experiment
+- Script version: v1 (written to V9.1; no discoveries claimed; funding figures attributed to TNW)
 - Research completed: yes — `01_RESEARCH/doc_2.md`
-- Primary sources verified (opened): 20 (D1, D2, D3, D4, D5, D6, D7, D8, Z1, Z10, Z12, Z2, Z3, Z4, Z5, Z6, Z6b, Z6c, Z8, Z9)
-- Independent verification status: 1 independent Tier-2 source(s) opened (Z7). The Register (Tier 2) reported the result with caveats; NCSC is a government partner, not an independent checker.
+- Primary sources verified (opened): 7 (adl-1, adl-11, adl-3, adl-4, adl-5, adl-7, adl-8)
+- Independent verification status: 3 independent Tier-2 source(s) opened (adl-10, adl-2, adl-6). TNW (Tier 2) independently reported the programme and cites a Reuters interview; no independent lab results exist yet.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 650
-- Expanded spoken word count: 672
+- Written word count: 642
+- Expanded spoken word count: 661
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 21.1 s (1 cued pauses, 58 sentence breaks)
-- Estimated recording duration: about 319.8 s (range 299.2-343.7 s; estimate, not measured)
+- Estimated pause duration: 19.0 s (1 cued pauses, 53 sentence breaks)
+- Estimated recording duration: about 312.8 s (range 292.5-336.3 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Simulated network, smaller and simpler than a real company; safeguards disabled; no active defenders; A misconfiguration gave extra initial internal access (no credentials); No independent re-run; The Register reported AISI's result; NCSC's enterprise-network risk is an assessment, not a measured outcome; Disclosure: written with Claude (Anthropic); the script names Anthropic's Claude Mythos Preview, sourced to AISI's own April report
+- Outstanding factual limitations: No discoveries yet; up to $100 million is a commitment ceiling, not spend; No throughput numbers published; Lila's funding, valuation and founding details come from TNW (Tier 2), not Lila's filings; Andy Perkins' reported statement that discoveries will belong to Amazon was dropped from the script: the Reuters original could not be opened (TNW and a Tier-3 site only); The context about how discovery is usually done is general background, not from today's sources
 - Final status: **APPROVED FOR RECORDING**
 
 ---

@@ -20,8 +20,8 @@
  },
  "cover_text": "Bitcoin miners' real asset? Power.",
  "rate_wpm": 140,
- "clean": "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years. Why a bitcoin miner? Because frontier labs need power now, and a new grid connection could take far longer. This site has about 200 megawatts already wired to the grid, the company says. Mining machines can be moved. That grid connection can't. The miners' real asset was never the coins themselves. It was the plug.",
- "annotated": "[Surprised] A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. [Authoritative] Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years. [Curious] Why a bitcoin miner? [Investigative] Because frontier labs need power now, and a new grid connection could take far longer. [Emphasize] This site has about 200 megawatts already wired to the grid, the company says. [Confident] Mining machines can be moved. [Brief pause] That grid connection can't. [Subtle smile] The miners' real asset was never the coins themselves. [Hold eye contact] It was the plug.",
+ "clean": "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years. Why a bitcoin miner? Because a frontier lab would rather plug in soon than wait for new power later. This site has about 200 megawatts already wired to the grid, the company says. Chips can be shipped. A live grid connection can't. For a company like Hut 8, the real asset isn't the coins. It's the plug.",
+ "annotated": "[Surprised] A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. [Authoritative] Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years. [Curious] Why a bitcoin miner? [Investigative] Because a frontier lab would rather plug in soon than wait for new power later. [Emphasize] This site has about 200 megawatts already wired to the grid, the company says. [Confident] Chips can be shipped. [Brief pause] A live grid connection can't. [Subtle smile] For a company like Hut 8, the real asset isn't the coins. [Hold eye contact] It's the plug.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -359,15 +359,15 @@
   },
   "8": {
    "passages": [
-    "Because frontier labs need power now, and a new grid connection could take far longer."
+    "Because a frontier lab would rather plug in soon than wait for new power later."
    ],
    "why": "The challenge for AI labs: new grid connections take time they do not want to wait.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "Because frontier labs need power now, and a new grid connection could take far longer.",
-    "That grid connection can't."
+    "Because a frontier lab would rather plug in soon than wait for new power later.",
+    "A live grid connection can't."
    ],
    "why": "Stakes: power that is connected now versus power that may come years later.",
    "result": "PASS"
@@ -375,16 +375,16 @@
   "10": {
    "passages": [
     "This site has about 200 megawatts already wired to the grid, the company says.",
-    "Mining machines can be moved.",
-    "That grid connection can't."
+    "Chips can be shipped.",
+    "A live grid connection can't."
    ],
    "why": "Mechanism: the site's value is its existing grid connection, which cannot be moved like machines.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "The miners' real asset was never the coins themselves.",
-    "It was the plug."
+    "For a company like Hut 8, the real asset isn't the coins.",
+    "It's the plug."
    ],
    "why": "Revelation: the miner's real asset was the connection to the grid, not the coins.",
    "result": "PASS"
@@ -399,22 +399,22 @@
   },
   "13": {
    "passages": [
-    "Because frontier labs need power now, and a new grid connection could take far longer."
+    "Because a frontier lab would rather plug in soon than wait for new power later."
    ],
    "why": "Forward-looking line framed as a need and a constraint, not a forecast of returns.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "The miners' real asset was never the coins themselves.",
-    "It was the plug."
+    "For a company like Hut 8, the real asset isn't the coins.",
+    "It's the plug."
    ],
    "why": "Payoff answers 'why a bitcoin miner': it owned the plug.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "It was the plug."
+    "It's the plug."
    ],
    "why": "Earned follow: a memorable lens for every AI infrastructure story.",
    "result": "PASS"
@@ -422,19 +422,19 @@
  },
  "gates": {
   "1": {
-   "evidence": "Financial coverage leads with the dollar figure; this angle explains why a miner wins it, ending on \"It was the plug.\"",
+   "evidence": "Financial coverage leads with the dollar figure; this angle explains why a miner wins it, ending on \"It's the plug.\"",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The surprise is renewed by \"Why a bitcoin miner?\" and by the contrast \"Mining machines can be moved.\" \"That grid connection can't.\"",
+   "evidence": "The surprise is renewed by \"Why a bitcoin miner?\" and by the contrast \"Chips can be shipped.\" \"A live grid connection can't.\"",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The signed terms and site capacity come first; the interpretation \"The miners' real asset was never the coins themselves.\" follows them.",
+   "evidence": "The signed terms and site capacity come first; the interpretation \"For a company like Hut 8, the real asset isn't the coins.\" follows them.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook sets up a mystery (why a miner?) and \"The miners' real asset was never the coins themselves.\" \"It was the plug.\" resolves it directly.",
+   "evidence": "The hook sets up a mystery (why a miner?) and \"For a company like Hut 8, the real asset isn't the coins.\" \"It's the plug.\" resolves it directly.",
    "result": "PASS"
   },
   "5": {
@@ -498,8 +498,8 @@
   ],
   "pauses": [
    "after 'Why a bitcoin miner?'",
-   "before 'That grid connection can't.'",
-   "before 'It was the plug.'"
+   "before 'A live grid connection can't.'",
+   "before 'It's the plug.'"
   ],
   "closing_expression": "Small knowing smile.",
   "closing_delivery": "Short, landed, no rush."
@@ -515,7 +515,7 @@
  "limitations": [
   "Figures are Hut 8's; The Block (Tier 2) independently reported them but did not see the contract",
   "The tenant is unnamed; contract terms cannot be independently checked",
-  "The point that grid connections take time is general context, not a figure from today's sources",
+  "Sentence four is the creator's reading of why a lab would choose an energised site, not a sourced fact; the release does not describe the site's past use",
   "Contract value is spread over 18 years and includes a rent escalator"
  ],
  "independence_note": "The Block (Tier 2) independently reported the lease terms; the SEC exhibit confirms the filing. The tenant is unnamed, so the terms cannot be checked against the customer.",

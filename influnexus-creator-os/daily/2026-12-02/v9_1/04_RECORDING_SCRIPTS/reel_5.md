@@ -1,105 +1,106 @@
-# REEL 5: Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
+# REEL 5: Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days
 
 - **Reel number:** 5
-- **Topic:** Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
-- **Event / publication date:** 2026-12-01 (About Amazon, 17:45 UTC)
-- **Series:** The Global Technology Race
-- **Cover text:** Amazon's AI chip skipped HBM
-- **Winning hook:** "Amazon's new AI chip skips the usual memory."
-- **Exact expanded spoken word count:** 92 (written: 88)
+- **Topic:** Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days
+- **Event / publication date:** 2026-12-01 (NVIDIA GTC Washington, D.C.)
+- **Series:** The Next Engineering Challenge
+- **Cover text:** An AI data centre in a box?
+- **Winning hook:** "An AI data centre module, shipped in a container, running in two weeks?"
+- **Exact expanded spoken word count:** 93 (written: 87)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.4 s
-- **Estimated recording duration:** about 41.8 s (38.0-41.8 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 42.3 s (38.4-42.3 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
 ```
-Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. The point is speed, the kind you feel when a chatbot answers. Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. That's nearly five times Ergo's normal speed. But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. So Amazon may have the faster chip. The better model is a separate race.
+An AI data centre module, shipped in a container, running in two weeks? That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. Each arrives with Nvidia's computers installed and tested. Why bother? Nvidia says that means customers start earning from it sooner. It claims as little as fourteen days, but only at a site already prepared with power and cooling. The first ones are expected in early 2027. Until a customer confirms it, fourteen days is a target, not a result.
 ```
 
 ## Performance-annotated script
 
-[Curious] Amazon's new AI chip skips the usual memory. [Investigative] Called Trainium3SR, it uses fast on-chip memory instead. [Warm] The point is speed, the kind you feel when a chatbot answers. [Increase energy] Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. [Emphasize] That's nearly five times Ergo's normal speed. [Serious] But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. [Confident] So Amazon may have the faster chip. [Subtle smile] [Hold eye contact] The better model is a separate race.
+[Curious] An AI data centre module, shipped in a container, running in two weeks? [Authoritative] That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston. [Increase energy] Each arrives with Nvidia's computers installed and tested. [Subtle smile] Why bother? [Confident] Nvidia says that means customers start earning from it sooner. [Investigative] It claims as little as fourteen days, but only at a site already prepared with power and cooling. [Serious] The first ones are expected in early 2027. [Hold eye contact] Until a customer confirms it, fourteen days is a target, not a result.
 
 ## Vocal and facial performance
 
-- **Opening facial expression:** Raised eyebrow, slight tilt: 'wait, without HBM?'
-- **Opening vocal energy:** Medium, inquisitive.
-- **Emotional progression:** Curiosity → investigation of the trick → energy on the speed → emphasis on the 55 billion → sober caveats → confident conditional close.
-- **Words to emphasise:** without HBM, SRAM, 2,200, five times, 55 billion, Amazon's figures, independent
-- **Strategic pauses:** before 'The caveats:'; after 'limited preview'
+- **Opening facial expression:** Skeptical half-smile, eyebrows up on the question.
+- **Opening vocal energy:** Medium, curious.
+- **Emotional progression:** Curiosity → authority on who builds it → energy on factory testing → playful 'Why bother?' → investigative on the condition → level close.
+- **Words to emphasise:** two weeks, Foxconn, installed and tested, fourteen days, prepared site, target
+- **Strategic pauses:** after the opening question; after 'Why bother?'; before the last line
 - **Speaking pace:** About 140 words a minute: unhurried, conversational, slightly faster through the mechanism.
 - **Eye contact:** Lens throughout; glance down only on the number, then straight back to the lens.
-- **Closing expression:** Neutral and direct, slight nod.
-- **Closing vocal delivery:** Even, matter-of-fact, no hype.
+- **Closing expression:** Neutral, direct.
+- **Closing vocal delivery:** Measured; a verdict, not a dismissal.
 
 ### Instagram caption
 
-Amazon unveiled Trainium3SR, an AI chip that uses fast on-chip SRAM instead of HBM memory. Paired with Trainium3, Amazon says its open model Ergo hits 2,200 tokens a second. Those are Amazon's figures, the chip is in limited preview, and an independent index ranks Kimi higher.
+Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Crews still connect power and cooling. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
 
 ### LinkedIn caption
 
-Amazon released Ergo on 1 Dec, an open-weights mixture-of-experts model with 1.1 trillion parameters and 55 billion active per token, and unveiled Trainium3SR, an SRAM-based decode accelerator that skips HBM. Amazon reports 2,200 output tokens per second on Trainium3SR, nearly five times standard speed; the chip is in limited preview with pricing to come. Artificial Analysis, per The Register, scores Ergo below Moonshot's Kimi K3.1 Pro. The design trend to watch: splitting prefill and decode across different memory architectures.
+At GTC Washington, D.C. on 1 Dec, NVIDIA said Foxconn in Houston will be first to manufacture containers built on its DSX POD reference design, arriving with Vera Rubin-based infrastructure integrated and tested and deployable 'in as little as 14 days' at a prepared site. Availability is expected in early 2027. The condition is the story: site power, cooling and networking still have to be in place. Factory integration can shift a lot of risk off the construction site; the first customer deployment will show how much.
 
 ### Hashtags
 
-#AIchips #OpenSourceAI #AWS #Semiconductors
+#Nvidia #Foxconn #DataCenters #AIinfrastructure
 
 ### Verified source references
 
-- [The Register](https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830) — 2026-12-01; Tier 2; independent reporting; opened directly
-- [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; company-reported benchmark / preview; opened directly
-- [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; new announcement; opened directly
-- [Wired](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/) — 2026-12-01; Tier 2; independent reporting of company claims; opened directly
-- [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; company statement; opened directly
-- [The Register](https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855) — 2026-12-02; Tier 2; independent third-party measurement (secondary); opened directly
+- [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) — 2026-12-01; Tier 1; announcement; opened directly
+- [Data Phoenix](https://dataphoenix.info/news/nvidia-foxconn-modular-ai-data-centers-houston) — 2026-12-01; Tier 2; limitation; opened directly
+- [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) — 2026-12-01; Tier 1; mechanism; opened directly
+- [Analytics India Magazine](https://analyticsindiamag.com/ai-news/nvidia-unveils-nemotron-4-vera-rubin-ramps-to-1000-racks-a-month) — 2026-12-02; Tier 2; company claim (secondhand); opened directly
+- [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) — 2026-12-01; Tier 1; target; opened directly
+- [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) — 2026-12-01; Tier 1; performance claim; opened directly
+- [NVIDIA DSX POD product page](https://www.nvidia.com/en-us/data-center/products/dsx/pod/) — 2026-12-01; Tier 1; design; opened directly
 
 ## 15-rule compliance and six-gate audit
 
 | # | Rule | Supporting passage | Why it satisfies the rule | Result |
 |---|---|---|---|---|
-| 1 | Pattern interruption | "Amazon's new AI chip skips the usual memory." | Opens on a surprising omission: an AI chip without the memory most AI chips use. | PASS |
-| 2 | Bold, defensible claim | "Amazon's new AI chip skips the usual memory." | Bold but defensible: The Register describes Trainium3SR as a decode chip that uses no HBM. | PASS |
-| 3 | Authority | "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second." | Authority: the speed is explicitly attributed to Amazon ('Amazon says'). | PASS |
-| 4 | Numerical specificity | "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second." / "That's nearly five times Ergo's normal speed." | Specific sourced numbers: 2,200 tokens a second, nearly five times normal speed. | PASS |
-| 5 | Curiosity gap | "Amazon's new AI chip skips the usual memory." | Why skip the usual memory? Sentence three answers: speed you can feel. | PASS |
-| 6 | Real protagonist | "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second." | The protagonist is Amazon, pairing its chip with its own open model, Ergo. | PASS |
-| 7 | Extraordinary ambition | "Called Trainium3SR, it uses fast on-chip memory instead." | The ambition: replace the industry's standard memory with faster on-chip memory. | PASS |
-| 8 | Difficult engineering challenge | "Called Trainium3SR, it uses fast on-chip memory instead." / "The point is speed, the kind you feel when a chatbot answers." | The difficulty: making a model answer fast enough that users feel it. | PASS |
-| 9 | Conflict and stakes | "But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi." | Conflict and stakes: company figures, a limited preview and a rival ranked higher by an index. | PASS |
-| 10 | Technical mechanism | "Called Trainium3SR, it uses fast on-chip memory instead." | Mechanism: fast on-chip memory instead of external HBM speeds up generating each token. | PASS |
-| 11 | Unexpected revelation | "That's nearly five times Ergo's normal speed." | Revelation: nearly five times Ergo's normal speed, by Amazon's numbers. | PASS |
-| 12 | Verified achievement | "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second." | Verified: Ergo's release and Amazon's published figures, reported by Wired and The Register. | PASS |
-| 13 | Evidence-based future milestone | "So Amazon may have the faster chip." | Conditional future: Amazon 'may' have the faster chip; nothing is promised. | PASS |
-| 14 | Satisfying payoff | "So Amazon may have the faster chip." / "The better model is a separate race." | Payoff: fast chip and good model are two different races, which reframes the speed claim. | PASS |
-| 15 | Earned follower conversion | "The better model is a separate race." | Earned follow: a race framing the creator's series keeps tracking, earned by the caveats. | PASS |
+| 1 | Pattern interruption | "An AI data centre module, shipped in a container, running in two weeks?" | Opens on a data centre that ships in a box, posed as a question rather than a press line. | PASS |
+| 2 | Bold, defensible claim | "An AI data centre module, shipped in a container, running in two weeks?" / "It claims as little as fourteen days, but only at a site already prepared with power and cooling." | Bold claim, then fenced: 'It claims fourteen days, but only at a prepared site'. | PASS |
+| 3 | Authority | "That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston." | Authority: Nvidia's own pitch and Foxconn as the named manufacturer. | PASS |
+| 4 | Numerical specificity | "It claims as little as fourteen days, but only at a site already prepared with power and cooling." / "The first ones are expected in early 2027." | Specific figures: fourteen days and early 2027, both from Nvidia. | PASS |
+| 5 | Curiosity gap | "An AI data centre module, shipped in a container, running in two weeks?" / "Why bother?" | Will it really run in two weeks, and why bother? Both are answered in the script. | PASS |
+| 6 | Real protagonist | "That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston." | Protagonists: Nvidia and Foxconn, with the Houston factory as the place. | PASS |
+| 7 | Extraordinary ambition | "Nvidia says that means customers start earning from it sooner." | The ambition: bring computing online sooner so it earns money sooner. | PASS |
+| 8 | Difficult engineering challenge | "It claims as little as fourteen days, but only at a site already prepared with power and cooling." | The challenge: power and cooling still have to be connected on site. | PASS |
+| 9 | Conflict and stakes | "Nvidia says that means customers start earning from it sooner." / "It claims as little as fourteen days, but only at a site already prepared with power and cooling." | Stakes: speed is money, but the claim depends on a prepared site. | PASS |
+| 10 | Technical mechanism | "Each arrives with Nvidia's computers installed and tested." | Mechanism: computers installed and tested in the factory before shipping. | PASS |
+| 11 | Unexpected revelation | "It claims as little as fourteen days, but only at a site already prepared with power and cooling." | Revelation: 'fourteen days' only applies at a prepared site, with crews still at work. | PASS |
+| 12 | Verified achievement | "That's Nvidia's pitch for DSX POD, and Foxconn will build the first ones in Houston." / "Each arrives with Nvidia's computers installed and tested." | Verified announcement: Foxconn will build the first units; units arrive integrated and tested. | PASS |
+| 13 | Evidence-based future milestone | "The first ones are expected in early 2027." | Future milestone stated as an expectation: the first units in early 2027. | PASS |
+| 14 | Satisfying payoff | "Until a customer confirms it, fourteen days is a target, not a result." | Payoff answers the opening question: fourteen days is a target until a customer confirms it. | PASS |
+| 15 | Earned follower conversion | "Until a customer confirms it, fourteen days is a target, not a result." | Earned follow: viewers learn to treat a vendor speed claim as a target until proven. | PASS |
 
 | Gate | Supporting evidence | Result |
 |---|---|---|
-| 1. Originality | Coverage repeats Amazon's speed claim; this angle separates chip speed from model quality, "The better model is a separate race." | PASS |
-| 2. Curiosity continuity | The no-memory hook becomes a reason, "The point is speed, the kind you feel when a chatbot answers.", then a number, "That's nearly five times Ergo's normal speed." | PASS |
-| 3. Proof before prediction | Amazon's figures and the caveats come first; the judgement "So Amazon may have the faster chip." is hedged and last. | PASS |
-| 4. Hook and payoff alignment | The hook asks why skip memory; the ending "So Amazon may have the faster chip." "The better model is a separate race." says what that buys and what it doesn't. | PASS |
-| 5. Audience loyalty | Viewers get a two-race lens on every AI launch, chip versus model, which the Global Technology Race series returns to. | PASS |
-| 6. Professional spoken storytelling | Eight spoken sentences, tokens framed by 'when a chatbot answers', numbers attributed, a short colloquial close, no anchor tone. | PASS |
+| 1. Originality | Coverage repeated the 14-day line; this angle reads the condition behind it and ends on "Until a customer confirms it, fourteen days is a target, not a result." | PASS |
+| 2. Curiosity continuity | The opening question is renewed by the spoken Why bother, and then by the condition "It claims as little as fourteen days, but only at a site already prepared with power and cooling." | PASS |
+| 3. Proof before prediction | The announced facts "Each arrives with Nvidia's computers installed and tested." come before the expectation "The first ones are expected in early 2027." | PASS |
+| 4. Hook and payoff alignment | The hook asks whether two weeks is real; "Until a customer confirms it, fourteen days is a target, not a result." gives the honest answer. | PASS |
+| 5. Audience loyalty | The script models a habit viewers can reuse: separate a vendor's best-case number from a measured deployment. | PASS |
+| 6. Professional spoken storytelling | Natural rhythm with a two-word question, attributed claims, no jargon beyond the product name and no generic call to action. | PASS |
 
 RECORDING APPROVAL REPORT
 
-- Topic: Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
-- Script version: v1 (written to V9.1; speeds attributed to Amazon; independent index included)
+- Topic: Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days
+- Script version: v1 (written to V9.1; '14 days' attributed to Nvidia as a claim at a prepared site)
 - Research completed: yes — `01_RESEARCH/reel_5.md`
-- Primary sources verified (opened): 3 (R1, R11, R3)
-- Independent verification status: 3 independent Tier-2 source(s) opened (R6, R7, R9). Wired and The Register (Tier 2) reported the launch; The Register cites the Artificial Analysis index, which ranks Kimi higher.
+- Primary sources verified (opened): 5 (dsx-1, dsx-2, dsx-3, dsx-4, dsx-5)
+- Independent verification status: 2 independent Tier-2 source(s) opened (dsx-7, dsx-8). Data Phoenix and Analytics India Magazine reported the announcement; both relay NVIDIA and add no independent test.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 88
-- Expanded spoken word count: 92
+- Written word count: 87
+- Expanded spoken word count: 93
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
-- Estimated recording duration: about 41.8 s (range 38.0-41.8 s; estimate, not measured)
+- Estimated recording duration: about 42.3 s (range 38.4-42.3 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Speeds and benchmarks are Amazon's own figures; Turbo mode (Trainium3SR) is in limited preview; pricing not announced; 'Five times' uses Amazon's own baseline; Artificial Analysis measured a lower standard speed than Amazon states; The independent index result comes via The Register, not opened directly at Artificial Analysis; This is a model launch; ranked fifth for that reason
+- Outstanding factual limitations: 'As little as 14 days' is NVIDIA's claim at a prepared site; nothing has been delivered; Release shows the date but not the time; 17:00 UTC is an approximate in-window timestamp; Production volumes and the Houston start date were not announced; Same GTC event as the Kyber Galaxy story in the earlier 2 Dec package; a distinct product and angle
 - Final status: **APPROVED FOR RECORDING**
