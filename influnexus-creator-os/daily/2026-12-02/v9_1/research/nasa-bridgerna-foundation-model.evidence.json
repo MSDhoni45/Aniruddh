@@ -96,5 +96,19 @@
   "independent_verification": "n/a",
   "limitations": "Benchmarks unreviewed",
   "confidence": "HIGH"
+ },
+ {
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "tier": 1,
+  "confidence": "HIGH",
+  "id": "N8",
+  "claim": "NASA: BridgeRNA can help study spaceflight effects on astronauts and patient survival, and predict drug sensitivity across cancer types",
+  "source": "NASA Science",
+  "date": "2026-12-01",
+  "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+  "category": "intended use",
+  "exact_quote": "BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes, identify genes associated with different conditions, and predict drug sensitivity across different cancer types.",
+  "independent_verification": "none (NASA primary)",
+  "limitations": "Intended uses, not demonstrated outcomes"
  }
 ]

@@ -6,20 +6,20 @@
 - **Series:** The Future of Healthcare
 - **Cover text:** AI unmasked cancer cells. In a dish.
 - **Winning hook:** "An AI helped unmask cancer cells, in a lab dish."
-- **Exact expanded spoken word count:** 94 (written: 88)
+- **Exact expanded spoken word count:** 96 (written: 90)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.8 s
-- **Estimated recording duration:** about 43.1 s (39.2-43.1 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 43.9 s (40.0-43.9 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
 ```
-An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. But some tumour cells show too little of it. DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. In thyroid cancer cells, some did, and CAR T killed more of them. No patient has been treated, and animal tests come next. Not a cure, then. A shortcut to the right experiment. Next time AI "beats cancer", ask: dish, mouse or person?
+An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. But some tumour cells show too little of it. DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. In thyroid cancer cells, some did, and CAR T killed more of them. No animal or person has been treated, so it could still fail. Not a cure, then. A shortcut to the right experiment. Next time AI "beats cancer", ask: dish, mouse or person?
 ```
 
 ## Performance-annotated script
 
-[Curious] An AI helped unmask cancer cells, in a lab dish. [Authoritative] CAR T cells are immune cells built to hunt one tumour marker. [Serious] But some tumour cells show too little of it. [Increase energy] DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. [Emphasize] In thyroid cancer cells, some did, and CAR T killed more of them. [Serious] No patient has been treated, and animal tests come next. [Slow down] Not a cure, then. [Warm] A shortcut to the right experiment. [Subtle smile] [Hold eye contact] Next time AI "beats cancer", ask: dish, mouse or person?
+[Curious] An AI helped unmask cancer cells, in a lab dish. [Authoritative] CAR T cells are immune cells built to hunt one tumour marker. [Serious] But some tumour cells show too little of it. [Increase energy] DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. [Emphasize] In thyroid cancer cells, some did, and CAR T killed more of them. [Serious] No animal or person has been treated, so it could still fail. [Slow down] Not a cure, then. [Warm] A shortcut to the right experiment. [Subtle smile] [Hold eye contact] Next time AI "beats cancer", ask: dish, mouse or person?
 
 ## Vocal and facial performance
 
@@ -67,19 +67,19 @@ Google DeepMind released CellGemma on 1 Dec, an open model trained on more than 
 | 6 | Real protagonist | "DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it." | The protagonist is DeepMind's CellGemma, a named actor whose search drives the story. | PASS |
 | 7 | Extraordinary ambition | "DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it." | The ambition is to search a huge space of drugs virtually before any real cell is touched. | PASS |
 | 8 | Difficult engineering challenge | "CAR T cells are immune cells built to hunt one tumour marker." / "But some tumour cells show too little of it." | The difficulty: CAR T cells hunt one marker, and some tumour cells show too little of it to be caught. | PASS |
-| 9 | Conflict and stakes | "But some tumour cells show too little of it." / "No patient has been treated, and animal tests come next." | Stakes: cells that hide escape the therapy, and nothing has reached patients yet. | PASS |
+| 9 | Conflict and stakes | "But some tumour cells show too little of it." / "No animal or person has been treated, so it could still fail." | Stakes: cells that hide escape the therapy, and nothing has reached patients yet. | PASS |
 | 10 | Technical mechanism | "DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it." | Mechanism: simulate experiments, then pick drugs predicted to raise the marker on tumour cells. | PASS |
 | 11 | Unexpected revelation | "In thyroid cancer cells, some did, and CAR T killed more of them." | Revelation: some of the picked drugs made thyroid cancer cells killable by CAR T cells. | PASS |
 | 12 | Verified achievement | "In thyroid cancer cells, some did, and CAR T killed more of them." | Verified result in the technical report: the marker rose and CAR T killing increased in some lines. | PASS |
-| 13 | Evidence-based future milestone | "No patient has been treated, and animal tests come next." | Next milestone stated plainly: animal tests come next; no date or outcome is promised. | PASS |
+| 13 | Evidence-based future milestone | "No animal or person has been treated, so it could still fail." | Next milestone stated plainly: animal tests come next; no date or outcome is promised. | PASS |
 | 14 | Satisfying payoff | "Not a cure, then." / "A shortcut to the right experiment." | Payoff resolves 'unmask': not a cure, a shortcut to the right experiment. | PASS |
 | 15 | Earned follower conversion | "Next time AI "beats cancer", ask: dish, mouse or person?" | Earned follow: the viewer leaves with a three-word test for every AI-cancer headline, the creator's lens. | PASS |
 
 | Gate | Supporting evidence | Result |
 |---|---|---|
 | 1. Originality | Launch coverage says 'AI model released'; this angle follows one lab result end to end and lands on "A shortcut to the right experiment." | PASS |
-| 2. Curiosity continuity | The unmasking image is renewed by the problem "But some tumour cells show too little of it." and then by the stage warning "No patient has been treated, and animal tests come next." | PASS |
-| 3. Proof before prediction | The lab result "In thyroid cancer cells, some did, and CAR T killed more of them." comes before the next step "No patient has been treated, and animal tests come next.", so proof precedes prediction. | PASS |
+| 2. Curiosity continuity | The unmasking image is renewed by the problem "But some tumour cells show too little of it." and then by the stage warning "No animal or person has been treated, so it could still fail." | PASS |
+| 3. Proof before prediction | The lab result "In thyroid cancer cells, some did, and CAR T killed more of them." comes before the next step "No animal or person has been treated, so it could still fail.", so proof precedes prediction. | PASS |
 | 4. Hook and payoff alignment | The hook promises an unmasking in a lab dish; "Not a cure, then." "A shortcut to the right experiment." tells viewers exactly what the AI achieved. | PASS |
 | 5. Audience loyalty | The close "Next time AI "beats cancer", ask: dish, mouse or person?" hands viewers a reusable test for health headlines, which is the creator's distinctive value. | PASS |
 | 6. Professional spoken storytelling | Nine spoken sentences of varied length, fragments where a person would use them, no anchor phrases, CAR T explained the moment it appears. | PASS |
@@ -95,11 +95,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 88
-- Expanded spoken word count: 94
+- Written word count: 90
+- Expanded spoken word count: 96
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 43.1 s (range 39.2-43.1 s; estimate, not measured)
+- Estimated recording duration: about 43.9 s (range 40.0-43.9 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Laboratory research only: thyroid cancer cell lines in vitro; only some picked compounds raised the marker, and extra killing showed in some lines only; Technical report, not peer reviewed; benchmarks chosen by the authors; The only Tier-2 pickup (The Deep View) relays Google; no independent replication; Exact blog publication time not printed; first external pickup 17:00 UTC 1 Dec

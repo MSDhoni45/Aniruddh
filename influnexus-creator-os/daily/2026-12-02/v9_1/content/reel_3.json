@@ -21,8 +21,8 @@
  },
  "cover_text": "Maths as an AI agent's babysitter",
  "rate_wpm": 140,
- "clean": "AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. So what stops one from blowing your budget? With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month. It turns that rule into formal logic and checks every action before it runs. AWS already uses this maths to check its own cloud. The weak spot is translating English into logic, so a person still checks it. If that's right, the agent can't sweet-talk its way past the rule.",
- "annotated": "[Subtle smile] AWS wants maths to babysit AI agents. [Serious] Agents are starting to spend money and change real systems. [Curious] So what stops one from blowing your budget? [Authoritative] With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month. [Investigative] It turns that rule into formal logic and checks every action before it runs. [Confident] AWS already uses this maths to check its own cloud. [Lower voice] The weak spot is translating English into logic, so a person still checks it. [Hold eye contact] If that's right, the agent can't sweet-talk its way past the rule.",
+ "clean": "AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. So what stops one from blowing your budget? AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month. It turns that rule into formal logic and checks every action before it runs. AWS already uses this maths on its own cloud. The weak spot is the translation, so a person still checks it. If the rule's right, the check sits outside the agent, beyond sweet talk.",
+ "annotated": "[Subtle smile] AWS wants maths to babysit AI agents. [Serious] Agents are starting to spend money and change real systems. [Curious] So what stops one from blowing your budget? [Authoritative] AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month. [Investigative] It turns that rule into formal logic and checks every action before it runs. [Confident] AWS already uses this maths on its own cloud. [Lower voice] The weak spot is the translation, so a person still checks it. [Hold eye contact] If the rule's right, the check sits outside the agent, beyond sweet talk.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -322,15 +322,15 @@
   },
   "3": {
    "passages": [
-    "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month.",
-    "AWS already uses this maths to check its own cloud."
+    "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month.",
+    "AWS already uses this maths on its own cloud."
    ],
    "why": "Authority: AWS is named, and its use of this maths on its own cloud is stated.",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month."
+    "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month."
    ],
    "why": "A concrete number in the example rule: never spend over $1,000 a month.",
    "result": "PASS"
@@ -344,7 +344,7 @@
   },
   "6": {
    "passages": [
-    "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month."
+    "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month."
    ],
    "why": "AWS's new Greenlight is the named protagonist acting on the problem.",
    "result": "PASS"
@@ -380,36 +380,36 @@
   },
   "11": {
    "passages": [
-    "AWS already uses this maths to check its own cloud."
+    "AWS already uses this maths on its own cloud."
    ],
    "why": "Revelation: this is not new maths; AWS already relies on it to check its own cloud.",
    "result": "PASS"
   },
   "12": {
    "passages": [
-    "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month."
+    "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month."
    ],
    "why": "Verified achievement: Greenlight is now in preview, confirmed by AWS and independent reports.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "If that's right, the agent can't sweet-talk its way past the rule."
+    "If the rule's right, the check sits outside the agent, beyond sweet talk."
    ],
    "why": "Conditional future: 'if that's right', the agent cannot talk its way past the rule.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "If that's right, the agent can't sweet-talk its way past the rule."
+    "If the rule's right, the check sits outside the agent, beyond sweet talk."
    ],
    "why": "Payoff: the babysitter works only if the translation is right, resolving the opening image.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "The weak spot is translating English into logic, so a person still checks it.",
-    "If that's right, the agent can't sweet-talk its way past the rule."
+    "The weak spot is the translation, so a person still checks it.",
+    "If the rule's right, the check sits outside the agent, beyond sweet talk."
    ],
    "why": "Earned follow: viewers learn where any AI guardrail can fail, the translation, a lens they can reuse.",
    "result": "PASS"
@@ -417,19 +417,19 @@
  },
  "gates": {
   "1": {
-   "evidence": "Launch coverage lists features; this angle centres the weak spot, \"The weak spot is translating English into logic, so a person still checks it.\"",
+   "evidence": "Launch coverage lists features; this angle centres the weak spot, \"The weak spot is the translation, so a person still checks it.\"",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The babysitter image becomes a question, \"So what stops one from blowing your budget?\", then a surprise, \"AWS already uses this maths to check its own cloud.\"",
+   "evidence": "The babysitter image becomes a question, \"So what stops one from blowing your budget?\", then a surprise, \"AWS already uses this maths on its own cloud.\"",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The verified preview and mechanism come first; the prediction \"If that's right, the agent can't sweet-talk its way past the rule.\" is conditional and last.",
+   "evidence": "The verified preview and mechanism come first; the prediction \"If the rule's right, the check sits outside the agent, beyond sweet talk.\" is conditional and last.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook promises maths babysitting agents; \"If that's right, the agent can't sweet-talk its way past the rule.\" states exactly when that promise holds.",
+   "evidence": "The hook promises maths babysitting agents; \"If the rule's right, the check sits outside the agent, beyond sweet talk.\" states exactly when that promise holds.",
    "result": "PASS"
   },
   "5": {
@@ -453,7 +453,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month.",
+   "script_text": "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month.",
    "evidence": [
     "G1",
     "G6b",
@@ -472,7 +472,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "AWS already uses this maths to check its own cloud.",
+   "script_text": "AWS already uses this maths on its own cloud.",
    "evidence": [
     "G9",
     "G8"
@@ -481,7 +481,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "The weak spot is translating English into logic, so a person still checks it.",
+   "script_text": "The weak spot is the translation, so a person still checks it.",
    "evidence": [
     "G3",
     "G7"

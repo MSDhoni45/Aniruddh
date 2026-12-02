@@ -20,8 +20,8 @@
  },
  "cover_text": "AI unmasked cancer cells. In a dish.",
  "rate_wpm": 140,
- "clean": "An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. But some tumour cells show too little of it. DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. In thyroid cancer cells, some did, and CAR T killed more of them. No patient has been treated, and animal tests come next. Not a cure, then. A shortcut to the right experiment. Next time AI \"beats cancer\", ask: dish, mouse or person?",
- "annotated": "[Curious] An AI helped unmask cancer cells, in a lab dish. [Authoritative] CAR T cells are immune cells built to hunt one tumour marker. [Serious] But some tumour cells show too little of it. [Increase energy] DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. [Emphasize] In thyroid cancer cells, some did, and CAR T killed more of them. [Serious] No patient has been treated, and animal tests come next. [Slow down] Not a cure, then. [Warm] A shortcut to the right experiment. [Subtle smile] [Hold eye contact] Next time AI \"beats cancer\", ask: dish, mouse or person?",
+ "clean": "An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. But some tumour cells show too little of it. DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. In thyroid cancer cells, some did, and CAR T killed more of them. No animal or person has been treated, so it could still fail. Not a cure, then. A shortcut to the right experiment. Next time AI \"beats cancer\", ask: dish, mouse or person?",
+ "annotated": "[Curious] An AI helped unmask cancer cells, in a lab dish. [Authoritative] CAR T cells are immune cells built to hunt one tumour marker. [Serious] But some tumour cells show too little of it. [Increase energy] DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. [Emphasize] In thyroid cancer cells, some did, and CAR T killed more of them. [Serious] No animal or person has been treated, so it could still fail. [Slow down] Not a cure, then. [Warm] A shortcut to the right experiment. [Subtle smile] [Hold eye contact] Next time AI \"beats cancer\", ask: dish, mouse or person?",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -366,7 +366,7 @@
   "9": {
    "passages": [
     "But some tumour cells show too little of it.",
-    "No patient has been treated, and animal tests come next."
+    "No animal or person has been treated, so it could still fail."
    ],
    "why": "Stakes: cells that hide escape the therapy, and nothing has reached patients yet.",
    "result": "PASS"
@@ -394,7 +394,7 @@
   },
   "13": {
    "passages": [
-    "No patient has been treated, and animal tests come next."
+    "No animal or person has been treated, so it could still fail."
    ],
    "why": "Next milestone stated plainly: animal tests come next; no date or outcome is promised.",
    "result": "PASS"
@@ -421,11 +421,11 @@
    "result": "PASS"
   },
   "2": {
-   "evidence": "The unmasking image is renewed by the problem \"But some tumour cells show too little of it.\" and then by the stage warning \"No patient has been treated, and animal tests come next.\"",
+   "evidence": "The unmasking image is renewed by the problem \"But some tumour cells show too little of it.\" and then by the stage warning \"No animal or person has been treated, so it could still fail.\"",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The lab result \"In thyroid cancer cells, some did, and CAR T killed more of them.\" comes before the next step \"No patient has been treated, and animal tests come next.\", so proof precedes prediction.",
+   "evidence": "The lab result \"In thyroid cancer cells, some did, and CAR T killed more of them.\" comes before the next step \"No animal or person has been treated, so it could still fail.\", so proof precedes prediction.",
    "result": "PASS"
   },
   "4": {
@@ -488,7 +488,7 @@
    "stage": "laboratory research"
   },
   {
-   "script_text": "No patient has been treated, and animal tests come next.",
+   "script_text": "No animal or person has been treated, so it could still fail.",
    "evidence": [
     "C5"
    ],

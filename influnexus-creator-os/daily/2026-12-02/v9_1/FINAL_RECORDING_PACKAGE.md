@@ -10,15 +10,15 @@ Scripts, vocal guidance, captions, titles, covers, thumbnails and recording cert
 - **Series:** The Future of Healthcare
 - **Cover text:** AI unmasked cancer cells. In a dish.
 - **Winning hook:** "An AI helped unmask cancer cells, in a lab dish."
-- **Exact expanded spoken word count:** 94 (written: 88)
+- **Exact expanded spoken word count:** 96 (written: 90)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.8 s
-- **Estimated recording duration:** about 43.1 s (39.2-43.1 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 43.9 s (40.0-43.9 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. But some tumour cells show too little of it. DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. In thyroid cancer cells, some did, and CAR T killed more of them. No patient has been treated, and animal tests come next. Not a cure, then. A shortcut to the right experiment. Next time AI "beats cancer", ask: dish, mouse or person?
+An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. But some tumour cells show too little of it. DeepMind's CellGemma ran over a million virtual experiments to find drugs that raise it. In thyroid cancer cells, some did, and CAR T killed more of them. No animal or person has been treated, so it could still fail. Not a cure, then. A shortcut to the right experiment. Next time AI "beats cancer", ask: dish, mouse or person?
 ```
 
 ### Vocal guidance
@@ -68,11 +68,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 88
-- Expanded spoken word count: 94
+- Written word count: 90
+- Expanded spoken word count: 96
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 43.1 s (range 39.2-43.1 s; estimate, not measured)
+- Estimated recording duration: about 43.9 s (range 40.0-43.9 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Laboratory research only: thyroid cancer cell lines in vitro; only some picked compounds raised the marker, and extra killing showed in some lines only; Technical report, not peer reviewed; benchmarks chosen by the authors; The only Tier-2 pickup (The Deep View) relays Google; no independent replication; Exact blog publication time not printed; first external pickup 17:00 UTC 1 Dec
@@ -88,15 +88,15 @@ RECORDING APPROVAL REPORT
 - **Series:** What Nobody Is Explaining
 - **Cover text:** Batteries got MORE expensive?
 - **Winning hook:** "Batteries just got more expensive, which almost never happens."
-- **Exact expanded spoken word count:** 92 (written: 85)
+- **Exact expanded spoken word count:** 96 (written: 87)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.8 s
-- **Estimated recording duration:** about 42.2 s (38.4-42.2 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 43.9 s (40.0-43.9 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. It's only the second rise since 2010. Why? Storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. BloombergNEF expects prices to fall again next year. If it's right, this is a speed bump, not a U-turn. Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.
+Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. It's only the second rise since 2010. Why? Storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. BloombergNEF expects prices to fall again next year. If it's right, this is a speed bump, not a U-turn. But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline.
 ```
 
 ### Vocal guidance
@@ -132,6 +132,8 @@ BloombergNEF's 2026 Battery Price Survey (1 Dec) reports that average pack price
 - [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; official statistic; opened directly
 - [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; survey data; opened directly
 - [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; forecast; opened directly
+- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; survey data; opened directly
+- [BloombergNEF press release](https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/) — 2026-12-01; Tier 1; survey data; opened directly
 
 ### Certification
 
@@ -140,17 +142,17 @@ RECORDING APPROVAL REPORT
 - Topic: BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
 - Script version: v1 (written to V9.1; 'BloombergNEF says' attribution on every figure)
 - Research completed: yes — `01_RESEARCH/reel_2.md`
-- Primary sources verified (opened): 6 (B1, B10, B2, B3, B6, B9)
+- Primary sources verified (opened): 8 (B1, B10, B2, B3, B4, B5, B6, B9)
 - Independent verification status: 1 independent Tier-2 source(s) opened (B7). InsideEVs (Tier 2) independently reported the survey with a BNEF interview; the figures themselves come from BNEF.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 85
-- Expanded spoken word count: 92
+- Written word count: 87
+- Expanded spoken word count: 96
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 42.2 s (range 38.4-42.2 s; estimate, not measured)
+- Estimated recording duration: about 43.9 s (range 40.0-43.9 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Figures are BNEF's survey averages (real terms); they are not retail or consumer prices; The 2027 decline is BNEF's forecast, not an outcome; Publication time inferred from the release date and the InsideEVs report (23:02 UTC)
@@ -166,15 +168,15 @@ RECORDING APPROVAL REPORT
 - **Series:** Beyond the AI Hype
 - **Cover text:** Maths as an AI agent's babysitter
 - **Winning hook:** "AWS wants maths to babysit AI agents."
-- **Exact expanded spoken word count:** 96 (written: 89)
+- **Exact expanded spoken word count:** 97 (written: 90)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.4 s
-- **Estimated recording duration:** about 43.5 s (39.6-43.5 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 44.0 s (39.9-44.0 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. So what stops one from blowing your budget? With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month. It turns that rule into formal logic and checks every action before it runs. AWS already uses this maths to check its own cloud. The weak spot is translating English into logic, so a person still checks it. If that's right, the agent can't sweet-talk its way past the rule.
+AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. So what stops one from blowing your budget? AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month. It turns that rule into formal logic and checks every action before it runs. AWS already uses this maths on its own cloud. The weak spot is the translation, so a person still checks it. If the rule's right, the check sits outside the agent, beyond sweet talk.
 ```
 
 ### Vocal guidance
@@ -225,11 +227,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 89
-- Expanded spoken word count: 96
+- Written word count: 90
+- Expanded spoken word count: 97
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
-- Estimated recording duration: about 43.5 s (range 39.6-43.5 s; estimate, not measured)
+- Estimated recording duration: about 44.0 s (range 39.9-44.0 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Preview service; no independent performance measurements published; The 'tens of milliseconds' overhead (AWS via IEEE Spectrum only) is not used in the script: a single outlet; Translation from English to logic can be wrong (André Platzer, KIT, via IEEE Spectrum)
@@ -245,15 +247,15 @@ RECORDING APPROVAL REPORT
 - **Series:** Science Fiction Becoming Reality
 - **Cover text:** NASA's AI learned biology from space
 - **Winning hook:** "NASA's new biology AI learned partly from space."
-- **Exact expanded spoken word count:** 96 (written: 94)
+- **Exact expanded spoken word count:** 92 (written: 90)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.1 s
-- **Estimated recording duration:** about 43.2 s (39.3-43.2 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 41.5 s (37.7-41.5 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-NASA's new biology AI learned partly from space. Its training data include experiments on how living cells change in spaceflight. It's called BridgeRNA, and the clever part is what it does with missing data. Hide 70% of the data, and NASA says its predictions still closely track real measurements. On cancer data, it beat one of two rival methods on 21 of 32 types, and both on 8. It's still a research tool, and the paper isn't out yet. If outside labs confirm it, data gathered in orbit could help cancer research on Earth.
+NASA's new biology AI learned partly from space. Its training data include experiments on how living cells change in spaceflight. It's called BridgeRNA, and the clever part is what it does with missing data. Hide 70% of the data, and NASA says its predictions still closely track real measurements. On cancer data, it beat both rival methods on only 8 of 32 types. It's still a research tool, and the paper isn't out yet. If outside labs confirm it, one open model could serve astronaut health and cancer research alike.
 ```
 
 ### Vocal guidance
@@ -289,6 +291,7 @@ NASA released BridgeRNA on 1 Dec, an open-source gene-expression foundation mode
 - [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; self-reported benchmark; opened directly
 - [Hugging Face model card (nasa-compbio)](https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model) — 2026-12-01; Tier 1; limitation / stage; opened directly
 - [Hugging Face model card (nasa-compbio)](https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model) — 2026-12-01; Tier 1; limitation; opened directly
+- [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; intended use; opened directly
 
 ### Certification
 
@@ -297,17 +300,17 @@ RECORDING APPROVAL REPORT
 - Topic: NASA's BridgeRNA: an open biology AI trained partly on space-biology data
 - Script version: v1 (written to V9.1; research-tool stage and unpublished paper stated)
 - Research completed: yes — `01_RESEARCH/reel_4.md`
-- Primary sources verified (opened): 7 (N1, N2, N3, N4, N5, N6, N7)
+- Primary sources verified (opened): 8 (N1, N2, N3, N4, N5, N6, N7, N8)
 - Independent verification status: 0 independent Tier-2 source(s) opened (none). No independent (Tier 2) report found; the NASA release and the model card are primary sources from the same team.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 94
-- Expanded spoken word count: 96
+- Written word count: 90
+- Expanded spoken word count: 92
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.1 s (0 cued pauses, 6 sentence breaks)
-- Estimated recording duration: about 43.2 s (range 39.3-43.2 s; estimate, not measured)
+- Estimated recording duration: about 41.5 s (range 37.7-41.5 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Laboratory research tool, not a clinical diagnostic (model card); Manuscript not yet published; results are NASA's own; 'Closely tracked' summarises a reported correlation of about 0.90; no independent replication; No Tier-2 independent report found in the window
@@ -323,15 +326,15 @@ RECORDING APPROVAL REPORT
 - **Series:** The Global Technology Race
 - **Cover text:** Amazon's AI chip skipped HBM
 - **Winning hook:** "Amazon's new AI chip skips the usual memory."
-- **Exact expanded spoken word count:** 92 (written: 88)
+- **Exact expanded spoken word count:** 94 (written: 90)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.4 s
-- **Estimated recording duration:** about 41.8 s (38.0-41.8 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 42.7 s (38.8-42.7 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. The point is speed, the kind you feel when a chatbot answers. Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. That's nearly five times Ergo's normal speed. But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. So Amazon may have the faster chip. The better model is a separate race.
+Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. The point is speed, the kind you feel when a chatbot answers. Amazon calls it turbo mode: paired with a Trainium3, it runs its model Ergo at 2,200 tokens a second. That's nearly five times Ergo's normal speed. But those are Amazon's numbers, turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. So if Amazon's numbers hold, Ergo will feel fast. The better model is a separate race.
 ```
 
 ### Vocal guidance
@@ -362,9 +365,9 @@ Amazon released Ergo on 1 Dec, an open-weights mixture-of-experts model with 1.1
 
 - [The Register](https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830) — 2026-12-01; Tier 2; independent reporting; opened directly
 - [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; company-reported benchmark / preview; opened directly
+- [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; company statement; opened directly
 - [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; new announcement; opened directly
 - [Wired](https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/) — 2026-12-01; Tier 2; independent reporting of company claims; opened directly
-- [About Amazon](https://www.aboutamazon.com/amazon-ergo) — 2026-12-01; Tier 1; company statement; opened directly
 - [The Register](https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855) — 2026-12-02; Tier 2; independent third-party measurement (secondary); opened directly
 
 ### Certification
@@ -380,11 +383,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 88
-- Expanded spoken word count: 92
+- Written word count: 90
+- Expanded spoken word count: 94
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
-- Estimated recording duration: about 41.8 s (range 38.0-41.8 s; estimate, not measured)
+- Estimated recording duration: about 42.7 s (range 38.8-42.7 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Speeds and benchmarks are Amazon's own figures; Turbo mode (Trainium3SR) is in limited preview; pricing not announced; 'Five times' uses Amazon's own baseline; Artificial Analysis measured a lower standard speed than Amazon states; The independent index result comes via The Register, not opened directly at Artificial Analysis; This is a model launch; ranked fifth for that reason
@@ -400,15 +403,15 @@ RECORDING APPROVAL REPORT
 - **Central narrative question:** Is space actually a better place for AI computers, or a very expensive detour?
 - **Winning opening hook:** "This week, NVIDIA unveiled a supercomputer designed to work in orbit, not on the ground."
 - **Event / period:** 2026-12-01 (NVIDIA GTC Washington, D.C.); background Jan-Nov 2026
-- **Exact expanded spoken word count:** 668 (written: 625)
+- **Exact expanded spoken word count:** 672 (written: 629)
 - **Speaking rate:** 135 wpm
 - **Estimated pause duration:** 20.6 s
-- **Estimated recording duration:** about 317.5 s (297.0-341.2 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 319.3 s (298.7-343.2 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-This week, NVIDIA unveiled a supercomputer designed to work in orbit, not on the ground. It's called Kyber Galaxy, and NVIDIA designed it with SpaceX to run inside satellites. So here is the real question. Is space actually a better place for AI computers, or a very expensive detour? Start with what was announced. Kyber Galaxy connects 72 of NVIDIA's Rubin GPUs and 36 Vera CPUs as one system. That's the same family of hardware now going into AI data centres on Earth. NVIDIA says the space version is about a third the size of its ground twin. NVIDIA's Ian Buck called it an engineering challenge: put a rack in a rocket and make it work in space. To fit inside a rocket, the engineers removed the rack's heavy cable cartridges and replaced them with a single circuit board. They used radiation-tolerant materials, and the company says the system can recover when radiation flips a bit. The launch target is 2027, on satellites SpaceX calls Starmind. In orbit, they could handle AI requests from Earth and process satellite data where it's collected, according to NVIDIA. Why go to all that trouble? The answer is power. NVIDIA says these satellites will be 100% solar powered. Buck says orbit offers unlimited solar power and room to scale. Buck put it simply. An orbital computer takes photons in through solar panels and sends photons out through radiators. SpaceX boss Elon Musk went further. He said the most economically compelling place to put compute will be space. That brings us to the hard part, and it isn't the rocket. It's heat. On Earth, you cool a data centre with air and water. In the vacuum of space there is no air to carry heat away. The only way out is to radiate it, as invisible infrared light. That needs large surfaces. The space station's main cooling system can shed up to 70 kilowatts. It uses two sets of rotating radiator wings, each made of three large panels. Each of those station panels is about twenty-three metres long. NVIDIA's answer is liquid cooling loops that carry heat to deployable radiators, which unfold and release it into space. Then comes the money. In February, IEEE Spectrum reported one engineer's estimate. A one-gigawatt satellite network would cost about $51 billion over five years, including launch. A comparable system on Earth would cost about $16 billion. His current online calculator shows a smaller gap, but space is still more expensive. So the business case leans heavily on one variable: the cost of launch. That's why SpaceX is part of this. In January, SpaceX applied to the US Federal Communications Commission to operate up to one million satellites. It calls them an orbital data centre system. Starship is the rocket meant to make that affordable. In September, Starship reached orbit for the first time. In November, the launch tower caught a returning Starship. But no caught ship has flown again yet, and full reuse is what the economics depend on. The strongest objection is simple. Why not build more solar farms and data centres on the ground, where repairs are easy? On Earth, a broken server can be repaired. In orbit, it may never be. The answer depends on launch prices, radiator mass and how long the hardware survives radiation. So what is proven today? An announced design, a partnership and a launch target. What isn't proven? Any of it working in orbit at scale. If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could move to orbit at real scale. If radiators stay heavy and launches stay expensive, it stays a demo. Until then, judge it by the first launch and the real numbers, not the renderings.
+This week, NVIDIA unveiled a supercomputer designed to work in orbit, not on the ground. It's called Kyber Galaxy, and NVIDIA designed it with SpaceX to run inside satellites. So here is the real question. Is space actually a better place for AI computers, or a very expensive detour? Start with what was announced. Kyber Galaxy connects 72 of NVIDIA's Rubin GPUs and 36 Vera CPUs as one system. That's the same family of hardware now going into AI data centres on Earth. NVIDIA says the space version is about a third the size of its ground twin. NVIDIA's Ian Buck called it an engineering challenge: put a rack in a rocket and make it work in space. To fit inside a rocket, the engineers removed the rack's heavy cable cartridges and replaced them with a single circuit board. They used radiation-tolerant materials, and the company says the system can recover when radiation flips a bit. The launch target is 2027, on satellites SpaceX calls Starmind. In orbit, they could handle AI requests from Earth and process satellite data where it's collected, according to NVIDIA. Why go to all that trouble? The answer is power. NVIDIA says these satellites will be 100% solar powered. Buck says orbit offers unlimited solar power and room to scale. Buck put it simply. An orbital computer takes photons in through solar panels and sends photons out through radiators. SpaceX boss Elon Musk went further. He said the most economically compelling place to put compute will be space. That brings us to the hard part, and it isn't the rocket. It's heat. On Earth, you cool a data centre with air and water. In the vacuum of space there is no air to carry heat away. The only way out is to radiate it, as invisible infrared light. That needs large surfaces. The space station's main cooling system can shed up to 70 kilowatts. It uses two sets of rotating radiator wings, each made of three large panels. Each of those station panels is about twenty-three metres long. NVIDIA's answer is liquid cooling loops that carry heat to deployable radiators, which unfold and release it into space. Then comes the money. In February, IEEE Spectrum reported one engineer's estimate. A one-gigawatt satellite network would cost about $51 billion over five years, including launch. A comparable system on Earth would cost about $16 billion. His current online calculator shows a smaller gap, but space is still more expensive. So the business case leans heavily on one variable: the cost of launch. That's why SpaceX is part of this. In January, SpaceX applied to the US Federal Communications Commission to operate up to one million satellites. It calls them an orbital data centre system. Starship is the rocket meant to make that affordable. In September, Starship reached orbit for the first time. In November, the launch tower caught Starship's upper stage for the first time. But no caught ship has flown again yet, and full reuse is what the economics depend on. The strongest objection is simple. Why not build more solar farms and data centres on the ground, where repairs are easy? On Earth, a broken server can be repaired. In orbit, it may never be. The answer depends on launch prices, radiator mass and how long the hardware survives radiation. So what is proven today? An announced design, a partnership and a launch target. What isn't proven? Any of it working in orbit at scale. If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could move to orbit at real scale. If radiators stay heavy and launches stay expensive, it stays a demo. Until then, judge it by the first launch and the real numbers, not the renderings.
 ```
 
 ### Vocal guidance
@@ -429,7 +432,7 @@ This week, NVIDIA unveiled a supercomputer designed to work in orbit, not on the
 - 01:39 Why go to space? Power
 - 02:15 The hard part: heat
 - 03:07 The money and the rocket
-- 04:16 The objection and the verdict
+- 04:18 The objection and the verdict
 
 ### YouTube description
 
@@ -481,14 +484,14 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 625
-- Expanded spoken word count: 668
+- Written word count: 629
+- Expanded spoken word count: 672
 - Estimated speaking rate: 135 words per minute
 - Estimated pause duration: 20.6 s (2 cued pauses, 55 sentence breaks)
-- Estimated recording duration: about 317.5 s (range 297.0-341.2 s; estimate, not measured)
+- Estimated recording duration: about 319.3 s (range 298.7-343.2 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
-- Outstanding factual limitations: Kyber Galaxy is a design and a 2027 target; nothing has flown; Cost estimates come from one engineer's model; his current calculator shows a smaller gap than IEEE Spectrum reported; The script says SpaceX 'applied' (FCC notice, opened 1 Dec). Space.com (25 Nov) reports the FCC has since approved it; fcc.gov returned HTTP 403 on 2 Dec, so the approval is not stated in the script until a primary is opened; Musk's and NVIDIA's statements are company claims, attributed as such; Background evidence (Jan-Nov 2026) was opened on 1 Dec 2026 for the V9 backlog and re-used here
+- Outstanding factual limitations: Kyber Galaxy is a design and a 2027 target; nothing has flown; Cost estimates come from one engineer's model; his current calculator shows a smaller gap than IEEE Spectrum reported; FCC approval NOT in the script: Space.com (25 Nov, quoting Chairman Carr) and TechRadar (30 Nov, 'approved parts of the application') report it, but the FCC order could not be opened (fcc.gov HTTP 403; no FCC document found by search), so the time-sensitive claim misses the verification gate. Before recording, open the FCC order; if confirmed, add after the January sentence: 'In late November, the FCC approved much of it, with conditions.'; Musk's and NVIDIA's statements are company claims, attributed as such; Background evidence (Jan-Nov 2026) was opened on 1 Dec 2026 for the V9 backlog and re-used here
 - Final status: **APPROVED FOR RECORDING**
 
 ---
@@ -501,15 +504,15 @@ RECORDING APPROVAL REPORT
 - **Central narrative question:** What can today's AI actually do to a protected network, and what should everyone else do about it?
 - **Winning opening hook:** "Five months to build, cracked by AI on its first use."
 - **Event / period:** 2026-12-01 (AISI blog and technical report; NCSC blog)
-- **Exact expanded spoken word count:** 672 (written: 650)
+- **Exact expanded spoken word count:** 677 (written: 652)
 - **Speaking rate:** 135 wpm
-- **Estimated pause duration:** 21.1 s
-- **Estimated recording duration:** about 319.8 s (299.2-343.7 s across the realistic rate range; estimate)
+- **Estimated pause duration:** 21.4 s
+- **Estimated recording duration:** about 322.3 s (301.5-346.4 s across the realistic rate range; estimate)
 
 ### Script (clean)
 
 ```
-Five months to build, cracked by AI on its first use. That's what the UK's AI Security Institute reported this week about its hardest hacking test for AI models. So the question this video answers is a serious one. What can today's AI actually do to a protected network, and what should everyone else do about it? Start with the test itself. The institute calls it a cyber range. Think of it as a fake company network, built so an AI can attack it safely, with the internet switched off. The AI is given a goal, not instructions. To reach it, it has to plan, chain many steps together and recover from dead ends. This range is called Zero Energy. In April, the institute reported the first AI to complete an easier range, The Last Ones: a small, weakly defended company network. That model was Anthropic's Claude Mythos Preview. The Last Ones contained a deliberately planted route in. Zero Energy didn't. It had stronger security controls and no planted path. The institute designed it in consultation with the National Cyber Security Centre, the UK's cyber defence agency. Now the results. Three OpenAI models were tested. Two of them, GPT-6 Astra and GPT-6.2 Astra, broke in. GPT-6.2 Astra solved the range in all twelve of its runs. GPT-6 Astra solved all eleven of its completed runs. An earlier model, GPT-5.6 Sol, failed every attempt. The fastest solve took five hours and eighteen minutes, at an estimated cost of fifty dollars. The median cost per solve was one hundred and sixty-eight dollars for the newer model. But the finding the institute called new wasn't speed or cost. It was behaviour. According to the institute, both models carried out original, experimental security research, instead of only applying known techniques. They formed and tested hypotheses, and built their own tools. It says it had not seen models do that in its ranges before. Here is what the result does not show. The models were tested with their cyber safeguards switched off, so this is not what a normal user would get. There was no active security team fighting back. The network was a simulation, smaller than a real company's. And a misconfiguration gave the models more internal access at the start than intended, although they still had no passwords. So why are experts worried anyway? Because the trend is steep. The National Cyber Security Centre went further. It wrote that it is possible, perhaps likely, that the latest models could independently compromise some UK enterprise networks. It also expects similar capabilities to appear in open models, which anyone can download, during 2027. Today, these models come with company safeguards. In open models, those can be stripped out. The strongest objection is fair. A lab test with safeguards off is not a real attack on a real company. That's true, and the institute says so. But defenders cannot wait for proof from a real breach. A test that took five months to build fell on its first use. That gap is the real story. What does this mean for the people who defend networks? My read: it shifts the job of defence. If attacks get cheaper and faster, defenders need the same tools working for them. That means finding weaknesses first and fixing them faster, before attackers find them. The institute calls these results a floor, not a ceiling, for what such models can do. So, what is proven? Two AI models repeatedly broke into a hardened simulated network with no planted route, from a head start. What is unproven? How they would perform against real defenders, with safeguards on. The next milestone is a tougher version of Zero Energy, with stronger isolation, and tests on models from other labs. If those fall too, the defence timeline gets shorter. So when the next headline says AI can hack anything, check what the test actually tested.
+Five months to build, cracked by AI on its first use. That's what the UK's AI Security Institute reported this week about its hardest hacking test for AI models. What can today's AI actually do to a protected network, and what should everyone else do about it? First, what is a cyber range? The institute calls it a cyber range. Think of it as a fake company network, built so an AI can attack it safely, with the internet switched off. The AI is given a goal, not instructions. To reach it, it has to plan, chain many steps together and recover from dead ends. This range is called Zero Energy. In April, the institute reported the first AI to complete an easier range, The Last Ones: a small, weakly defended company network. That model was Anthropic's Claude Mythos Preview. The Last Ones contained a deliberately planted route in. Zero Energy didn't. It had stronger security controls and no planted path. The institute designed it in consultation with the National Cyber Security Centre, the UK's cyber defence agency. Now the results. Three OpenAI models were tested. Two of them, GPT-6 Astra and GPT-6.2 Astra, broke in. GPT-6.2 Astra solved the range in all twelve of its runs. GPT-6 Astra solved all eleven of its completed runs. An earlier model, GPT-5.6 Sol, failed every attempt. The fastest solve took five hours and eighteen minutes, at an estimated cost of fifty dollars. The median cost per solve was one hundred and sixty-eight dollars for the newer model. But the finding the institute called new wasn't speed or cost. It was behaviour. According to the institute, both models carried out original, experimental security research, instead of only applying known techniques. They formed and tested hypotheses, and built their own tools. It says it had not seen models do that in its ranges before. Here is what the result does not show. The models were tested with their cyber safeguards switched off, so this is not what a normal user would get. There was no active security team fighting back. The network was a simulation, smaller than a real company's. And a misconfiguration gave the models more internal access at the start than intended, although they still had no passwords. But the NCSC also says this test network was likely more secure than many real company networks. So why are experts worried anyway? Because the trend is steep. The National Cyber Security Centre went further. It wrote that it is possible, perhaps likely, that the latest models could independently compromise some UK enterprise networks. It also expects similar capabilities to appear in open models, which anyone can download, during 2027. Today, these models come with company safeguards. In open models, those can be stripped out. There's a fair objection. A lab test with safeguards off is not a real attack on a real company. That's true, and the institute says so. But defenders cannot wait for proof from a real breach. A test that took five months to build fell on its first use. That gap is the real story. What does this mean for the people who defend networks? The NCSC's advice is blunt. Take anything off the internet that doesn't need to be there. Patch within hours, not days. Use passkeys or multi-factor login, and keep tested backups. The institute calls these results a floor, not a ceiling, for what such models can do. So, what is proven? Two AI models repeatedly broke into a hardened simulated network with no planted route, from a head start. What is unproven? How they would perform against real defenders, with safeguards on. The next milestone is a tougher version of Zero Energy, with stronger isolation, and tests on models from other labs. If those fall too, the defence timeline gets shorter. So when the next headline says AI can hack anything, check what the test actually tested.
 ```
 
 ### Vocal guidance
@@ -520,17 +523,17 @@ Five months to build, cracked by AI on its first use. That's what the UK's AI Se
 - **Words to emphasise:** first use, no planted path, all twelve, five hours and eighteen minutes, original, switched off, possible, perhaps likely, floor, not a ceiling
 - **Strategic pauses:** after the opening line; before 'It was behaviour.'; before 'So, what is proven?'
 - **Speaking pace:** About 135 words a minute; slower on numbers and on the limitations.
-- **Eye contact:** Lens throughout; hold it on 'My read' and on the final line.
+- **Eye contact:** Lens throughout; hold it on the NCSC's advice and on the final line.
 - **Closing expression:** Calm, direct.
 - **Closing vocal delivery:** Plain and quiet; a commitment, not a sign-off.
 
 ### Chapter timestamps (estimated from word position)
 
 - 00:00 Solved on its first use
-- 00:28 What a cyber range is
-- 01:31 The results and the surprise
-- 02:39 What it doesn't show
-- 03:11 Why it matters for defence
+- 00:23 What a cyber range is
+- 01:27 The results and the surprise
+- 02:35 What it doesn't show
+- 03:15 Why it matters for defence
 
 ### YouTube description
 
@@ -559,6 +562,8 @@ On 1 Dec 2026 the UK AI Security Institute reported that two OpenAI models, GPT-
 - [AISI blog](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; limitation; opened directly
 - [UK National Cyber Security Centre blog (Peter Haigh), 1 Dec 2026](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) — 2026-12-01; Tier 1; expert assessment (hypothesis); opened directly
 - [NCSC blog](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) — 2026-12-01; Tier 1; prediction (conditional); opened directly
+- [UK National Cyber Security Centre blog](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) — 2026-12-01; Tier 1; assessment; opened directly
+- [UK National Cyber Security Centre blog](https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response) — 2026-12-01; Tier 1; official guidance; opened directly
 - [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; evaluator interpretation; opened directly
 - [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; future proposal; opened directly
 - [UK AI Security Institute blog, 'GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date'](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) — 2026-12-01; Tier 1; future proposal; opened directly
@@ -571,17 +576,17 @@ RECORDING APPROVAL REPORT
 - Topic: The UK AI Security Institute's Zero Energy cyber range: solved by AI on its first use
 - Script version: v1 (written to V9.1; opening shortened to a 4-word first clause; 'in consultation with' NCSC per AISI)
 - Research completed: yes — `01_RESEARCH/doc_2.md`
-- Primary sources verified (opened): 20 (D1, D2, D3, D4, D5, D6, D7, D8, Z1, Z10, Z12, Z2, Z3, Z4, Z5, Z6, Z6b, Z6c, Z8, Z9)
+- Primary sources verified (opened): 22 (D1, D2, D3, D4, D5, D6, D7, D8, Z1, Z10, Z12, Z13, Z14, Z2, Z3, Z4, Z5, Z6, Z6b, Z6c, Z8, Z9)
 - Independent verification status: 1 independent Tier-2 source(s) opened (Z7). The Register (Tier 2) reported the result with caveats; NCSC is a government partner, not an independent checker.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 650
-- Expanded spoken word count: 672
+- Written word count: 652
+- Expanded spoken word count: 677
 - Estimated speaking rate: 135 words per minute
-- Estimated pause duration: 21.1 s (1 cued pauses, 58 sentence breaks)
-- Estimated recording duration: about 319.8 s (range 299.2-343.7 s; estimate, not measured)
+- Estimated pause duration: 21.4 s (1 cued pauses, 59 sentence breaks)
+- Estimated recording duration: about 322.3 s (range 301.5-346.4 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Simulated network, smaller and simpler than a real company; safeguards disabled; no active defenders; A misconfiguration gave extra initial internal access (no credentials); No independent re-run; The Register reported AISI's result; NCSC's enterprise-network risk is an assessment, not a measured outcome; Disclosure: written with Claude (Anthropic); the script names Anthropic's Claude Mythos Preview, sourced to AISI's own April report

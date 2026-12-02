@@ -224,6 +224,34 @@
   "limitations": "Quote from the company"
  },
  {
+  "id": "F1",
+  "claim": "FCC granted SpaceX approval to deploy up to one million Starmind satellites (25 Nov 2026)",
+  "source": "Space.com",
+  "date": "2026-11-25",
+  "url": "https://www.space.com/space-exploration/satellites/green-light-for-starmind-spacex-gets-approval-to-launch-1-million-ai-satellites",
+  "tier": 2,
+  "category": "regulatory decision (reported)",
+  "exact_quote": "The U.S. Federal Communications Commission (FCC) just granted SpaceX approval to deploy one million of its Starmind AI data-center satellites in orbit. \"This action opens a bold new frontier for the computing infrastructure needed to power America's leadership and growth,\" FCC Chairman Brendan Carr said today (Nov. 25)",
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "independent_verification": "TechRadar (F2); fcc.gov returned HTTP 403",
+  "limitations": "FCC order not opened (403)",
+  "confidence": "MEDIUM"
+ },
+ {
+  "id": "F2",
+  "claim": "TechRadar: FCC approved parts of SpaceX's application; requirements remain unresolved",
+  "source": "TechRadar",
+  "date": "2026-11-30",
+  "url": "https://www.techradar.com/pro/this-will-be-a-great-asset-to-america-and-the-world-elon-musk-hails-much-appreciated-fcc-approval-for-spacex-to-deploy-1-million-data-center-satellites-into-orbit",
+  "tier": 2,
+  "category": "regulatory decision (reported)",
+  "exact_quote": "The Federal Communications Commission (FCC) approved parts of the company's application despite objections from Amazon , Viasat and astronomical organizations. The decision gives SpaceX a pathway towards operating enormous computing infrastructure above Earth, although several technical and regulatory requirements remain unresolved.",
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "independent_verification": "Space.com (F1)",
+  "limitations": "Secondary report; FCC order not opened",
+  "confidence": "MEDIUM"
+ },
+ {
   "id": "e21",
   "claim": "Flight 15 (13-14 Nov 2026): Ship 42 was caught by the tower arms ~22.5 h after launch after 14 orbits and deploying 26 Starlink V3 satellites; first ever upper-stage catch. Booster 22 diverted to the Gulf (low-fuel alarm) and was lost, so no double catch.",
   "source": "Space.com (Mike Wall), 'The view from the tower: Watch Starship come in for chopsticks catch'",

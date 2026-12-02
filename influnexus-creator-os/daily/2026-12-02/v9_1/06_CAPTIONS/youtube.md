@@ -14,7 +14,7 @@ Chapters:
 01:39 Why go to space? Power
 02:15 The hard part: heat
 03:07 The money and the rocket
-04:16 The objection and the verdict
+04:18 The objection and the verdict
 
 ## YOUTUBE VIDEO 2: AI Cracked the UK's Hardest Hacking Test on Its First Use
 
@@ -27,8 +27,8 @@ On 1 Dec 2026 the UK AI Security Institute reported that two OpenAI models, GPT-
 
 Chapters:
 00:00 Solved on its first use
-00:28 What a cyber range is
-01:31 The results and the surprise
-02:39 What it doesn't show
-03:11 Why it matters for defence
+00:23 What a cyber range is
+01:27 The results and the surprise
+02:35 What it doesn't show
+03:15 Why it matters for defence
 

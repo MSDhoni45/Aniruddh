@@ -6,20 +6,20 @@
 - **Series:** Beyond the AI Hype
 - **Cover text:** Maths as an AI agent's babysitter
 - **Winning hook:** "AWS wants maths to babysit AI agents."
-- **Exact expanded spoken word count:** 96 (written: 89)
+- **Exact expanded spoken word count:** 97 (written: 90)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 2.4 s
-- **Estimated recording duration:** about 43.5 s (39.6-43.5 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 44.0 s (39.9-44.0 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
 ```
-AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. So what stops one from blowing your budget? With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month. It turns that rule into formal logic and checks every action before it runs. AWS already uses this maths to check its own cloud. The weak spot is translating English into logic, so a person still checks it. If that's right, the agent can't sweet-talk its way past the rule.
+AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. So what stops one from blowing your budget? AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month. It turns that rule into formal logic and checks every action before it runs. AWS already uses this maths on its own cloud. The weak spot is the translation, so a person still checks it. If the rule's right, the check sits outside the agent, beyond sweet talk.
 ```
 
 ## Performance-annotated script
 
-[Subtle smile] AWS wants maths to babysit AI agents. [Serious] Agents are starting to spend money and change real systems. [Curious] So what stops one from blowing your budget? [Authoritative] With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month. [Investigative] It turns that rule into formal logic and checks every action before it runs. [Confident] AWS already uses this maths to check its own cloud. [Lower voice] The weak spot is translating English into logic, so a person still checks it. [Hold eye contact] If that's right, the agent can't sweet-talk its way past the rule.
+[Subtle smile] AWS wants maths to babysit AI agents. [Serious] Agents are starting to spend money and change real systems. [Curious] So what stops one from blowing your budget? [Authoritative] AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month. [Investigative] It turns that rule into formal logic and checks every action before it runs. [Confident] AWS already uses this maths on its own cloud. [Lower voice] The weak spot is the translation, so a person still checks it. [Hold eye contact] If the rule's right, the check sits outside the agent, beyond sweet talk.
 
 ## Vocal and facial performance
 
@@ -62,26 +62,26 @@ AWS announced Greenlight in preview on 1 Dec: rules for AI agents are drafted in
 |---|---|---|---|---|
 | 1 | Pattern interruption | "AWS wants maths to babysit AI agents." | Opens on an unexpected image, maths as a babysitter, instead of a product announcement. | PASS |
 | 2 | Bold, defensible claim | "AWS wants maths to babysit AI agents." | Bold but defensible: Greenlight does check agent actions with logic before they run. | PASS |
-| 3 | Authority | "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month." / "AWS already uses this maths to check its own cloud." | Authority: AWS is named, and its use of this maths on its own cloud is stated. | PASS |
-| 4 | Numerical specificity | "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month." | A concrete number in the example rule: never spend over $1,000 a month. | PASS |
+| 3 | Authority | "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month." / "AWS already uses this maths on its own cloud." | Authority: AWS is named, and its use of this maths on its own cloud is stated. | PASS |
+| 4 | Numerical specificity | "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month." | A concrete number in the example rule: never spend over $1,000 a month. | PASS |
 | 5 | Curiosity gap | "So what stops one from blowing your budget?" | The question 'what stops one from blowing your budget?' is answered over the next three lines. | PASS |
-| 6 | Real protagonist | "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month." | AWS's new Greenlight is the named protagonist acting on the problem. | PASS |
+| 6 | Real protagonist | "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month." | AWS's new Greenlight is the named protagonist acting on the problem. | PASS |
 | 7 | Extraordinary ambition | "It turns that rule into formal logic and checks every action before it runs." | The ambition: check every single agent action against formal rules before it executes. | PASS |
 | 8 | Difficult engineering challenge | "Agents are starting to spend money and change real systems." | The difficulty: agents can now spend money and change real systems, so mistakes cost. | PASS |
 | 9 | Conflict and stakes | "Agents are starting to spend money and change real systems." / "So what stops one from blowing your budget?" | Stakes made personal: an agent with access to your budget. | PASS |
 | 10 | Technical mechanism | "It turns that rule into formal logic and checks every action before it runs." | Mechanism: turn an English rule into formal logic, then check each action before it runs. | PASS |
-| 11 | Unexpected revelation | "AWS already uses this maths to check its own cloud." | Revelation: this is not new maths; AWS already relies on it to check its own cloud. | PASS |
-| 12 | Verified achievement | "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month." | Verified achievement: Greenlight is now in preview, confirmed by AWS and independent reports. | PASS |
-| 13 | Evidence-based future milestone | "If that's right, the agent can't sweet-talk its way past the rule." | Conditional future: 'if that's right', the agent cannot talk its way past the rule. | PASS |
-| 14 | Satisfying payoff | "If that's right, the agent can't sweet-talk its way past the rule." | Payoff: the babysitter works only if the translation is right, resolving the opening image. | PASS |
-| 15 | Earned follower conversion | "The weak spot is translating English into logic, so a person still checks it." / "If that's right, the agent can't sweet-talk its way past the rule." | Earned follow: viewers learn where any AI guardrail can fail, the translation, a lens they can reuse. | PASS |
+| 11 | Unexpected revelation | "AWS already uses this maths on its own cloud." | Revelation: this is not new maths; AWS already relies on it to check its own cloud. | PASS |
+| 12 | Verified achievement | "AWS's new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month." | Verified achievement: Greenlight is now in preview, confirmed by AWS and independent reports. | PASS |
+| 13 | Evidence-based future milestone | "If the rule's right, the check sits outside the agent, beyond sweet talk." | Conditional future: 'if that's right', the agent cannot talk its way past the rule. | PASS |
+| 14 | Satisfying payoff | "If the rule's right, the check sits outside the agent, beyond sweet talk." | Payoff: the babysitter works only if the translation is right, resolving the opening image. | PASS |
+| 15 | Earned follower conversion | "The weak spot is the translation, so a person still checks it." / "If the rule's right, the check sits outside the agent, beyond sweet talk." | Earned follow: viewers learn where any AI guardrail can fail, the translation, a lens they can reuse. | PASS |
 
 | Gate | Supporting evidence | Result |
 |---|---|---|
-| 1. Originality | Launch coverage lists features; this angle centres the weak spot, "The weak spot is translating English into logic, so a person still checks it." | PASS |
-| 2. Curiosity continuity | The babysitter image becomes a question, "So what stops one from blowing your budget?", then a surprise, "AWS already uses this maths to check its own cloud." | PASS |
-| 3. Proof before prediction | The verified preview and mechanism come first; the prediction "If that's right, the agent can't sweet-talk its way past the rule." is conditional and last. | PASS |
-| 4. Hook and payoff alignment | The hook promises maths babysitting agents; "If that's right, the agent can't sweet-talk its way past the rule." states exactly when that promise holds. | PASS |
+| 1. Originality | Launch coverage lists features; this angle centres the weak spot, "The weak spot is the translation, so a person still checks it." | PASS |
+| 2. Curiosity continuity | The babysitter image becomes a question, "So what stops one from blowing your budget?", then a surprise, "AWS already uses this maths on its own cloud." | PASS |
+| 3. Proof before prediction | The verified preview and mechanism come first; the prediction "If the rule's right, the check sits outside the agent, beyond sweet talk." is conditional and last. | PASS |
+| 4. Hook and payoff alignment | The hook promises maths babysitting agents; "If the rule's right, the check sits outside the agent, beyond sweet talk." states exactly when that promise holds. | PASS |
 | 5. Audience loyalty | Viewers leave knowing the one place an AI guardrail can fail, a reason to trust the creator on future AI-safety stories. | PASS |
 | 6. Professional spoken storytelling | Eight spoken sentences with a natural question and a colloquial close; formal logic explained by example; no anchor tone. | PASS |
 
@@ -96,11 +96,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 89
-- Expanded spoken word count: 96
+- Written word count: 90
+- Expanded spoken word count: 97
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
-- Estimated recording duration: about 43.5 s (range 39.6-43.5 s; estimate, not measured)
+- Estimated recording duration: about 44.0 s (range 39.9-44.0 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Preview service; no independent performance measurements published; The 'tens of milliseconds' overhead (AWS via IEEE Spectrum only) is not used in the script: a single outlet; Translation from English to logic can be wrong (André Platzer, KIT, via IEEE Spectrum)

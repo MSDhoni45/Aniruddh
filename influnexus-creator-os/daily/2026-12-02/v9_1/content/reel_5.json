@@ -21,8 +21,8 @@
  },
  "cover_text": "Amazon's AI chip skipped HBM",
  "rate_wpm": 140,
- "clean": "Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. The point is speed, the kind you feel when a chatbot answers. Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. That's nearly five times Ergo's normal speed. But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. So Amazon may have the faster chip. The better model is a separate race.",
- "annotated": "[Curious] Amazon's new AI chip skips the usual memory. [Investigative] Called Trainium3SR, it uses fast on-chip memory instead. [Warm] The point is speed, the kind you feel when a chatbot answers. [Increase energy] Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. [Emphasize] That's nearly five times Ergo's normal speed. [Serious] But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. [Confident] So Amazon may have the faster chip. [Subtle smile] [Hold eye contact] The better model is a separate race.",
+ "clean": "Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. The point is speed, the kind you feel when a chatbot answers. Amazon calls it turbo mode: paired with a Trainium3, it runs its model Ergo at 2,200 tokens a second. That's nearly five times Ergo's normal speed. But those are Amazon's numbers, turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. So if Amazon's numbers hold, Ergo will feel fast. The better model is a separate race.",
+ "annotated": "[Curious] Amazon's new AI chip skips the usual memory. [Investigative] Called Trainium3SR, it uses fast on-chip memory instead. [Warm] The point is speed, the kind you feel when a chatbot answers. [Increase energy] Amazon calls it turbo mode: paired with a Trainium3, it runs its model Ergo at 2,200 tokens a second. [Emphasize] That's nearly five times Ergo's normal speed. [Serious] But those are Amazon's numbers, turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. [Confident] So if Amazon's numbers hold, Ergo will feel fast. [Subtle smile] [Hold eye contact] The better model is a separate race.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -322,14 +322,14 @@
   },
   "3": {
    "passages": [
-    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second."
+    "Amazon calls it turbo mode: paired with a Trainium3, it runs its model Ergo at 2,200 tokens a second."
    ],
    "why": "Authority: the speed is explicitly attributed to Amazon ('Amazon says').",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second.",
+    "Amazon calls it turbo mode: paired with a Trainium3, it runs its model Ergo at 2,200 tokens a second.",
     "That's nearly five times Ergo's normal speed."
    ],
    "why": "Specific sourced numbers: 2,200 tokens a second, nearly five times normal speed.",
@@ -344,7 +344,7 @@
   },
   "6": {
    "passages": [
-    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second."
+    "Amazon calls it turbo mode: paired with a Trainium3, it runs its model Ergo at 2,200 tokens a second."
    ],
    "why": "The protagonist is Amazon, pairing its chip with its own open model, Ergo.",
    "result": "PASS"
@@ -366,7 +366,7 @@
   },
   "9": {
    "passages": [
-    "But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi."
+    "But those are Amazon's numbers, turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi."
    ],
    "why": "Conflict and stakes: company figures, a limited preview and a rival ranked higher by an index.",
    "result": "PASS"
@@ -387,24 +387,24 @@
   },
   "12": {
    "passages": [
-    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second."
+    "Amazon calls it turbo mode: paired with a Trainium3, it runs its model Ergo at 2,200 tokens a second."
    ],
    "why": "Verified: Ergo's release and Amazon's published figures, reported by Wired and The Register.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "So Amazon may have the faster chip."
+    "So if Amazon's numbers hold, Ergo will feel fast."
    ],
-   "why": "Conditional future: Amazon 'may' have the faster chip; nothing is promised.",
+   "why": "Conditional future: 'if Amazon's numbers hold', Ergo will feel fast; nothing is promised.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "So Amazon may have the faster chip.",
+    "So if Amazon's numbers hold, Ergo will feel fast.",
     "The better model is a separate race."
    ],
-   "why": "Payoff: fast chip and good model are two different races, which reframes the speed claim.",
+   "why": "Payoff: speed is real only if Amazon's numbers hold, and quality is a separate race, which reframes the claim.",
    "result": "PASS"
   },
   "15": {
@@ -425,11 +425,11 @@
    "result": "PASS"
   },
   "3": {
-   "evidence": "Amazon's figures and the caveats come first; the judgement \"So Amazon may have the faster chip.\" is hedged and last.",
+   "evidence": "Amazon's figures and the caveats come first; the judgement \"So if Amazon's numbers hold, Ergo will feel fast.\" is hedged and last.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook asks why skip memory; the ending \"So Amazon may have the faster chip.\" \"The better model is a separate race.\" says what that buys and what it doesn't.",
+   "evidence": "The hook asks why skip memory; the ending \"So if Amazon's numbers hold, Ergo will feel fast.\" \"The better model is a separate race.\" says what that buys and what it doesn't.",
    "result": "PASS"
   },
   "5": {
@@ -461,9 +461,10 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second.",
+   "script_text": "Amazon calls it turbo mode: paired with a Trainium3, it runs its model Ergo at 2,200 tokens a second.",
    "evidence": [
     "R3",
+    "R11",
     "R1",
     "R6"
    ],
@@ -480,7 +481,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi.",
+   "script_text": "But those are Amazon's numbers, turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi.",
    "evidence": [
     "R7",
     "R11"

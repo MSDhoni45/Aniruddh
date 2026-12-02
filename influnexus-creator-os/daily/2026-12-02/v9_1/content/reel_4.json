@@ -20,8 +20,8 @@
  },
  "cover_text": "NASA's AI learned biology from space",
  "rate_wpm": 140,
- "clean": "NASA's new biology AI learned partly from space. Its training data include experiments on how living cells change in spaceflight. It's called BridgeRNA, and the clever part is what it does with missing data. Hide 70% of the data, and NASA says its predictions still closely track real measurements. On cancer data, it beat one of two rival methods on 21 of 32 types, and both on 8. It's still a research tool, and the paper isn't out yet. If outside labs confirm it, data gathered in orbit could help cancer research on Earth.",
- "annotated": "[Curious] NASA's new biology AI learned partly from space. [Authoritative] Its training data include experiments on how living cells change in spaceflight. [Subtle smile] It's called BridgeRNA, and the clever part is what it does with missing data. [Emphasize] Hide 70% of the data, and NASA says its predictions still closely track real measurements. [Increase energy] On cancer data, it beat one of two rival methods on 21 of 32 types, and both on 8. [Serious] It's still a research tool, and the paper isn't out yet. [Inspired] [Hold eye contact] If outside labs confirm it, data gathered in orbit could help cancer research on Earth.",
+ "clean": "NASA's new biology AI learned partly from space. Its training data include experiments on how living cells change in spaceflight. It's called BridgeRNA, and the clever part is what it does with missing data. Hide 70% of the data, and NASA says its predictions still closely track real measurements. On cancer data, it beat both rival methods on only 8 of 32 types. It's still a research tool, and the paper isn't out yet. If outside labs confirm it, one open model could serve astronaut health and cancer research alike.",
+ "annotated": "[Curious] NASA's new biology AI learned partly from space. [Authoritative] Its training data include experiments on how living cells change in spaceflight. [Subtle smile] It's called BridgeRNA, and the clever part is what it does with missing data. [Emphasize] Hide 70% of the data, and NASA says its predictions still closely track real measurements. [Increase energy] On cancer data, it beat both rival methods on only 8 of 32 types. [Serious] It's still a research tool, and the paper isn't out yet. [Inspired] [Hold eye contact] If outside labs confirm it, one open model could serve astronaut health and cancer research alike.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -329,7 +329,7 @@
   "4": {
    "passages": [
     "Hide 70% of the data, and NASA says its predictions still closely track real measurements.",
-    "On cancer data, it beat one of two rival methods on 21 of 32 types, and both on 8."
+    "On cancer data, it beat both rival methods on only 8 of 32 types."
    ],
    "why": "Specific sourced numbers: 70% of data hidden; 21 of 32 cancer types; both rivals on 8.",
    "result": "PASS"
@@ -387,21 +387,21 @@
   },
   "12": {
    "passages": [
-    "On cancer data, it beat one of two rival methods on 21 of 32 types, and both on 8."
+    "On cancer data, it beat both rival methods on only 8 of 32 types."
    ],
    "why": "Result as reported by NASA: better than one of two rival methods on 21 of 32 types, both on 8.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "If outside labs confirm it, data gathered in orbit could help cancer research on Earth."
+    "If outside labs confirm it, one open model could serve astronaut health and cancer research alike."
    ],
    "why": "Conditional future: 'if outside labs confirm it', orbit data could help cancer research.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "If outside labs confirm it, data gathered in orbit could help cancer research on Earth."
+    "If outside labs confirm it, one open model could serve astronaut health and cancer research alike."
    ],
    "why": "Payoff: answers why space matters, linking the opening to cancer research on Earth.",
    "result": "PASS"
@@ -409,7 +409,7 @@
   "15": {
    "passages": [
     "It's still a research tool, and the paper isn't out yet.",
-    "If outside labs confirm it, data gathered in orbit could help cancer research on Earth."
+    "If outside labs confirm it, one open model could serve astronaut health and cancer research alike."
    ],
    "why": "Earned follow: an honest stage label plus a concrete check (outside labs), the creator's way of reading science.",
    "result": "PASS"
@@ -425,11 +425,11 @@
    "result": "PASS"
   },
   "3": {
-   "evidence": "Reported results come first; the prediction \"If outside labs confirm it, data gathered in orbit could help cancer research on Earth.\" is conditional and last.",
+   "evidence": "Reported results come first; the prediction \"If outside labs confirm it, one open model could serve astronaut health and cancer research alike.\" is conditional and last.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook promises an AI that learned from space; \"If outside labs confirm it, data gathered in orbit could help cancer research on Earth.\" explains why that could matter on Earth.",
+   "evidence": "The hook promises an AI that learned from space; \"If outside labs confirm it, one open model could serve astronaut health and cancer research alike.\" explains why that could matter on Earth.",
    "result": "PASS"
   },
   "5": {
@@ -468,7 +468,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "On cancer data, it beat one of two rival methods on 21 of 32 types, and both on 8.",
+   "script_text": "On cancer data, it beat both rival methods on only 8 of 32 types.",
    "evidence": [
     "N3"
    ],
@@ -484,6 +484,16 @@
     "N7"
    ],
    "classification": "research finding",
+   "event_date": "2026-12-01",
+   "domain": "healthcare",
+   "stage": "laboratory research"
+  },
+  {
+   "script_text": "If outside labs confirm it, one open model could serve astronaut health and cancer research alike.",
+   "evidence": [
+    "N8"
+   ],
+   "classification": "forecast",
    "event_date": "2026-12-01",
    "domain": "healthcare",
    "stage": "laboratory research"

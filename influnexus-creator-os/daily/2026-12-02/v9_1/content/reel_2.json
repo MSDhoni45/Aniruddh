@@ -20,8 +20,8 @@
  },
  "cover_text": "Batteries got MORE expensive?",
  "rate_wpm": 140,
- "clean": "Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. It's only the second rise since 2010. Why? Storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. BloombergNEF expects prices to fall again next year. If it's right, this is a speed bump, not a U-turn. Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.",
- "annotated": "[Surprised] Batteries just got more expensive, which almost never happens. [Authoritative] BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. [Emphasize] It's only the second rise since 2010. [Curious] Why? Storage demand beat expectations, and policy changes added costs. [Increase energy] Storage rack prices jumped 23%, the most of any segment. [Reflective] BloombergNEF expects prices to fall again next year. [Subtle smile] If it's right, this is a speed bump, not a U-turn. [Hold eye contact] Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.",
+ "clean": "Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. It's only the second rise since 2010. Why? Storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. BloombergNEF expects prices to fall again next year. If it's right, this is a speed bump, not a U-turn. But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline.",
+ "annotated": "[Surprised] Batteries just got more expensive, which almost never happens. [Authoritative] BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. [Emphasize] It's only the second rise since 2010. [Curious] Why? Storage demand beat expectations, and policy changes added costs. [Increase energy] Storage rack prices jumped 23%, the most of any segment. [Reflective] BloombergNEF expects prices to fall again next year. [Subtle smile] If it's right, this is a speed bump, not a U-turn. [Hold eye contact] But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -351,7 +351,7 @@
   },
   "7": {
    "passages": [
-    "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump."
+    "But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline."
    ],
    "why": "The ambition behind the number: affordable EVs and home batteries.",
    "result": "PASS"
@@ -403,14 +403,14 @@
   },
   "14": {
    "passages": [
-    "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump."
+    "But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline."
    ],
    "why": "Payoff: which number to watch, and why it matters to what viewers pay.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump."
+    "But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline."
    ],
    "why": "Earned follow: a practical lens on energy news, the kind of explanation viewers return for.",
    "result": "PASS"
@@ -418,7 +418,7 @@
  },
  "gates": {
   "1": {
-   "evidence": "Coverage reports the rise; this angle explains the cause and ends on what to watch, \"Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.\"",
+   "evidence": "Coverage reports the rise; this angle explains the cause and ends on what to watch, \"But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline.\"",
    "result": "PASS"
   },
   "2": {
@@ -430,7 +430,7 @@
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook asks why prices rose; the ending \"Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.\" turns the answer into something useful.",
+   "evidence": "The hook asks why prices rose; the ending \"But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline.\" turns the answer into something useful.",
    "result": "PASS"
   },
   "5": {
@@ -499,6 +499,15 @@
    "event_date": "2026-12-01",
    "domain": "finance",
    "finance_type": "projection"
+  },
+  {
+   "script_text": "But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline.",
+   "evidence": [
+    "B5",
+    "B4"
+   ],
+   "classification": "official statistic",
+   "event_date": "2026-12-01"
   }
  ],
  "performance": {

@@ -8,7 +8,7 @@ That brings us to the hard part, and it isn't the rocket. It's heat. On Earth, y
 
 Then comes the money. In February, IEEE Spectrum reported one engineer's estimate. A one-gigawatt satellite network would cost about $51 billion over five years, including launch. A comparable system on Earth would cost about $16 billion. His current online calculator shows a smaller gap, but space is still more expensive. So the business case leans heavily on one variable: the cost of launch.
 
-That's why SpaceX is part of this. In January, SpaceX applied to the US Federal Communications Commission to operate up to one million satellites. It calls them an orbital data centre system. Starship is the rocket meant to make that affordable. In September, Starship reached orbit for the first time. In November, the launch tower caught a returning Starship. But no caught ship has flown again yet, and full reuse is what the economics depend on.
+That's why SpaceX is part of this. In January, SpaceX applied to the US Federal Communications Commission to operate up to one million satellites. It calls them an orbital data centre system. Starship is the rocket meant to make that affordable. In September, Starship reached orbit for the first time. In November, the launch tower caught Starship's upper stage for the first time. But no caught ship has flown again yet, and full reuse is what the economics depend on.
 
 The strongest objection is simple. Why not build more solar farms and data centres on the ground, where repairs are easy? On Earth, a broken server can be repaired. In orbit, it may never be. The answer depends on launch prices, radiator mass and how long the hardware survives radiation.
 

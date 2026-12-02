@@ -306,5 +306,33 @@
   "independent_verification": "Government assessment; The Register (Z7) reported the AISI result",
   "limitations": "Assessment, not a measured outcome",
   "confidence": "HIGH that it was stated"
+ },
+ {
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "tier": 1,
+  "confidence": "HIGH",
+  "id": "Z13",
+  "claim": "NCSC: the simulated environment is likely more secure than many enterprise networks",
+  "source": "UK National Cyber Security Centre blog",
+  "date": "2026-12-01",
+  "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "category": "assessment",
+  "exact_quote": "It is likely that the simulated environment is more secure than many enterprise networks, particularly those that do not meet Cyber Essentials or CAF standards.",
+  "independent_verification": "Government assessment",
+  "limitations": "Assessment"
+ },
+ {
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "tier": 1,
+  "confidence": "HIGH",
+  "id": "Z14",
+  "claim": "NCSC advice: remove unnecessary internet access, patch within hours, passkeys/MFA, tested backups",
+  "source": "UK National Cyber Security Centre blog",
+  "date": "2026-12-01",
+  "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "category": "official guidance",
+  "exact_quote": "If a service or system does not need to be accessible from the internet, remove that access. … patching vulnerabilities within hours (rather than days) … use passkeys wherever you can, and multi-factor authentication where you can't … maintain tested backups",
+  "independent_verification": "Official guidance",
+  "limitations": "Guidance for technical teams"
  }
 ]

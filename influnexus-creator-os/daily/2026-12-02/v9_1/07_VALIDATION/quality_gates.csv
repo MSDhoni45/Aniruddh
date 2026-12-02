@@ -1,32 +1,32 @@
 script_id,gate_n,gate,supporting_evidence,result
 reel_1,1,Originality,"Launch coverage says 'AI model released'; this angle follows one lab result end to end and lands on ""A shortcut to the right experiment.""",PASS
-reel_1,2,Curiosity continuity,"The unmasking image is renewed by the problem ""But some tumour cells show too little of it."" and then by the stage warning ""No patient has been treated, and animal tests come next.""",PASS
-reel_1,3,Proof before prediction,"The lab result ""In thyroid cancer cells, some did, and CAR T killed more of them."" comes before the next step ""No patient has been treated, and animal tests come next."", so proof precedes prediction.",PASS
+reel_1,2,Curiosity continuity,"The unmasking image is renewed by the problem ""But some tumour cells show too little of it."" and then by the stage warning ""No animal or person has been treated, so it could still fail.""",PASS
+reel_1,3,Proof before prediction,"The lab result ""In thyroid cancer cells, some did, and CAR T killed more of them."" comes before the next step ""No animal or person has been treated, so it could still fail."", so proof precedes prediction.",PASS
 reel_1,4,Hook and payoff alignment,"The hook promises an unmasking in a lab dish; ""Not a cure, then."" ""A shortcut to the right experiment."" tells viewers exactly what the AI achieved.",PASS
 reel_1,5,Audience loyalty,"The close ""Next time AI ""beats cancer"", ask: dish, mouse or person?"" hands viewers a reusable test for health headlines, which is the creator's distinctive value.",PASS
 reel_1,6,Professional spoken storytelling,"Nine spoken sentences of varied length, fragments where a person would use them, no anchor phrases, CAR T explained the moment it appears.",PASS
-reel_2,1,Originality,"Coverage reports the rise; this angle explains the cause and ends on what to watch, ""Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.""",PASS
+reel_2,1,Originality,"Coverage reports the rise; this angle explains the cause and ends on what to watch, ""But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline.""",PASS
 reel_2,2,Curiosity continuity,"The opening surprise is renewed by ""It's only the second rise since 2010."" and then by the 23% storage jump.",PASS
 reel_2,3,Proof before prediction,"The measured survey figures come first, and only then the forecast ""BloombergNEF expects prices to fall again next year.""",PASS
-reel_2,4,Hook and payoff alignment,"The hook asks why prices rose; the ending ""Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump."" turns the answer into something useful.",PASS
+reel_2,4,Hook and payoff alignment,"The hook asks why prices rose; the ending ""But EV packs rose just 2%, and European prices fell 4%, so where you live matters more than this headline."" turns the answer into something useful.",PASS
 reel_2,5,Audience loyalty,"The close teaches viewers to read a price headline against the forecast, a reason to come back for the next number.",PASS
 reel_2,6,Professional spoken storytelling,"Short spoken sentences with one natural question, numbers attributed to BloombergNEF, no anchor tone and no generic call to action.",PASS
-reel_3,1,Originality,"Launch coverage lists features; this angle centres the weak spot, ""The weak spot is translating English into logic, so a person still checks it.""",PASS
-reel_3,2,Curiosity continuity,"The babysitter image becomes a question, ""So what stops one from blowing your budget?"", then a surprise, ""AWS already uses this maths to check its own cloud.""",PASS
-reel_3,3,Proof before prediction,"The verified preview and mechanism come first; the prediction ""If that's right, the agent can't sweet-talk its way past the rule."" is conditional and last.",PASS
-reel_3,4,Hook and payoff alignment,"The hook promises maths babysitting agents; ""If that's right, the agent can't sweet-talk its way past the rule."" states exactly when that promise holds.",PASS
+reel_3,1,Originality,"Launch coverage lists features; this angle centres the weak spot, ""The weak spot is the translation, so a person still checks it.""",PASS
+reel_3,2,Curiosity continuity,"The babysitter image becomes a question, ""So what stops one from blowing your budget?"", then a surprise, ""AWS already uses this maths on its own cloud.""",PASS
+reel_3,3,Proof before prediction,"The verified preview and mechanism come first; the prediction ""If the rule's right, the check sits outside the agent, beyond sweet talk."" is conditional and last.",PASS
+reel_3,4,Hook and payoff alignment,"The hook promises maths babysitting agents; ""If the rule's right, the check sits outside the agent, beyond sweet talk."" states exactly when that promise holds.",PASS
 reel_3,5,Audience loyalty,"Viewers leave knowing the one place an AI guardrail can fail, a reason to trust the creator on future AI-safety stories.",PASS
 reel_3,6,Professional spoken storytelling,Eight spoken sentences with a natural question and a colloquial close; formal logic explained by example; no anchor tone.,PASS
 reel_4,1,Originality,"Coverage is sparse and technical; this angle leads on the space link and is honest about the stage, ""It's still a research tool, and the paper isn't out yet.""",PASS
 reel_4,2,Curiosity continuity,"The space hook is renewed by ""It's called BridgeRNA, and the clever part is what it does with missing data."" and by the surprising test result that follows.",PASS
-reel_4,3,Proof before prediction,"Reported results come first; the prediction ""If outside labs confirm it, data gathered in orbit could help cancer research on Earth."" is conditional and last.",PASS
-reel_4,4,Hook and payoff alignment,"The hook promises an AI that learned from space; ""If outside labs confirm it, data gathered in orbit could help cancer research on Earth."" explains why that could matter on Earth.",PASS
+reel_4,3,Proof before prediction,"Reported results come first; the prediction ""If outside labs confirm it, one open model could serve astronaut health and cancer research alike."" is conditional and last.",PASS
+reel_4,4,Hook and payoff alignment,"The hook promises an AI that learned from space; ""If outside labs confirm it, one open model could serve astronaut health and cancer research alike."" explains why that could matter on Earth.",PASS
 reel_4,5,Audience loyalty,"The ending names the check that would make this real, outside labs, so viewers learn how to judge the next science story.",PASS
 reel_4,6,Professional spoken storytelling,"Seven spoken sentences, a plain mechanism, results attributed to NASA, no anchor tone or call to action.",PASS
 reel_5,1,Originality,"Coverage repeats Amazon's speed claim; this angle separates chip speed from model quality, ""The better model is a separate race.""",PASS
 reel_5,2,Curiosity continuity,"The no-memory hook becomes a reason, ""The point is speed, the kind you feel when a chatbot answers."", then a number, ""That's nearly five times Ergo's normal speed.""",PASS
-reel_5,3,Proof before prediction,"Amazon's figures and the caveats come first; the judgement ""So Amazon may have the faster chip."" is hedged and last.",PASS
-reel_5,4,Hook and payoff alignment,"The hook asks why skip memory; the ending ""So Amazon may have the faster chip."" ""The better model is a separate race."" says what that buys and what it doesn't.",PASS
+reel_5,3,Proof before prediction,"Amazon's figures and the caveats come first; the judgement ""So if Amazon's numbers hold, Ergo will feel fast."" is hedged and last.",PASS
+reel_5,4,Hook and payoff alignment,"The hook asks why skip memory; the ending ""So if Amazon's numbers hold, Ergo will feel fast."" ""The better model is a separate race."" says what that buys and what it doesn't.",PASS
 reel_5,5,Audience loyalty,"Viewers get a two-race lens on every AI launch, chip versus model, which the Global Technology Race series returns to.",PASS
 reel_5,6,Professional spoken storytelling,"Eight spoken sentences, tokens framed by 'when a chatbot answers', numbers attributed, a short colloquial close, no anchor tone.",PASS
 doc_1,1,Originality,"Launch coverage repeated the press release; this documentary centres the heat and cost problems, as in ""So the business case leans heavily on one variable: the cost of launch.""",PASS
@@ -40,4 +40,4 @@ doc_2,2,Curiosity continuity,"Loops renew in every chapter: ""Zero Energy didn't
 doc_2,3,Proof before prediction,"The measured results and limitations come before the forecast ""If those fall too, the defence timeline gets shorter.""",PASS
 doc_2,4,Hook and payoff alignment,"The opening asks what today's AI can actually do; the close answers it with ""Two AI models repeatedly broke into a hardened simulated network with no planted route, from a head start."" and its limits.",PASS
 doc_2,5,Audience loyalty,"The close ""So when the next headline says AI can hack anything, check what the test actually tested."" hands viewers a habit for every AI-risk headline, a distinctive reason to return.",PASS
-doc_2,6,Professional spoken storytelling,"Documentary English, sentences of 22 words or fewer, every result attributed to the institute, a fair objection chapter and an opinion clearly labelled 'My read'.",PASS
+doc_2,6,Professional spoken storytelling,"Documentary English, sentences of 22 words or fewer, every result attributed to the institute, a fair objection and practical NCSC advice instead of the creator's opinion.",PASS
