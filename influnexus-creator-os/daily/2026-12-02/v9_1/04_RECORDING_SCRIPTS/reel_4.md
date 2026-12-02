@@ -6,20 +6,20 @@
 - **Series:** Science Fiction Becoming Reality
 - **Cover text:** NASA's AI learned biology from space
 - **Winning hook:** "NASA's new biology AI learned partly from space."
-- **Exact expanded spoken word count:** 95 (written: 93)
+- **Exact expanded spoken word count:** 94 (written: 92)
 - **Speaking rate:** 140 wpm
 - **Estimated pause duration:** 3.3 s
-- **Estimated recording duration:** about 44.0 s (40.1-44.0 s across the realistic rate range; estimate)
+- **Estimated recording duration:** about 43.6 s (39.7-43.6 s across the realistic rate range; estimate)
 
 ## Clean teleprompter script
 
 ```
-NASA's new biology AI learned partly from space. It's called BridgeRNA, and it's free to download. It predicts which genes switch on or off inside cells. NASA trained it on its open space-biology data and public lab data. Even with 70% of the data hidden, its predictions closely tracked real measurements. It beat at least one rival method on 21 of 32 cancer types. But it's a research tool, and its paper isn't published yet. If outside labs confirm it, space research could feed cancer research. That paper is what I'm waiting for.
+NASA's new biology AI learned partly from space. It's called BridgeRNA, and it's free. It learns gene-activity patterns and fills in missing measurements. NASA trained it on space-biology data and public lab data. NASA says even with 70% of the data hidden, its predictions closely tracked real measurements. It beat one of two rival methods on 21 of 32 cancer types, and both on 8. But it's a research tool, and the paper isn't out yet. If outside labs confirm it, space research could feed cancer research. I'm waiting for that paper.
 ```
 
 ## Performance-annotated script
 
-[Curious] NASA's new biology AI learned partly from space. [Subtle smile] It's called BridgeRNA, and it's free to download. [Authoritative] It predicts which genes switch on or off inside cells. [Investigative] NASA trained it on its open space-biology data and public lab data. [Emphasize] Even with 70% of the data hidden, its predictions closely tracked real measurements. [Increase energy] It beat at least one rival method on 21 of 32 cancer types. [Brief pause] [Serious] But it's a research tool, and its paper isn't published yet. [Inspired] If outside labs confirm it, space research could feed cancer research. [Hold eye contact] That paper is what I'm waiting for.
+[Curious] NASA's new biology AI learned partly from space. [Subtle smile] It's called BridgeRNA, and it's free. [Authoritative] It learns gene-activity patterns and fills in missing measurements. [Investigative] NASA trained it on space-biology data and public lab data. [Emphasize] NASA says even with 70% of the data hidden, its predictions closely tracked real measurements. [Increase energy] It beat one of two rival methods on 21 of 32 cancer types, and both on 8. [Brief pause] [Serious] But it's a research tool, and the paper isn't out yet. [Inspired] If outside labs confirm it, space research could feed cancer research. [Hold eye contact] I'm waiting for that paper.
 
 ## Vocal and facial performance
 
@@ -49,8 +49,8 @@ NASA released BridgeRNA on 1 Dec, an open-source gene-expression foundation mode
 
 - [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; official release; opened directly
 - [Hugging Face model card (nasa-compbio)](https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model) — 2026-12-01; Tier 1; technical spec; opened directly
-- [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; method; opened directly
 - [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; self-reported benchmark; opened directly
+- [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; method; opened directly
 - [NASA Science](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — 2026-12-01; Tier 1; self-reported benchmark; opened directly
 - [Hugging Face model card (nasa-compbio)](https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model) — 2026-12-01; Tier 1; limitation / stage; opened directly
 - [Hugging Face model card (nasa-compbio)](https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model) — 2026-12-01; Tier 1; limitation; opened directly
@@ -61,27 +61,27 @@ NASA released BridgeRNA on 1 Dec, an open-source gene-expression foundation mode
 |---|---|---|---|---|
 | 1 | Pattern interruption | "NASA's new biology AI learned partly from space." | Opens on an AI learning from space, a surprising pairing for a biology story. | PASS |
 | 2 | Bold, defensible claim | "NASA's new biology AI learned partly from space." | Bold but defensible: 'partly' matches NASA's description of its mixed training data. | PASS |
-| 3 | Authority | "NASA trained it on its open space-biology data and public lab data." | Authority: NASA is named as the trainer and its open data as the source. | PASS |
-| 4 | Numerical specificity | "Even with 70% of the data hidden, its predictions closely tracked real measurements." / "It beat at least one rival method on 21 of 32 cancer types." | Specific sourced numbers: 70% of data hidden; 21 of 32 cancer types. | PASS |
+| 3 | Authority | "NASA trained it on space-biology data and public lab data." | Authority: NASA is named as the trainer and its open data as the source. | PASS |
+| 4 | Numerical specificity | "NASA says even with 70% of the data hidden, its predictions closely tracked real measurements." / "It beat one of two rival methods on 21 of 32 cancer types, and both on 8." | Specific sourced numbers: 70% of data hidden; 21 of 32 cancer types. | PASS |
 | 5 | Curiosity gap | "NASA's new biology AI learned partly from space." | How does space teach biology? The answer arrives in sentence four. | PASS |
-| 6 | Real protagonist | "It's called BridgeRNA, and it's free to download." | The protagonist is NASA's model BridgeRNA, named and made free to download. | PASS |
-| 7 | Extraordinary ambition | "It predicts which genes switch on or off inside cells." | The ambition: predict which genes switch on or off inside cells. | PASS |
-| 8 | Difficult engineering challenge | "Even with 70% of the data hidden, its predictions closely tracked real measurements." | The difficulty: predicting gene activity when most of the data is missing. | PASS |
-| 9 | Conflict and stakes | "But it's a research tool, and its paper isn't published yet." | Conflict: strong results but an unpublished paper and research-only status. | PASS |
-| 10 | Technical mechanism | "It predicts which genes switch on or off inside cells." / "NASA trained it on its open space-biology data and public lab data." | Mechanism: learn gene-activity patterns from space-biology and public lab data, then predict. | PASS |
-| 11 | Unexpected revelation | "Even with 70% of the data hidden, its predictions closely tracked real measurements." | Revelation: even with 70% of the data hidden, predictions closely tracked measurements. | PASS |
-| 12 | Verified achievement | "It beat at least one rival method on 21 of 32 cancer types." | Verified result as reported by NASA: better than at least one rival method on 21 of 32 types. | PASS |
+| 6 | Real protagonist | "It's called BridgeRNA, and it's free." | The protagonist is NASA's model BridgeRNA, named and made free to download. | PASS |
+| 7 | Extraordinary ambition | "It learns gene-activity patterns and fills in missing measurements." | The ambition: learn gene-activity patterns well enough to fill in missing measurements. | PASS |
+| 8 | Difficult engineering challenge | "NASA says even with 70% of the data hidden, its predictions closely tracked real measurements." | The difficulty: predicting gene activity when most of the data is missing. | PASS |
+| 9 | Conflict and stakes | "But it's a research tool, and the paper isn't out yet." | Conflict: strong results but an unpublished paper and research-only status. | PASS |
+| 10 | Technical mechanism | "It learns gene-activity patterns and fills in missing measurements." / "NASA trained it on space-biology data and public lab data." | Mechanism: learn gene-activity patterns from space-biology and public lab data, then predict. | PASS |
+| 11 | Unexpected revelation | "NASA says even with 70% of the data hidden, its predictions closely tracked real measurements." | Revelation: even with 70% of the data hidden, predictions closely tracked measurements. | PASS |
+| 12 | Verified achievement | "It beat one of two rival methods on 21 of 32 cancer types, and both on 8." | Result as reported by NASA: better than one of two rival methods on 21 of 32 types, both on 8. | PASS |
 | 13 | Evidence-based future milestone | "If outside labs confirm it, space research could feed cancer research." | Conditional future: 'if outside labs confirm it', space research could feed cancer research. | PASS |
 | 14 | Satisfying payoff | "If outside labs confirm it, space research could feed cancer research." | Payoff: answers why space matters, linking the opening to cancer research. | PASS |
-| 15 | Earned follower conversion | "That paper is what I'm waiting for." | Earned follow: the creator will watch for the paper, a specific, honest milestone. | PASS |
+| 15 | Earned follower conversion | "I'm waiting for that paper." | Earned follow: the creator will watch for the paper, a specific, honest milestone. | PASS |
 
 | Gate | Supporting evidence | Result |
 |---|---|---|
-| 1. Originality | Coverage is sparse and technical; this angle leads on the space link and ends on the unpublished paper, "But it's a research tool, and its paper isn't published yet." | PASS |
-| 2. Curiosity continuity | The space hook is renewed by the free-download detail and by the surprising number "Even with 70% of the data hidden, its predictions closely tracked real measurements." | PASS |
+| 1. Originality | Coverage is sparse and technical; this angle leads on the space link and ends on the unpublished paper, "But it's a research tool, and the paper isn't out yet." | PASS |
+| 2. Curiosity continuity | The space hook is renewed by the free-download detail and by the surprising number "NASA says even with 70% of the data hidden, its predictions closely tracked real measurements." | PASS |
 | 3. Proof before prediction | Reported results come first; the prediction "If outside labs confirm it, space research could feed cancer research." is conditional and comes after the caveat. | PASS |
 | 4. Hook and payoff alignment | The hook promises an AI that learned from space; the payoff "If outside labs confirm it, space research could feed cancer research." explains why that could matter on Earth. | PASS |
-| 5. Audience loyalty | The close "That paper is what I'm waiting for." names a concrete future milestone the creator is tracking for viewers. | PASS |
+| 5. Audience loyalty | The close "I'm waiting for that paper." names a concrete future milestone the creator is tracking for viewers. | PASS |
 | 6. Professional spoken storytelling | Nine short spoken sentences, gene expression explained as genes switching on or off, no anchor tone and no forced call to action. | PASS |
 
 RECORDING APPROVAL REPORT
@@ -95,11 +95,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 93
-- Expanded spoken word count: 95
+- Written word count: 92
+- Expanded spoken word count: 94
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 3.3 s (1 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 44.0 s (range 40.1-44.0 s; estimate, not measured)
+- Estimated recording duration: about 43.6 s (range 39.7-43.6 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Laboratory research tool, not a clinical diagnostic (model card); Manuscript not yet published; results are NASA's own; 'Closely tracked' summarises a reported correlation of about 0.90; no independent replication; No Tier-2 independent report found in the window

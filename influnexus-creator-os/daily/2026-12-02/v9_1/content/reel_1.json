@@ -20,8 +20,8 @@
  },
  "cover_text": "AI unmasked cancer cells. In a dish.",
  "rate_wpm": 140,
- "clean": "An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker. In lab tests on thyroid cancer cells, its picks boosted the marker, and CAR T cells killed more of them. Nothing has reached patients yet. If it works in animals, the next test is people. AI didn't cure cancer; it narrowed the search. I keep separating lab wins from cures.",
- "annotated": "[Curious] An AI helped unmask cancer cells, in a lab dish. [Authoritative] CAR T cells are immune cells built to hunt one tumour marker. [Increase energy] Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker. [Emphasize] In lab tests on thyroid cancer cells, its picks boosted the marker, and CAR T cells killed more of them. [Serious] [Brief pause] Nothing has reached patients yet. [Reflective] If it works in animals, the next test is people. [Slow down] AI didn't cure cancer; it narrowed the search. [Warm] [Hold eye contact] I keep separating lab wins from cures.",
+ "clean": "An AI helped unmask cancer cells, in a lab dish. CAR T cells are immune cells built to hunt one tumour marker. DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it. In lab tests on thyroid cancer cells, some of its picks boosted the marker, and CAR T cells killed more of them. Nothing has reached patients yet. Animal studies come next, before any patient trial. AI didn't cure cancer. It narrowed the search. I keep separating lab wins from cures.",
+ "annotated": "[Curious] An AI helped unmask cancer cells, in a lab dish. [Authoritative] CAR T cells are immune cells built to hunt one tumour marker. [Increase energy] DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it. [Emphasize] In lab tests on thyroid cancer cells, some of its picks boosted the marker, and CAR T cells killed more of them. [Serious] Nothing has reached patients yet. [Reflective] Animal studies come next, before any patient trial. [Slow down] AI didn't cure cancer. It narrowed the search. [Warm] [Hold eye contact] I keep separating lab wins from cures.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -321,14 +321,14 @@
   },
   "3": {
    "passages": [
-    "Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker."
+    "DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it."
    ],
-   "why": "Authority comes from naming Google DeepMind and its open model, CellGemma, as the source of the work.",
+   "why": "Authority comes from naming DeepMind and its open model, CellGemma, as the source of the work.",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker."
+    "DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it."
    ],
    "why": "One specific, sourced number: over a million virtual experiments, from DeepMind's blog.",
    "result": "PASS"
@@ -342,14 +342,14 @@
   },
   "6": {
    "passages": [
-    "Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker."
+    "DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it."
    ],
    "why": "The protagonist is DeepMind's model CellGemma, a named actor whose choices drive the story.",
    "result": "PASS"
   },
   "7": {
    "passages": [
-    "Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker."
+    "DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it."
    ],
    "why": "The ambition is to search a huge space of drugs virtually before any real cell is touched.",
    "result": "PASS"
@@ -371,35 +371,36 @@
   },
   "10": {
    "passages": [
-    "Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker."
+    "DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it."
    ],
    "why": "Mechanism: simulate experiments, then pick drugs predicted to raise the marker on tumour cells.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "In lab tests on thyroid cancer cells, its picks boosted the marker, and CAR T cells killed more of them."
+    "In lab tests on thyroid cancer cells, some of its picks boosted the marker, and CAR T cells killed more of them."
    ],
    "why": "Revelation: drug pre-treatment made resistant thyroid cancer cells killable by CAR T cells.",
    "result": "PASS"
   },
   "12": {
    "passages": [
-    "In lab tests on thyroid cancer cells, its picks boosted the marker, and CAR T cells killed more of them."
+    "In lab tests on thyroid cancer cells, some of its picks boosted the marker, and CAR T cells killed more of them."
    ],
    "why": "Verified result in the technical report: in lab tests the marker rose and CAR T killing increased.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "If it works in animals, the next test is people."
+    "Animal studies come next, before any patient trial."
    ],
-   "why": "Conditional milestone: animals first, then people, stated with 'if' and no date.",
+   "why": "Next milestone stated plainly: animal studies come next, before any patient trial, with no date promised.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "AI didn't cure cancer; it narrowed the search."
+    "AI didn't cure cancer.",
+    "It narrowed the search."
    ],
    "why": "Payoff resolves 'unmask': the AI did not cure anything, it narrowed which experiments to run.",
    "result": "PASS"
@@ -414,19 +415,19 @@
  },
  "gates": {
   "1": {
-   "evidence": "Most launch coverage says 'AI model released'; this angle follows one lab result end to end and closes with \"AI didn't cure cancer; it narrowed the search.\" instead of hype.",
+   "evidence": "Most launch coverage says 'AI model released'; this angle follows one lab result end to end and closes with \"It narrowed the search.\" instead of hype.",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The opening question (how do you unmask a cell?) is renewed by \"Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker.\" and again by the stage warning \"Nothing has reached patients yet.\"",
+   "evidence": "The opening question (how do you unmask a cell?) is renewed by \"DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it.\" and again by the stage warning \"Nothing has reached patients yet.\"",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The lab result \"In lab tests on thyroid cancer cells, its picks boosted the marker, and CAR T cells killed more of them.\" comes before the conditional future \"If it works in animals, the next test is people.\", so proof precedes prediction.",
+   "evidence": "The lab result \"In lab tests on thyroid cancer cells, some of its picks boosted the marker, and CAR T cells killed more of them.\" comes before the conditional future \"Animal studies come next, before any patient trial.\", so proof precedes prediction.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook promises an unmasking in a lab dish; the payoff \"AI didn't cure cancer; it narrowed the search.\" tells viewers exactly what the AI achieved and what it did not.",
+   "evidence": "The hook promises an unmasking in a lab dish; the payoff \"AI didn't cure cancer.\" \"It narrowed the search.\" tells viewers exactly what the AI achieved and what it did not.",
    "result": "PASS"
   },
   "5": {
@@ -451,7 +452,7 @@
    "stage": "laboratory research"
   },
   {
-   "script_text": "Google DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise that marker.",
+   "script_text": "DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it.",
    "evidence": [
     "C4",
     "C1",
@@ -463,7 +464,7 @@
    "stage": "laboratory research"
   },
   {
-   "script_text": "In lab tests on thyroid cancer cells, its picks boosted the marker, and CAR T cells killed more of them.",
+   "script_text": "In lab tests on thyroid cancer cells, some of its picks boosted the marker, and CAR T cells killed more of them.",
    "evidence": [
     "C5",
     "C9"
@@ -515,7 +516,7 @@
   "#AIinScience"
  ],
  "limitations": [
-  "Laboratory research only: thyroid cancer cell lines in vitro; effects varied across lines",
+  "Laboratory research only: thyroid cancer cell lines in vitro; only some picked compounds raised the marker, and extra killing showed in some lines only",
   "Technical report, not peer reviewed; benchmarks chosen by the authors",
   "The only Tier-2 pickup (The Deep View) relays Google; no independent replication",
   "Exact blog publication time not printed; first external pickup 17:00 UTC 1 Dec"

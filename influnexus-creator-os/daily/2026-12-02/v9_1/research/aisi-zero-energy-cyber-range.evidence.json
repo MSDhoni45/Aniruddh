@@ -292,5 +292,19 @@
   "independent_verification": "NCSC companion blog (Z9) published the same day",
   "limitations": "NCSC is a government partner, not an independent checker",
   "confidence": "HIGH"
+ },
+ {
+  "id": "Z12",
+  "claim": "NCSC: model safeguards may be circumvented or removed",
+  "source": "UK National Cyber Security Centre blog",
+  "date": "2026-12-01",
+  "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "tier": 1,
+  "category": "assessment",
+  "exact_quote": "Model safeguards may be circumvented or removed. AISI reporting suggests that open-weight releases lag the frontier by 4-6 months, so Astra-comparable cyber capabilities will likely become available in open models during 2027.",
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "independent_verification": "Government assessment; The Register (Z7) reported the AISI result",
+  "limitations": "Assessment, not a measured outcome",
+  "confidence": "HIGH that it was stated"
  }
 ]

@@ -11,10 +11,10 @@ NVIDIA unveiled Kyber Galaxy on 1 Dec 2026: a Vera Rubin system with 72 GPUs, re
 
 Chapters:
 00:00 A supercomputer built for orbit
-01:40 Why go to space? Power
-02:17 The hard part: heat
-03:09 The money and the rocket
-04:17 The objection and the verdict
+01:42 Why go to space? Power
+02:18 The hard part: heat
+03:10 The money and the rocket
+04:19 The objection and the verdict
 
 ## YOUTUBE VIDEO 2: AI Cracked the UK's Hardest Hacking Test on Its First Use
 
@@ -29,6 +29,6 @@ Chapters:
 00:00 Solved on its first use
 00:28 What a cyber range is
 01:31 The results and the surprise
-02:36 What it doesn't show
-03:07 Why it matters for defence
+02:39 What it doesn't show
+03:10 Why it matters for defence
 

@@ -20,8 +20,8 @@
  },
  "cover_text": "Batteries got MORE expensive?",
  "rate_wpm": 140,
- "clean": "Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. That's only the second rise since 2010. The twist: success caused it. Grid storage demand boomed, and storage rack prices jumped 23%. China stayed cheapest at $88. BNEF expects prices to fall again next year. If so, this is a blip, not a turning point. Battery prices set what EVs and clean power cost. That's the number I'm tracking.",
- "annotated": "[Surprised] Batteries just got more expensive, which almost never happens. [Authoritative] BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. [Emphasize] That's only the second rise since 2010. [Brief pause] [Subtle smile] The twist: success caused it. [Increase energy] Grid storage demand boomed, and storage rack prices jumped 23%. China stayed cheapest at $88. [Reflective] BNEF expects prices to fall again next year. If so, this is a blip, not a turning point. [Serious] Battery prices set what EVs and clean power cost. [Hold eye contact] That's the number I'm tracking.",
+ "clean": "Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. That's only the second rise since 2010. The twist: storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. China stayed cheapest at $88. BloombergNEF expects prices to fall again next year. If so, it's a blip, not a turning point. Battery prices shape what EVs and clean power cost. That's the number I'm tracking.",
+ "annotated": "[Surprised] Batteries just got more expensive, which almost never happens. [Authoritative] BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. [Emphasize] That's only the second rise since 2010. [Brief pause] [Subtle smile] The twist: storage demand beat expectations, and policy changes added costs. [Increase energy] Storage rack prices jumped 23%, the most of any segment. China stayed cheapest at $88. [Reflective] BloombergNEF expects prices to fall again next year. If so, it's a blip, not a turning point. [Serious] Battery prices shape what EVs and clean power cost. [Hold eye contact] That's the number I'm tracking.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -179,14 +179,14 @@
    "scores": [
     8,
     8,
-    8,
+    6,
     9,
     8,
     6,
     9,
     8
    ],
-   "rejected": null
+   "rejected": "oversimplifies: BNEF also cites policy changes and material costs"
   },
   {
    "category": "Prediction versus reality",
@@ -337,9 +337,9 @@
   "5": {
    "passages": [
     "Batteries just got more expensive, which almost never happens.",
-    "The twist: success caused it."
+    "The twist: storage demand beat expectations, and policy changes added costs."
    ],
-   "why": "Why did prices rise? The script withholds the cause, then 'success caused it' teases the answer.",
+   "why": "Why did prices rise? The script withholds the cause, then the twist names demand and policy.",
    "result": "PASS"
   },
   "6": {
@@ -351,21 +351,21 @@
   },
   "7": {
    "passages": [
-    "Battery prices set what EVs and clean power cost."
+    "Battery prices shape what EVs and clean power cost."
    ],
    "why": "The ambition behind the number: cheap batteries for EVs and clean power everywhere.",
    "result": "PASS"
   },
   "8": {
    "passages": [
-    "Grid storage demand boomed, and storage rack prices jumped 23%."
+    "Storage rack prices jumped 23%, the most of any segment."
    ],
-   "why": "The difficulty: storage demand rose so fast that supply costs rose with it.",
+   "why": "The difficulty: storage rack prices rose fastest, 23%, the most of any segment.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "Grid storage demand boomed, and storage rack prices jumped 23%.",
+    "Storage rack prices jumped 23%, the most of any segment.",
     "China stayed cheapest at $88."
    ],
    "why": "Stakes and conflict: racks jumped 23% while China stayed cheapest, an uneven global market.",
@@ -373,16 +373,17 @@
   },
   "10": {
    "passages": [
-    "Grid storage demand boomed, and storage rack prices jumped 23%."
+    "The twist: storage demand beat expectations, and policy changes added costs.",
+    "Storage rack prices jumped 23%, the most of any segment."
    ],
-   "why": "Mechanism: booming grid-storage demand pushed up rack prices, which lifted the overall average.",
+   "why": "Mechanism: stronger-than-expected storage demand and policy costs pushed up rack prices and the average.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "The twist: success caused it."
+    "The twist: storage demand beat expectations, and policy changes added costs."
    ],
-   "why": "Revelation: the rise came from success, not failure, which flips the expected story.",
+   "why": "Revelation: demand beat expectations and policy added costs, a surprising cause for a rise.",
    "result": "PASS"
   },
   "12": {
@@ -395,15 +396,15 @@
   },
   "13": {
    "passages": [
-    "BNEF expects prices to fall again next year.",
-    "If so, this is a blip, not a turning point."
+    "BloombergNEF expects prices to fall again next year.",
+    "If so, it's a blip, not a turning point."
    ],
    "why": "Conditional future: BNEF expects a fall next year; 'if so' keeps it a forecast, not a fact.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "Battery prices set what EVs and clean power cost."
+    "Battery prices shape what EVs and clean power cost."
    ],
    "why": "Payoff: why the surprise matters to viewers, because battery prices set EV and clean-power costs.",
    "result": "PASS"
@@ -418,7 +419,7 @@
  },
  "gates": {
   "1": {
-   "evidence": "Coverage reports the rise; this angle explains the paradox in \"The twist: success caused it.\" and why it matters to EV buyers and grids.",
+   "evidence": "Coverage reports the rise; this angle explains the paradox in \"The twist: storage demand beat expectations, and policy changes added costs.\" and why it matters to EV buyers and grids.",
    "result": "PASS"
   },
   "2": {
@@ -426,11 +427,11 @@
    "result": "PASS"
   },
   "3": {
-   "evidence": "The measured survey figures come first, and only then the forecast \"BNEF expects prices to fall again next year.\", followed by the conditional sentence.",
+   "evidence": "The measured survey figures come first, and only then the forecast \"BloombergNEF expects prices to fall again next year.\", followed by the conditional sentence.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook promises an explanation for an unusual rise; \"Battery prices set what EVs and clean power cost.\" closes it with why that matters to viewers.",
+   "evidence": "The hook promises an explanation for an unusual rise; \"Battery prices shape what EVs and clean power cost.\" closes it with why that matters to viewers.",
    "result": "PASS"
   },
   "5": {
@@ -471,8 +472,18 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Grid storage demand boomed, and storage rack prices jumped 23%.",
+   "script_text": "The twist: storage demand beat expectations, and policy changes added costs.",
    "evidence": [
+    "B9",
+    "B7"
+   ],
+   "classification": "official statistic",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "Storage rack prices jumped 23%, the most of any segment.",
+   "evidence": [
+    "B10",
     "B3",
     "B7"
    ],
@@ -488,7 +499,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "BNEF expects prices to fall again next year.",
+   "script_text": "BloombergNEF expects prices to fall again next year.",
    "evidence": [
     "B6",
     "B7"
@@ -507,7 +518,7 @@
    "more expensive",
    "5%",
    "second",
-   "success",
+   "beat expectations",
    "23%",
    "blip",
    "number"

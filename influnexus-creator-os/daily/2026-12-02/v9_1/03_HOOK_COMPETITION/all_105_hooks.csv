@@ -24,7 +24,7 @@ reel_2,7,Societal consequence,Your next EV or home battery just met a price surp
 reel_2,8,Human ambition,The world built so much battery storage that it moved the global price.,7,7,8,8,7,6,7,8,58,
 reel_2,9,Scientific discovery,Researchers have tracked battery prices since 2010; this is only the second rise.,6,8,9,7,5,5,6,8,54,
 reel_2,10,Historical comparison,In 2022 battery prices rose for the first time. Now it happened again.,6,7,9,7,5,5,7,8,54,
-reel_2,11,Counterintuitive revelation,Battery success made batteries more expensive.,8,8,8,9,8,6,9,8,64,
+reel_2,11,Counterintuitive revelation,Battery success made batteries more expensive.,8,8,6,9,8,6,9,8,62,REJECTED: oversimplifies: BNEF also cites policy changes and material costs
 reel_2,12,Prediction versus reality,Battery prices only go down. Except this year.,8,8,7,8,7,6,9,8,61,
 reel_2,13,Hidden technical mechanism,"Storage racks jumped 23%, and that dragged the whole market up.",7,7,8,8,7,5,7,8,57,
 reel_2,14,Unexpected limitation,"China still makes the cheapest packs, at $88.",6,8,9,6,6,5,8,6,54,
@@ -47,7 +47,7 @@ reel_3,15,Future consequence,"If this works, AI agents get rules they cannot arg
 reel_4,1,Bold defensible claim,NASA's new biology AI learned partly from space.,9,9,9,9,9,7,9,9,70,WINNER
 reel_4,2,Numerical surprise,"Hide 70% of the data, and this NASA AI still gets close.",8,7,8,8,7,6,7,8,59,
 reel_4,3,Authority plus numerical evidence,NASA says its new AI beat a rival method on 21 of 32 cancer types.,7,8,6,7,6,7,7,7,55,"REJECTED: overstates: it beat at least one of two methods, not 'a rival' in general"
-reel_4,4,Extraordinary engineering challenge,"Predicting which genes switch on, even with most of the data missing.",7,7,8,8,7,5,6,8,56,
+reel_4,4,Extraordinary engineering challenge,"Predicting which genes switch on, even with most of the data missing.",7,7,5,8,7,5,6,8,53,"REJECTED: misdescribes the model: it estimates activity levels, not on/off switches"
 reel_4,5,Contradiction,A space agency just released a cancer-research AI.,8,9,8,8,7,7,8,8,63,
 reel_4,6,Verified achievement,NASA released a free biology AI anyone can download.,7,9,9,6,6,6,8,7,58,
 reel_4,7,Societal consequence,Experiments on the space station could help cancer research on Earth.,7,8,7,7,6,8,7,8,58,
@@ -56,10 +56,10 @@ reel_4,9,Scientific discovery,NASA trained an AI on astronaut-era biology experi
 reel_4,10,Historical comparison,Space biology has run for decades; now it trains an AI.,6,7,7,6,6,5,7,7,51,
 reel_4,11,Counterintuitive revelation,The AI hid most of the answers from itself and still got close.,7,6,6,7,7,5,6,7,51,"REJECTED: misdescribes the test: researchers removed the data, not the model"
 reel_4,12,Prediction versus reality,Space data was niche. It might now feed cancer research.,6,7,7,7,6,6,7,8,54,
-reel_4,13,Hidden technical mechanism,This model reads which genes are on or off inside a cell.,6,8,8,6,6,5,7,7,53,
+reel_4,13,Hidden technical mechanism,This model reads which genes are on or off inside a cell.,6,8,5,6,6,5,7,7,50,REJECTED: misdescribes the model: it works on samples and estimates activity levels
 reel_4,14,Unexpected limitation,"Impressive results, but the paper isn't out yet.",6,8,9,6,6,5,8,7,55,
 reel_4,15,Future consequence,"If outside labs confirm it, space could feed cancer research.",7,7,7,7,6,7,7,8,56,
-reel_5,1,Bold defensible claim,Amazon built an AI chip without HBM memory.,8,8,9,9,8,6,9,9,66,WINNER
+reel_5,1,Bold defensible claim,Amazon's new AI chip skips the usual memory.,8,8,9,9,8,6,9,9,66,WINNER
 reel_5,2,Numerical surprise,"2,200 tokens a second: Amazon's new AI speed claim.",8,7,8,8,6,6,7,8,58,
 reel_5,3,Authority plus numerical evidence,Amazon says its open model now runs nearly five times faster.,7,8,9,7,6,6,8,8,59,
 reel_5,4,Extraordinary engineering challenge,Serving a trillion-parameter model fast is brutally hard. Amazon tried a shortcut.,7,6,8,8,7,6,6,8,56,
@@ -68,13 +68,13 @@ reel_5,6,Verified achievement,Amazon released a trillion-parameter open model.,7
 reel_5,7,Societal consequence,"Instant AI replies could be coming, if Amazon's numbers hold.",7,7,7,7,6,7,7,8,56,
 reel_5,8,Human ambition,Amazon wants the fastest open AI in the world.,8,8,5,7,6,6,8,6,54,REJECTED: not claimed by Amazon; an independent index ranks Ergo below Kimi
 reel_5,9,Scientific discovery,A new chip design trades memory size for raw speed.,6,7,8,7,6,4,7,8,53,
-reel_5,10,Historical comparison,For years AI chips needed HBM. Amazon just skipped it.,8,8,7,8,8,6,8,8,61,
+reel_5,10,Historical comparison,For years AI chips needed HBM. Amazon just skipped it.,8,8,5,8,8,6,8,8,59,REJECTED: misleading: Groq and Cerebras chips already avoid HBM
 reel_5,11,Counterintuitive revelation,Amazon's biggest open model only uses 55 billion parameters per word.,7,7,7,8,7,5,7,7,55,
 reel_5,12,Prediction versus reality,Amazon says it's top tier. An independent index says China's Kimi is ahead.,8,7,8,8,7,6,6,8,58,
 reel_5,13,Hidden technical mechanism,"The secret to faster AI replies might be smaller, faster memory.",7,7,8,8,7,5,7,8,57,
 reel_5,14,Unexpected limitation,"It's fast, but the chip is only in limited preview.",6,8,9,6,5,5,8,7,54,
 reel_5,15,Future consequence,"If these speeds reach customers, AI replies could feel instant.",7,8,7,7,6,7,8,8,58,
-doc_1,1,Bold defensible claim,"Yesterday, NVIDIA unveiled a supercomputer that was never meant to touch the ground.",9,8,9,9,9,7,8,9,68,WINNER
+doc_1,1,Bold defensible claim,"This week, NVIDIA unveiled a supercomputer designed to work in orbit, not on the ground.",9,8,9,9,9,7,8,9,68,WINNER
 doc_1,2,Numerical surprise,"72 GPUs, one third the size, built for orbit.",8,7,8,8,7,5,7,8,58,
 doc_1,3,Authority plus numerical evidence,"NVIDIA says the same AI rack now fits in a third of the space, for space.",7,6,8,7,6,5,6,8,53,
 doc_1,4,Extraordinary engineering challenge,The hardest part of putting AI in orbit isn't the rocket. It's heat.,8,8,9,9,8,6,8,9,65,

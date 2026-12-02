@@ -21,12 +21,12 @@
  },
  "cover_text": "Amazon's AI chip skipped HBM",
  "rate_wpm": 140,
- "clean": "Amazon built an AI chip without HBM memory. Its new Trainium3SR uses fast on-chip SRAM instead. Paired with a regular Trainium3, Amazon says its open model, Ergo, writes 2,200 tokens a second, nearly five times its normal speed. Ergo has 1.1 trillion parameters but uses only 55 billion per token. The caveats: those are Amazon's figures, the chip is in limited preview, and an independent index ranks Ergo below China's Kimi. If customers see those speeds, AI replies could feel instant. I'll check the independent numbers.",
- "annotated": "[Curious] Amazon built an AI chip without HBM memory. [Investigative] Its new Trainium3SR uses fast on-chip SRAM instead. [Increase energy] Paired with a regular Trainium3, Amazon says its open model, Ergo, writes 2,200 tokens a second, nearly five times its normal speed. [Emphasize] Ergo has 1.1 trillion parameters but uses only 55 billion per token. [Brief pause] [Serious] The caveats: those are Amazon's figures, the chip is in limited preview, and an independent index ranks Ergo below China's Kimi. [Confident] If customers see those speeds, AI replies could feel instant. [Hold eye contact] I'll check the independent numbers.",
+ "clean": "Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. That's nearly five times Ergo's normal speed. Ergo has 1.1 trillion parameters but uses only 55 billion per token. But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. If customers see those speeds, AI replies could feel instant. I'll check the independent numbers.",
+ "annotated": "[Curious] Amazon's new AI chip skips the usual memory. [Investigative] Called Trainium3SR, it uses fast on-chip memory instead. [Increase energy] Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. [Emphasize] That's nearly five times Ergo's normal speed. [Emphasize] Ergo has 1.1 trillion parameters but uses only 55 billion per token. [Serious] But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. [Confident] If customers see those speeds, AI replies could feel instant. [Hold eye contact] I'll check the independent numbers.",
  "hooks": [
   {
    "category": "Bold defensible claim",
-   "text": "Amazon built an AI chip without HBM memory.",
+   "text": "Amazon's new AI chip skips the usual memory.",
    "scores": [
     8,
     8,
@@ -165,14 +165,14 @@
    "scores": [
     8,
     8,
-    7,
+    5,
     8,
     8,
     6,
     8,
     8
    ],
-   "rejected": null
+   "rejected": "misleading: Groq and Cerebras chips already avoid HBM"
   },
   {
    "category": "Counterintuitive revelation",
@@ -308,28 +308,29 @@
  "rules": {
   "1": {
    "passages": [
-    "Amazon built an AI chip without HBM memory."
+    "Amazon's new AI chip skips the usual memory."
    ],
    "why": "Opens on a surprising omission: an AI chip without the memory every AI chip is known for.",
    "result": "PASS"
   },
   "2": {
    "passages": [
-    "Amazon built an AI chip without HBM memory."
+    "Amazon's new AI chip skips the usual memory."
    ],
    "why": "Bold but defensible: The Register describes Trainium3SR as an HBM-less SRAM-based decode chip.",
    "result": "PASS"
   },
   "3": {
    "passages": [
-    "Paired with a regular Trainium3, Amazon says its open model, Ergo, writes 2,200 tokens a second, nearly five times its normal speed."
+    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second."
    ],
    "why": "Authority: speeds are explicitly attributed to Amazon ('Amazon says').",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "Paired with a regular Trainium3, Amazon says its open model, Ergo, writes 2,200 tokens a second, nearly five times its normal speed.",
+    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second.",
+    "That's nearly five times Ergo's normal speed.",
     "Ergo has 1.1 trillion parameters but uses only 55 billion per token."
    ],
    "why": "Specific sourced numbers: 2,200 tokens a second, nearly five times, 1.1 trillion and 55 billion parameters.",
@@ -337,21 +338,21 @@
   },
   "5": {
    "passages": [
-    "Amazon built an AI chip without HBM memory."
+    "Amazon's new AI chip skips the usual memory."
    ],
    "why": "Why build a chip without HBM? The next sentences reveal the SRAM trade-off and its payoff.",
    "result": "PASS"
   },
   "6": {
    "passages": [
-    "Paired with a regular Trainium3, Amazon says its open model, Ergo, writes 2,200 tokens a second, nearly five times its normal speed."
+    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second."
    ],
    "why": "The protagonist is Amazon, pairing its chip with its own open model, Ergo.",
    "result": "PASS"
   },
   "7": {
    "passages": [
-    "Its new Trainium3SR uses fast on-chip SRAM instead."
+    "Called Trainium3SR, it uses fast on-chip memory instead."
    ],
    "why": "The ambition: replace the industry's standard memory with faster on-chip SRAM.",
    "result": "PASS"
@@ -365,14 +366,14 @@
   },
   "9": {
    "passages": [
-    "The caveats: those are Amazon's figures, the chip is in limited preview, and an independent index ranks Ergo below China's Kimi."
+    "But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi."
    ],
    "why": "Conflict and stakes: company figures, a limited preview and a rival ranked higher by an index.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "Its new Trainium3SR uses fast on-chip SRAM instead."
+    "Called Trainium3SR, it uses fast on-chip memory instead."
    ],
    "why": "Mechanism: fast on-chip SRAM instead of external HBM speeds up generating each token.",
    "result": "PASS"
@@ -386,7 +387,7 @@
   },
   "12": {
    "passages": [
-    "Paired with a regular Trainium3, Amazon says its open model, Ergo, writes 2,200 tokens a second, nearly five times its normal speed.",
+    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second.",
     "Ergo has 1.1 trillion parameters but uses only 55 billion per token."
    ],
    "why": "Verified: Ergo's release and specifications are published by Amazon and reported by Wired and The Register.",
@@ -416,7 +417,7 @@
  },
  "gates": {
   "1": {
-   "evidence": "Coverage repeats Amazon's speed claim; this angle explains the no-HBM design and adds \"The caveats: those are Amazon's figures, the chip is in limited preview, and an independent index ranks Ergo below China's Kimi.\"",
+   "evidence": "Coverage repeats Amazon's speed claim; this angle explains the no-HBM design and adds \"But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi.\"",
    "result": "PASS"
   },
   "2": {
@@ -442,7 +443,7 @@
  },
  "claims": [
   {
-   "script_text": "Amazon built an AI chip without HBM memory.",
+   "script_text": "Amazon's new AI chip skips the usual memory.",
    "evidence": [
     "R9",
     "R3"
@@ -451,7 +452,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Its new Trainium3SR uses fast on-chip SRAM instead.",
+   "script_text": "Called Trainium3SR, it uses fast on-chip memory instead.",
    "evidence": [
     "R3",
     "R9"
@@ -460,11 +461,20 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Paired with a regular Trainium3, Amazon says its open model, Ergo, writes 2,200 tokens a second, nearly five times its normal speed.",
+   "script_text": "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second.",
    "evidence": [
     "R3",
     "R1",
     "R6"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-12-01"
+  },
+  {
+   "script_text": "That's nearly five times Ergo's normal speed.",
+   "evidence": [
+    "R3",
+    "R11"
    ],
    "classification": "company-reported result",
    "event_date": "2026-12-01"
@@ -479,10 +489,10 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "The caveats: those are Amazon's figures, the chip is in limited preview, and an independent index ranks Ergo below China's Kimi.",
+   "script_text": "But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi.",
    "evidence": [
     "R7",
-    "R3"
+    "R11"
    ],
    "classification": "research finding",
    "event_date": "2026-12-02"
@@ -520,7 +530,8 @@
  ],
  "limitations": [
   "Speeds and benchmarks are Amazon's own figures",
-  "Trainium3SR is in limited preview; pricing not announced",
+  "Turbo mode (Trainium3SR) is in limited preview; pricing not announced",
+  "'Five times' uses Amazon's own baseline; Artificial Analysis measured a lower standard speed than Amazon states",
   "The independent index result comes via The Register, not opened directly at Artificial Analysis",
   "This is a model launch; ranked fifth for that reason"
  ],
@@ -538,11 +549,11 @@
    "type": "surprising number"
   },
   {
-   "sentence": 4,
+   "sentence": 5,
    "type": "result that challenges expectations"
   },
   {
-   "sentence": 5,
+   "sentence": 6,
    "type": "contradiction"
   }
  ],

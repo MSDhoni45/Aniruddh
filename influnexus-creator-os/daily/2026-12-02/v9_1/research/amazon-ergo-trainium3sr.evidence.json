@@ -138,5 +138,19 @@
   "independent_verification": "-",
   "limitations": "Target",
   "confidence": "MEDIUM"
+ },
+ {
+  "id": "R11",
+  "claim": "Turbo mode (Ergo on Trainium3SR) is in limited preview; pricing to be announced",
+  "source": "About Amazon",
+  "date": "2026-12-01",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "tier": 1,
+  "category": "company statement",
+  "exact_quote": "Running on both chips, Ergo reaches 2,200 output tokens per second, nearly 5x its already industry-leading standard speed. Turbo mode is available in limited preview, and its pricing will be announced later.",
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "independent_verification": "The Register (R9) reports Trainium3SR",
+  "limitations": "Company figures; Artificial Analysis measured Ergo's standard Bedrock speed lower than Amazon's 'over 400' (independent audit, 2 Dec)",
+  "confidence": "HIGH that it was stated"
  }
 ]

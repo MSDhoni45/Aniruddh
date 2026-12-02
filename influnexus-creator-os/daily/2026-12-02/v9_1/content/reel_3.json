@@ -21,8 +21,8 @@
  },
  "cover_text": "Maths as an AI agent's babysitter",
  "rate_wpm": 140,
- "clean": "AWS wants maths to babysit AI agents. Agents can now spend money and change real systems. Its new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month. It turns that rule into formal logic, then checks every action before it runs. AWS already uses this maths to check its own cloud. The catch: someone must still check the English became the right logic. If that holds up, agents get guardrails they can't argue with. I track what makes AI trustworthy, not just smarter.",
- "annotated": "[Subtle smile] AWS wants maths to babysit AI agents. [Serious] Agents can now spend money and change real systems. [Curious] Its new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month. [Investigative] It turns that rule into formal logic, then checks every action before it runs. [Emphasize] AWS already uses this maths to check its own cloud. [Brief pause] [Lower voice] The catch: someone must still check the English became the right logic. [Confident] If that holds up, agents get guardrails they can't argue with. [Hold eye contact] I track what makes AI trustworthy, not just smarter.",
+ "clean": "AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month. It turns that rule into formal logic, then checks every action before it runs. AWS already uses this maths to check its own cloud. The catch: someone must check the English became the right logic. If it holds, agents get guardrails they can't argue with. I track what makes AI trustworthy, not just smarter.",
+ "annotated": "[Subtle smile] AWS wants maths to babysit AI agents. [Serious] Agents are starting to spend money and change real systems. [Curious] AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month. [Investigative] It turns that rule into formal logic, then checks every action before it runs. [Emphasize] AWS already uses this maths to check its own cloud. [Brief pause] [Lower voice] The catch: someone must check the English became the right logic. [Confident] If it holds, agents get guardrails they can't argue with. [Hold eye contact] I track what makes AI trustworthy, not just smarter.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -330,7 +330,7 @@
   },
   "4": {
    "passages": [
-    "Its new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month."
+    "AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month."
    ],
    "why": "A concrete number in the example rule: never spend over $1,000 a month.",
    "result": "PASS"
@@ -344,7 +344,7 @@
   },
   "6": {
    "passages": [
-    "Its new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month."
+    "AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month."
    ],
    "why": "AWS's new Greenlight is the named protagonist acting on the problem.",
    "result": "PASS"
@@ -358,15 +358,15 @@
   },
   "8": {
    "passages": [
-    "Agents can now spend money and change real systems."
+    "Agents are starting to spend money and change real systems."
    ],
    "why": "The difficulty: agents can now spend money and change real systems, so mistakes cost.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "Agents can now spend money and change real systems.",
-    "The catch: someone must still check the English became the right logic."
+    "Agents are starting to spend money and change real systems.",
+    "The catch: someone must check the English became the right logic."
    ],
    "why": "Stakes are real money and systems, and the conflict is that a person must still check the translation.",
    "result": "PASS"
@@ -387,21 +387,21 @@
   },
   "12": {
    "passages": [
-    "Its new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month."
+    "AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month."
    ],
    "why": "Verified achievement: Greenlight is now in preview, confirmed by AWS and independent reports.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "If that holds up, agents get guardrails they can't argue with."
+    "If it holds, agents get guardrails they can't argue with."
    ],
    "why": "Conditional future: 'if that holds up', agents get guardrails they cannot argue with.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "If that holds up, agents get guardrails they can't argue with."
+    "If it holds, agents get guardrails they can't argue with."
    ],
    "why": "Payoff: the babysitter works only if the translation holds, which resolves the opening image.",
    "result": "PASS"
@@ -416,7 +416,7 @@
  },
  "gates": {
   "1": {
-   "evidence": "Launch coverage lists features; this angle centres the weak spot, \"The catch: someone must still check the English became the right logic.\", rather than repeating AWS's pitch.",
+   "evidence": "Launch coverage lists features; this angle centres the weak spot, \"The catch: someone must check the English became the right logic.\", rather than repeating AWS's pitch.",
    "result": "PASS"
   },
   "2": {
@@ -424,11 +424,11 @@
    "result": "PASS"
   },
   "3": {
-   "evidence": "The verified preview and mechanism come first; the prediction \"If that holds up, agents get guardrails they can't argue with.\" is conditional and comes after the caveat.",
+   "evidence": "The verified preview and mechanism come first; the prediction \"If it holds, agents get guardrails they can't argue with.\" is conditional and comes after the caveat.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook promises maths babysitting agents; the payoff \"If that holds up, agents get guardrails they can't argue with.\" states exactly when that promise holds.",
+   "evidence": "The hook promises maths babysitting agents; the payoff \"If it holds, agents get guardrails they can't argue with.\" states exactly when that promise holds.",
    "result": "PASS"
   },
   "5": {
@@ -442,7 +442,7 @@
  },
  "claims": [
   {
-   "script_text": "Agents can now spend money and change real systems.",
+   "script_text": "Agents are starting to spend money and change real systems.",
    "evidence": [
     "G6b",
     "G5",
@@ -452,7 +452,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Its new Greenlight, in preview, lets you write a rule like: never spend over $1,000 a month.",
+   "script_text": "AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month.",
    "evidence": [
     "G1",
     "G6b",
@@ -480,7 +480,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "The catch: someone must still check the English became the right logic.",
+   "script_text": "The catch: someone must check the English became the right logic.",
    "evidence": [
     "G3",
     "G7"

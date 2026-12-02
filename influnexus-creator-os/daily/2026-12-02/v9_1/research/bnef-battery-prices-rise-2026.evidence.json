@@ -110,5 +110,33 @@
   "independent_verification": "n/a",
   "limitations": "Real-terms figures are restated each year; do not compute 108→117 as the 5% rise",
   "confidence": "HIGH"
+ },
+ {
+  "source": "BloombergNEF press release",
+  "date": "2026-12-01",
+  "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+  "tier": 1,
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "independent_verification": "InsideEVs (B7) reported the survey",
+  "confidence": "HIGH",
+  "id": "B9",
+  "claim": "Stronger-than-expected stationary storage demand and policy changes (VAT export rebates, a new consumption tax) pushed costs up",
+  "category": "official statistic",
+  "exact_quote": "prices in China increased 2% as stronger-than-expected stationary storage demand tightened supply for some lithium iron phosphate (LFP) cells, while higher material costs added pressure. Policy changes also raised costs, including lower rebates for the value-added tax on exports and a new consumption tax.",
+  "limitations": "Causes as BNEF analyses them; tariffs also named for North America"
+ },
+ {
+  "source": "BloombergNEF press release",
+  "date": "2026-12-01",
+  "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+  "tier": 1,
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "independent_verification": "InsideEVs (B7) reported the survey",
+  "confidence": "HIGH",
+  "id": "B10",
+  "claim": "Stationary storage saw the sharpest increase of any segment: rack prices rose 23% to $89/kWh",
+  "category": "official statistic",
+  "exact_quote": "Stationary storage saw the sharpest increase in any segment. The volume-weighted average battery rack price rose 23% to $89/kWh",
+  "limitations": "Volume-weighted average, real terms"
  }
 ]

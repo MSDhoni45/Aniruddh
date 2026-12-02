@@ -20,8 +20,8 @@
  },
  "cover_text": "NASA's AI learned biology from space",
  "rate_wpm": 140,
- "clean": "NASA's new biology AI learned partly from space. It's called BridgeRNA, and it's free to download. It predicts which genes switch on or off inside cells. NASA trained it on its open space-biology data and public lab data. Even with 70% of the data hidden, its predictions closely tracked real measurements. It beat at least one rival method on 21 of 32 cancer types. But it's a research tool, and its paper isn't published yet. If outside labs confirm it, space research could feed cancer research. That paper is what I'm waiting for.",
- "annotated": "[Curious] NASA's new biology AI learned partly from space. [Subtle smile] It's called BridgeRNA, and it's free to download. [Authoritative] It predicts which genes switch on or off inside cells. [Investigative] NASA trained it on its open space-biology data and public lab data. [Emphasize] Even with 70% of the data hidden, its predictions closely tracked real measurements. [Increase energy] It beat at least one rival method on 21 of 32 cancer types. [Brief pause] [Serious] But it's a research tool, and its paper isn't published yet. [Inspired] If outside labs confirm it, space research could feed cancer research. [Hold eye contact] That paper is what I'm waiting for.",
+ "clean": "NASA's new biology AI learned partly from space. It's called BridgeRNA, and it's free. It learns gene-activity patterns and fills in missing measurements. NASA trained it on space-biology data and public lab data. NASA says even with 70% of the data hidden, its predictions closely tracked real measurements. It beat one of two rival methods on 21 of 32 cancer types, and both on 8. But it's a research tool, and the paper isn't out yet. If outside labs confirm it, space research could feed cancer research. I'm waiting for that paper.",
+ "annotated": "[Curious] NASA's new biology AI learned partly from space. [Subtle smile] It's called BridgeRNA, and it's free. [Authoritative] It learns gene-activity patterns and fills in missing measurements. [Investigative] NASA trained it on space-biology data and public lab data. [Emphasize] NASA says even with 70% of the data hidden, its predictions closely tracked real measurements. [Increase energy] It beat one of two rival methods on 21 of 32 cancer types, and both on 8. [Brief pause] [Serious] But it's a research tool, and the paper isn't out yet. [Inspired] If outside labs confirm it, space research could feed cancer research. [Hold eye contact] I'm waiting for that paper.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -74,14 +74,14 @@
    "scores": [
     7,
     7,
-    8,
+    5,
     8,
     7,
     5,
     6,
     8
    ],
-   "rejected": null
+   "rejected": "misdescribes the model: it estimates activity levels, not on/off switches"
   },
   {
    "category": "Contradiction",
@@ -209,14 +209,14 @@
    "scores": [
     6,
     8,
-    8,
+    5,
     6,
     6,
     5,
     7,
     7
    ],
-   "rejected": null
+   "rejected": "misdescribes the model: it works on samples and estimates activity levels"
   },
   {
    "category": "Unexpected limitation",
@@ -321,15 +321,15 @@
   },
   "3": {
    "passages": [
-    "NASA trained it on its open space-biology data and public lab data."
+    "NASA trained it on space-biology data and public lab data."
    ],
    "why": "Authority: NASA is named as the trainer and its open data as the source.",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "Even with 70% of the data hidden, its predictions closely tracked real measurements.",
-    "It beat at least one rival method on 21 of 32 cancer types."
+    "NASA says even with 70% of the data hidden, its predictions closely tracked real measurements.",
+    "It beat one of two rival methods on 21 of 32 cancer types, and both on 8."
    ],
    "why": "Specific sourced numbers: 70% of data hidden; 21 of 32 cancer types.",
    "result": "PASS"
@@ -343,52 +343,52 @@
   },
   "6": {
    "passages": [
-    "It's called BridgeRNA, and it's free to download."
+    "It's called BridgeRNA, and it's free."
    ],
    "why": "The protagonist is NASA's model BridgeRNA, named and made free to download.",
    "result": "PASS"
   },
   "7": {
    "passages": [
-    "It predicts which genes switch on or off inside cells."
+    "It learns gene-activity patterns and fills in missing measurements."
    ],
-   "why": "The ambition: predict which genes switch on or off inside cells.",
+   "why": "The ambition: learn gene-activity patterns well enough to fill in missing measurements.",
    "result": "PASS"
   },
   "8": {
    "passages": [
-    "Even with 70% of the data hidden, its predictions closely tracked real measurements."
+    "NASA says even with 70% of the data hidden, its predictions closely tracked real measurements."
    ],
    "why": "The difficulty: predicting gene activity when most of the data is missing.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "But it's a research tool, and its paper isn't published yet."
+    "But it's a research tool, and the paper isn't out yet."
    ],
    "why": "Conflict: strong results but an unpublished paper and research-only status.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "It predicts which genes switch on or off inside cells.",
-    "NASA trained it on its open space-biology data and public lab data."
+    "It learns gene-activity patterns and fills in missing measurements.",
+    "NASA trained it on space-biology data and public lab data."
    ],
    "why": "Mechanism: learn gene-activity patterns from space-biology and public lab data, then predict.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "Even with 70% of the data hidden, its predictions closely tracked real measurements."
+    "NASA says even with 70% of the data hidden, its predictions closely tracked real measurements."
    ],
    "why": "Revelation: even with 70% of the data hidden, predictions closely tracked measurements.",
    "result": "PASS"
   },
   "12": {
    "passages": [
-    "It beat at least one rival method on 21 of 32 cancer types."
+    "It beat one of two rival methods on 21 of 32 cancer types, and both on 8."
    ],
-   "why": "Verified result as reported by NASA: better than at least one rival method on 21 of 32 types.",
+   "why": "Result as reported by NASA: better than one of two rival methods on 21 of 32 types, both on 8.",
    "result": "PASS"
   },
   "13": {
@@ -407,7 +407,7 @@
   },
   "15": {
    "passages": [
-    "That paper is what I'm waiting for."
+    "I'm waiting for that paper."
    ],
    "why": "Earned follow: the creator will watch for the paper, a specific, honest milestone.",
    "result": "PASS"
@@ -415,11 +415,11 @@
  },
  "gates": {
   "1": {
-   "evidence": "Coverage is sparse and technical; this angle leads on the space link and ends on the unpublished paper, \"But it's a research tool, and its paper isn't published yet.\"",
+   "evidence": "Coverage is sparse and technical; this angle leads on the space link and ends on the unpublished paper, \"But it's a research tool, and the paper isn't out yet.\"",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The space hook is renewed by the free-download detail and by the surprising number \"Even with 70% of the data hidden, its predictions closely tracked real measurements.\"",
+   "evidence": "The space hook is renewed by the free-download detail and by the surprising number \"NASA says even with 70% of the data hidden, its predictions closely tracked real measurements.\"",
    "result": "PASS"
   },
   "3": {
@@ -431,7 +431,7 @@
    "result": "PASS"
   },
   "5": {
-   "evidence": "The close \"That paper is what I'm waiting for.\" names a concrete future milestone the creator is tracking for viewers.",
+   "evidence": "The close \"I'm waiting for that paper.\" names a concrete future milestone the creator is tracking for viewers.",
    "result": "PASS"
   },
   "6": {
@@ -441,7 +441,7 @@
  },
  "claims": [
   {
-   "script_text": "It's called BridgeRNA, and it's free to download.",
+   "script_text": "It's called BridgeRNA, and it's free.",
    "evidence": [
     "N1",
     "N5"
@@ -450,15 +450,16 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "It predicts which genes switch on or off inside cells.",
+   "script_text": "It learns gene-activity patterns and fills in missing measurements.",
    "evidence": [
-    "N1"
+    "N1",
+    "N2"
    ],
    "classification": "announcement",
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "NASA trained it on its open space-biology data and public lab data.",
+   "script_text": "NASA trained it on space-biology data and public lab data.",
    "evidence": [
     "N4"
    ],
@@ -466,7 +467,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Even with 70% of the data hidden, its predictions closely tracked real measurements.",
+   "script_text": "NASA says even with 70% of the data hidden, its predictions closely tracked real measurements.",
    "evidence": [
     "N2"
    ],
@@ -474,7 +475,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "It beat at least one rival method on 21 of 32 cancer types.",
+   "script_text": "It beat one of two rival methods on 21 of 32 cancer types, and both on 8.",
    "evidence": [
     "N3"
    ],
@@ -484,7 +485,7 @@
    "stage": "laboratory research"
   },
   {
-   "script_text": "But it's a research tool, and its paper isn't published yet.",
+   "script_text": "But it's a research tool, and the paper isn't out yet.",
    "evidence": [
     "N6",
     "N7"

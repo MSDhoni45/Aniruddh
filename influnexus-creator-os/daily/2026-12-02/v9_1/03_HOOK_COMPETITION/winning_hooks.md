@@ -21,11 +21,12 @@ Rejected despite their totals:
 
 Why it won: Highest acceptable total (70/80). It states the surprise plainly, is fully defensible ('almost never' matches two rises since 2010), and sets up the 'why' that the payoff answers. A hook implying higher prices for consumers was rejected because the survey does not measure retail prices.
 
-Runner-up: "Battery success made batteries more expensive." (64/80).
+Runner-up: "Cheaper batteries were supposed to be a law of nature. Not this year." (61/80).
 
 Rejected despite their totals:
 - "$117: the battery price that broke a 15-year pattern." (58/80): '15-year pattern' overstates: prices also rose in 2022
 - "Your next EV or home battery just met a price surprise." (57/80): implies consumer prices rose, which the survey does not measure
+- "Battery success made batteries more expensive." (62/80): oversimplifies: BNEF also cites policy changes and material costs
 
 ## REEL 3: AWS Greenlight: formal logic that checks every AI agent action before it runs (preview)
 
@@ -49,23 +50,26 @@ Runner-up: "A space agency just released a cancer-research AI." (63/80).
 
 Rejected despite their totals:
 - "NASA says its new AI beat a rival method on 21 of 32 cancer types." (55/80): overstates: it beat at least one of two methods, not 'a rival' in general
+- "Predicting which genes switch on, even with most of the data missing." (53/80): misdescribes the model: it estimates activity levels, not on/off switches
 - "NASA trained an AI on astronaut-era biology experiments." (54/80): 'astronaut-era' is vague and not how NASA describes the data
 - "The AI hid most of the answers from itself and still got close." (51/80): misdescribes the test: researchers removed the data, not the model
+- "This model reads which genes are on or off inside a cell." (50/80): misdescribes the model: it works on samples and estimates activity levels
 
 ## REEL 5: Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
 
-**Winning hook (Bold defensible claim, 66/80):** "Amazon built an AI chip without HBM memory."
+**Winning hook (Bold defensible claim, 66/80):** "Amazon's new AI chip skips the usual memory."
 
 Why it won: Highest acceptable total (66/80). It names a specific, verifiable design choice (no HBM), which is the real technical news and leads naturally to the mechanism. A 'fastest open AI' hook was rejected because an independent index ranks Ergo below Kimi.
 
-Runner-up: "For years AI chips needed HBM. Amazon just skipped it." (61/80).
+Runner-up: "Amazon says its open model now runs nearly five times faster." (59/80).
 
 Rejected despite their totals:
 - "Amazon wants the fastest open AI in the world." (54/80): not claimed by Amazon; an independent index ranks Ergo below Kimi
+- "For years AI chips needed HBM. Amazon just skipped it." (59/80): misleading: Groq and Cerebras chips already avoid HBM
 
 ## YOUTUBE VIDEO 1: NVIDIA's Supercomputer for Space: Genius or Expensive Detour?
 
-**Winning hook (Bold defensible claim, 68/80):** "Yesterday, NVIDIA unveiled a supercomputer that was never meant to touch the ground."
+**Winning hook (Bold defensible claim, 68/80):** "This week, NVIDIA unveiled a supercomputer designed to work in orbit, not on the ground."
 
 Why it won: Highest acceptable total (68/80, tied with the heat hook). The opening image of a supercomputer never meant to touch the ground is concrete, fresh (yesterday's announcement) and leads straight to the central question; the heat hook is used as the chapter-three turn instead.
 
