@@ -284,8 +284,8 @@
    "$7.2 billion, 18 years and 200 megawatts, all from the primary release."
   ],
   "Source credibility": [
-   6,
-   "Primary release opened; no independent Tier-2 report opened."
+   8,
+   "Primary release and SEC exhibit opened; The Block reported it independently."
   ],
   "Shareability": [
    8,
@@ -451,7 +451,9 @@
    "script_text": "A bitcoin miner, of all companies, just signed a $7.2 billion AI lease.",
    "evidence": [
     "hut-1",
-    "hut-2"
+    "hut-2",
+    "hut-11",
+    "hut-10"
    ],
    "classification": "announcement",
    "event_date": "2026-12-01",
@@ -462,7 +464,8 @@
    "script_text": "Hut 8 will lease a data centre to an unnamed developer of frontier AI models for 18 years.",
    "evidence": [
     "hut-2",
-    "hut-8"
+    "hut-11",
+    "hut-10"
    ],
    "classification": "announcement",
    "event_date": "2026-12-01",
@@ -472,7 +475,8 @@
   {
    "script_text": "This site has about 200 megawatts already wired to the grid, the company says.",
    "evidence": [
-    "hut-3"
+    "hut-3",
+    "hut-10"
    ],
    "classification": "company-reported result",
    "event_date": "2026-12-01"
@@ -509,12 +513,12 @@
   "#Energy"
  ],
  "limitations": [
-  "All figures are from Hut 8's own release; no independent outlet opened",
+  "Figures are Hut 8's; The Block (Tier 2) independently reported them but did not see the contract",
   "The tenant is unnamed; contract terms cannot be independently checked",
   "The point that grid connections take time is general context, not a figure from today's sources",
   "Contract value is spread over 18 years and includes a rent escalator"
  ],
- "independence_note": "No Tier-2 report was opened; AI.info (Tier 3) summarises the release. The script attributes every figure to the company.",
+ "independence_note": "The Block (Tier 2) independently reported the lease terms; the SEC exhibit confirms the filing. The tenant is unnamed, so the terms cannot be checked against the customer.",
  "future": {
   "proven": "A signed 18-year lease with a stated $7.2 billion total contract value and a site with about 200 MW connected.",
   "unsolved": "Who the tenant is, and whether the build finishes on schedule.",

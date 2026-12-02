@@ -124,5 +124,33 @@
     "independent_verification": "None",
     "limitations": "Company statement",
     "confidence": "HIGH"
+  },
+  {
+    "id": "hut-10",
+    "claim": "The Block independently reports Hut 8's 18-year, $7.2 billion lease with an unnamed frontier AI model developer, ~200 MW, shares up over 12% in early trading",
+    "source": "The Block (James Hunt)",
+    "date": "2026-12-01",
+    "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+    "tier": 2,
+    "category": "deal terms (independent report)",
+    "exact_quote": "Hut 8 signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models, the company announced Tuesday. | supported by about 200 megawatts of existing energized, interconnected utility capacity | Hut 8 (HUT) shares climbed over 12% to $63.39 in early trading on Tuesday following the news,",
+    "access": "opened",
+    "independent_verification": "Tier-2 outlet; deal terms sourced from Hut 8's announcement, stock move independently reported (TradingView data)",
+    "limitations": "Published 9:46 AM EST 1 Dec 2026; terms are company-reported, tenant unnamed; outlet adds market data and context but no independent confirmation of the tenant",
+    "confidence": "MEDIUM-HIGH"
+  },
+  {
+    "id": "hut-11",
+    "claim": "Hut 8 filed the lease release with the SEC as Exhibit 99.1 (8-K): 18-year, $7.2 billion lease, ~200 MW",
+    "source": "Hut 8 Corp. Exhibit 99.1, SEC EDGAR",
+    "date": "2026-12-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
+    "tier": 1,
+    "category": "primary filing",
+    "exact_quote": "signed an 18-year, $7.2 billion lease | supported by approximately 200 megawatts (MW) of existing Energy Capacity Under Management",
+    "access": "opened",
+    "independent_verification": "Primary regulatory filing; same text as PR Newswire release (hut-1..hut-7)",
+    "limitations": "Self-reported by the company; tenant unnamed",
+    "confidence": "HIGH"
   }
 ]

@@ -124,5 +124,47 @@
     "independent_verification": "Reuters original not opened",
     "limitations": "Secondhand via TNW; fetch-tool rendering",
     "confidence": "MEDIUM"
+  },
+  {
+    "id": "adl-10",
+    "claim": "Reuters (Oct 2025): Lila founded in 2023, originated at Flagship Pioneering; $115m extension with Nvidia's venture arm lifted valuation to more than $1.3bn; overall capital raised $550m",
+    "source": "Reuters (Krystal Hu), via Yahoo Finance",
+    "date": "2025-10-14",
+    "url": "https://finance.yahoo.com/news/exclusive-ai-lab-lila-sciences-101645837.html",
+    "tier": 2,
+    "category": "background (company funding)",
+    "exact_quote": "Founded in 2023, Lila aims to build \"scientific superintelligence\" by pairing specialized AI models | The latest funding brings Lila's total Series A to $350 million and overall capital raised to $550 million | lifting its valuation to more than $1.3 billion | investors including Nvidia's venture arm | Flagship Pioneering, where Lila originated",
+    "access": "opened",
+    "independent_verification": "Independent Tier-2 (Reuters syndication); corroborates TNW (adl-6)",
+    "limitations": "Valuation figure is what the company told Reuters; dated Oct 2025 (may be superseded by later rounds; a June 2026 Bloomberg report of talks at ~$8.5bn pre-money was seen only in a search snippet, not opened). Quotes truncated by fetch tool length limits.",
+    "confidence": "MEDIUM-HIGH"
+  },
+  {
+    "id": "adl-11",
+    "claim": "Lila's own news page: $350M Series A closed, total funding $550M (blog post 10 Oct 2025)",
+    "source": "Lila Sciences news page",
+    "date": "2025-10-10",
+    "url": "https://www.lila.ai/news",
+    "tier": 1,
+    "category": "background (company funding)",
+    "exact_quote": "Lila Sciences closed a $350M Series A, bringing total funding to $550M",
+    "access": "opened",
+    "independent_verification": "Matches Reuters (adl-10)",
+    "limitations": "Self-reported; news page does not state the founding year or the $1.3bn valuation (valuation only via Reuters); individual blog-post URL not resolvable (placeholder link)",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "adl-12",
+    "claim": "Andy Perkins (AWS) says discoveries made under the programme will belong to Amazon",
+    "source": "Briefia.fr",
+    "date": "2026-12-02",
+    "url": "https://www.briefia.fr/article/amazon-lance-discovery-labs-avec-lila-a-re-invent",
+    "tier": 3,
+    "category": "terms (IP ownership)",
+    "exact_quote": "Selon Andy Perkins, les découvertes du programme seront la propriété d'Amazon.",
+    "access": "opened",
+    "independent_verification": "Second report alongside TNW (adl-9, which attributes it to Reuters). Reuters original NOT found/opened; Amazon's Business Wire release (Yahoo copy) and Investing.com and tbreak pages were opened and do NOT mention Perkins or IP ownership",
+    "limitations": "French-language Tier-3 aggregator, does not cite Reuters; likely derived from the same Reuters report, so not independent corroboration. Treat as SECONDARY; attribute on air to 'AWS told Reuters' only with that caveat.",
+    "confidence": "LOW"
   }
 ]

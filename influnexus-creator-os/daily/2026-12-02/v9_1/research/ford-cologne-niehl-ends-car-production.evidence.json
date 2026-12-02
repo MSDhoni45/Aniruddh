@@ -152,5 +152,61 @@
     "independent_verification": "n/a (primary)",
     "limitations": "Quote fragment as returned by the page fetch",
     "confidence": "HIGH"
+  },
+  {
+    "id": "ford-12",
+    "claim": "Ford 8-K: Ford-Werke will end vehicle production at Cologne Niehl in June 2028; pre-tax special item charges up to $2.2bn (~$500m in 2026, majority of rest in 2027); ~$600m non-cash; up to $1.6bn cash from 2027, majority in 2028",
+    "source": "Ford Motor Company Form 8-K (Item 2.05), SEC EDGAR",
+    "date": "2026-12-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000037996/000003799626000197/f-20261130.htm",
+    "tier": 1,
+    "category": "primary filing (financial)",
+    "exact_quote": "Ford-Werke GmbH, a subsidiary of Ford Motor Company (the “Company”) in Germany, announced today that it will end vehicle production at its Cologne Niehl plant in June 2028. | In connection with this announcement, the Company expects to record pre-tax special item charges of up to $2.2 billion, including about $500 million in 2026 and the majority of the remaining amount in 2027. | The charges will include about $600 million of non-cash charges primarily related to accelerated depreciation and amortization. | The remaining charges of up to $1.6 billion will be paid in cash beginning in 2027 with the majority in 2028 and are attributable to separation, termination, settlement, and other payments.",
+    "access": "opened",
+    "independent_verification": "Primary filing; corroborates CNBC (ford-4). Date of report 30 Nov 2026, signed 1 Dec 2026",
+    "limitations": "Charges are company estimates ('expects', 'up to'). Opened via WebFetch and full text read via direct HTTPS download of the same EDGAR URL. Filing does not mention 1931, Explorer, Capri, MEB or the EV investment.",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "ford-13",
+    "claim": "CORRECTION: Model e's Q3 2026 EBIT loss was $1,058m (~$1.1bn); the $2.8bn figure (ford-9) is the FIRST NINE MONTHS 2026 loss ($2,754m)",
+    "source": "Ford Motor Company Form 10-Q, quarter ended 30 Sep 2026, SEC EDGAR",
+    "date": "2026-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/0000037996/000003799626000191/f-20260930.htm",
+    "tier": 1,
+    "category": "primary filing (financial)",
+    "exact_quote": "Ford Model e’s third quarter 2026 EBIT loss was $1,058 million, a $352 million improvement from a year ago, with an EBIT margin of negative 86.5%. | EBIT ($M) (1,410) (1,058) 352 (3,588) (2,754) 834",
+    "access": "opened",
+    "independent_verification": "Primary filing; consistent with trade coverage (electrive, TeslaNorth) reporting ~$1.1bn Q3 loss",
+    "limitations": "WebFetch returned a truncated copy; the Model e section was read from a direct HTTPS download of the same EDGAR URL (table text flattened: columns are Q3 2025, Q3 2026, H/(L), 9M 2025, 9M 2026, H/(L)). Contradicts ford-9 (Electrek): any script line saying '$2.8 billion in the third quarter' is WRONG; say 'about $2.8 billion in the first nine months of 2026' or '$1.1 billion in Q3'.",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "ford-14",
+    "claim": "Ford says it invested $2 billion to transform the Cologne plant into its EV factory; the electric Explorer was the first vehicle off the line (June 2024); Ford dates the Cologne factory's founding to 1930",
+    "source": "Ford of Europe, From the Road newsroom",
+    "date": "2024-06-04",
+    "url": "https://www.fromtheroad.ford.com/eur/en/articles/2024/ford-begins-mass-production-of-all-electric-explorer-at-cologne-.html",
+    "tier": 1,
+    "category": "background (investment, history)",
+    "exact_quote": "following a $2 billion investment that has transformed a historic plant into a factory of the future. | the Cologne factory founded by Ford in 1930 | The electric Ford Explorer is the first vehicle to roll off the line.",
+    "access": "opened",
+    "independent_verification": "Corroborates Electrek (ford-8) on the ~$2bn / nearly EUR2bn conversion",
+    "limitations": "Ford's own page says FOUNDED IN 1930, not 1931; Electrek (ford-7) says vehicles built since 1931 (plausibly first production year). No Ford page opened that states '1931'; scripts should say 'more than 90 years' or 'since the early 1930s' unless 1931 is separately sourced. Page does not mention MEB.",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "ford-15",
+    "claim": "The electric Explorer and Capri built in Cologne are both based on Volkswagen's MEB platform",
+    "source": "electrive.com",
+    "date": "2024-09-25",
+    "url": "https://www.electrive.com/2024/09/25/ford-starts-series-production-of-the-capri/",
+    "tier": 2,
+    "category": "background (technical)",
+    "exact_quote": "Both models are based on Volkswagen's MEB platform. | After the Explorer, the Capri is Ford's second European electric model to be produced in Cologne.",
+    "access": "opened",
+    "independent_verification": "Second outlet alongside Electrek (ford-8)",
+    "limitations": "Trade outlet, 2024 background; Ford primary page stating MEB not opened",
+    "confidence": "MEDIUM-HIGH"
   }
 ]

@@ -124,5 +124,33 @@
     "independent_verification": "Al Jazeera quotes Carney 'some data' compromised",
     "limitations": "Political figure quote \u2014 use sparingly, non-partisan",
     "confidence": "MEDIUM-HIGH"
+  },
+  {
+    "id": "nexcol-10",
+    "claim": "NEXCOL (New Export Controls Online) is Global Affairs Canada's web-based application for submitting export permit and international import certificate applications, including for military goods",
+    "source": "Global Affairs Canada, Export Controls page (international.gc.ca)",
+    "date": "2026-07-27",
+    "url": "https://www.international.gc.ca/controls-controles/about-a_propos/expor/before-avant.aspx",
+    "tier": 1,
+    "category": "context (system description)",
+    "exact_quote": "Web-based application for submitting online applications for export permits and international import",
+    "access": "opened",
+    "independent_verification": "Government's own page; the Minister's 1 Dec statement (nexcol-8, espritdecorps republication) also names the system 'New Export Controls Online [NEXCOL] web-based system'",
+    "limitations": "Page date is 'Date modified 2026-07-27' (pre-breach reference page); quote truncated by the fetch tool's length limit. The page also covers import/delivery verification certificates and quarterly utilization reports for military goods (paraphrased, not quoted). The Minister's statement itself does NOT state the ~125,000 files or ~4,600 affected figures (those remain Tier-2 only: nexcol-1/2/3).",
+    "confidence": "HIGH"
+  },
+  {
+    "id": "nexcol-11",
+    "claim": "Minister Anand's statement names the breached system as the New Export Controls Online (NEXCOL) web-based system",
+    "source": "Statement by the Minister of Foreign Affairs (republished by Esprit de Corps)",
+    "date": "2026-12-01",
+    "url": "https://www.espritdecorps.ca/industry-updates/statement-by-minister-of-foreign-affairs-on-cyber-security-breach",
+    "tier": 1,
+    "category": "official statement",
+    "exact_quote": "became aware of a cyber security breach involving the New Export Controls Online [NEXCOL] web-based system",
+    "access": "opened",
+    "independent_verification": "Re-opened 2 Dec; matches nexcol-8",
+    "limitations": "Republication of the official statement, not canada.ca; canada.ca original not found by search. Statement does not mention permits, ~125,000 files or ~4,600 individuals/organisations.",
+    "confidence": "MEDIUM-HIGH"
   }
 ]

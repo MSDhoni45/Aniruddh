@@ -26,7 +26,7 @@
  "thumbnail_text": "ROBOTS DOING SCIENCE?",
  "central_question": "Can a lab run by a machine actually discover something useful, or does it just guess faster?",
  "rate_wpm": 135,
- "clean": "Amazon's new bet, worth up to 100 million dollars: labs where an AI picks every next experiment. It's called Amazon Discovery Labs. Amazon announced it at its AWS re:Invent conference on the first of December. The robots belong to a startup called Lila Sciences. The goal isn't another chatbot. It's new physical materials, the kind that end up in cooling systems, fuels and packaging. So here's the question worth asking. Can a lab run by a machine actually discover something useful, or does it just guess faster? To see why anyone would try this, think about how new materials are usually found. A scientist has an idea, makes a sample, tests it, studies the result, and then decides what to try next. Most attempts don't work. And the number of possible recipes is enormous, because a small change in what goes in can change how a material behaves. The slowest part isn't the test itself. It's the long chain of human decisions between one experiment and the next. Amazon describes its answer as a loop with three steps. First, an AI model proposes the most useful next experiment. Then Lila's robotic labs run it. Then the result goes back to the AI, which uses it to make its next suggestion. The key word there is useful. The idea is not to test everything on a list. It's to pick the experiment that should teach the system the most, so every result sharpens the next choice. People still set the goal. The machine runs the search. Amazon has named four problems for the first year. Cooling for data centres that uses less energy. Lower-carbon fuels for aviation and heavy transport. Packaging coatings that can be sealed with heat. And the most unusual target on the list, tiny flaws in materials that cause errors in quantum computers. That spread is telling. The same loop is being pointed at a warehouse problem and a frontier physics problem at the same time. So who is Lila? According to TNW, the company was founded in 2023 inside Flagship Pioneering in Cambridge, Massachusetts. TNW reports that it has raised around 550 million dollars, in rounds that included backing from Nvidia. Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company demonstrate the real-world impact of autonomous scientific discovery. That phrase, autonomous scientific discovery, is the whole bet. Amazon has also set a high bar for what counts as success. Kommy Weldemariam, chief scientist for Amazon Sustainability, says the materials need to prove themselves in data centres, fulfilment centres and packaging lines. A promising number in a lab report won't be enough. There's a business detail here too. According to TNW, which cites a Reuters interview, AWS's Andy Perkins said discoveries from the programme will belong to Amazon. Other companies are due to get access to the labs in the second half of 2027. Now the strongest objection. Nothing has been discovered yet. Amazon has published no numbers on how many experiments these labs can run. And up to 100 million dollars is a ceiling, not money already spent. Automated labs can also only test what their machines are built to handle. A loop that runs fast in the wrong direction is still going the wrong way. So it's fair to treat this as a promise with a well-funded test attached, not as a breakthrough. So what is actually proven? A commitment of up to 100 million dollars, a partner with working robotic labs, and four named targets. What isn't proven is the part that matters most, a new material that works at full scale. If this loop produces a coolant or a coating that Amazon really uses, autonomous labs become a tool, not a demonstration. If it doesn't, they join a long list of promises about AI and science. Either way, the test is easy to remember. Don't count how many experiments the robots ran. Look for what ended up inside a real data centre.",
+ "clean": "Amazon's new bet, worth up to 100 million dollars: labs where an AI picks every next experiment. It's called Amazon Discovery Labs. Amazon announced it at its AWS re:Invent conference on the first of December. The robots belong to a startup called Lila Sciences. The goal isn't another chatbot. It's new physical materials, the kind that end up in cooling systems, fuels and packaging. So here's the question worth asking. Can a lab run by a machine actually discover something useful, or does it just guess faster? To see why anyone would try this, think about how new materials are usually found. A scientist has an idea, makes a sample, tests it, studies the result, and then decides what to try next. Most attempts don't work. And the number of possible recipes is enormous, because a small change in what goes in can change how a material behaves. The slowest part isn't the test itself. It's the long chain of human decisions between one experiment and the next. Amazon describes its answer as a loop with three steps. First, an AI model proposes the most useful next experiment. Then Lila's robotic labs run it. Then the result goes back to the AI, which uses it to make its next suggestion. The key word there is useful. The idea is not to test everything on a list. It's to pick the experiment that should teach the system the most, so every result sharpens the next choice. People still set the goal. The machine runs the search. Amazon has named four problems for the first year. Cooling for data centres that uses less energy. Lower-carbon fuels for aviation and heavy transport. Packaging coatings that can be sealed with heat. And the most unusual target on the list, tiny flaws in materials that cause errors in quantum computers. That spread is telling. The same loop is being pointed at a warehouse problem and a frontier physics problem at the same time. So who is Lila? According to TNW, the company was founded in 2023 inside Flagship Pioneering in Cambridge, Massachusetts. TNW reports that it has raised around 550 million dollars, in rounds that included backing from Nvidia. Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company show the real-world impact of science run by machines. That idea, science that runs itself, is the whole bet. Amazon has also set a high bar for what counts as success. Kommy Weldemariam, chief scientist for Amazon Sustainability, says the materials need to prove themselves in data centres, fulfilment centres and packaging lines. A promising number in a lab report won't be enough. Other companies are due to get access to the labs in the second half of 2027, through their own AWS accounts. Now the strongest objection. Nothing has been discovered yet. Amazon has published no numbers on how many experiments these labs can run. And up to 100 million dollars is a ceiling, not money already spent. Automated labs can also only test what their machines are built to handle. A loop that runs fast in the wrong direction is still going the wrong way. So it's fair to treat this as a promise with a well-funded test attached, not as a breakthrough. So what is actually proven? A commitment of up to 100 million dollars, a partner with working robotic labs, and four named targets. What isn't proven is the part that matters most, a new material that works at full scale. If this loop produces a coolant or a coating that Amazon really uses, autonomous labs become a tool, not a demonstration. If it doesn't, they join a long list of promises about AI and science. Either way, the test is easy to remember. Don't count how many experiments the robots ran. Look for what ended up inside a real data centre.",
  "performance": {
   "opening_expression": "Intrigued, a slight lean in.",
   "opening_energy": "Medium, curious.",
@@ -36,8 +36,8 @@
    "every next experiment",
    "useful",
    "quantum computers",
-   "autonomous scientific discovery",
-   "belong to Amazon",
+   "science that runs itself",
+   "real-world",
    "Nothing",
    "real data centre"
   ],
@@ -51,7 +51,7 @@
   "closing_expression": "Direct, a small confident nod.",
   "closing_delivery": "Plain and memorable; two short lines."
  },
- "annotated": "[Curious] Amazon's new bet, worth up to 100 million dollars: labs where an AI picks every next experiment. It's called Amazon Discovery Labs. Amazon announced it at its AWS re:Invent conference on the first of December. The robots belong to a startup called Lila Sciences. The goal isn't another chatbot. It's new physical materials, the kind that end up in cooling systems, fuels and packaging. [Brief pause] So here's the question worth asking. Can a lab run by a machine actually discover something useful, or does it just guess faster? [Reflective] To see why anyone would try this, think about how new materials are usually found. A scientist has an idea, makes a sample, tests it, studies the result, and then decides what to try next. Most attempts don't work. And the number of possible recipes is enormous, because a small change in what goes in can change how a material behaves. The slowest part isn't the test itself. It's the long chain of human decisions between one experiment and the next. [Increase energy] Amazon describes its answer as a loop with three steps. First, an AI model proposes the most useful next experiment. Then Lila's robotic labs run it. Then the result goes back to the AI, which uses it to make its next suggestion. The key word there is useful. The idea is not to test everything on a list. It's to pick the experiment that should teach the system the most, so every result sharpens the next choice. People still set the goal. The machine runs the search. Amazon has named four problems for the first year. Cooling for data centres that uses less energy. Lower-carbon fuels for aviation and heavy transport. Packaging coatings that can be sealed with heat. [Surprised] And the most unusual target on the list, tiny flaws in materials that cause errors in quantum computers. That spread is telling. The same loop is being pointed at a warehouse problem and a frontier physics problem at the same time. [Investigative] So who is Lila? According to TNW, the company was founded in 2023 inside Flagship Pioneering in Cambridge, Massachusetts. TNW reports that it has raised around 550 million dollars, in rounds that included backing from Nvidia. Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company demonstrate the real-world impact of autonomous scientific discovery. That phrase, autonomous scientific discovery, is the whole bet. [Authoritative] Amazon has also set a high bar for what counts as success. Kommy Weldemariam, chief scientist for Amazon Sustainability, says the materials need to prove themselves in data centres, fulfilment centres and packaging lines. A promising number in a lab report won't be enough. There's a business detail here too. According to TNW, which cites a Reuters interview, AWS's Andy Perkins said discoveries from the programme will belong to Amazon. Other companies are due to get access to the labs in the second half of 2027. [Serious] Now the strongest objection. Nothing has been discovered yet. Amazon has published no numbers on how many experiments these labs can run. And up to 100 million dollars is a ceiling, not money already spent. Automated labs can also only test what their machines are built to handle. A loop that runs fast in the wrong direction is still going the wrong way. So it's fair to treat this as a promise with a well-funded test attached, not as a breakthrough. [Slow down] So what is actually proven? A commitment of up to 100 million dollars, a partner with working robotic labs, and four named targets. What isn't proven is the part that matters most, a new material that works at full scale. If this loop produces a coolant or a coating that Amazon really uses, autonomous labs become a tool, not a demonstration. If it doesn't, they join a long list of promises about AI and science. Either way, the test is easy to remember. Don't count how many experiments the robots ran. [Hold eye contact] Look for what ended up inside a real data centre.",
+ "annotated": "[Curious] Amazon's new bet, worth up to 100 million dollars: labs where an AI picks every next experiment. It's called Amazon Discovery Labs. Amazon announced it at its AWS re:Invent conference on the first of December. The robots belong to a startup called Lila Sciences. The goal isn't another chatbot. It's new physical materials, the kind that end up in cooling systems, fuels and packaging. [Brief pause] So here's the question worth asking. Can a lab run by a machine actually discover something useful, or does it just guess faster? [Reflective] To see why anyone would try this, think about how new materials are usually found. A scientist has an idea, makes a sample, tests it, studies the result, and then decides what to try next. Most attempts don't work. And the number of possible recipes is enormous, because a small change in what goes in can change how a material behaves. The slowest part isn't the test itself. It's the long chain of human decisions between one experiment and the next. [Increase energy] Amazon describes its answer as a loop with three steps. First, an AI model proposes the most useful next experiment. Then Lila's robotic labs run it. Then the result goes back to the AI, which uses it to make its next suggestion. The key word there is useful. The idea is not to test everything on a list. It's to pick the experiment that should teach the system the most, so every result sharpens the next choice. People still set the goal. The machine runs the search. Amazon has named four problems for the first year. Cooling for data centres that uses less energy. Lower-carbon fuels for aviation and heavy transport. Packaging coatings that can be sealed with heat. [Surprised] And the most unusual target on the list, tiny flaws in materials that cause errors in quantum computers. That spread is telling. The same loop is being pointed at a warehouse problem and a frontier physics problem at the same time. [Investigative] So who is Lila? According to TNW, the company was founded in 2023 inside Flagship Pioneering in Cambridge, Massachusetts. TNW reports that it has raised around 550 million dollars, in rounds that included backing from Nvidia. Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company show the real-world impact of science run by machines. That idea, science that runs itself, is the whole bet. [Authoritative] Amazon has also set a high bar for what counts as success. Kommy Weldemariam, chief scientist for Amazon Sustainability, says the materials need to prove themselves in data centres, fulfilment centres and packaging lines. A promising number in a lab report won't be enough. Other companies are due to get access to the labs in the second half of 2027, through their own AWS accounts. [Serious] Now the strongest objection. Nothing has been discovered yet. Amazon has published no numbers on how many experiments these labs can run. And up to 100 million dollars is a ceiling, not money already spent. Automated labs can also only test what their machines are built to handle. A loop that runs fast in the wrong direction is still going the wrong way. So it's fair to treat this as a promise with a well-funded test attached, not as a breakthrough. [Slow down] So what is actually proven? A commitment of up to 100 million dollars, a partner with working robotic labs, and four named targets. What isn't proven is the part that matters most, a new material that works at full scale. If this loop produces a coolant or a coating that Amazon really uses, autonomous labs become a tool, not a demonstration. If it doesn't, they join a long list of promises about AI and science. Either way, the test is easy to remember. Don't count how many experiments the robots ran. [Hold eye contact] Look for what ended up inside a real data centre.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -352,7 +352,7 @@
   "3": {
    "passages": [
     "Kommy Weldemariam, chief scientist for Amazon Sustainability, says the materials need to prove themselves in data centres, fulfilment centres and packaging lines.",
-    "Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company demonstrate the real-world impact of autonomous scientific discovery."
+    "Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company show the real-world impact of science run by machines."
    ],
    "why": "Authority from Amazon's chief scientist for sustainability and Lila's CEO.",
    "result": "PASS"
@@ -375,16 +375,16 @@
   },
   "6": {
    "passages": [
-    "Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company demonstrate the real-world impact of autonomous scientific discovery."
+    "Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company show the real-world impact of science run by machines."
    ],
    "why": "Human protagonist: Lila's chief executive, Geoffrey von Maltzahn.",
    "result": "PASS"
   },
   "7": {
    "passages": [
-    "That phrase, autonomous scientific discovery, is the whole bet."
+    "That idea, science that runs itself, is the whole bet."
    ],
-   "why": "The ambition named in its own words: autonomous scientific discovery.",
+   "why": "The ambition named plainly: science that runs itself, as Lila's chief executive describes it.",
    "result": "PASS"
   },
   "8": {
@@ -421,9 +421,9 @@
   "12": {
    "passages": [
     "Amazon describes its answer as a loop with three steps.",
-    "According to TNW, which cites a Reuters interview, AWS's Andy Perkins said discoveries from the programme will belong to Amazon."
+    "Other companies are due to get access to the labs in the second half of 2027, through their own AWS accounts."
    ],
-   "why": "Verified facts: the programme's design and ownership terms, from Amazon and TNW.",
+   "why": "Verified facts: the programme's design and access plan, from Amazon's own announcement.",
    "result": "PASS"
   },
   "13": {
@@ -545,7 +545,8 @@
   {
    "script_text": "According to TNW, the company was founded in 2023 inside Flagship Pioneering in Cambridge, Massachusetts.",
    "evidence": [
-    "adl-6"
+    "adl-6",
+    "adl-10"
    ],
    "classification": "historical fact",
    "event_date": "2023"
@@ -553,6 +554,8 @@
   {
    "script_text": "TNW reports that it has raised around 550 million dollars, in rounds that included backing from Nvidia.",
    "evidence": [
+    "adl-11",
+    "adl-10",
     "adl-6"
    ],
    "classification": "historical fact",
@@ -561,7 +564,7 @@
    "finance_type": "historical result"
   },
   {
-   "script_text": "Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company demonstrate the real-world impact of autonomous scientific discovery.",
+   "script_text": "Its chief executive, Geoffrey von Maltzahn, says working with Amazon lets the company show the real-world impact of science run by machines.",
    "evidence": [
     "adl-7"
    ],
@@ -577,15 +580,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "According to TNW, which cites a Reuters interview, AWS's Andy Perkins said discoveries from the programme will belong to Amazon.",
-   "evidence": [
-    "adl-9"
-   ],
-   "classification": "announcement",
-   "event_date": "2026-12-02"
-  },
-  {
-   "script_text": "Other companies are due to get access to the labs in the second half of 2027.",
+   "script_text": "Other companies are due to get access to the labs in the second half of 2027, through their own AWS accounts.",
    "evidence": [
     "adl-5"
    ],
@@ -624,7 +619,7 @@
   {
    "title": "Lila and the rules of success",
    "starts_with": "So who is Lila?",
-   "recording_guidance": "Investigative; separate Amazon's words from TNW's reporting clearly.",
+   "recording_guidance": "Investigative; separate Amazon's words from TNW's and Reuters' reporting clearly.",
    "loop": "Has anything been found?"
   },
   {
@@ -634,7 +629,7 @@
    "loop": "Watch for the first material in real use."
   }
  ],
- "description": "Amazon announced Amazon Discovery Labs at AWS re:Invent on 1 Dec 2026: up to $100 million for labs where an AI proposes the next experiment and Lila Sciences' robots run it. This documentary explains why materials discovery is slow, how the propose-test-learn loop works, the four first-year targets (data-centre cooling, lower-carbon fuels, heat-sealable packaging coatings and quantum-computer material flaws), who Lila is, what counts as success, the strongest objection and the test to apply. Sources: Amazon, TNW (citing Reuters).",
+ "description": "Amazon announced Amazon Discovery Labs at AWS re:Invent on 1 Dec 2026: up to $100 million for labs where an AI proposes the next experiment and Lila Sciences' robots run it. This documentary explains why materials discovery is slow, how the propose-test-learn loop works, the four first-year targets (data-centre cooling, lower-carbon fuels, heat-sealable packaging coatings and quantum-computer material flaws), who Lila is, what counts as success, the strongest objection and the test to apply. Sources: Amazon, Lila Sciences, TNW, Reuters.",
  "hashtags": [
   "#AI",
   "#Amazon",
@@ -652,7 +647,7 @@
   "No discoveries yet; up to $100 million is a commitment ceiling, not spend",
   "No throughput numbers published",
   "Lila's funding, valuation and founding details come from TNW (Tier 2), not Lila's filings",
-  "The ownership statement is from a Reuters interview seen only via TNW",
+  "Andy Perkins' reported statement that discoveries will belong to Amazon was dropped from the script: the Reuters original could not be opened (TNW and a Tier-3 site only)",
   "The context about how discovery is usually done is general background, not from today's sources"
  ],
  "independence_note": "TNW (Tier 2) independently reported the programme and cites a Reuters interview; no independent lab results exist yet.",
@@ -689,19 +684,19 @@
    "type": "surprising number"
   },
   {
-   "sentence": 40,
-   "type": "unexpected obstacle"
+   "sentence": 39,
+   "type": "meaningful consequence"
   },
   {
-   "sentence": 42,
+   "sentence": 40,
    "type": "contradiction"
   },
   {
-   "sentence": 47,
+   "sentence": 45,
    "type": "unexpected obstacle"
   },
   {
-   "sentence": 52,
+   "sentence": 50,
    "type": "meaningful consequence"
   }
  ],

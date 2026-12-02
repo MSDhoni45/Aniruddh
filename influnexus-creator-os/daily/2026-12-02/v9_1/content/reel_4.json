@@ -488,7 +488,8 @@
   {
    "script_text": "But nobody has said when the new partner will test cars.",
    "evidence": [
-    "fac-8"
+    "fac-8",
+    "fac-1"
    ],
    "classification": "announcement",
    "event_date": "2026-12-02"
