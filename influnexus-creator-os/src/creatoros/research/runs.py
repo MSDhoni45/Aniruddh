@@ -148,8 +148,28 @@ def start(log: Path, trigger: str, note: str = "", root: Path | None = None, now
     return rec
 
 
+def summarise_v9_1(pkgdir: Path) -> dict:
+    """V9.1 daily package (daily/DATE/v9_1/): validated by the V9.1 tool, which runs every check including the project
+    checker. VALID only when the tool exits 0."""
+    import sys
+    tool = pkgdir.parents[2] / "V9_Technology_Content" / "08_TOOLS" / "validate_scripts.py"
+    try:
+        r = subprocess.run([sys.executable, str(tool), "--package", str(pkgdir), "--check-only"], capture_output=True,
+                           text=True, timeout=300)
+    except (OSError, subprocess.SubprocessError) as e:
+        return {"package_status": "INVALID", "spec": "V9.1", "errors": [f"validator could not run: {e}"]}
+    meta = json.loads((pkgdir / "package.json").read_text(encoding="utf-8"))
+    lines = [x for x in r.stdout.splitlines() if ": APPROVED" in x or ": BLOCKED" in x]
+    return {"package_status": "VALID" if r.returncode == 0 else "INVALID", "spec": "V9.1",
+            "readiness": "APPROVED FOR RECORDING" if r.returncode == 0 else "BLOCKED",
+            "recommended": meta.get("recommended"), "research_window": meta.get("research_window", "UNKNOWN"),
+            "scripts": lines}
+
+
 def summarise_package(pkg: Path) -> dict:
     """What the run produced, read from the package itself; missing data stays UNKNOWN."""
+    if (pkg.parent / "v9_1" / "package.json").exists():       # V9.1 (from 2 Dec 2026) wins over the older layout
+        return summarise_v9_1(pkg.parent / "v9_1")
     if not pkg.exists():
         return {"package_status": "MISSING"}
     from ..scripts import lint, package as pk
@@ -267,7 +287,13 @@ def delivery_stages(daily: Path, date: str, log: Path, repo: Path | None = None,
     pkg = daily / date / "package.json"
     out = {"package_generated": "NO", "package_saved": "NO", "pushed": "UNKNOWN", "notification_requested": "NO",
            "notification_accepted": "UNKNOWN", "notification_received": "UNKNOWN"}
-    if pkg.exists():
+    v91 = daily / date / "v9_1"
+    if (v91 / "package.json").exists():
+        s = summarise_v9_1(v91)
+        out["package_generated"] = "YES" if s.get("package_status") == "VALID" else f"INVALID ({s.get('package_status')})"
+        out["readiness"] = s.get("readiness")
+        out["package_saved"] = "YES" if (v91 / "TODAY_V9_1.md").exists() else "PARTIAL (no TODAY_V9_1.md)"
+    elif pkg.exists():
         s = summarise_package(pkg)
         out["package_generated"] = "YES" if s.get("package_status") == "VALID" else f"INVALID ({s.get('package_status')})"
         out["readiness"] = s.get("readiness")
