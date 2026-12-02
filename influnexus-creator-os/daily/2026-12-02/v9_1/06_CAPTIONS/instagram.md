@@ -14,7 +14,7 @@ Lucid says its Gravity SUV covered 1,002.98 km across France without a charging 
 
 ## REEL 3: Bitcoin miner Hut 8 signs an 18-year, $7.2 billion AI data-centre lease with an unnamed frontier AI developer
 
-Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Machines can move. Grid connections can't.
+Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Chips can be shipped. A live grid connection can't.
 
 #AI #DataCenters #Bitcoin #Energy
 
@@ -26,7 +26,7 @@ Factorial Energy says a sixth top-ten carmaker has signed a joint development de
 
 ## REEL 5: Nvidia's DSX POD: containerised AI data centres built by Foxconn in Houston, claimed to run in as little as 14 days
 
-Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Crews still connect power and cooling. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
+Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Data Phoenix reports crews still connect power and cooling on site. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
 
 #Nvidia #Foxconn #DataCenters #AIinfrastructure
 

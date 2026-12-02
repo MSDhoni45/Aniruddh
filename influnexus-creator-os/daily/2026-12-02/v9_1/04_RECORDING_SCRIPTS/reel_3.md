@@ -35,7 +35,7 @@ A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. Hut 8 wi
 
 ### Instagram caption
 
-Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Machines can move. Grid connections can't.
+Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Chips can be shipped. A live grid connection can't.
 
 ### LinkedIn caption
 

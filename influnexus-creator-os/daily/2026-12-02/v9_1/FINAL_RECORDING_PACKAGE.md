@@ -192,7 +192,7 @@ A bitcoin miner, of all companies, just signed a $7.2 billion AI lease. Hut 8 wi
 
 ### Instagram caption
 
-Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Machines can move. Grid connections can't.
+Bitcoin miner Hut 8 has signed an 18-year, $7.2 billion lease with an unnamed developer of frontier AI models. Why a miner? Its site has about 200 megawatts already connected to the grid, the company says. Chips can be shipped. A live grid connection can't.
 
 ### LinkedIn caption
 
@@ -345,7 +345,7 @@ An AI data centre module, shipped in a container, running in two weeks? That's N
 
 ### Instagram caption
 
-Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Crews still connect power and cooling. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
+Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Data Phoenix reports crews still connect power and cooling on site. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
 
 ### LinkedIn caption
 

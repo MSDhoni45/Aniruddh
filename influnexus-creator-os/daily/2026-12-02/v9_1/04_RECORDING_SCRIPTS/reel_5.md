@@ -35,7 +35,7 @@ An AI data centre module, shipped in a container, running in two weeks? That's N
 
 ### Instagram caption
 
-Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Crews still connect power and cooling. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
+Nvidia says its DSX POD containers, with Foxconn building the first ones in Houston, can arrive with computers installed and tested and run in as little as 14 days at a prepared site. Data Phoenix reports crews still connect power and cooling on site. First units are expected in early 2027. Until a customer confirms it, 14 days is a target.
 
 ### LinkedIn caption
 
