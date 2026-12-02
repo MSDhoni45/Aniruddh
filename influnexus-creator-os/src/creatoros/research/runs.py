@@ -323,7 +323,8 @@ def notified(log: Path, date: str) -> list[dict]:
             and r["delivery"].get("status") in ("requested", "accepted", "received", "confirmed")]
 
 
-def delivery_stages(daily: Path, date: str, log: Path, repo: Path | None = None, branch: str | None = None) -> dict:
+def delivery_stages(daily: Path, date: str, log: Path, repo: Path | None = None, branch: str | None = None,
+                    run_id: str | None = None) -> dict:
     """Each delivery stage separately, from evidence only: generated, saved, pushed, notification requested,
     accepted by the provider, received by the creator."""
     pkg = daily / date / "package.json"
@@ -347,7 +348,10 @@ def delivery_stages(daily: Path, date: str, log: Path, repo: Path | None = None,
             out["pushed"] = f"YES ({h})" if h else "NO"
         except (OSError, subprocess.SubprocessError):
             pass
-    recs = [r for r in load(log) if r.get("ist_date") == date and isinstance(r.get("delivery"), dict)]
+    recs = [r for r in load(log) if r.get("ist_date") == date and isinstance(r.get("delivery"), dict)
+            and (run_id is None or r.get("run_id") == run_id)]
+    if run_id is not None:
+        out["run_id"] = run_id          # delivery stages for this run only, not for every run that day
     states = {r["delivery"].get("status") for r in recs}
     receipts = [r["delivery"].get("receipt") for r in recs if r["delivery"].get("status") in NEEDS_EVIDENCE]
     if states & {"requested", "accepted", "received", "confirmed"}:

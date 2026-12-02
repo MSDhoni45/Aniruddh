@@ -16,7 +16,8 @@
    "Z1",
    "Z7"
   ],
-  "editorial_reason": "The AISI and NCSC published on 1 Dec, inside the window; it is the first government evaluation of AI breaking a hardened network with no planted route."
+  "editorial_reason": "The AISI and NCSC published on 1 Dec, inside the window; it is the first government evaluation of AI breaking a hardened network with no planted route.",
+  "timestamp_source": "Earliest observed appearance: Hacker News submission of the AISI post (AISI page prints no time; NCSC companion blog dated 1 Dec 12:00Z)"
  },
  "titles": [
   "AI Cracked the UK's Hardest Hacking Test on Its First Use",

@@ -16,7 +16,8 @@
   "evidence": [
    "B1",
    "B7"
-  ]
+  ],
+  "timestamp_source": "BloombergNEF press-release page publish-time meta"
  },
  "cover_text": "Batteries got MORE expensive?",
  "rate_wpm": 140,

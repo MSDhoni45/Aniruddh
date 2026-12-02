@@ -999,8 +999,11 @@ def main() -> int:
     evidence_for_doc_1()
     out = PKG / "content"
     out.mkdir(exist_ok=True)
+    ts = json.loads((PKG / "research" / "traction_and_timestamps.json").read_text(encoding="utf-8"))["stories"]
     for fn in (reel_1, reel_2, reel_3, reel_4, reel_5, doc_1, doc_2):
         d = fn()
+        assert d["freshness"]["published_at"] == ts[d["id"]]["published_at"], d["id"]
+        d["freshness"]["timestamp_source"] = ts[d["id"]]["timestamp_source"]
         (out / f"{d['id']}.json").write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (PKG / "package.json").write_text(json.dumps(package_json(), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print("content written:", sorted(p.name for p in out.glob("*.json")))

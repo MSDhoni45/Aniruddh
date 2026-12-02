@@ -95,3 +95,14 @@ def test_run_log_corrections_are_appended_and_notifications_are_not_repeated(tmp
     assert log.read_text(encoding="utf-8").startswith(before)    # append-only: nothing earlier was rewritten
     with pytest.raises(ValueError):
         runs.correct(log, st["run_id"], "package_status", "VALID", "why", daily=daily)
+
+
+def test_freshness_needs_timestamp_provenance(tmp_path):
+    _pkg(tmp_path)
+    f = tmp_path / "content" / "reel_1.json"
+    d = json.loads(f.read_text(encoding="utf-8"))
+    d["freshness"].pop("timestamp_source")
+    f.write_text(json.dumps(d), encoding="utf-8")
+    r = subprocess.run([sys.executable, str(TOOL), "--package", str(tmp_path), "--check-only"], capture_output=True,
+                       text=True, cwd=str(ROOT))
+    assert r.returncode == 1 and "timestamp_source" in r.stdout

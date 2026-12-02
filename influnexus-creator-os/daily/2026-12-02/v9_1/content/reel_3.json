@@ -17,7 +17,8 @@
    "G1",
    "G5",
    "G8"
-  ]
+  ],
+  "timestamp_source": "AWS What's New postDateTime"
  },
  "cover_text": "Maths as an AI agent's babysitter",
  "rate_wpm": 140,

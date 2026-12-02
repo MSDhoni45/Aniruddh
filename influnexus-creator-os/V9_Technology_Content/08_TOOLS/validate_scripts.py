@@ -308,6 +308,9 @@ def daily_problems(docs: dict) -> dict:
                          f"{w['start_utc']} to {w['end_utc']}")
         except ValueError:
             P.append("freshness: published_at must be an ISO timestamp")
+        if len(str(fr.get("timestamp_source", "")).split()) < 4:
+            P.append("freshness: timestamp_source must say where published_at comes from (page metadata, feed time, or the "
+                     "earliest observed appearance); a guessed or rounded time is not allowed")
         if len(str(fr.get("development", "")).split()) < 8 or not fr.get("evidence"):
             P.append("freshness: state the in-window development (8+ words) and its evidence ids")
         elif not all(e in (EVID_CACHE.get(k) or {}) for e in fr["evidence"]):

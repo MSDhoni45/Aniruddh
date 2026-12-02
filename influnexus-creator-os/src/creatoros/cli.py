@@ -181,7 +181,7 @@ def main(argv=None) -> int:
                 return 7 if prior else 0
             if a.event == "stages":
                 _print(runs.delivery_stages(daily, a.date or ist_today(), log, config.path(".."),
-                                            "claude/daily-ai-tech-research-script-taab6w"))
+                                            "claude/daily-ai-tech-research-script-taab6w", run_id=a.run_id))
                 return 0
             if a.event == "start":
                 from .research import signals

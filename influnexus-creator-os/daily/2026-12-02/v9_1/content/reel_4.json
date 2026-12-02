@@ -16,7 +16,8 @@
   "evidence": [
    "N1",
    "N5"
-  ]
+  ],
+  "timestamp_source": "NASA Science article publish-time meta"
  },
  "cover_text": "NASA's AI learned biology from space",
  "rate_wpm": 140,

@@ -17,7 +17,8 @@
    "R1",
    "R6",
    "R9"
-  ]
+  ],
+  "timestamp_source": "About Amazon datePublished meta"
  },
  "cover_text": "Amazon's AI chip skipped HBM",
  "rate_wpm": 140,
