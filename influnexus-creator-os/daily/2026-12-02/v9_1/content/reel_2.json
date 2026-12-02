@@ -20,8 +20,8 @@
  },
  "cover_text": "Batteries got MORE expensive?",
  "rate_wpm": 140,
- "clean": "Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. That's only the second rise since 2010. The twist: storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. China stayed cheapest at $88. BloombergNEF expects prices to fall again next year. If so, it's a blip, not a turning point. Battery prices shape what EVs and clean power cost. That's the number I'm tracking.",
- "annotated": "[Surprised] Batteries just got more expensive, which almost never happens. [Authoritative] BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. [Emphasize] That's only the second rise since 2010. [Brief pause] [Subtle smile] The twist: storage demand beat expectations, and policy changes added costs. [Increase energy] Storage rack prices jumped 23%, the most of any segment. China stayed cheapest at $88. [Reflective] BloombergNEF expects prices to fall again next year. If so, it's a blip, not a turning point. [Serious] Battery prices shape what EVs and clean power cost. [Hold eye contact] That's the number I'm tracking.",
+ "clean": "Batteries just got more expensive, which almost never happens. BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. It's only the second rise since 2010. Why? Storage demand beat expectations, and policy changes added costs. Storage rack prices jumped 23%, the most of any segment. BloombergNEF expects prices to fall again next year. If it's right, this is a speed bump, not a U-turn. Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.",
+ "annotated": "[Surprised] Batteries just got more expensive, which almost never happens. [Authoritative] BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour. [Emphasize] It's only the second rise since 2010. [Curious] Why? Storage demand beat expectations, and policy changes added costs. [Increase energy] Storage rack prices jumped 23%, the most of any segment. [Reflective] BloombergNEF expects prices to fall again next year. [Subtle smile] If it's right, this is a speed bump, not a U-turn. [Hold eye contact] Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -329,7 +329,7 @@
   "4": {
    "passages": [
     "BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour.",
-    "That's only the second rise since 2010."
+    "It's only the second rise since 2010."
    ],
    "why": "Specific sourced numbers: a 5% rise to $117 per kilowatt-hour, the second rise since 2010.",
    "result": "PASS"
@@ -337,9 +337,9 @@
   "5": {
    "passages": [
     "Batteries just got more expensive, which almost never happens.",
-    "The twist: storage demand beat expectations, and policy changes added costs."
+    "Why? Storage demand beat expectations, and policy changes added costs."
    ],
-   "why": "Why did prices rise? The script withholds the cause, then the twist names demand and policy.",
+   "why": "Why did prices rise? The opening withholds the cause; the spoken 'Why?' then answers it.",
    "result": "PASS"
   },
   "6": {
@@ -351,9 +351,9 @@
   },
   "7": {
    "passages": [
-    "Battery prices shape what EVs and clean power cost."
+    "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump."
    ],
-   "why": "The ambition behind the number: cheap batteries for EVs and clean power everywhere.",
+   "why": "The ambition behind the number: affordable EVs and home batteries.",
    "result": "PASS"
   },
   "8": {
@@ -365,31 +365,30 @@
   },
   "9": {
    "passages": [
-    "Storage rack prices jumped 23%, the most of any segment.",
-    "China stayed cheapest at $88."
+    "Why? Storage demand beat expectations, and policy changes added costs.",
+    "Storage rack prices jumped 23%, the most of any segment."
    ],
-   "why": "Stakes and conflict: racks jumped 23% while China stayed cheapest, an uneven global market.",
+   "why": "Conflict: booming demand and policy costs pushed against a long downward trend.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "The twist: storage demand beat expectations, and policy changes added costs.",
-    "Storage rack prices jumped 23%, the most of any segment."
+    "Why? Storage demand beat expectations, and policy changes added costs."
    ],
-   "why": "Mechanism: stronger-than-expected storage demand and policy costs pushed up rack prices and the average.",
+   "why": "Mechanism: stronger-than-expected storage demand plus policy changes added costs.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "The twist: storage demand beat expectations, and policy changes added costs."
+    "Why? Storage demand beat expectations, and policy changes added costs."
    ],
-   "why": "Revelation: demand beat expectations and policy added costs, a surprising cause for a rise.",
+   "why": "Revelation: the rise came partly from demand beating expectations, not from a failing industry.",
    "result": "PASS"
   },
   "12": {
    "passages": [
     "BloombergNEF says pack prices rose 5% this year, to $117 per kilowatt-hour.",
-    "That's only the second rise since 2010."
+    "It's only the second rise since 2010."
    ],
    "why": "Verified result: BNEF's published survey figures, independently reported by InsideEVs.",
    "result": "PASS"
@@ -397,49 +396,49 @@
   "13": {
    "passages": [
     "BloombergNEF expects prices to fall again next year.",
-    "If so, it's a blip, not a turning point."
+    "If it's right, this is a speed bump, not a U-turn."
    ],
-   "why": "Conditional future: BNEF expects a fall next year; 'if so' keeps it a forecast, not a fact.",
+   "why": "Conditional future: BNEF expects a fall; 'if it's right' keeps it a forecast, not a fact.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "Battery prices shape what EVs and clean power cost."
+    "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump."
    ],
-   "why": "Payoff: why the surprise matters to viewers, because battery prices set EV and clean-power costs.",
+   "why": "Payoff: which number to watch, and why it matters to what viewers pay.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "That's the number I'm tracking."
+    "Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump."
    ],
-   "why": "Earned follow: the creator will keep tracking this number, which the story has just made meaningful.",
+   "why": "Earned follow: a practical lens on energy news, the kind of explanation viewers return for.",
    "result": "PASS"
   }
  },
  "gates": {
   "1": {
-   "evidence": "Coverage reports the rise; this angle explains the paradox in \"The twist: storage demand beat expectations, and policy changes added costs.\" and why it matters to EV buyers and grids.",
+   "evidence": "Coverage reports the rise; this angle explains the cause and ends on what to watch, \"Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.\"",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The opening surprise is renewed by the history line \"That's only the second rise since 2010.\" and then by the twist about success causing it.",
+   "evidence": "The opening surprise is renewed by \"It's only the second rise since 2010.\" and then by the 23% storage jump.",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The measured survey figures come first, and only then the forecast \"BloombergNEF expects prices to fall again next year.\", followed by the conditional sentence.",
+   "evidence": "The measured survey figures come first, and only then the forecast \"BloombergNEF expects prices to fall again next year.\"",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook promises an explanation for an unusual rise; \"Battery prices shape what EVs and clean power cost.\" closes it with why that matters to viewers.",
+   "evidence": "The hook asks why prices rose; the ending \"Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.\" turns the answer into something useful.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "The close \"That's the number I'm tracking.\" gives a specific, repeatable reason to return: one number tracked over time.",
+   "evidence": "The close teaches viewers to read a price headline against the forecast, a reason to come back for the next number.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Ten short spoken sentences, numbers attributed to BloombergNEF, no anchor tone and no forced questions or generic calls to action.",
+   "evidence": "Short spoken sentences with one natural question, numbers attributed to BloombergNEF, no anchor tone and no generic call to action.",
    "result": "PASS"
   }
  },
@@ -464,7 +463,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "That's only the second rise since 2010.",
+   "script_text": "It's only the second rise since 2010.",
    "evidence": [
     "B2"
    ],
@@ -472,7 +471,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "The twist: storage demand beat expectations, and policy changes added costs.",
+   "script_text": "Why? Storage demand beat expectations, and policy changes added costs.",
    "evidence": [
     "B9",
     "B7"
@@ -491,21 +490,15 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "China stayed cheapest at $88.",
-   "evidence": [
-    "B4"
-   ],
-   "classification": "official statistic",
-   "event_date": "2026-12-01"
-  },
-  {
    "script_text": "BloombergNEF expects prices to fall again next year.",
    "evidence": [
     "B6",
     "B7"
    ],
    "classification": "forecast",
-   "event_date": "2026-12-01"
+   "event_date": "2026-12-01",
+   "domain": "finance",
+   "finance_type": "projection"
   }
  ],
  "performance": {
@@ -558,7 +551,7 @@
   },
   {
    "sentence": 4,
-   "type": "contradiction"
+   "type": "turning point"
   },
   {
    "sentence": 5,

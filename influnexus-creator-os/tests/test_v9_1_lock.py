@@ -24,28 +24,15 @@ def test_obsolete_sources_are_marked_superseded():
 
 
 def _pkg(tmp_path, window_hours_ok=True):
-    """A minimal daily package built from the approved 1 Dec backlog scripts, with a synthetic window."""
-    src = ROOT / "V9_Technology_Content" / "08_TOOLS" / "content"
-    (tmp_path / "content").mkdir()
-    (tmp_path / "research").mkdir()
-    ids = ["reel_01_claude", "reel_02_gemini", "reel_03_deepseek", "reel_04_samsung", "reel_05_koppar",
-           "youtube_01_elon_musk", "youtube_02_india_china"]
-    for rank, sid in enumerate(ids, 1):
-        d = json.loads((src / f"{sid}.json").read_text(encoding="utf-8"))
-        ev = json.loads((ROOT / "V9_Technology_Content" / "01_RESEARCH" / f"{sid}.evidence.json").read_text(encoding="utf-8"))
-        (tmp_path / "research" / f"{sid}.evidence.json").write_text(json.dumps(ev), encoding="utf-8")
-        if d["kind"] == "reel":
-            d["rank"] = rank
-        d["freshness"] = {"development_type": "new research", "published_at": "2026-11-30T12:00:00Z" if window_hours_ok
-                          else "2026-11-20T12:00:00Z", "development": "a dated development used only for this test fixture",
-                          "evidence": [ev[0]["id"]], "editorial_reason": "a current editorial reason stated in full for this test fixture so the gate can check it"}
-        (tmp_path / "content" / f"{sid}.json").write_text(json.dumps(d), encoding="utf-8")
-    (tmp_path / "package.json").write_text(json.dumps({
-        "date": "2026-12-01", "research_window": {"start_utc": "2026-11-30T00:00:00Z", "end_utc": "2026-12-01T00:00:00Z",
-                                                  "start_ist": "x", "end_ist": "y"},
-        "recommended": "reel_01_claude",
-        "recommendation_reason": "the strongest verified story with the clearest mechanism and payoff for a broad audience today"}),
-        encoding="utf-8")
+    """A copy of the real 2 Dec daily package, with its research window moved so the freshness gate can be tested."""
+    import shutil
+    src = ROOT / "daily" / "2026-12-02" / "v9_1"
+    for sub in ("content", "research"):
+        shutil.copytree(src / sub, tmp_path / sub)
+    meta = json.loads((src / "package.json").read_text(encoding="utf-8"))
+    if not window_hours_ok:      # the same scripts, judged against a window a week later: every development is stale
+        meta["research_window"].update(start_utc="2026-12-08T00:00:00Z", end_utc="2026-12-09T00:00:00Z")
+    (tmp_path / "package.json").write_text(json.dumps(meta), encoding="utf-8")
     return subprocess.run([sys.executable, str(TOOL), "--package", str(tmp_path), "--check-only"], capture_output=True,
                           text=True, cwd=str(ROOT))
 
@@ -76,3 +63,21 @@ def test_the_2_dec_daily_package_meets_the_v9_1_contract():
     meta = json.loads((pkg / "package.json").read_text(encoding="utf-8"))
     assert meta["recommended"] == "reel_1" and meta["research_window"]["start_utc"] == "2026-12-01T07:22:08Z"
     assert "2026-12-02/v9_1/TODAY_V9_1.md" in (ROOT / "daily" / "LATEST_V9_1.md").read_text(encoding="utf-8")
+
+
+def test_run_log_corrections_are_appended_and_notifications_are_not_repeated(tmp_path):
+    import datetime as dt
+    import pytest
+    from creatoros.research import runs
+    log, daily = tmp_path / "runs.jsonl", tmp_path / "daily"
+    t0 = dt.datetime(2026, 12, 3, 3, 11, tzinfo=dt.timezone.utc)
+    st = runs.start(log, "scheduled", root=tmp_path, now=t0)
+    assert runs.notified(log, st["ist_date"]) == []
+    runs.end(log, daily, "READY", run_id=st["run_id"], delivery="requested", channel="push", now=t0 + dt.timedelta(minutes=30))
+    assert len(runs.notified(log, st["ist_date"])) == 1          # a second notification that day is a duplicate
+    before = log.read_text(encoding="utf-8")
+    rec = runs.correct(log, st["run_id"], "package_status", "VALID", "summary read the wrong package path", daily=daily)
+    assert rec["event"] == "correction" and rec["new"] == "VALID"
+    assert log.read_text(encoding="utf-8").startswith(before)    # append-only: nothing earlier was rewritten
+    with pytest.raises(ValueError):
+        runs.correct(log, st["run_id"], "package_status", "VALID", "why", daily=daily)

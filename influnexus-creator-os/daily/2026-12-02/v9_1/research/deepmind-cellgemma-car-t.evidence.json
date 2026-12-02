@@ -124,5 +124,19 @@
   "independent_verification": "Not independent",
   "limitations": "In vitro",
   "confidence": "MEDIUM-HIGH"
+ },
+ {
+  "id": "C10",
+  "claim": "The lab challenge targeted antigen-low or antigen-negative tumour cells that CAR T cells miss",
+  "source": "Google blog (CellGemma)",
+  "date": "2026-12-01",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "tier": 1,
+  "category": "research context",
+  "exact_quote": "could we sensitize antigen-low or negative tumor cells to CAR T cells targeting the same antigen?",
+  "access": "opened (main session curl, 2 Dec 2026)",
+  "independent_verification": "The Deep View (C8) reported the launch",
+  "limitations": "Company blog",
+  "confidence": "HIGH"
  }
 ]

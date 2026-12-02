@@ -7,7 +7,7 @@ RECORDING APPROVAL REPORT
 - Topic: Google DeepMind's CellGemma: an open AI model that helped CAR T cells kill thyroid cancer cells in the lab
 - Script version: v1 (written to V9.1; first clause 6 words; lab-stage framing throughout)
 - Research completed: yes — `01_RESEARCH/reel_1.md`
-- Primary sources verified (opened): 5 (C1, C4, C5, C6, C9)
+- Primary sources verified (opened): 6 (C1, C10, C4, C5, C6, C9)
 - Independent verification status: 1 independent Tier-2 source(s) opened (C8). The Deep View (Tier 2) reported the launch but did not check the result; the University of Pennsylvania is a co-author, not an independent checker.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
@@ -30,17 +30,17 @@ RECORDING APPROVAL REPORT
 - Topic: BloombergNEF: battery pack prices rose 5% in 2026, only the second rise since 2010
 - Script version: v1 (written to V9.1; 'BloombergNEF says' attribution on every figure)
 - Research completed: yes — `01_RESEARCH/reel_2.md`
-- Primary sources verified (opened): 7 (B1, B10, B2, B3, B4, B6, B9)
+- Primary sources verified (opened): 6 (B1, B10, B2, B3, B6, B9)
 - Independent verification status: 1 independent Tier-2 source(s) opened (B7). InsideEVs (Tier 2) independently reported the survey with a BNEF interview; the figures themselves come from BNEF.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
 - Written word count: 85
-- Expanded spoken word count: 93
+- Expanded spoken word count: 92
 - Estimated speaking rate: 140 words per minute
-- Estimated pause duration: 3.6 s (1 cued pauses, 9 sentence breaks)
-- Estimated recording duration: about 43.5 s (range 39.6-43.5 s; estimate, not measured)
+- Estimated pause duration: 2.8 s (0 cued pauses, 8 sentence breaks)
+- Estimated recording duration: about 42.2 s (range 38.4-42.2 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Figures are BNEF's survey averages (real terms); they are not retail or consumer prices; The 2027 decline is BNEF's forecast, not an outcome; Publication time inferred from the release date and the InsideEVs report (23:02 UTC)
@@ -59,11 +59,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 87
-- Expanded spoken word count: 95
+- Written word count: 89
+- Expanded spoken word count: 96
 - Estimated speaking rate: 140 words per minute
-- Estimated pause duration: 2.9 s (1 cued pauses, 7 sentence breaks)
-- Estimated recording duration: about 43.6 s (range 39.7-43.6 s; estimate, not measured)
+- Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
+- Estimated recording duration: about 43.5 s (range 39.6-43.5 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Preview service; no independent performance measurements published; The 'tens of milliseconds' overhead (AWS via IEEE Spectrum only) is not used in the script: a single outlet; Translation from English to logic can be wrong (André Platzer, KIT, via IEEE Spectrum)
@@ -82,11 +82,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 92
-- Expanded spoken word count: 94
+- Written word count: 94
+- Expanded spoken word count: 96
 - Estimated speaking rate: 140 words per minute
-- Estimated pause duration: 3.3 s (1 cued pauses, 8 sentence breaks)
-- Estimated recording duration: about 43.6 s (range 39.7-43.6 s; estimate, not measured)
+- Estimated pause duration: 2.1 s (0 cued pauses, 6 sentence breaks)
+- Estimated recording duration: about 43.2 s (range 39.3-43.2 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Laboratory research tool, not a clinical diagnostic (model card); Manuscript not yet published; results are NASA's own; 'Closely tracked' summarises a reported correlation of about 0.90; no independent replication; No Tier-2 independent report found in the window
@@ -99,17 +99,17 @@ RECORDING APPROVAL REPORT
 - Topic: Amazon's Trainium3SR SRAM chip and open model Ergo: 2,200 tokens a second, by Amazon's figures
 - Script version: v1 (written to V9.1; speeds attributed to Amazon; independent index included)
 - Research completed: yes — `01_RESEARCH/reel_5.md`
-- Primary sources verified (opened): 4 (R1, R11, R2, R3)
+- Primary sources verified (opened): 3 (R1, R11, R3)
 - Independent verification status: 3 independent Tier-2 source(s) opened (R6, R7, R9). Wired and The Register (Tier 2) reported the launch; The Register cites the Artificial Analysis index, which ranks Kimi higher.
 - Topic dimensions evaluated: 13/13 (editorial judgements)
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 89
-- Expanded spoken word count: 96
+- Written word count: 88
+- Expanded spoken word count: 92
 - Estimated speaking rate: 140 words per minute
 - Estimated pause duration: 2.4 s (0 cued pauses, 7 sentence breaks)
-- Estimated recording duration: about 43.5 s (range 39.6-43.5 s; estimate, not measured)
+- Estimated recording duration: about 41.8 s (range 38.0-41.8 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Speeds and benchmarks are Amazon's own figures; Turbo mode (Trainium3SR) is in limited preview; pricing not announced; 'Five times' uses Amazon's own baseline; Artificial Analysis measured a lower standard speed than Amazon states; The independent index result comes via The Register, not opened directly at Artificial Analysis; This is a model launch; ranked fifth for that reason
@@ -128,11 +128,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 620
-- Expanded spoken word count: 673
+- Written word count: 625
+- Expanded spoken word count: 668
 - Estimated speaking rate: 135 words per minute
 - Estimated pause duration: 20.6 s (2 cued pauses, 55 sentence breaks)
-- Estimated recording duration: about 319.7 s (range 299.1-343.6 s; estimate, not measured)
+- Estimated recording duration: about 317.5 s (range 297.0-341.2 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Kyber Galaxy is a design and a 2027 target; nothing has flown; Cost estimates come from one engineer's model; his current calculator shows a smaller gap than IEEE Spectrum reported; The script says SpaceX 'applied' (FCC notice, opened 1 Dec). Space.com (25 Nov) reports the FCC has since approved it; fcc.gov returned HTTP 403 on 2 Dec, so the approval is not stated in the script until a primary is opened; Musk's and NVIDIA's statements are company claims, attributed as such; Background evidence (Jan-Nov 2026) was opened on 1 Dec 2026 for the V9 backlog and re-used here
@@ -151,11 +151,11 @@ RECORDING APPROVAL REPORT
 - Competing hooks evaluated: 15/15 (120 dimension scores; editorial judgements)
 - Storytelling rules passed: 15/15 (editorial audit; passages verified verbatim by the tool)
 - Editorial quality gates passed: 6/6 (editorial audit)
-- Written word count: 645
-- Expanded spoken word count: 666
+- Written word count: 650
+- Expanded spoken word count: 672
 - Estimated speaking rate: 135 words per minute
 - Estimated pause duration: 21.1 s (1 cued pauses, 58 sentence breaks)
-- Estimated recording duration: about 317.1 s (range 296.7-340.8 s; estimate, not measured)
+- Estimated recording duration: about 319.8 s (range 299.2-343.7 s; estimate, not measured)
 - Vocal instructions completed: yes
 - Captions completed: yes
 - Outstanding factual limitations: Simulated network, smaller and simpler than a real company; safeguards disabled; no active defenders; A misconfiguration gave extra initial internal access (no credentials); No independent re-run; The Register reported AISI's result; NCSC's enterprise-network risk is an assessment, not a measured outcome; Disclosure: written with Claude (Anthropic); the script names Anthropic's Claude Mythos Preview, sourced to AISI's own April report

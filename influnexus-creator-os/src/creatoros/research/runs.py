@@ -281,6 +281,48 @@ def delivery(log: Path, daily: Path, run_id: str, status: str, channel: str = ""
     return rep
 
 
+def correct(log: Path, run_id: str, field: str, value: str, reason: str, now: dt.datetime | None = None,
+            daily: Path | None = None) -> dict:
+    """Auditable correction: the log is append-only, so a wrong entry is never edited. A correction record names the run,
+    the field, the value it replaces (read from the log) and why."""
+    if len(reason.split()) < 4:
+        raise ValueError("a correction needs --note with the reason (4+ words) and the evidence")
+    recs = load(log)
+    st = _find_start(recs, run_id, None)
+    if st is None:
+        raise ValueError(f"unknown run_id {run_id}")
+    old = None
+    for r in recs:
+        if r.get("run_id") == run_id:
+            cur = r
+            for part in field.split("."):
+                cur = cur.get(part) if isinstance(cur, dict) else None
+            if cur is not None:
+                old = cur
+    rep = None
+    if daily is not None and _report_path(daily, st["ist_date"]).exists():
+        rep = json.loads(_report_path(daily, st["ist_date"]).read_text(encoding="utf-8"))
+        if old is None:
+            old = rep.get("runs", {}).get(run_id, {}).get(field)
+    t = _now(now)
+    if rep is not None and run_id in rep.get("runs", {}):
+        # the run report is derived data: it shows the corrected value and keeps the correction trail
+        r = rep["runs"][run_id]
+        r[field] = value
+        r.setdefault("corrections", []).append({"field": field, "old": old, "new": value, "reason": reason, "at_utc": _iso(t)})
+        _report_path(daily, st["ist_date"]).write_text(json.dumps(rep, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    rec = {"event": "correction", "run_id": run_id, "trigger": st["trigger"], "ist_date": st["ist_date"], "field": field,
+           "old": old, "new": value, "reason": reason, "at_utc": _iso(t)}
+    _append(log, rec)
+    return rec
+
+
+def notified(log: Path, date: str) -> list[dict]:
+    """Notifications already requested (or confirmed) for IST `date`: one per day, never a duplicate."""
+    return [r for r in load(log) if r.get("ist_date") == date and isinstance(r.get("delivery"), dict)
+            and r["delivery"].get("status") in ("requested", "accepted", "received", "confirmed")]
+
+
 def delivery_stages(daily: Path, date: str, log: Path, repo: Path | None = None, branch: str | None = None) -> dict:
     """Each delivery stage separately, from evidence only: generated, saved, pushed, notification requested,
     accepted by the provider, received by the creator."""

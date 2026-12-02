@@ -44,7 +44,8 @@ def main(argv=None) -> int:
     p = sub.add_parser("recording", help="script and delivery notes only (Prepare for recording)"); p.add_argument("--date")
     p = sub.add_parser("switch", help="archive today's package before replacing it (Different topic)"); p.add_argument("--date")
     p = sub.add_parser("runlog", help="run records: start (duplicate guard, window, budgets), end, delivery, status")
-    p.add_argument("event", choices=["start", "end", "delivery", "status", "stages"]); p.add_argument("--date")
+    p.add_argument("event", choices=["start", "end", "delivery", "status", "stages", "correct", "notify-check"]); p.add_argument("--date")
+    p.add_argument("--field", default=""); p.add_argument("--value", default="")
     p.add_argument("--trigger", default="manual"); p.add_argument("--status", default=""); p.add_argument("--note", default="")
     p.add_argument("--run-id"); p.add_argument("--delivery", default="not attempted", help="not attempted|failed|requested|accepted|received (accepted/received need --receipt)")
     p.add_argument("--channel", default=""); p.add_argument("--receipt", default="")
@@ -169,6 +170,15 @@ def main(argv=None) -> int:
         from .research import runs
         log, daily = config.path("logs", "runs.jsonl"), config.path("daily")
         try:
+            if a.event == "correct":
+                _print(runs.correct(log, a.run_id or "", a.field, a.value, a.note, daily=daily))
+                return 0
+            if a.event == "notify-check":
+                prior = runs.notified(log, a.date or ist_today())
+                _print({"date": a.date or ist_today(), "already_notified": bool(prior),
+                        "previous": [{"run_id": r["run_id"], "at_utc": r.get("at_utc"), "channel": r["delivery"].get("channel")}
+                                     for r in prior]})
+                return 7 if prior else 0
             if a.event == "stages":
                 _print(runs.delivery_stages(daily, a.date or ist_today(), log, config.path(".."),
                                             "claude/daily-ai-tech-research-script-taab6w"))

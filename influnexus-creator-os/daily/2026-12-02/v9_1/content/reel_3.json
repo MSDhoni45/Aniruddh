@@ -21,8 +21,8 @@
  },
  "cover_text": "Maths as an AI agent's babysitter",
  "rate_wpm": 140,
- "clean": "AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month. It turns that rule into formal logic, then checks every action before it runs. AWS already uses this maths to check its own cloud. The catch: someone must check the English became the right logic. If it holds, agents get guardrails they can't argue with. I track what makes AI trustworthy, not just smarter.",
- "annotated": "[Subtle smile] AWS wants maths to babysit AI agents. [Serious] Agents are starting to spend money and change real systems. [Curious] AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month. [Investigative] It turns that rule into formal logic, then checks every action before it runs. [Emphasize] AWS already uses this maths to check its own cloud. [Brief pause] [Lower voice] The catch: someone must check the English became the right logic. [Confident] If it holds, agents get guardrails they can't argue with. [Hold eye contact] I track what makes AI trustworthy, not just smarter.",
+ "clean": "AWS wants maths to babysit AI agents. Agents are starting to spend money and change real systems. So what stops one from blowing your budget? With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month. It turns that rule into formal logic and checks every action before it runs. AWS already uses this maths to check its own cloud. The weak spot is translating English into logic, so a person still checks it. If that's right, the agent can't sweet-talk its way past the rule.",
+ "annotated": "[Subtle smile] AWS wants maths to babysit AI agents. [Serious] Agents are starting to spend money and change real systems. [Curious] So what stops one from blowing your budget? [Authoritative] With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month. [Investigative] It turns that rule into formal logic and checks every action before it runs. [Confident] AWS already uses this maths to check its own cloud. [Lower voice] The weak spot is translating English into logic, so a person still checks it. [Hold eye contact] If that's right, the agent can't sweet-talk its way past the rule.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -322,36 +322,36 @@
   },
   "3": {
    "passages": [
-    "AWS wants maths to babysit AI agents.",
+    "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month.",
     "AWS already uses this maths to check its own cloud."
    ],
-   "why": "Authority: AWS is named, and its decade of using this maths on its own cloud is stated.",
+   "why": "Authority: AWS is named, and its use of this maths on its own cloud is stated.",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month."
+    "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month."
    ],
    "why": "A concrete number in the example rule: never spend over $1,000 a month.",
    "result": "PASS"
   },
   "5": {
    "passages": [
-    "AWS wants maths to babysit AI agents."
+    "So what stops one from blowing your budget?"
    ],
-   "why": "How can maths babysit an agent? Sentences three and four answer with the mechanism.",
+   "why": "The question 'what stops one from blowing your budget?' is answered over the next three lines.",
    "result": "PASS"
   },
   "6": {
    "passages": [
-    "AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month."
+    "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month."
    ],
    "why": "AWS's new Greenlight is the named protagonist acting on the problem.",
    "result": "PASS"
   },
   "7": {
    "passages": [
-    "It turns that rule into formal logic, then checks every action before it runs."
+    "It turns that rule into formal logic and checks every action before it runs."
    ],
    "why": "The ambition: check every single agent action against formal rules before it executes.",
    "result": "PASS"
@@ -366,14 +366,14 @@
   "9": {
    "passages": [
     "Agents are starting to spend money and change real systems.",
-    "The catch: someone must check the English became the right logic."
+    "So what stops one from blowing your budget?"
    ],
-   "why": "Stakes are real money and systems, and the conflict is that a person must still check the translation.",
+   "why": "Stakes made personal: an agent with access to your budget.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "It turns that rule into formal logic, then checks every action before it runs."
+    "It turns that rule into formal logic and checks every action before it runs."
    ],
    "why": "Mechanism: turn an English rule into formal logic, then check each action before it runs.",
    "result": "PASS"
@@ -387,56 +387,57 @@
   },
   "12": {
    "passages": [
-    "AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month."
+    "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month."
    ],
    "why": "Verified achievement: Greenlight is now in preview, confirmed by AWS and independent reports.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "If it holds, agents get guardrails they can't argue with."
+    "If that's right, the agent can't sweet-talk its way past the rule."
    ],
-   "why": "Conditional future: 'if that holds up', agents get guardrails they cannot argue with.",
+   "why": "Conditional future: 'if that's right', the agent cannot talk its way past the rule.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "If it holds, agents get guardrails they can't argue with."
+    "If that's right, the agent can't sweet-talk its way past the rule."
    ],
-   "why": "Payoff: the babysitter works only if the translation holds, which resolves the opening image.",
+   "why": "Payoff: the babysitter works only if the translation is right, resolving the opening image.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "I track what makes AI trustworthy, not just smarter."
+    "The weak spot is translating English into logic, so a person still checks it.",
+    "If that's right, the agent can't sweet-talk its way past the rule."
    ],
-   "why": "Earned follow: the creator tracks what makes AI trustworthy, which this story has just shown.",
+   "why": "Earned follow: viewers learn where any AI guardrail can fail, the translation, a lens they can reuse.",
    "result": "PASS"
   }
  },
  "gates": {
   "1": {
-   "evidence": "Launch coverage lists features; this angle centres the weak spot, \"The catch: someone must check the English became the right logic.\", rather than repeating AWS's pitch.",
+   "evidence": "Launch coverage lists features; this angle centres the weak spot, \"The weak spot is translating English into logic, so a person still checks it.\"",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The babysitter image is renewed by the concrete rule example and then by the turn \"AWS already uses this maths to check its own cloud.\"",
+   "evidence": "The babysitter image becomes a question, \"So what stops one from blowing your budget?\", then a surprise, \"AWS already uses this maths to check its own cloud.\"",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The verified preview and mechanism come first; the prediction \"If it holds, agents get guardrails they can't argue with.\" is conditional and comes after the caveat.",
+   "evidence": "The verified preview and mechanism come first; the prediction \"If that's right, the agent can't sweet-talk its way past the rule.\" is conditional and last.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook promises maths babysitting agents; the payoff \"If it holds, agents get guardrails they can't argue with.\" states exactly when that promise holds.",
+   "evidence": "The hook promises maths babysitting agents; \"If that's right, the agent can't sweet-talk its way past the rule.\" states exactly when that promise holds.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "The close \"I track what makes AI trustworthy, not just smarter.\" defines a beat the creator can keep returning to across AI stories.",
+   "evidence": "Viewers leave knowing the one place an AI guardrail can fail, a reason to trust the creator on future AI-safety stories.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Eight short spoken sentences, one technical term (formal logic) explained by example, no anchor tone or generic call to action.",
+   "evidence": "Eight spoken sentences with a natural question and a colloquial close; formal logic explained by example; no anchor tone.",
    "result": "PASS"
   }
  },
@@ -452,7 +453,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "AWS's new Greenlight, in preview, lets you set a rule: never spend over $1,000 a month.",
+   "script_text": "With AWS's new Greenlight, in preview, you write: never spend over $1,000 a month.",
    "evidence": [
     "G1",
     "G6b",
@@ -462,7 +463,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "It turns that rule into formal logic, then checks every action before it runs.",
+   "script_text": "It turns that rule into formal logic and checks every action before it runs.",
    "evidence": [
     "G2",
     "G5"
@@ -480,7 +481,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "The catch: someone must check the English became the right logic.",
+   "script_text": "The weak spot is translating English into logic, so a person still checks it.",
    "evidence": [
     "G3",
     "G7"
@@ -535,14 +536,18 @@
  "renewals": [
   {
    "sentence": 3,
-   "type": "surprising number"
-  },
-  {
-   "sentence": 5,
    "type": "turning point"
   },
   {
+   "sentence": 4,
+   "type": "surprising number"
+  },
+  {
    "sentence": 6,
+   "type": "result that challenges expectations"
+  },
+  {
+   "sentence": 7,
    "type": "unexpected obstacle"
   }
  ],

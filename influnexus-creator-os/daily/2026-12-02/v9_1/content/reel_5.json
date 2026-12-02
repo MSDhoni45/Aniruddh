@@ -21,8 +21,8 @@
  },
  "cover_text": "Amazon's AI chip skipped HBM",
  "rate_wpm": 140,
- "clean": "Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. That's nearly five times Ergo's normal speed. Ergo has 1.1 trillion parameters but uses only 55 billion per token. But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. If customers see those speeds, AI replies could feel instant. I'll check the independent numbers.",
- "annotated": "[Curious] Amazon's new AI chip skips the usual memory. [Investigative] Called Trainium3SR, it uses fast on-chip memory instead. [Increase energy] Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. [Emphasize] That's nearly five times Ergo's normal speed. [Emphasize] Ergo has 1.1 trillion parameters but uses only 55 billion per token. [Serious] But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. [Confident] If customers see those speeds, AI replies could feel instant. [Hold eye contact] I'll check the independent numbers.",
+ "clean": "Amazon's new AI chip skips the usual memory. Called Trainium3SR, it uses fast on-chip memory instead. The point is speed, the kind you feel when a chatbot answers. Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. That's nearly five times Ergo's normal speed. But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. So Amazon may have the faster chip. The better model is a separate race.",
+ "annotated": "[Curious] Amazon's new AI chip skips the usual memory. [Investigative] Called Trainium3SR, it uses fast on-chip memory instead. [Warm] The point is speed, the kind you feel when a chatbot answers. [Increase energy] Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second. [Emphasize] That's nearly five times Ergo's normal speed. [Serious] But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi. [Confident] So Amazon may have the faster chip. [Subtle smile] [Hold eye contact] The better model is a separate race.",
  "hooks": [
   {
    "category": "Bold defensible claim",
@@ -310,37 +310,36 @@
    "passages": [
     "Amazon's new AI chip skips the usual memory."
    ],
-   "why": "Opens on a surprising omission: an AI chip without the memory every AI chip is known for.",
+   "why": "Opens on a surprising omission: an AI chip without the memory most AI chips use.",
    "result": "PASS"
   },
   "2": {
    "passages": [
     "Amazon's new AI chip skips the usual memory."
    ],
-   "why": "Bold but defensible: The Register describes Trainium3SR as an HBM-less SRAM-based decode chip.",
+   "why": "Bold but defensible: The Register describes Trainium3SR as a decode chip that uses no HBM.",
    "result": "PASS"
   },
   "3": {
    "passages": [
     "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second."
    ],
-   "why": "Authority: speeds are explicitly attributed to Amazon ('Amazon says').",
+   "why": "Authority: the speed is explicitly attributed to Amazon ('Amazon says').",
    "result": "PASS"
   },
   "4": {
    "passages": [
     "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second.",
-    "That's nearly five times Ergo's normal speed.",
-    "Ergo has 1.1 trillion parameters but uses only 55 billion per token."
+    "That's nearly five times Ergo's normal speed."
    ],
-   "why": "Specific sourced numbers: 2,200 tokens a second, nearly five times, 1.1 trillion and 55 billion parameters.",
+   "why": "Specific sourced numbers: 2,200 tokens a second, nearly five times normal speed.",
    "result": "PASS"
   },
   "5": {
    "passages": [
     "Amazon's new AI chip skips the usual memory."
    ],
-   "why": "Why build a chip without HBM? The next sentences reveal the SRAM trade-off and its payoff.",
+   "why": "Why skip the usual memory? Sentence three answers: speed you can feel.",
    "result": "PASS"
   },
   "6": {
@@ -354,19 +353,20 @@
    "passages": [
     "Called Trainium3SR, it uses fast on-chip memory instead."
    ],
-   "why": "The ambition: replace the industry's standard memory with faster on-chip SRAM.",
+   "why": "The ambition: replace the industry's standard memory with faster on-chip memory.",
    "result": "PASS"
   },
   "8": {
    "passages": [
-    "Ergo has 1.1 trillion parameters but uses only 55 billion per token."
+    "Called Trainium3SR, it uses fast on-chip memory instead.",
+    "The point is speed, the kind you feel when a chatbot answers."
    ],
-   "why": "The difficulty: serving a 1.1-trillion-parameter model quickly at all.",
+   "why": "The difficulty: making a model answer fast enough that users feel it.",
    "result": "PASS"
   },
   "9": {
    "passages": [
-    "But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi."
+    "But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi."
    ],
    "why": "Conflict and stakes: company figures, a limited preview and a rival ranked higher by an index.",
    "result": "PASS"
@@ -375,69 +375,69 @@
    "passages": [
     "Called Trainium3SR, it uses fast on-chip memory instead."
    ],
-   "why": "Mechanism: fast on-chip SRAM instead of external HBM speeds up generating each token.",
+   "why": "Mechanism: fast on-chip memory instead of external HBM speeds up generating each token.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "Ergo has 1.1 trillion parameters but uses only 55 billion per token."
+    "That's nearly five times Ergo's normal speed."
    ],
-   "why": "Revelation: the model only uses 55 billion of its parameters per token.",
+   "why": "Revelation: nearly five times Ergo's normal speed, by Amazon's numbers.",
    "result": "PASS"
   },
   "12": {
    "passages": [
-    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second.",
-    "Ergo has 1.1 trillion parameters but uses only 55 billion per token."
+    "Amazon says that, paired with a Trainium3, it runs its open model, Ergo, at 2,200 tokens a second."
    ],
-   "why": "Verified: Ergo's release and specifications are published by Amazon and reported by Wired and The Register.",
+   "why": "Verified: Ergo's release and Amazon's published figures, reported by Wired and The Register.",
    "result": "PASS"
   },
   "13": {
    "passages": [
-    "If customers see those speeds, AI replies could feel instant."
+    "So Amazon may have the faster chip."
    ],
-   "why": "Conditional future: 'if customers see those speeds', replies could feel instant.",
+   "why": "Conditional future: Amazon 'may' have the faster chip; nothing is promised.",
    "result": "PASS"
   },
   "14": {
    "passages": [
-    "If customers see those speeds, AI replies could feel instant."
+    "So Amazon may have the faster chip.",
+    "The better model is a separate race."
    ],
-   "why": "Payoff: why skipping HBM matters to viewers, near-instant AI replies, stated conditionally.",
+   "why": "Payoff: fast chip and good model are two different races, which reframes the speed claim.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "I'll check the independent numbers."
+    "The better model is a separate race."
    ],
-   "why": "Earned follow: the creator will check the independent numbers, which the caveats just made necessary.",
+   "why": "Earned follow: a race framing the creator's series keeps tracking, earned by the caveats.",
    "result": "PASS"
   }
  },
  "gates": {
   "1": {
-   "evidence": "Coverage repeats Amazon's speed claim; this angle explains the no-HBM design and adds \"But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi.\"",
+   "evidence": "Coverage repeats Amazon's speed claim; this angle separates chip speed from model quality, \"The better model is a separate race.\"",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The no-HBM hook is renewed by the speed claim and by the revelation \"Ergo has 1.1 trillion parameters but uses only 55 billion per token.\"",
+   "evidence": "The no-memory hook becomes a reason, \"The point is speed, the kind you feel when a chatbot answers.\", then a number, \"That's nearly five times Ergo's normal speed.\"",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The published specifications and caveats come first; the prediction \"If customers see those speeds, AI replies could feel instant.\" is conditional and last.",
+   "evidence": "Amazon's figures and the caveats come first; the judgement \"So Amazon may have the faster chip.\" is hedged and last.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The hook promises a reason to skip HBM; \"If customers see those speeds, AI replies could feel instant.\" delivers the reason in viewers' terms.",
+   "evidence": "The hook asks why skip memory; the ending \"So Amazon may have the faster chip.\" \"The better model is a separate race.\" says what that buys and what it doesn't.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "The close \"I'll check the independent numbers.\" commits to checking claims independently, a reason to trust and return.",
+   "evidence": "Viewers get a two-race lens on every AI launch, chip versus model, which the Global Technology Race series returns to.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Seven spoken sentences, technical terms (HBM, SRAM) framed by context, no anchor tone, numbers attributed, no generic call to action.",
+   "evidence": "Eight spoken sentences, tokens framed by 'when a chatbot answers', numbers attributed, a short colloquial close, no anchor tone.",
    "result": "PASS"
   }
  },
@@ -480,16 +480,7 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Ergo has 1.1 trillion parameters but uses only 55 billion per token.",
-   "evidence": [
-    "R2",
-    "R6"
-   ],
-   "classification": "company-reported result",
-   "event_date": "2026-12-01"
-  },
-  {
-   "script_text": "But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi.",
+   "script_text": "But those are Amazon's numbers, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi.",
    "evidence": [
     "R7",
     "R11"
@@ -546,11 +537,11 @@
  "renewals": [
   {
    "sentence": 3,
-   "type": "surprising number"
+   "type": "turning point"
   },
   {
    "sentence": 5,
-   "type": "result that challenges expectations"
+   "type": "surprising number"
   },
   {
    "sentence": 6,

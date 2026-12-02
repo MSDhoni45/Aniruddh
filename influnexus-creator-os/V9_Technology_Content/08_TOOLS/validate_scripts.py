@@ -32,6 +32,7 @@ sys.path.insert(0, str(PROJECT / "src"))
 # live in daily/DATE/v9_1/ with content/, research/ and package.json (date, research window, recommendation).
 PKG = Path(sys.argv[sys.argv.index("--package") + 1]).resolve() if "--package" in sys.argv else ROOT
 from creatoros.scripts.v9 import spoken_tokens                # noqa: E402  (deterministic spoken-word expansion)
+from creatoros.scripts import human                          # noqa: E402  (V9.1 human-delivery checks)
 
 ORDER = ["reel_01_claude", "reel_02_gemini", "reel_03_deepseek", "reel_04_samsung", "reel_05_koppar",
          "youtube_01_elon_musk", "youtube_02_india_china"]
@@ -542,6 +543,9 @@ def main() -> int:
     EVID_CACHE.update(evid)
     daily = daily_problems(docs)
     results, failed = {}, False
+    if PKG != ROOT and docs:
+        daily.setdefault("package", []).extend(human.package_problems({k: d["clean"] for k, d in docs.items()},
+                                                                      {k: d["kind"] for k, d in docs.items()}))
     for p in daily.get("package", []):
         print("PACKAGE:", p)
         failed = True
@@ -557,6 +561,12 @@ def main() -> int:
             probs.append(f"package on HOLD: {(PKG / 'HOLD.md').read_text(encoding='utf-8').splitlines()[0].lstrip('# ')}")
         if docs[sid]["kind"] == "reel" and m.get("estimated_seconds", 0) > 43.5:
             m["timing_note"] = "above the 41-43 s comfort target; still within the 45 s maximum"
+        # a deliberate, slower read (reels 130 wpm, documentaries 120 wpm) with every sentence break: the realistic upper bound
+        slow = 130 if docs[sid]["kind"] == "reel" else 120
+        m["slow_delivery_seconds"] = round(m["spoken_words"] / slow * 60 + m["pause_seconds"], 1)
+        m["measured_audio_seconds"] = "NOT MEASURED (no recording exists; all durations are estimates)"
+        if PKG != ROOT:                       # V9.1 daily packages: human-delivery checks (creatoros.scripts.human)
+            probs += human.problems(docs[sid]["clean"], docs[sid]["kind"])
         results[sid] = {"problems": probs, "measure": m}
         flag = "APPROVED" if not probs else "BLOCKED"
         failed |= bool(probs)

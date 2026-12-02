@@ -1,43 +1,43 @@
 script_id,gate_n,gate,supporting_evidence,result
-reel_1,1,Originality,"Most launch coverage says 'AI model released'; this angle follows one lab result end to end and closes with ""It narrowed the search."" instead of hype.",PASS
-reel_1,2,Curiosity continuity,"The opening question (how do you unmask a cell?) is renewed by ""DeepMind's open model, CellGemma, ran over a million virtual experiments to find ways to raise it."" and again by the stage warning ""Nothing has reached patients yet.""",PASS
-reel_1,3,Proof before prediction,"The lab result ""In lab tests on thyroid cancer cells, some of its picks boosted the marker, and CAR T cells killed more of them."" comes before the conditional future ""Animal studies come next, before any patient trial."", so proof precedes prediction.",PASS
-reel_1,4,Hook and payoff alignment,"The hook promises an unmasking in a lab dish; the payoff ""AI didn't cure cancer."" ""It narrowed the search."" tells viewers exactly what the AI achieved and what it did not.",PASS
-reel_1,5,Audience loyalty,"The close ""I keep separating lab wins from cures."" is a standing editorial promise that viewers can hold the creator to on every health story.",PASS
-reel_1,6,Professional spoken storytelling,"Eight plain spoken sentences, none over 22 words, no anchor phrases or forced questions; the medical terms are explained the moment they appear (CAR T, marker).",PASS
-reel_2,1,Originality,"Coverage reports the rise; this angle explains the paradox in ""The twist: storage demand beat expectations, and policy changes added costs."" and why it matters to EV buyers and grids.",PASS
-reel_2,2,Curiosity continuity,"The opening surprise is renewed by the history line ""That's only the second rise since 2010."" and then by the twist about success causing it.",PASS
-reel_2,3,Proof before prediction,"The measured survey figures come first, and only then the forecast ""BloombergNEF expects prices to fall again next year."", followed by the conditional sentence.",PASS
-reel_2,4,Hook and payoff alignment,"The hook promises an explanation for an unusual rise; ""Battery prices shape what EVs and clean power cost."" closes it with why that matters to viewers.",PASS
-reel_2,5,Audience loyalty,"The close ""That's the number I'm tracking."" gives a specific, repeatable reason to return: one number tracked over time.",PASS
-reel_2,6,Professional spoken storytelling,"Ten short spoken sentences, numbers attributed to BloombergNEF, no anchor tone and no forced questions or generic calls to action.",PASS
-reel_3,1,Originality,"Launch coverage lists features; this angle centres the weak spot, ""The catch: someone must check the English became the right logic."", rather than repeating AWS's pitch.",PASS
-reel_3,2,Curiosity continuity,"The babysitter image is renewed by the concrete rule example and then by the turn ""AWS already uses this maths to check its own cloud.""",PASS
-reel_3,3,Proof before prediction,"The verified preview and mechanism come first; the prediction ""If it holds, agents get guardrails they can't argue with."" is conditional and comes after the caveat.",PASS
-reel_3,4,Hook and payoff alignment,"The hook promises maths babysitting agents; the payoff ""If it holds, agents get guardrails they can't argue with."" states exactly when that promise holds.",PASS
-reel_3,5,Audience loyalty,"The close ""I track what makes AI trustworthy, not just smarter."" defines a beat the creator can keep returning to across AI stories.",PASS
-reel_3,6,Professional spoken storytelling,"Eight short spoken sentences, one technical term (formal logic) explained by example, no anchor tone or generic call to action.",PASS
-reel_4,1,Originality,"Coverage is sparse and technical; this angle leads on the space link and ends on the unpublished paper, ""But it's a research tool, and the paper isn't out yet.""",PASS
-reel_4,2,Curiosity continuity,"The space hook is renewed by the free-download detail and by the surprising number ""NASA says even with 70% of the data hidden, its predictions closely tracked real measurements.""",PASS
-reel_4,3,Proof before prediction,"Reported results come first; the prediction ""If outside labs confirm it, space research could feed cancer research."" is conditional and comes after the caveat.",PASS
-reel_4,4,Hook and payoff alignment,"The hook promises an AI that learned from space; the payoff ""If outside labs confirm it, space research could feed cancer research."" explains why that could matter on Earth.",PASS
-reel_4,5,Audience loyalty,"The close ""I'm waiting for that paper."" names a concrete future milestone the creator is tracking for viewers.",PASS
-reel_4,6,Professional spoken storytelling,"Nine short spoken sentences, gene expression explained as genes switching on or off, no anchor tone and no forced call to action.",PASS
-reel_5,1,Originality,"Coverage repeats Amazon's speed claim; this angle explains the no-HBM design and adds ""But those are Amazon's figures, the turbo mode is in limited preview, and an independent index ranks Ergo below China's Kimi.""",PASS
-reel_5,2,Curiosity continuity,"The no-HBM hook is renewed by the speed claim and by the revelation ""Ergo has 1.1 trillion parameters but uses only 55 billion per token.""",PASS
-reel_5,3,Proof before prediction,"The published specifications and caveats come first; the prediction ""If customers see those speeds, AI replies could feel instant."" is conditional and last.",PASS
-reel_5,4,Hook and payoff alignment,"The hook promises a reason to skip HBM; ""If customers see those speeds, AI replies could feel instant."" delivers the reason in viewers' terms.",PASS
-reel_5,5,Audience loyalty,"The close ""I'll check the independent numbers."" commits to checking claims independently, a reason to trust and return.",PASS
-reel_5,6,Professional spoken storytelling,"Seven spoken sentences, technical terms (HBM, SRAM) framed by context, no anchor tone, numbers attributed, no generic call to action.",PASS
+reel_1,1,Originality,"Launch coverage says 'AI model released'; this angle follows one lab result end to end and lands on ""A shortcut to the right experiment.""",PASS
+reel_1,2,Curiosity continuity,"The unmasking image is renewed by the problem ""But some tumour cells show too little of it."" and then by the stage warning ""No patient has been treated, and animal tests come next.""",PASS
+reel_1,3,Proof before prediction,"The lab result ""In thyroid cancer cells, some did, and CAR T killed more of them."" comes before the next step ""No patient has been treated, and animal tests come next."", so proof precedes prediction.",PASS
+reel_1,4,Hook and payoff alignment,"The hook promises an unmasking in a lab dish; ""Not a cure, then."" ""A shortcut to the right experiment."" tells viewers exactly what the AI achieved.",PASS
+reel_1,5,Audience loyalty,"The close ""Next time AI ""beats cancer"", ask: dish, mouse or person?"" hands viewers a reusable test for health headlines, which is the creator's distinctive value.",PASS
+reel_1,6,Professional spoken storytelling,"Nine spoken sentences of varied length, fragments where a person would use them, no anchor phrases, CAR T explained the moment it appears.",PASS
+reel_2,1,Originality,"Coverage reports the rise; this angle explains the cause and ends on what to watch, ""Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump.""",PASS
+reel_2,2,Curiosity continuity,"The opening surprise is renewed by ""It's only the second rise since 2010."" and then by the 23% storage jump.",PASS
+reel_2,3,Proof before prediction,"The measured survey figures come first, and only then the forecast ""BloombergNEF expects prices to fall again next year.""",PASS
+reel_2,4,Hook and payoff alignment,"The hook asks why prices rose; the ending ""Battery prices shape what EVs and home batteries cost, so that forecast matters more than this year's jump."" turns the answer into something useful.",PASS
+reel_2,5,Audience loyalty,"The close teaches viewers to read a price headline against the forecast, a reason to come back for the next number.",PASS
+reel_2,6,Professional spoken storytelling,"Short spoken sentences with one natural question, numbers attributed to BloombergNEF, no anchor tone and no generic call to action.",PASS
+reel_3,1,Originality,"Launch coverage lists features; this angle centres the weak spot, ""The weak spot is translating English into logic, so a person still checks it.""",PASS
+reel_3,2,Curiosity continuity,"The babysitter image becomes a question, ""So what stops one from blowing your budget?"", then a surprise, ""AWS already uses this maths to check its own cloud.""",PASS
+reel_3,3,Proof before prediction,"The verified preview and mechanism come first; the prediction ""If that's right, the agent can't sweet-talk its way past the rule."" is conditional and last.",PASS
+reel_3,4,Hook and payoff alignment,"The hook promises maths babysitting agents; ""If that's right, the agent can't sweet-talk its way past the rule."" states exactly when that promise holds.",PASS
+reel_3,5,Audience loyalty,"Viewers leave knowing the one place an AI guardrail can fail, a reason to trust the creator on future AI-safety stories.",PASS
+reel_3,6,Professional spoken storytelling,Eight spoken sentences with a natural question and a colloquial close; formal logic explained by example; no anchor tone.,PASS
+reel_4,1,Originality,"Coverage is sparse and technical; this angle leads on the space link and is honest about the stage, ""It's still a research tool, and the paper isn't out yet.""",PASS
+reel_4,2,Curiosity continuity,"The space hook is renewed by ""It's called BridgeRNA, and the clever part is what it does with missing data."" and by the surprising test result that follows.",PASS
+reel_4,3,Proof before prediction,"Reported results come first; the prediction ""If outside labs confirm it, data gathered in orbit could help cancer research on Earth."" is conditional and last.",PASS
+reel_4,4,Hook and payoff alignment,"The hook promises an AI that learned from space; ""If outside labs confirm it, data gathered in orbit could help cancer research on Earth."" explains why that could matter on Earth.",PASS
+reel_4,5,Audience loyalty,"The ending names the check that would make this real, outside labs, so viewers learn how to judge the next science story.",PASS
+reel_4,6,Professional spoken storytelling,"Seven spoken sentences, a plain mechanism, results attributed to NASA, no anchor tone or call to action.",PASS
+reel_5,1,Originality,"Coverage repeats Amazon's speed claim; this angle separates chip speed from model quality, ""The better model is a separate race.""",PASS
+reel_5,2,Curiosity continuity,"The no-memory hook becomes a reason, ""The point is speed, the kind you feel when a chatbot answers."", then a number, ""That's nearly five times Ergo's normal speed.""",PASS
+reel_5,3,Proof before prediction,"Amazon's figures and the caveats come first; the judgement ""So Amazon may have the faster chip."" is hedged and last.",PASS
+reel_5,4,Hook and payoff alignment,"The hook asks why skip memory; the ending ""So Amazon may have the faster chip."" ""The better model is a separate race."" says what that buys and what it doesn't.",PASS
+reel_5,5,Audience loyalty,"Viewers get a two-race lens on every AI launch, chip versus model, which the Global Technology Race series returns to.",PASS
+reel_5,6,Professional spoken storytelling,"Eight spoken sentences, tokens framed by 'when a chatbot answers', numbers attributed, a short colloquial close, no anchor tone.",PASS
 doc_1,1,Originality,"Launch coverage repeated the press release; this documentary centres the heat and cost problems, as in ""So the business case leans heavily on one variable: the cost of launch.""",PASS
 doc_1,2,Curiosity continuity,"Each chapter opens a new loop: ""Why go to all that trouble?"" then the heat turn, then ""Then comes the money."" and the objection.",PASS
 doc_1,3,Proof before prediction,"Starship's verified orbit and catch come before the closing prediction ""If Kyber Galaxy launches in 2027, runs for years and the numbers hold, AI computing could move to orbit at real scale.""",PASS
 doc_1,4,Hook and payoff alignment,"The opening question (better place or detour?) is answered by the two final conditions, ending with ""If radiators stay heavy and launches stay expensive, it stays a demo.""",PASS
-doc_1,5,Audience loyalty,"The close ""I'll follow the first launch and the real numbers, not the renderings."" promises evidence over hype, a reason to return for the launch.",PASS
+doc_1,5,Audience loyalty,"The close ""Until then, judge it by the first launch and the real numbers, not the renderings."" gives viewers a test for every orbital-computing claim, evidence over renderings.",PASS
 doc_1,6,Professional spoken storytelling,"Documentary English with short sentences (none over 22 words), attributed claims, a fair objection chapter and no anchor phrases or generic calls to action.",PASS
 doc_2,1,Originality,"Coverage says 'AI hacks network'; this documentary dedicates a chapter to the limits, starting ""Here is what the result does not show.""",PASS
 doc_2,2,Curiosity continuity,"Loops renew in every chapter: ""Zero Energy didn't."" then the behaviour surprise, then ""So why are experts worried anyway?""",PASS
 doc_2,3,Proof before prediction,"The measured results and limitations come before the forecast ""If those fall too, the defence timeline gets shorter.""",PASS
 doc_2,4,Hook and payoff alignment,"The opening asks what today's AI can actually do; the close answers it with ""Two AI models repeatedly broke into a hardened simulated network with no planted route, from a head start."" and its limits.",PASS
-doc_2,5,Audience loyalty,"The close ""I'll keep reading the evaluations themselves, not the headlines about them."" gives viewers a distinctive reason to return: primary sources, not headlines.",PASS
+doc_2,5,Audience loyalty,"The close ""So when the next headline says AI can hack anything, check what the test actually tested."" hands viewers a habit for every AI-risk headline, a distinctive reason to return.",PASS
 doc_2,6,Professional spoken storytelling,"Documentary English, sentences of 22 words or fewer, every result attributed to the institute, a fair objection chapter and an opinion clearly labelled 'My read'.",PASS
