@@ -25,8 +25,12 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]                   # V9_Technology_Content/
-sys.path.insert(0, str(ROOT.parent / "src"))
+ROOT = Path(__file__).resolve().parents[1]                   # V9_Technology_Content/ (the 1 Dec backlog package)
+PROJECT = ROOT.parent
+sys.path.insert(0, str(PROJECT / "src"))
+# V9.1: the same tool validates any package directory. Default: the 1 Dec backlog (V9_Technology_Content). Daily packages
+# live in daily/DATE/v9_1/ with content/, research/ and package.json (date, research window, recommendation).
+PKG = Path(sys.argv[sys.argv.index("--package") + 1]).resolve() if "--package" in sys.argv else ROOT
 from creatoros.scripts.v9 import spoken_tokens                # noqa: E402  (deterministic spoken-word expansion)
 
 ORDER = ["reel_01_claude", "reel_02_gemini", "reel_03_deepseek", "reel_04_samsung", "reel_05_koppar",
@@ -224,15 +228,96 @@ def check(doc: dict, evidence: dict) -> tuple[list[str], dict]:
     return P, m
 
 
+def content_dir() -> Path:
+    return PKG / "08_TOOLS" / "content" if (PKG / "08_TOOLS" / "content").exists() else PKG / "content"
+
+
+def research_dir() -> Path:
+    return PKG / "01_RESEARCH" if (PKG / "01_RESEARCH").exists() else PKG / "research"
+
+
+def package_meta() -> dict:
+    f = PKG / "package.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
+def order() -> list[str]:
+    if PKG == ROOT:
+        return ORDER
+    docs = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in content_dir().glob("*.json")}
+    reels = sorted((k for k, d in docs.items() if d["kind"] == "reel"), key=lambda k: docs[k].get("rank", 99))
+    return reels + sorted(k for k, d in docs.items() if d["kind"] != "reel")
+
+
 def load() -> tuple[dict, dict]:
     docs, evid = {}, {}
-    for sid in ORDER:
-        f = ROOT / "08_TOOLS" / "content" / f"{sid}.json"
+    for sid in order():
+        f = content_dir() / f"{sid}.json"
         if f.exists():
             docs[sid] = json.loads(f.read_text(encoding="utf-8"))
-        e = ROOT / "01_RESEARCH" / f"{sid}.evidence.json"
+        name = docs.get(sid, {}).get("evidence_file") or f"{sid}.evidence.json"
+        e = research_dir() / name
         evid[sid] = {x["id"]: x for x in json.loads(e.read_text(encoding="utf-8"))} if e.exists() else {}
     return docs, evid
+
+
+def _utc(ts: str):
+    import datetime as dt
+    t = dt.datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+
+
+def daily_problems(docs: dict) -> dict:
+    """V9.1 daily contract: five ranked reels and two documentaries, every reel anchored to a verified development
+    published inside the research window, every documentary with a current (in-window) editorial reason, and one
+    recommended reel with its reason. Returns {script_id or "package": [problems]}."""
+    meta = package_meta()
+    out = {"package": []}
+    if not meta:
+        return out
+    w = meta.get("research_window") or {}
+    try:
+        lo, hi = _utc(w["start_utc"]), _utc(w["end_utc"])
+    except (KeyError, ValueError):
+        out["package"].append("package.json: research_window start_utc/end_utc missing")
+        return out
+    reels = [k for k, d in docs.items() if d["kind"] == "reel"]
+    yts = [k for k, d in docs.items() if d["kind"] != "reel"]
+    if len(reels) != 5 or len(yts) != 2:
+        out["package"].append(f"daily contract: 5 reels and 2 documentaries ({len(reels)} and {len(yts)} found)")
+    if sorted(docs[k].get("rank") for k in reels) != list(range(1, len(reels) + 1)):
+        out["package"].append("reels must be ranked 1..5 with no ties")
+    rec = meta.get("recommended")
+    if rec not in reels or docs[rec].get("rank") != 1 or len(str(meta.get("recommendation_reason", "")).split()) < 15:
+        out["package"].append("package.json: recommended must be the rank-1 reel, with a recommendation_reason (15+ words)")
+    topics = [docs[k]["topic"] for k in docs]
+    if len(set(topics)) != len(topics):
+        out["package"].append("every script must cover a distinct topic")
+    for k, d in docs.items():
+        P = []
+        fr = d.get("freshness") or {}
+        if fr.get("development_type") not in ("breaking development", "new research", "new announcement",
+                                              "newly published independent reporting"):
+            P.append("freshness: development_type must be breaking development, new research, new announcement or newly "
+                     "published independent reporting (historical background and evergreen are context only)")
+        try:
+            t = _utc(fr.get("published_at", ""))
+            if not lo <= t <= hi:
+                P.append(f"freshness: development published {fr.get('published_at')} is outside the research window "
+                         f"{w['start_utc']} to {w['end_utc']}")
+        except ValueError:
+            P.append("freshness: published_at must be an ISO timestamp")
+        if len(str(fr.get("development", "")).split()) < 8 or not fr.get("evidence"):
+            P.append("freshness: state the in-window development (8+ words) and its evidence ids")
+        elif not all(e in (EVID_CACHE.get(k) or {}) for e in fr["evidence"]):
+            P.append("freshness: evidence ids not found in the register")
+        if d["kind"] != "reel" and len(str(fr.get("editorial_reason", "")).split()) < 12:
+            P.append("documentary: state the current editorial reason for selecting it today (12+ words)")
+        out[k] = P
+    return out
+
+
+EVID_CACHE: dict = {}
 
 
 # ---------------------------------------------------------------- writers ----------------------------------------------
@@ -312,7 +397,7 @@ def certification(doc: dict, m: dict, probs: list[str], ev: dict) -> list[str]:
 
 
 def build(docs: dict, evid: dict, results: dict) -> None:
-    out = ROOT
+    out = PKG
     # 02 topic scores
     rows = []
     for sid, d in docs.items():
@@ -401,26 +486,72 @@ def build(docs: dict, evid: dict, results: dict) -> None:
         (out / f).write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
+def daily_brief(docs: dict, evid: dict, results: dict, daily: dict) -> None:
+    """The creator-facing daily delivery file (V9.1 section 12): date and window, recommended reel, five clean reels, two
+    documentaries, captions and covers, counts and durations, the validation reference and the actual approval status."""
+    meta = package_meta()
+    w = meta["research_window"]
+    ok = lambda sid: not results[sid]["problems"]
+    allok = all(ok(s) for s in results) and not daily.get("package")
+    rec = meta.get("recommended")
+    L = [f"# Influnexus daily package — {meta['date']}", "",
+         f"Research window: {w['start_ist']} → {w['end_ist']} (IST). Package status: "
+         f"**{'APPROVED FOR RECORDING' if allok else 'PARTIAL — see blocked items'}**. Durations are estimates, not measured.", "",
+         "## Recommended reel of the day", ""]
+    if rec in docs:
+        L += [f"**{docs[rec]['topic']}** — {meta['recommendation_reason']}", ""]
+    L += ["## Five reels (ranked)", ""]
+    for sid in [k for k in docs if docs[k]["kind"] == "reel"]:
+        d, m = docs[sid], results[sid]["measure"]
+        L += [f"### {d['rank']}. {d['topic']}", "",
+              f"{'APPROVED FOR RECORDING' if ok(sid) else 'BLOCKED: ' + '; '.join(results[sid]['problems'][:2])} · "
+              f"{m['spoken_words']} spoken words · about {m['estimated_seconds']} s · fresh: {d['freshness']['development']} "
+              f"({d['freshness']['published_at']})", "", f"Cover: **{d['cover_text']}**", "", "```", d["clean"], "```", "",
+              f"Instagram: {d['instagram']} {' '.join(d['hashtags'])}", "", f"LinkedIn: {d['linkedin']}", ""]
+    L += ["## Two documentaries", ""]
+    for sid in [k for k in docs if docs[k]["kind"] != "reel"]:
+        d, m = docs[sid], results[sid]["measure"]
+        L += [f"### {d['titles'][0]}", "",
+              f"{'APPROVED FOR RECORDING' if ok(sid) else 'BLOCKED: ' + '; '.join(results[sid]['problems'][:2])} · "
+              f"{m['spoken_words']} spoken words · about {round(m['estimated_seconds'] / 60, 1)} min · why today: "
+              f"{d['freshness']['editorial_reason']}", "", f"Thumbnail: **{d['thumbnail_text']}**", "",
+              "Chapters: " + " · ".join(f"{c['time']} {c['title']}" for c in chapter_times(d)), "", d["clean"], "",
+              f"Description: {d['description']}", ""]
+    L += ["## Validation", "", "Research, sources, hooks, audits and timing: `07_VALIDATION/`, `03_HOOK_COMPETITION/`, "
+          "`04_RECORDING_SCRIPTS/`, `research/`. Editorial scores are judgements, not predictions; software checks cannot "
+          "prove retention or growth.", ""]
+    (PKG / "TODAY_V9_1.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+
 def official_problems(sid: str, doc: dict, ev: dict) -> list[str]:
     """The project's own V9/GCI-8 checker (creatoros editorial-check) is the authority: a script it rejects is BLOCKED here
     too, whatever this tool's own checks say."""
     import export_to_library as ex
     from creatoros.scripts import editorial
-    briefs = json.loads((ROOT / "08_TOOLS" / "research_briefs.json").read_text(encoding="utf-8"))
-    r = editorial.check_document(ex.export(sid, doc, ev, briefs[sid]))
+    bf = ROOT / "08_TOOLS" / "research_briefs.json"
+    brief = doc.get("research_brief") or json.loads(bf.read_text(encoding="utf-8")).get(sid, {})
+    r = editorial.check_document(ex.export(sid, doc, ev, brief))
     return [f"project checker: {p}" for p in r["problems"]]
 
 
 def main() -> int:
     docs, evid = load()
+    EVID_CACHE.update(evid)
+    daily = daily_problems(docs)
     results, failed = {}, False
-    for sid in ORDER:
+    for p in daily.get("package", []):
+        print("PACKAGE:", p)
+        failed = True
+    for sid in order():
         if sid not in docs:
             print(f"{sid}: MISSING content file")
             failed = True
             continue
         probs, m = check(docs[sid], evid[sid])
         probs += official_problems(sid, docs[sid], evid[sid])
+        probs += daily.get(sid, [])
+        if docs[sid]["kind"] == "reel" and m.get("estimated_seconds", 0) > 43.5:
+            m["timing_note"] = "above the 41-43 s comfort target; still within the 45 s maximum"
         results[sid] = {"problems": probs, "measure": m}
         flag = "APPROVED" if not probs else "BLOCKED"
         failed |= bool(probs)
@@ -429,6 +560,8 @@ def main() -> int:
             print("   -", p)
     if "--check-only" not in sys.argv and docs:
         build(docs, evid, results)
+        if package_meta():
+            daily_brief(docs, evid, results, daily)
         print("package files regenerated")
     return 1 if failed else 0
 

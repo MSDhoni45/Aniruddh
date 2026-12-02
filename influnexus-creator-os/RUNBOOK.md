@@ -1,4 +1,4 @@
-# Daily runbook: research → strongest story → recording package (English; V9 execution contract from 1 Dec 2026, layered on GCI-8)
+# Daily runbook (V9.1 is authoritative; see the first section): research → strongest story → recording package (English; V9 execution contract from 1 Dec 2026, layered on GCI-8)
 
 Run by the scheduled task "Influnexus daily brief" at 08:41 Asia/Kolkata so the package is ready by 09:30 IST, and whenever the
 creator types "Script for today" (see the command table in the repository's `CLAUDE.md`).
@@ -6,6 +6,23 @@ creator types "Script for today" (see the command table in the repository's `CLA
 
 Every run is stateless: it needs nothing from an earlier conversation. All state is in this repository (packages, `research/*.jsonl`,
 `logs/runs.jsonl`, `daily/DATE/run_report.json`). Read only today's files and the databases; do not load old packages.
+
+## V9.1 daily workflow (AUTHORITATIVE from 2026-12-02; spec: `editorial/v9-policy.md`)
+
+V9.1 is the single content specification. Every section below this one is historical: it governs only packages dated
+before it was superseded, and no active workflow reads it as its authoritative input. GCI-8's storytelling and evidence
+checks still run, inside V9.1, through `creatoros editorial-check`.
+
+1. `creatoros runlog start` (actual IST time, 24-hour window, source audit).
+2. Research subagents with `daily/DATE/v9_1/research/_BRIEF.md`: a 20-30 story pool across all V9.1 domains, then full
+   verification of the strongest in-window stories (`<slug>.md`, `<slug>.evidence.json`, quotes from pages opened).
+3. Freshness hard gate (V9.1 §0.2), then choose five distinct reels (ranked) and two documentaries with a current reason.
+4. Write `daily/DATE/v9_1/package.json` and `content/<id>.json` (V9.1 §0), run
+   `python3 V9_Technology_Content/08_TOOLS/validate_scripts.py --package daily/DATE/v9_1` until it exits 0; it runs the
+   project checker on every script and writes the package, audits, hooks, timing and `TODAY_V9_1.md`.
+5. Update `daily/LATEST_V9_1.md`; commit and push; one push notification; `creatoros runlog end` with honest delivery
+   stages; reply with `TODAY_V9_1.md`.
+6. Optional downstream: the V10 handoff for the recommended reel (never blocks delivery).
 
 ## 0. Setup (the container may be fresh). Retry each network step at most 3 times with 5/15/45 s backoff.
 ```

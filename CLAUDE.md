@@ -1,7 +1,8 @@
 # Influnexus — AI & Tech Creator Intelligence OS
 
 This repository's working project is `influnexus-creator-os/`. It researches AI and technology stories, verifies them,
-ranks them and writes ONE recording-ready English short-form script a day. It does **not** edit, render, generate or publish
+ranks them and, under **V9.1** (the single, frozen content specification: `influnexus-creator-os/editorial/v9-policy.md`),
+writes a daily package of FIVE ranked recording-ready reels (one recommended) and TWO documentaries. It does **not** edit, render, generate or publish
 video, download video libraries, or touch the separate video-editing project. Never create a second scheduled task: the
 daily automation already exists ("Influnexus daily brief", 08:41 IST).
 
@@ -31,7 +32,7 @@ blocker), never delivered. Do not make the creator find the mistakes.
 
 | They type | Do this |
 |---|---|
-| **Script for today / TODAY'S REEL SCRIPT** | First run `creatoros runlog status`; if `problem` is true, open the reply with one line saying the 08:41 scheduled run was MISSED/FAILED/LATE/HOLD. If `daily/TODAY/today.md` exists and says RECORDING READY: re-check any time-sensitive claim, then return `creatoros today`. Otherwise run the full RUNBOOK workflow (GCI-8 first) and return `creatoros today`. Do not ask the creator to pick a topic. |
+| **Script for today / TODAY'S REEL SCRIPT / today's scripts** | V9.1 daily workflow (RUNBOOK first section). First `creatoros runlog status`; if `problem` is true, open the reply with one line saying the 08:41 scheduled run was MISSED/FAILED/LATE/HOLD. If `daily/TODAY/v9_1/TODAY_V9_1.md` exists and the package validates, re-check time-sensitive claims and return it. Otherwise run the V9.1 workflow and return `TODAY_V9_1.md` (recommended reel, five reels, two documentaries). Never return scripts from `library/` (historical). Do not ask the creator to pick a topic. |
 | **Yesterday's script** | Same workflow with the previous IST calendar day as the research window (`creatoros window --yesterday`; `editorial.window_mode: "previous_calendar_day"`), packaged under today's date. |
 | **REEL SCRIPT: [TOPIC]** | Research that exact topic, verify it to RUNBOOK step 2, `creatoros switch` if today already has a package, write a GCI-8 package, `creatoros package`, return `creatoros today`. Gaming: label the release type. |
 | **YOUTUBE SCRIPT: [TOPIC]** | V9 long-form document (`kind: youtube`, 650-850 spoken words, about 5-6 min; `long_10` 1,200-1,450 only when 10 minutes is asked for): chapters with recording guidance and loops, counterarguments, YouTube title, thumbnail headline, description, hashtags, vocal guidance. Write `library/inbox/SLUG.json`, run `creatoros editorial-check --file ...`; approved scripts land in `library/approved/SLUG/` with `compliance.md`, failures in `library/drafts/SLUG/`. Deliver only approved scripts with their compliance report. |
@@ -50,7 +51,13 @@ blocker), never delivered. Do not make the creator find the mistakes.
 After any change, commit `daily/DATE/`, the `research/*.jsonl` databases and `logs/runs.jsonl` and push to the production branch.
 
 ## Non-negotiables
-- V9 BATCH PRODUCTION (the creator's brief of 1 Dec 2026 for reels and YouTube documentaries; full text
+- V9.1 (FROZEN, 2 Dec 2026): `influnexus-creator-os/editorial/v9-policy.md` is the single authoritative content
+  specification. It defines the daily contract (five ranked reels, 90-105 spoken words, 40-45 s with a 41-43 s target;
+  two documentaries, 650-850 words, 5-6 min; a freshness hard gate on the 24-hour IST window; 105 hooks; the 15 rules and
+  6 gates with supporting text; requirements split into programmatic, sourced and editorial; honest delivery stages) and
+  wins over every bullet below, which remain only as historical records or as checks V9.1 names. The canonical current
+  scripts are `daily/LATEST_V9_1.md` → `daily/DATE/v9_1/TODAY_V9_1.md`; `library/` is historical.
+- V9 BATCH PRODUCTION (SUPERSEDED by V9.1; historical: the creator's brief of 1 Dec 2026 for reels and YouTube documentaries; full text
   `influnexus-creator-os/V9_Technology_Content/00_MASTER_RULES.md`, layered on the V9 contract below and winning for batch
   scripts): research → verify → 13-dimension topic score → 15 hooks scored on 8 dimensions (misleading hooks rejected) →
   15 rules → 6 gates → revise → revalidate. Two versions of every script (clean teleprompter; performance-annotated with the

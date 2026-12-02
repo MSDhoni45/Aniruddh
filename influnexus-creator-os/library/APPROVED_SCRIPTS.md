@@ -1,3 +1,5 @@
+> **SUPERSEDED — HISTORICAL LIBRARY (2 Dec 2026).** These are older 1 Dec scripts and some contain errors later corrected (e.g. the Koppar script's 'phone modem'). Never record from this file. Today's scripts: `daily/LATEST_V9_1.md`. The corrected 1 Dec backlog: `V9_Technology_Content/CLEAN_TELEPROMPTER_SCRIPTS.md`.
+
 # Approved scripts: V9 backlog (1 Dec 2026)
 
 Every script below passed the V9 checks: 15/15 rules, 6/6 gates, 15/15 hook types, claims verified. Durations are estimated from spoken words, not measured. Full rule-by-rule reports: `library/approved/SLUG/compliance.md`.

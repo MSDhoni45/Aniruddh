@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT.parent
 sys.path.insert(0, str(PROJECT / "src"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import validate_scripts as vs                                    # noqa: E402
+import validate_scripts as vs                                    # noqa: E402  (package selected with --package DIR)
 from creatoros.editing.align import script_sentences             # noqa: E402
 
 RULE_IDS = ["pattern_interruption", "bold_claim", "credibility", "numerical_specificity", "curiosity_gap", "protagonist",
@@ -115,7 +115,8 @@ def export(sid: str, d: dict, ev: dict, brief: dict) -> dict:
               "scores": dict(zip(CRIT, h["scores"])), "misleading": bool(vs.hook_rejected(h)),
               **({"rejection_reason": vs.hook_rejected(h)} if vs.hook_rejected(h) else {})} for h in d["hooks"]]
     p = d["performance"]
-    doc = {"kind": "short" if d["kind"] == "reel" else "youtube", "date": "2026-12-01", "slug": SLUG[sid],
+    doc = {"kind": "short" if d["kind"] == "reel" else "youtube", "date": d.get("date", "2026-12-01"),
+           "slug": SLUG.get(sid) or f"{d.get('date', '2026-12-01')}-{sid}",
            "topic": d["topic"], "language": "english", "creator_request": True, "script": clean, "hook": w["text"],
            "hooks": hooks, "claims": claims, "hashtags": d["hashtags"],
            "vocal_guidance": (f"{p['opening_expression']} {p['opening_energy']} Progression: {p['emotional_progression']} "
@@ -133,7 +134,8 @@ def export(sid: str, d: dict, ev: dict, brief: dict) -> dict:
                "revision_log": d.get("revision_log") or [{"weakness": "first draft failed the project checker", "change": d.get("version", "")}],
                "spoken_review": "Written review, not an audio test; durations are estimates.", "spoken_review_method": "written review",
                "limitations": d["limitations"], "window_mode": "last_24h",
-               "window_note": "Creator-assigned backlog topic: exempt from the 24-hour discovery window, not from verification."}}
+               "window_note": ("Daily V9.1 story: anchored to an in-window development (see freshness)." if d.get("freshness")
+                               else "Creator-assigned backlog topic: exempt from the 24-hour discovery window, not from verification.")}}
     if d["kind"] == "reel":
         doc.update(cover_headline=d["cover_text"], instagram_caption=d["instagram"], linkedin_caption=d["linkedin"])
     else:
@@ -147,8 +149,9 @@ def main() -> int:
     out = PROJECT / "library" / "inbox"
     briefs = json.loads((ROOT / "08_TOOLS" / "research_briefs.json").read_text(encoding="utf-8"))
     for sid, d in docs.items():
-        f = out / f"{SLUG[sid]}.json"
-        f.write_text(json.dumps(export(sid, d, evid[sid], briefs[sid]), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        x = export(sid, d, evid[sid], d.get("research_brief") or briefs.get(sid, {}))
+        f = out / f"{x['slug']}.json"
+        f.write_text(json.dumps(x, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f)
     return 0
 

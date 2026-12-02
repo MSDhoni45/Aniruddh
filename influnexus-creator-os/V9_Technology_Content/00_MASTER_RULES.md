@@ -1,3 +1,5 @@
+> **SUPERSEDED (2 Dec 2026)** by V9.1, `influnexus-creator-os/editorial/v9-policy.md`, which merges these rules with the daily contract. Kept as the record of the creator's 1 Dec brief; not an authoritative input for any workflow.
+
 # V9 Technology Content: master rules (the creator's brief, 1 Dec 2026)
 
 Permanent production rules for reels and YouTube documentaries. Loaded by future sessions through the repository's
