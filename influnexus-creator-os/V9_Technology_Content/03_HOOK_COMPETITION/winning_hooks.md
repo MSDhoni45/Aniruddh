@@ -4,9 +4,9 @@ Hook scores are editorial judgements (0-10 per dimension, 80 maximum), not predi
 
 ## REEL 1: Anthropic's Claude-discovered quantum attack on structured lattices behind post-quantum encryption
 
-**Winning hook (Bold defensible claim, 66/80):** "An AI found a crack in quantum-safe encryption."
+**Winning hook (Bold defensible claim, 67/80):** "AI found a theoretical crack in quantum-safe encryption."
 
-Why it won: Top acceptable hook (66/80): defensible (Anthropic's papers, and the independent panel takes the result seriously), instantly clear, and it sets up the twist 'Experts say: keep using it' and the payoff about real risk.
+Why it won: Top acceptable hook (67/80): 'theoretical' keeps it defensible (CIRG calls the attack galactic and asymptotic; NPR says 'in theory'), it is clear in two seconds, and it sets up the twist 'Experts say: keep using it' and the practical payoff.
 
 Runner-up: "An AI found a flaw in the new encryption. Experts say: keep using it." (63/80).
 
@@ -21,7 +21,7 @@ Rejected despite their totals:
 
 Why it won: Highest-scoring acceptable hook (63/80). It is defensible ('may have', 'from the 1950s' avoids the disputed exact age), clear in two seconds, and it sets up the payoff question 'who checked it?'. Two higher-curiosity hooks were rejected for overstating the evidence.
 
-Runner-up: "Eight lights. That's all any solid shape needs, if this proof holds." (61/80).
+Runner-up: "Eight lights. That's all any convex shape needs, if this proof holds." (61/80).
 
 Rejected despite their totals:
 - "If AI can prove theorems humans couldn't, what happens to mathematics?" (52/80): overstates: one claimed, unreviewed proof does not show AI out-proving humans in general
@@ -36,7 +36,7 @@ Rejected despite their totals:
 
 Why it won: Top acceptable hook (69/80): fully defensible (DeepSeek's report itself carries the caveat), instantly clear, and it promises a reveal that the script delivers twice (the footnote, then India's real gap).
 
-Runner-up: "India bought the GPUs. Its researchers got 0.8% of the subsidy." (66/80).
+Runner-up: "India subsidised the GPUs. Its researchers got 0.8% of the subsidy." (66/80).
 
 Rejected despite their totals:
 - "In 2023, India spent 0.84% of GDP on research. China spent 2.65%." (50/80): India's 0.84% is fiscal 2023-24 from a revised series seen only in secondary copies; 'In 2023' overstates the match
@@ -45,7 +45,7 @@ Rejected despite their totals:
 
 **Winning hook (Bold defensible claim, 69/80):** "Ninety-nine percent sounds perfect. On a factory line, it's failure."
 
-Why it won: Top acceptable hook (69/80): a counterintuitive, fully defensible statement (Samsung's lab head sets 99.99%, and 99% compounds to about 37%) that is clear in two seconds and sets up the payoff 'one failure in ten thousand'.
+Why it won: Top acceptable hook (69/80): a counterintuitive, defensible statement (99% per step compounds to about 37% over a hundred steps) that is clear in two seconds and sets up the payoff 'factories need it every time'.
 
 Runner-up: "Robot errors don't add up. They multiply." (63/80).
 
@@ -55,11 +55,11 @@ Rejected despite their totals:
 
 ## REEL 5: Koppar's AI-designed LTE modem board: passed every check, still had twelve problems
 
-**Winning hook (Bold defensible claim, 63/80):** "An AI designed a 4G modem board."
+**Winning hook (Bold defensible claim, 64/80):** "Koppar says its AI designed a 4G board."
 
-Why it won: Top acceptable hook (63/80), one point ahead of the contradiction hook (62/80); it is accurate ('a 4G modem board', not the modem chip itself), clear in under two seconds, and the contradiction arrives in the very next sentence.
+Why it won: Top acceptable hook (64/80): attributed ('Koppar says'), accurate ('a 4G board' built around a bought modem module, not the modem chip), clear in under two seconds, and the contradiction arrives in the very next sentence.
 
-Runner-up: "It passed every automatic check. It still couldn't take a SIM card properly." (62/80).
+Runner-up: "It passed every check its maker runs. Its SIM slot still faced backwards." (62/80).
 
 Rejected despite their totals:
 - "An AI-designed board just made a phone call." (60/80): 'AI-designed' alone overstates it: people fixed twelve problems and redrew the copper before it worked

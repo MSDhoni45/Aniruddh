@@ -2,13 +2,13 @@
  "id": "youtube_02_india_china",
  "kind": "youtube",
  "number": 2,
- "version": "v3 (re-sourced: Stanford excludes China, China 2023 revised to 2.58%; single-source claims removed: researchers per million, 0.8% subsidy, Dholera 2028)",
+ "version": "v3 (re-sourced: Stanford excludes China, China 2023 revised to 2.58%; single-source claims removed: researchers per million, 0.8% subsidy, Dholera 2028) → v5 (2 Dec 2026 audit corrections: largest net outflow; private share of research spending, not funding; subsidised access to privately owned GPUs, dated February; 'China built every link' narrowed; template signposts and 'That is the real answer' removed; generic subscribe close replaced by a viewer takeaway)",
  "topic": "India versus China: the real engineering and technology race, and why talent alone doesn't produce leadership",
  "event_date": "Data years 2022-2026; latest: China R&D communique 16 Oct 2026, ThePrint 20 Oct 2026, WIPO 18 Nov 2026",
  "titles": [
   "India Has the Talent. Why Doesn't It Lead? The Real India vs China Tech Race",
   "India vs China: The Chain That Turns Engineers into Technology Leaders",
-  "The 0.8% Problem: What India Must Learn from China and DeepSeek"
+  "The Missing Links: What India Can Learn from China and DeepSeek"
  ],
  "thumbnail_text": "TALENT ISN'T ENOUGH",
  "central_question": "Why doesn't engineering talent automatically become technological leadership?",
@@ -28,18 +28,18 @@
   {
    "title": "Research money and people",
    "starts_with": "Here's how big that ingredient is.",
-   "recording_guidance": "Authoritative and slow on every comparison pair; brief pause after 'People follow the money.'",
+   "recording_guidance": "Authoritative and slow on every comparison pair; brief pause after 'The output follows the money.'",
    "loop": "But Indian inventors are accelerating, so why the gap?"
   },
   {
    "title": "The patent surge and the backlog",
-   "starts_with": "Now the surprising part.",
+   "starts_with": "Patents add a twist.",
    "recording_guidance": "Surprised on the 37.5% growth, reflective on the backlog line.",
    "loop": "Ideas are not the only bottleneck; factories are next."
   },
   {
    "title": "The factory floor: manufacturing, robots, batteries",
-   "starts_with": "Then comes the factory floor",
+   "starts_with": "Next comes the factory floor",
    "recording_guidance": "Brisker through manufacturing, robots and batteries; serious on the one-gigawatt line.",
    "loop": "Chips tell the same story, with one real bright spot."
   },
@@ -50,9 +50,9 @@
    "loop": "So is India simply behind?"
   },
   {
-   "title": "India's strengths, and the 0.8% catch",
+   "title": "India's strengths, and the compute catch",
    "starts_with": "So is India simply behind?",
-   "recording_guidance": "Curious, then lower voice on 'But here's the catch.'",
+   "recording_guidance": "Curious, then lower voice on 'But a pool of chips is not the same as research teams using them.'",
    "loop": "Is China's path certain?"
   },
   {
@@ -63,15 +63,15 @@
   },
   {
    "title": "The answer: talent is the first link",
-   "starts_with": "So, back to the question.",
-   "recording_guidance": "Reflective, then controlled intensity on 'China built every link.'",
+   "starts_with": "Why, then, doesn't talent automatically produce leadership?",
+   "recording_guidance": "Reflective, then controlled intensity on 'China has built most of the links.'",
    "loop": "The milestones that will show if the gap closes."
   },
   {
    "title": "Milestones to watch",
    "starts_with": "The milestones to watch",
-   "recording_guidance": "Authoritative on the four questions; inspired on the conditional; warm close.",
-   "loop": "Tracked from the sources, not the slogans."
+   "recording_guidance": "Authoritative on the four questions; inspired on the conditional; direct, practical close.",
+   "loop": "A question viewers can put to every 'talent will win' claim."
   }
  ],
  "description": "India has the world's second-largest pool of AI authors and inventors, and the largest net outflow of AI talent. This documentary follows the chain from talent to leadership, link by link, using dated, sourced numbers: research spending (China 2.80% of GDP in 2025 and a revised 2.58% in 2023; India 0.84% in 2023-24), papers, patents and India's patent backlog, manufacturing share, industrial robots, EV batteries, chips (SMIC 7nm, Tata Dholera approved but not yet producing, Micron Sanand), the IndiaAI Mission's GPUs, and DeepSeek's real cost footnote. No slogans, no national superiority claims: where each country is strong, where each is limited, and the milestones that will show whether the gap closes. Sources: DeepSeek-V3 technical report, NBS/MOST China, DST India (via published summaries), World Bank, NSF, WIPO, IFR World Robotics 2026, SNE Research, PIB, ThePrint, Stanford AI Index 2026, Hurun.",
@@ -83,8 +83,8 @@
   "#Innovation"
  ],
  "rate_wpm": 135,
- "clean": "Outside China, India's AI talent pool trails only America's. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025. It also recorded something else: one of the largest net outflows of AI talent it tracked. So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?\n\nStart with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.\n\nHere's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's government reports 0.84% for 2023 to 2024. Even China's revised 2023 figure, 2.58%, is over three times India's share. The output follows the money. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but about a quarter of China.\n\nNow the surprising part. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941. Ideas are arriving faster than the system can approve them.\n\nThen comes the factory floor, where research becomes power. In 2024, China made 28% of the world's manufacturing output. India made 3%. In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. In electric vehicle batteries, China's CATL and BYD together held over 55% of global usage in 2025. India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.\n\nChips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.\n\nSo is India simply behind? Not exactly. In 2023 to 2024, India's private companies funded about 45% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. But a pool of chips is not the same as research teams using them.\n\nChina has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.\n\nSo, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.\n\nThe milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent office clear its backlog? Do the GPUs reach research teams? If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. China built every link. India has a strong first link, and the others are under construction. I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.",
- "annotated": "[Curious] Outside China, India's AI talent pool trails only America's. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025. [Brief pause] [Serious] It also recorded something else: one of the largest net outflows of AI talent it tracked. [Hold eye contact] So here's the question. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?\n\n[Investigative] Start with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas. [Slow down] Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. [Emphasize] That research is the hidden ingredient.\n\n[Authoritative] Here's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's government reports 0.84% for 2023 to 2024. Even China's revised 2023 figure, 2.58%, is over three times India's share. [Brief pause] The output follows the money. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but about a quarter of China.\n\n[Surprised] Now the surprising part. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941. [Reflective] Ideas are arriving faster than the system can approve them.\n\n[Increase energy] Then comes the factory floor, where research becomes power. In 2024, China made 28% of the world's manufacturing output. India made 3%. In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. In electric vehicle batteries, China's CATL and BYD together held over 55% of global usage in 2025. India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.\n\n[Investigative] Chips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. [Subtle smile] Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.\n\n[Curious] So is India simply behind? Not exactly. In 2023 to 2024, India's private companies funded about 45% of its research. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour. [Lower voice] But a pool of chips is not the same as research teams using them.\n\n[Serious] China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.\n\n[Reflective] So, back to the question. Why doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.\n\n[Authoritative] The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent office clear its backlog? Do the GPUs reach research teams? [Inspired] If those numbers move, India's own DeepSeek becomes far more likely. That is the real answer. [Controlled intensity] China built every link. India has a strong first link, and the others are under construction. [Hold eye contact] [Subtle smile] I'll keep tracking those numbers, from the sources, not the slogans. Subscribe if that's the India-China story you want.",
+ "clean": "Outside China, India's AI talent pool trails only America's. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025. It also recorded something else: the largest net outflow of AI talent of any country it tracked. Which leaves a puzzle. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?\n\nStart with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, said in 2024 his team was mostly fresh graduates, with no one returning from overseas. Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. That research is the hidden ingredient.\n\nHere's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's government reports 0.84% for 2023 to 2024. Even China's revised 2023 figure, 2.58%, is over three times India's share. The output follows the money. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but about a quarter of China.\n\nPatents add a twist. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941. Ideas are arriving faster than the system can approve them.\n\nNext comes the factory floor, where research turns into products. In 2024, China made 28% of the world's manufacturing output. India made 3%. In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. In electric vehicle batteries, China's CATL and BYD together held over 55% of global usage in 2025. India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.\n\nChips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.\n\nSo is India simply behind? Not exactly. In 2023 to 2024, private companies accounted for about 45% of India's research spending. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And by February, the IndiaAI Mission was subsidising access to over 38,000 privately owned GPUs, from ₹65 an hour. But a pool of chips is not the same as research teams using them.\n\nChina has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.\n\nWhy, then, doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.\n\nThe milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent office clear its backlog? Do the GPUs reach research teams? If those numbers move, India's own DeepSeek becomes far more likely. China has built most of the links. India has a strong first link, and the others are under construction. So when someone says talent alone will win the tech race, ask who is building the other links.",
+ "annotated": "[Curious] Outside China, India's AI talent pool trails only America's. Stanford's AI Index counted 50,460 Indian AI authors and inventors in 2025. [Brief pause] [Serious] It also recorded something else: the largest net outflow of AI talent of any country it tracked. [Hold eye contact] Which leaves a puzzle. If talent were enough, India would already lead. Why doesn't engineering talent automatically become technological leadership?\n\n[Investigative] Start with the lab that shocked the industry. DeepSeek's founder, Liang Wenfeng, said in 2024 his team was mostly fresh graduates, with no one returning from overseas. [Slow down] Their model switches on only 37 billion of its 671 billion parameters for each token, a design called a mixture of experts. The famous $5.6 million price tag? DeepSeek's own report says it covers only the final training run, excluding the research before it. [Emphasize] That research is the hidden ingredient.\n\n[Authoritative] Here's how big that ingredient is. China spent 2.80% of its GDP on research and development in 2025. India's government reports 0.84% for 2023 to 2024. Even China's revised 2023 figure, 2.58%, is over three times India's share. [Brief pause] The output follows the money. In 2022, China produced 898,949 science and engineering papers. India produced 207,390, third in the world, but about a quarter of China.\n\n[Surprised] Patents add a twist. India's inventors are speeding up. In 2025, Indian applicants filed 105,163 patent applications, up 37.5%. But India's patent office granted only 19,872 patents that year, down from 64,941. [Reflective] Ideas are arriving faster than the system can approve them.\n\n[Increase energy] Next comes the factory floor, where research turns into products. In 2024, China made 28% of the world's manufacturing output. India made 3%. In 2025, China installed 354,000 industrial robots, 59% of the world total. India installed about 10,500. In electric vehicle batteries, China's CATL and BYD together held over 55% of global usage in 2025. India's battery incentive scheme targeted 50 gigawatt hours. By March 2026, just one gigawatt hour was installed.\n\n[Investigative] Chips tell the same story. In 2023, China's SMIC was found making 7-nanometre chips without the most advanced lithography machines. India approved its first commercial fab, Tata's plant in Dholera, in 2024. [Subtle smile] Still, progress is real. Micron's chip packaging plant in Gujarat began commercial production in February 2026.\n\n[Curious] So is India simply behind? Not exactly. In 2023 to 2024, private companies accounted for about 45% of India's research spending. A new national research foundation plans ₹50,000 crore over five years, most of it expected from non-government sources. And by February, the IndiaAI Mission was subsidising access to over 38,000 privately owned GPUs, from ₹65 an hour. [Lower voice] But a pool of chips is not the same as research teams using them.\n\n[Serious] China has limits too. It has had to make advanced chips without the best lithography machines, and its lead rests on enormous spending, mostly by companies. Neither country's path is certain.\n\n[Reflective] Why, then, doesn't talent automatically produce leadership? Because talent is only the first link in a chain. Money funds the research. Laboratories turn research into results. Factories turn results into products. And companies keep the people at home. Of 217 unicorns co-founded by Indians, 156 are based outside India.\n\n[Authoritative] The milestones to watch are measurable. Does India's research spending rise in the next official statistics? Does Dholera ship its first wafers? Does the patent office clear its backlog? Do the GPUs reach research teams? [Inspired] If those numbers move, India's own DeepSeek becomes far more likely. [Controlled intensity] China has built most of the links. India has a strong first link, and the others are under construction. [Hold eye contact] [Subtle smile] So when someone says talent alone will win the tech race, ask who is building the other links.",
  "topic_scores": {
   "Timeliness": [
    7,
@@ -96,7 +96,7 @@
   ],
   "Novelty": [
    7,
-   "The comparison is common; the talent-to-leadership chain and the 0.8% subsidy finding are fresher."
+   "The comparison is common; the talent-to-leadership chain and the patent-approval gap are fresher."
   ],
   "Emotional potential": [
    8,
@@ -108,7 +108,7 @@
   ],
   "Human ambition": [
    8,
-   "DeepSeek's young team, India's missions and founders building abroad give the story human ambition."
+   "DeepSeek's founder and his graduate-heavy team, India's missions and founders building abroad give the story human ambition."
   ],
   "Technical depth": [
    7,
@@ -132,7 +132,7 @@
   ],
   "Follower conversion potential": [
    9,
-   "Four trackable milestones give viewers a reason to subscribe for updates."
+   "Four trackable milestones and a reusable closing question give viewers a reason to return for updates."
   ],
   "Creator positioning": [
    10,
@@ -370,32 +370,30 @@
  "performance": {
   "opening_expression": "Proud half-smile on 'second-largest', then a thoughtful frown on 'net outflow'.",
   "opening_energy": "Medium, warm, documentary.",
-  "emotional_progression": "Pride → unease (outflow) → curiosity (DeepSeek) → sober realism (money, people) → surprise (patent backlog) → weight (factory floor) → hope (real progress) → frustration (0.8%) → fairness (China's limits) → clarity (the chain) → constructive resolve.",
+  "emotional_progression": "Pride → unease (outflow) → curiosity (DeepSeek) → sober realism (money, people) → surprise (patent backlog) → weight (factory floor) → hope (real progress) → caution (chips are not teams) → fairness (China's limits) → clarity (the chain) → constructive resolve.",
   "emphasis": [
    "second only to America",
    "largest net outflow",
    "hidden ingredient",
    "over three times",
-   "2,107",
-   "354",
    "19,872",
    "28%",
    "3%",
-   "0.8%",
+   "privately owned",
    "first link",
    "156"
   ],
   "pauses": [
    "after 'largest net outflow'",
-   "after 'People follow the money.'",
-   "before 'But here's the catch.'",
-   "before 'China built every link.'",
-   "before the final two sentences"
+   "after 'The output follows the money.'",
+   "before 'But a pool of chips is not the same as research teams using them.'",
+   "before 'China has built most of the links.'",
+   "before the final sentence"
   ],
   "pace": "About 135 wpm; slow on every comparison pair so viewers can hold both numbers; brisker in the factory-floor run.",
   "eye_contact": "Lens for questions and verdicts; slightly off-lens while reading out comparisons, back to lens for each conclusion.",
   "closing_expression": "Calm, confident, open.",
-  "closing_delivery": "Measured and warm; the subscribe line as an invitation tied to the tracking promise."
+  "closing_delivery": "Measured and warm; the last line as a practical question handed to the viewer."
  },
  "claims": [
   {
@@ -418,16 +416,17 @@
    "event_date": "2026-04-13"
   },
   {
-   "script_text": "one of the largest net outflows of AI talent it tracked",
+   "script_text": "the largest net outflow of AI talent of any country it tracked",
    "evidence": [
     "n1",
-    "y37"
+    "y37",
+    "y40"
    ],
    "classification": "official statistic",
    "event_date": "2026-04-13"
   },
   {
-   "script_text": "says his team was mostly fresh graduates, with no one returning from overseas.",
+   "script_text": "said in 2024 his team was mostly fresh graduates, with no one returning from overseas.",
    "evidence": [
     "y5"
    ],
@@ -590,10 +589,11 @@
    "event_date": "2026-02-28"
   },
   {
-   "script_text": "In 2023 to 2024, India's private companies funded about 45% of its research.",
+   "script_text": "In 2023 to 2024, private companies accounted for about 45% of India's research spending.",
    "evidence": [
-    "y19",
-    "n6"
+    "y38",
+    "n6",
+    "y19"
    ],
    "classification": "official statistic",
    "event_date": "2024-03-31"
@@ -607,10 +607,11 @@
    "event_date": "2023-08-09"
   },
   {
-   "script_text": "the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour",
+   "script_text": "the IndiaAI Mission was subsidising access to over 38,000 privately owned GPUs, from ₹65 an hour",
    "evidence": [
-    "n23",
-    "y12"
+    "y39",
+    "y40",
+    "n23"
    ],
    "classification": "official statistic",
    "event_date": "2026-02-17"
@@ -623,6 +624,17 @@
    ],
    "classification": "official statistic",
    "event_date": "2026-06-25"
+  },
+  {
+   "script_text": "China has built most of the links.",
+   "evidence": [
+    "y8",
+    "y33",
+    "y32",
+    "n15"
+   ],
+   "classification": "research finding",
+   "event_date": "2026-10-16"
   }
  ],
  "rules": {
@@ -664,7 +676,7 @@
   },
   "6": {
    "passages": [
-    "DeepSeek's founder, Liang Wenfeng, says his team was mostly fresh graduates, with no one returning from overseas."
+    "DeepSeek's founder, Liang Wenfeng, said in 2024 his team was mostly fresh graduates, with no one returning from overseas."
    ],
    "why": "A named founder and team anchor the story; India's missions and companies are the counterpart protagonists.",
    "result": "PASS"
@@ -725,19 +737,17 @@
   },
   "14": {
    "passages": [
-    "That is the real answer.",
-    "China built every link.",
+    "China has built most of the links.",
     "India has a strong first link, and the others are under construction."
    ],
-   "why": "Directly answers the opening paradox in the closing lines: talent is real, but leadership needs the whole chain.",
+   "why": "Answers the opening paradox in the closing lines: talent is real, but leadership needs the whole chain, and China has built most of it.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "I'll keep tracking those numbers, from the sources, not the slogans.",
-    "Subscribe if that's the India-China story you want."
+    "So when someone says talent alone will win the tech race, ask who is building the other links."
    ],
-   "why": "The subscribe line is earned by a specific tracking promise and a clear editorial identity.",
+   "why": "Earns the subscription without asking: viewers leave with a question to put to every 'talent will win' claim, the channel's evidence-first lens.",
    "result": "PASS"
   }
  },
@@ -747,7 +757,7 @@
    "result": "PASS"
   },
   "2": {
-   "evidence": "Each chapter hands off a new question: \"That research is the hidden ingredient.\", \"Now the surprising part.\", \"Then comes the factory floor, where research becomes power.\", \"So is India simply behind?\"",
+   "evidence": "Each chapter hands off a new question: \"That research is the hidden ingredient.\", \"Patents add a twist.\", \"Next comes the factory floor, where research turns into products.\", \"So is India simply behind?\"",
    "result": "PASS"
   },
   "3": {
@@ -755,15 +765,15 @@
    "result": "PASS"
   },
   "4": {
-   "evidence": "The opening talent paradox is resolved in the closing lines: \"China built every link.\" and India's strong first link.",
+   "evidence": "The opening talent paradox is resolved in the closing lines: \"China has built most of the links.\" and \"India has a strong first link, and the others are under construction.\"",
    "result": "PASS"
   },
   "5": {
-   "evidence": "\"I'll keep tracking those numbers, from the sources, not the slogans.\" builds loyalty around a balanced, evidence-first identity rather than nationalism.",
+   "evidence": "\"So when someone says talent alone will win the tech race, ask who is building the other links.\" gives viewers a reusable, balanced test rather than nationalism, the reason to return to this channel.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Varied rhythm, paired comparisons spoken slowly, fair treatment of both countries (\"China has limits too.\"), 705 spoken words estimated at about five and a half minutes.",
+   "evidence": "Varied rhythm, paired comparisons spoken slowly, varied chapter transitions, fair treatment of both countries (\"China has limits too.\"), about 703 spoken words estimated at about five and a half minutes.",
    "result": "PASS"
   }
  },
@@ -773,13 +783,17 @@
   "China's 2023 R&D intensity was revised to 2.58% by NBS; earlier copies say 2.65%",
   "Removed for single sourcing: researchers per million (India), the 0.8% compute-subsidy share, Dholera's mid-2028 date",
   "CATL and BYD shares are computed from SNE Research's GWh figures",
-  "Hurun unicorn figures via press (Hurun release not found)"
+  "Hurun unicorn figures via press (Hurun release not found)",
+  "The GPU figure is from February 2026 (PIB); an expansion to 58,000+ was announced, and no later official total was confirmed in this revision. The mission does not own the GPUs (ThePrint)",
+  "The 45% is the private sector's share of R&D expenditure by performer (Policy Edge: 45.2%), not proof that companies funded 45% of all research",
+  "Patent filings count Indian-origin applicants worldwide (WIPO) while grants are by India's office, including foreign applicants; 'ideas are arriving faster than the system can approve them' is an interpretation",
+  "'China has built most of the links' is an editorial summary of the script's own data, which also notes China's lithography limits"
  ],
  "independence_note": "Independent and official datasets (World Bank, NSF, IFR, WIPO, SNE Research, TechInsights, Stanford AI Index) carry the comparisons; no figure comes from a company promoting itself except DeepSeek's own cost note, which is attributed.",
  "counterarguments": [
   {
    "objection": "India can leapfrog with talent and cheap compute without matching China's research budget.",
-   "evidence": "DeepSeek's own report excludes prior research from its $5.6M figure; India's subsidised GPU pool is real, but the script notes a pool of chips is not the same as funded research teams."
+   "evidence": "DeepSeek's own report excludes prior research from its $5.6M figure; India's subsidised access to privately owned GPUs is real, but the script notes a pool of chips is not the same as funded research teams."
   },
   {
    "objection": "Comparing national statistics is unfair because the series and years differ.",
@@ -878,10 +892,36 @@
  ],
  "series": "The Global Technology Race",
  "future": {
-  "proven": "China leads on research intensity, researchers per million, papers, manufacturing share, robot installations, EV batteries and advanced chips; India has a large AI talent pool, rising private R&D share, fast-growing patent filings, a working chip-packaging plant and 38,000+ subsidised GPUs.",
+  "proven": "China leads on research intensity, researchers per million, papers, manufacturing share, robot installations, EV batteries and advanced chips; India has a large AI talent pool, rising private R&D share, fast-growing patent filings, a working chip-packaging plant and subsidised access to 38,000+ privately owned GPUs (February 2026).",
   "unsolved": "Whether India's research spending rises, Dholera produces wafers on schedule, the patent backlog falls and compute reaches researchers.",
   "next_milestone": "India's next official R&D statistics, Dholera's first commercial wafers (expected mid-2028), WIPO's next patent data and IndiaAI subsidy disbursement to researchers.",
   "success_looks_like": "Indian labs publishing efficient frontier models on Indian-made compute, with research intensity rising and talent staying.",
   "could_prevent": "Flat research budgets, fab delays, a growing patent backlog and continued talent outflow."
- }
+ },
+ "revision_log": [
+  {
+   "weakness": "Audit 2 Dec 2026: 'the IndiaAI Mission offers over 38,000 government GPUs at ₹65 an hour' is wrong (privately owned, subsidised) and stale",
+   "change": "Now 'And by February, the IndiaAI Mission was subsidising access to over 38,000 privately owned GPUs, from ₹65 an hour.' (PIB and ThePrint re-opened 2 Dec: y39, y40)"
+  },
+  {
+   "weakness": "Audit: 'India's private companies funded about 45% of its research' used the wrong verb; 'one of the largest net outflows' understated the AI Index",
+   "change": "Now 'private companies accounted for about 45% of India's research spending' (Policy Edge re-opened, y38) and 'the largest net outflow of AI talent of any country it tracked' (ThePrint re-opened, y40)"
+  },
+  {
+   "weakness": "Audit: 'China built every link.' contradicted the script's own caveat; 'That is the real answer.' was artificial certainty",
+   "change": "Now 'China has built most of the links.'; 'That is the real answer.' removed"
+  },
+  {
+   "weakness": "Audit: template signposts shared with the Musk documentary ('So here's the question', 'Now the surprising part', 'So, back to the question') and a grandiose factory line",
+   "change": "Now 'Which leaves a puzzle.', 'Patents add a twist.', 'Why, then, doesn't talent automatically produce leadership?' and 'Next comes the factory floor, where research turns into products.'"
+  },
+  {
+   "weakness": "Generic close ('I'll keep tracking those numbers...', 'Subscribe if that's the India-China story you want.')",
+   "change": "Ends on a viewer takeaway: 'So when someone says talent alone will win the tech race, ask who is building the other links.'"
+  },
+  {
+   "weakness": "Audit: Liang's 'mostly fresh graduates' remark dates from 2024 and concerned the V2-era team",
+   "change": "Now 'said in 2024 his team was mostly fresh graduates'; the 0.8% chapter title and alternative title, which cited a figure not in the script, were renamed"
+  }
+ ]
 }

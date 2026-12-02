@@ -1,105 +1,114 @@
 {
  "reel_01_claude": {
-  "written_words": 90,
-  "spoken_words": 94,
-  "planned_pause_cues": 1,
-  "sentence_breaks": 9,
-  "pause_seconds": 3.6,
-  "rate_wpm": 140,
-  "estimated_seconds": 43.9,
-  "estimated_range_seconds": [
-   40.0,
-   43.9
-  ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
-  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
- },
- "reel_02_gemini": {
   "written_words": 93,
   "spoken_words": 96,
   "planned_pause_cues": 1,
-  "sentence_breaks": 9,
-  "pause_seconds": 3.6,
-  "rate_wpm": 140,
-  "estimated_seconds": 44.7,
+  "sentence_breaks": 8,
+  "pause_seconds": 3.3,
+  "rate_wpm": 145,
+  "estimated_seconds": 43.0,
   "estimated_range_seconds": [
-   40.8,
-   44.7
+   40.5,
+   44.4
   ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
-  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
+  "basis": "ESTIMATE: spoken words / 145 wpm x 60 + pauses (1 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "slow_delivery_seconds": 47.6,
+  "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  },
- "reel_03_deepseek": {
-  "written_words": 84,
-  "spoken_words": 96,
-  "planned_pause_cues": 1,
-  "sentence_breaks": 9,
-  "pause_seconds": 3.6,
-  "rate_wpm": 140,
-  "estimated_seconds": 44.7,
-  "estimated_range_seconds": [
-   40.8,
-   44.7
-  ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
-  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
- },
- "reel_04_samsung": {
-  "written_words": 86,
+ "reel_02_gemini": {
+  "written_words": 92,
   "spoken_words": 95,
   "planned_pause_cues": 1,
   "sentence_breaks": 8,
   "pause_seconds": 3.3,
-  "rate_wpm": 140,
-  "estimated_seconds": 44.0,
+  "rate_wpm": 145,
+  "estimated_seconds": 42.6,
   "estimated_range_seconds": [
    40.1,
    44.0
   ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (1 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
-  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
+  "basis": "ESTIMATE: spoken words / 145 wpm x 60 + pauses (1 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "slow_delivery_seconds": 47.1,
+  "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  },
- "reel_05_koppar": {
-  "written_words": 94,
+ "reel_03_deepseek": {
+  "written_words": 81,
+  "spoken_words": 97,
+  "planned_pause_cues": 1,
+  "sentence_breaks": 7,
+  "pause_seconds": 2.9,
+  "rate_wpm": 145,
+  "estimated_seconds": 43.0,
+  "estimated_range_seconds": [
+   40.4,
+   44.5
+  ],
+  "basis": "ESTIMATE: spoken words / 145 wpm x 60 + pauses (1 cued pauses + 7 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "slow_delivery_seconds": 47.7,
+  "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
+ },
+ "reel_04_samsung": {
+  "written_words": 87,
   "spoken_words": 96,
   "planned_pause_cues": 0,
-  "sentence_breaks": 9,
-  "pause_seconds": 3.1,
-  "rate_wpm": 140,
-  "estimated_seconds": 44.2,
+  "sentence_breaks": 8,
+  "pause_seconds": 2.8,
+  "rate_wpm": 148,
+  "estimated_seconds": 41.7,
   "estimated_range_seconds": [
-   40.3,
-   44.2
+   40.0,
+   43.9
   ],
-  "basis": "ESTIMATE: spoken words / 140 wpm x 60 + pauses (0 cued pauses + 9 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
-  "timing_note": "above the 41-43 s comfort target; still within the 45 s maximum"
+  "basis": "ESTIMATE: spoken words / 148 wpm x 60 + pauses (0 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "slow_delivery_seconds": 47.1,
+  "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
+ },
+ "reel_05_koppar": {
+  "written_words": 92,
+  "spoken_words": 95,
+  "planned_pause_cues": 0,
+  "sentence_breaks": 8,
+  "pause_seconds": 2.8,
+  "rate_wpm": 145,
+  "estimated_seconds": 42.1,
+  "estimated_range_seconds": [
+   39.6,
+   43.5
+  ],
+  "basis": "ESTIMATE: spoken words / 145 wpm x 60 + pauses (0 cued pauses + 8 sentence breaks x 0.35s); range at 155-140 wpm. Not a measured recording.",
+  "slow_delivery_seconds": 46.6,
+  "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  },
  "youtube_01_elon_musk": {
-  "written_words": 698,
-  "spoken_words": 744,
+  "written_words": 697,
+  "spoken_words": 741,
   "planned_pause_cues": 2,
-  "sentence_breaks": 67,
-  "pause_seconds": 24.4,
+  "sentence_breaks": 60,
+  "pause_seconds": 22.0,
   "rate_wpm": 135,
-  "estimated_seconds": 355.1,
+  "estimated_seconds": 351.3,
   "estimated_range_seconds": [
-   332.3,
-   381.5
+   328.6,
+   377.7
   ],
-  "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 67 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 60 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording.",
+  "slow_delivery_seconds": 392.5,
+  "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  },
  "youtube_02_india_china": {
-  "written_words": 594,
-  "spoken_words": 698,
+  "written_words": 598,
+  "spoken_words": 703,
   "planned_pause_cues": 2,
-  "sentence_breaks": 64,
-  "pause_seconds": 23.4,
+  "sentence_breaks": 61,
+  "pause_seconds": 22.3,
   "rate_wpm": 135,
-  "estimated_seconds": 333.6,
+  "estimated_seconds": 334.7,
   "estimated_range_seconds": [
-   312.2,
-   358.4
+   313.2,
+   359.7
   ],
-  "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 64 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording."
+  "basis": "ESTIMATE: spoken words / 135 wpm x 60 + pauses (2 cued pauses + 61 sentence breaks x 0.35s); range at 145-125 wpm. Not a measured recording.",
+  "slow_delivery_seconds": 373.8,
+  "measured_audio_seconds": "NOT MEASURED (no recording exists; all durations are estimates)"
  }
 }

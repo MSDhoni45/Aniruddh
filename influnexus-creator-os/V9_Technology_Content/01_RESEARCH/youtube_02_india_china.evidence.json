@@ -861,5 +861,47 @@
   "confidence": "HIGH",
   "id": "n23",
   "supports": "y12"
+ },
+ {
+  "id": "y38",
+  "claim": "Policy Edge: private industry's share of India's gross expenditure on R&D (by performer) rose from 32.2% in 2020-21 to 45.2% in 2023-24; research intensity 0.84% of GDP.",
+  "source": "Policy Edge, 'Private industry lifts India's R&D spending as research intensity reaches 0.84%'",
+  "date": "2026-08-13",
+  "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+  "tier": 2,
+  "category": "official statistic",
+  "exact_quote": "Research Intensity 0.84% of GDP in 2023–24, compared with 0.64% in 2020–21 [...] Private Industry Share of GERD increased from 32.2% to 45.2% between 2020–21 and 2023–24 Industry is approaching the combined government sector’s 48.2% share.",
+  "access": "opened (curl, 2 Dec 2026)",
+  "independent_verification": "Business Standard (n6) reports the same DST figures.",
+  "limitations": "Secondary summary of DST data; the share counts R&D by performing sector, irrespective of the original source of funds.",
+  "confidence": "HIGH"
+ },
+ {
+  "id": "y39",
+  "claim": "PIB (Feb 2026): under the IndiaAI Mission the existing 38,000+ high-end GPUs have been made available at ₹65 per hour; 20,000 more announced, an expansion to more than 58,000.",
+  "source": "Press Information Bureau, Government of India (PRID 2229397)",
+  "date": "2026-02-17",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+  "tier": 1,
+  "category": "official statistic",
+  "exact_quote": "Under the Mission, the existing 38,000 plus high-end GPUs have been made available at ₹ 65 per hour , lowering compute barriers for startups, researchers, students and public institutions. [...] with an additional 20,000 GPUs to be added in the coming weeks. [...] The expansion from 38,000 to more than 58,000 GPUs strengthens that foundation",
+  "access": "opened (curl, 2 Dec 2026)",
+  "independent_verification": "ThePrint (y40) describes the ownership and subsidy model.",
+  "limitations": "February 2026 figure; the release does not say who owns the GPUs.",
+  "confidence": "HIGH"
+ },
+ {
+  "id": "y40",
+  "claim": "ThePrint (20 Oct 2026): the IndiaAI Mission does not own GPUs; empanelled private cloud companies bought the hardware and the mission pays part of the bill for approved users (subsidised rates); India recorded the largest net outflow of AI talent of any country the Stanford AI Index 2026 tracked.",
+  "source": "ThePrint, 'IndiaAI Mission: 9 model builders get Rs 1,058 cr of govt's compute subsidy, researchers only Rs 10 cr'",
+  "date": "2026-10-20",
+  "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+  "tier": 2,
+  "category": "verified achievement",
+  "exact_quote": "The IndiaAI Mission uses a public-private configuration to make GPUs available at subsidised rates and democratise access to high-performance computing. [...] The mission, approved in March 2024 with an outlay of Rs 10,372 crore, does not own GPUs. Empanelled private cloud companies bought the hardware, and the mission pays part of the bill when an approved user rents it. [...] It had 50,460 AI authors and inventors in 2025, the second-highest number after the US, according to Stanford University’s AI Index 2026, released in April. But it also recorded the largest net outflow of AI talent of any country the report tracked.",
+  "access": "opened (curl, 2 Dec 2026)",
+  "independent_verification": "Independent outlet; the outflow figure matches the AI Index PDF (n1).",
+  "limitations": "A short User-Agent got 403; opened with a full browser User-Agent.",
+  "confidence": "HIGH"
  }
 ]

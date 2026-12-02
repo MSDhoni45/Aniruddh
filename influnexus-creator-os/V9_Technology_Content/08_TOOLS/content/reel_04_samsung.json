@@ -291,7 +291,7 @@
    "rejected": "'changes for millions' is speculative and unsupported by any cited source"
   }
  ],
- "winner_reason": "Top acceptable hook (69/80): a counterintuitive, fully defensible statement (Samsung's lab head sets 99.99%, and 99% compounds to about 37%) that is clear in two seconds and sets up the payoff 'one failure in ten thousand'.",
+ "winner_reason": "Top acceptable hook (69/80): a counterintuitive, defensible statement (99% per step compounds to about 37% over a hundred steps) that is clear in two seconds and sets up the payoff 'factories need it every time'.",
  "performance": {
   "opening_expression": "Neutral, then a slight frown on 'failure' as if correcting a common belief.",
   "opening_energy": "Medium-high and controlled; confident, not alarmed.",
@@ -302,10 +302,10 @@
    "chain",
    "37%",
    "99.99%",
-   "millimeters",
-   "reportedly",
+   "big obstacle",
    "once",
-   "ten thousand"
+   "every time",
+   "success rate"
   ],
   "pauses": [
    "after 'sounds perfect' (natural sentence break)",

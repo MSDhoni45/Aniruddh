@@ -2,7 +2,7 @@
  "id": "youtube_01_elon_musk",
  "kind": "youtube",
  "number": 1,
- "version": "v3 (two length revisions: 969 → 779 → 740 spoken words)",
+ "version": "v3 (two length revisions: 969 → 779 → 740 spoken words) → v5 (2 Dec 2026 audit corrections: the twenty-fold drop credited to commercial launch at list price, as the NASA paper says, not to reuse; booster explosion stated; refuelling and landing lines dated and narrowed; data-centre range corrected; signposts varied; generic subscribe close replaced by a viewer takeaway)",
  "topic": "Elon Musk's technological ambitions beyond Mars: what humanity can afford to build beyond Earth",
  "event_date": "2001-2026 (latest: Starship ship catch 14 Nov 2026; NASA Artemis update Nov 2026)",
  "titles": [
@@ -29,18 +29,18 @@
    "title": "The mechanism: bringing the booster back",
    "starts_with": "Musk has said raw materials",
    "recording_guidance": "Authoritative on the 2% line; slow down through the landing sequence; surprised on '37 times'.",
-   "loop": "Reuse worked, but what did it actually change?"
+   "loop": "Reuse worked technically, but what did the price actually do?"
   },
   {
    "title": "The verified result: twenty times cheaper",
-   "starts_with": "So what did reuse change?",
+   "starts_with": "So what changed?",
    "recording_guidance": "Investigative and precise on the two prices; serious on the list-price caveat.",
    "loop": "Twenty times cheaper still throws away half the rocket."
   },
   {
    "title": "Starship: full reuse, so far",
    "starts_with": "Falcon 9 still throws away",
-   "recording_guidance": "Controlled intensity through the Starship record; pause before 'But the booster from that flight was lost'.",
+   "recording_guidance": "Controlled intensity through the Starship record; pause before 'But that flight's booster was diverted offshore and exploded'.",
    "loop": "Catching a ship is not the same as refuelling one."
   },
   {
@@ -57,12 +57,12 @@
   },
   {
    "title": "The answer, and the three numbers to watch",
-   "starts_with": "So, back to the question.",
+   "starts_with": "Time for the verdict.",
    "recording_guidance": "Reflective, then inspired on 'a budget question, not a fantasy'; warm direct close.",
    "loop": "Three numbers to watch, flight by flight."
   }
  ],
- "description": "Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him. This documentary separates what SpaceX has proven (reusable boosters, a launch price roughly 20 times below the Space Shuttle's per kilogram, a booster flown 37 times) from what is still proposed (fully reusable Starship, orbital refuelling, Moon and Mars bases, data centres in orbit), and ends with the three numbers that will decide it. Sources: NASA (2018 cost analysis; Inspector General, March 2026; Artemis update, November 2026), Wired's 2012 Musk interview, Space.com, Scientific American, Astronomy, NBC News. Launch prices are list prices, not SpaceX's internal costs.",
+ "description": "Elon Musk wanted a greenhouse on Mars in 2001. The price of a rocket stopped him. This documentary separates what SpaceX has proven (reusable boosters, a Falcon 9 list price roughly 20 times below the Space Shuttle's per kilogram, which NASA's 2018 paper credits to commercial launch rather than reuse, a booster flown 37 times) from what is still proposed (fully reusable Starship, orbital refuelling, Moon and Mars bases, data centres in orbit), and ends with the three numbers that will decide it. Sources: NASA (2018 cost analysis; Artemis update, November 2026; Inspector General, March 2026; Wired's 2012 Musk interview, Space.com, Scientific American, Astronomy, NBC News, AP. Launch prices are list prices, not SpaceX's internal costs.",
  "hashtags": [
   "#SpaceX",
   "#Starship",
@@ -71,8 +71,8 @@
   "#Engineering"
  ],
  "rate_wpm": 135,
- "clean": "In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag. American rockets cost about $65 million each, and he needed at least two. The problem wasn't Mars. It was the cost of leaving Earth. So here's the question. Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth? That means separating what's proven from what's only proposed.\n\nSpaceX was founded in 2002. Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. Musk later said a fourth failure would have been game over. On September 28, 2008, the fourth Falcon 1 reached orbit, the first privately built liquid-fuelled rocket to do it. Months later, NASA signed a cargo contract worth about $1.6 billion. But the real problem remained. Every rocket was used once and thrown away.\n\nMusk has said raw materials are only about 2% of a rocket's price. Imagine scrapping an airliner after every flight. That was spaceflight. So SpaceX tried something many doubted: bringing the booster back. After separation, the booster flips around, relights its engines to slow down, unfolds its legs and lands upright. In December 2015, a Falcon 9 booster landed after an orbital launch for the first time. In 2017, a used booster flew again. Now the surprising part. By August 2026, one single booster had flown 37 times. In 2025, Falcon 9 flew 165 missions, every one successful.\n\nSo what did reuse change? A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720. That's roughly twenty times cheaper. One caution: that's a list price, not SpaceX's internal cost. But the direction is clear, and it's verified.\n\nFalcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But that flight's booster diverted to a splashdown in the Gulf instead of being caught. And I found no record of a caught ship flying again.\n\nThe next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.\n\nThen comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. Engineers point to the hard part. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer's estimates put an orbital data centre at two to three times the cost of one on Earth. For now, it's a proposal.\n\nSo, back to the question. Has Musk changed what humanity can afford to build beyond Earth? For launch, yes. Reuse made orbit roughly twenty times cheaper, and that's on the record. For everything beyond launch, not yet. Moon cities, Mars and orbital computers depend on three unproven numbers. Does a caught Starship fly again? Does refuelling in orbit work at scale? And what does a kilogram to orbit really cost? If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy. If not, his legacy is the one already proven: the rocket that comes back. I'll track those three numbers flight by flight, with the sources on screen. If you want evidence before hype, subscribe.",
- "annotated": "[Curious] In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag. American rockets cost about $65 million each, and he needed at least two. [Brief pause] [Serious] The problem wasn't Mars. It was the cost of leaving Earth. [Hold eye contact] So here's the question. Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth? That means separating what's proven from what's only proposed.\n\n[Investigative] SpaceX was founded in 2002. Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. [Lower voice] Musk later said a fourth failure would have been game over. [Increase energy] On September 28, 2008, the fourth Falcon 1 reached orbit, the first privately built liquid-fuelled rocket to do it. Months later, NASA signed a cargo contract worth about $1.6 billion. But the real problem remained. Every rocket was used once and thrown away.\n\n[Authoritative] Musk has said raw materials are only about 2% of a rocket's price. Imagine scrapping an airliner after every flight. That was spaceflight. So SpaceX tried something many doubted: bringing the booster back. [Slow down] After separation, the booster flips around, relights its engines to slow down, unfolds its legs and lands upright. In December 2015, a Falcon 9 booster landed after an orbital launch for the first time. In 2017, a used booster flew again. [Surprised] Now the surprising part. By August 2026, one single booster had flown 37 times. In 2025, Falcon 9 flew 165 missions, every one successful.\n\n[Investigative] So what did reuse change? A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720. That's roughly twenty times cheaper. [Serious] One caution: that's a list price, not SpaceX's internal cost. But the direction is clear, and it's verified.\n\n[Controlled intensity] Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. Here's the record. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But that flight's booster diverted to a splashdown in the Gulf instead of being caught. And I found no record of a caught ship flying again.\n\n[Brief pause] [Serious] The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. Moving super-cold propellant between two vehicles in space has never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its first landing for 2028. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.\n\n[Curious] Then comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. Engineers point to the hard part. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer's estimates put an orbital data centre at two to three times the cost of one on Earth. For now, it's a proposal.\n\n[Reflective] So, back to the question. Has Musk changed what humanity can afford to build beyond Earth? For launch, yes. Reuse made orbit roughly twenty times cheaper, and that's on the record. For everything beyond launch, not yet. Moon cities, Mars and orbital computers depend on three unproven numbers. Does a caught Starship fly again? Does refuelling in orbit work at scale? And what does a kilogram to orbit really cost? [Inspired] If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy. If not, his legacy is the one already proven: the rocket that comes back. [Hold eye contact] [Subtle smile] I'll track those three numbers flight by flight, with the sources on screen. If you want evidence before hype, subscribe.",
+ "clean": "In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag. The cheapest suitable American rocket cost about $65 million, and he needed at least two. The problem wasn't Mars. It was the cost of leaving Earth. That raises a bigger question. Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?\n\nSpaceX was founded in 2002. Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. Musk later said a fourth failure would have been game over. On September 28, 2008, the fourth Falcon 1 reached orbit, the first privately developed liquid-fuelled rocket to do it. Months later, NASA signed a cargo contract worth about $1.6 billion. But the real problem remained. Almost every rocket was used once and thrown away.\n\nMusk has said raw materials are only about 2% of a rocket's price. Imagine scrapping most of an airliner after every flight. So SpaceX tried something many doubted: bringing the booster back. After separation, the booster flips around, relights its engines to slow down, unfolds its legs and lands upright. In December 2015, a Falcon 9 booster landed after an orbital launch for the first time. In 2017, a used booster flew again. By August 2026, one single booster had flown 37 times.\n\nSo what changed? A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720 per kilogram, roughly twenty times cheaper. That's a list price, not SpaceX's internal cost. And the same NASA paper credits commercial launch companies for the drop, saying reuse hadn't yet cut costs.\n\nFalcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But that flight's booster was diverted offshore and exploded in the Gulf instead of being caught. And I found no record of a caught ship flying again.\n\nThe next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. As of NASA's March 2026 audit, moving super-cold propellant between two vehicles in space had never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its next crewed landing for 2028, with landers from SpaceX and Blue Origin. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.\n\nThen comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer's cost model put an orbital data centre at two to over three times the cost of one on Earth. For now, it's a proposal.\n\nTime for the verdict. Has Musk changed what humanity can afford to build beyond Earth? For launch, yes. Falcon 9 made orbit roughly twenty times cheaper at list price, and that's on the record. Reuse is SpaceX's bet for the next drop. For everything beyond launch, not yet. Moon cities, Mars and orbital computers depend on three unproven numbers. Does a caught Starship fly again? Does refuelling in orbit work at scale? And what does a kilogram to orbit really cost? If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy. If not, his legacy is the one already proven: cheaper launch, and the rocket that comes back. Until then, judge every Starship headline by those three numbers.",
+ "annotated": "[Curious] In 2001, Elon Musk wanted to put a small greenhouse on Mars. The plan died on a price tag. The cheapest suitable American rocket cost about $65 million, and he needed at least two. [Brief pause] [Serious] The problem wasn't Mars. It was the cost of leaving Earth. [Hold eye contact] That raises a bigger question. Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?\n\n[Investigative] SpaceX was founded in 2002. Its first rocket, Falcon 1, failed three times, in 2006, 2007 and 2008. [Lower voice] Musk later said a fourth failure would have been game over. [Increase energy] On September 28, 2008, the fourth Falcon 1 reached orbit, the first privately developed liquid-fuelled rocket to do it. Months later, NASA signed a cargo contract worth about $1.6 billion. But the real problem remained. Almost every rocket was used once and thrown away.\n\n[Authoritative] Musk has said raw materials are only about 2% of a rocket's price. Imagine scrapping most of an airliner after every flight. So SpaceX tried something many doubted: bringing the booster back. [Slow down] After separation, the booster flips around, relights its engines to slow down, unfolds its legs and lands upright. In December 2015, a Falcon 9 booster landed after an orbital launch for the first time. In 2017, a used booster flew again. [Surprised] By August 2026, one single booster had flown 37 times.\n\n[Investigative] So what changed? A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720 per kilogram, roughly twenty times cheaper. [Serious] That's a list price, not SpaceX's internal cost. And the same NASA paper credits commercial launch companies for the drop, saying reuse hadn't yet cut costs.\n\n[Controlled intensity] Falcon 9 still throws away its second stage. Starship is the attempt to fix that, a giant rocket where both stages come back. SpaceX's own filing calls it critical to cutting launch costs by 99% or more. That's a target, not a result. In October 2024, the launch tower's arms caught a booster. In September 2026, Starship reached orbit for the first time. On November 14, 2026, the tower caught the ship itself, a world first. But that flight's booster was diverted offshore and exploded in the Gulf instead of being caught. And I found no record of a caught ship flying again.\n\n[Brief pause] [Serious] The next obstacle is harder to film. To land on the Moon, NASA's Inspector General says Starship needs more than ten tanker flights to fill a depot in orbit. As of NASA's March 2026 audit, moving super-cold propellant between two vehicles in space had never been done. That test slipped from March 2025 to March 2026, and I found no public record that it has happened. NASA now plans its next crewed landing for 2028, with landers from SpaceX and Blue Origin. In February 2026, Musk said SpaceX would prioritise a city on the Moon. Mars work, he said, would start in five to seven years.\n\n[Curious] Then comes the newest proposal: data centres in orbit. In January 2026, SpaceX asked the FCC to approve up to one million computing satellites. In a vacuum, heat can only escape by radiating away, so radiators get huge. The space station needs about 477 square metres of radiators to shed 70 kilowatts. One engineer's cost model put an orbital data centre at two to over three times the cost of one on Earth. For now, it's a proposal.\n\n[Reflective] Time for the verdict. Has Musk changed what humanity can afford to build beyond Earth? For launch, yes. Falcon 9 made orbit roughly twenty times cheaper at list price, and that's on the record. Reuse is SpaceX's bet for the next drop. For everything beyond launch, not yet. Moon cities, Mars and orbital computers depend on three unproven numbers. Does a caught Starship fly again? Does refuelling in orbit work at scale? And what does a kilogram to orbit really cost? [Inspired] If those numbers fall the way SpaceX says, building in space becomes a budget question, not a fantasy. If not, his legacy is the one already proven: cheaper launch, and the rocket that comes back. [Hold eye contact] [Subtle smile] Until then, judge every Starship headline by those three numbers.",
  "topic_scores": {
   "Timeliness": [
    8,
@@ -145,7 +145,7 @@
   },
   {
    "category": "Numerical surprise",
-   "text": "SpaceX made reaching orbit roughly twenty times cheaper than the Space Shuttle.",
+   "text": "Falcon 9's list price is roughly twenty times below the Space Shuttle's, per kilogram.",
    "scores": [
     8,
     8,
@@ -366,6 +366,7 @@
    "37 times",
    "twenty times cheaper",
    "list price",
+   "commercial launch",
    "target, not a result",
    "never been done",
    "proposal",
@@ -374,14 +375,14 @@
   "pauses": [
    "after 'The problem wasn't Mars.'",
    "after 'game over'",
-   "before 'Now the surprising part.'",
+   "before 'So what changed?'",
    "before 'The next obstacle is harder to film.'",
    "before the final two sentences"
   ],
   "pace": "About 135 words per minute overall; slower on numbers and on the closing three questions; a little brisker in the Falcon 1 failure run.",
   "eye_contact": "Lens for claims and questions; look slightly off-lens when 'remembering' history, then return for the verdicts.",
   "closing_expression": "Calm, direct, slight smile on 'the rocket that comes back'.",
-  "closing_delivery": "Lower and steady, unhurried; the subscribe line spoken as an invitation, not a demand."
+  "closing_delivery": "Lower and steady, unhurried; the last line spoken as practical advice, not a slogan."
  },
  "claims": [
   {
@@ -392,7 +393,7 @@
    "classification": "historical fact (Musk's own account)"
   },
   {
-   "script_text": "American rockets cost about $65 million each, and he needed at least two.",
+   "script_text": "The cheapest suitable American rocket cost about $65 million, and he needed at least two.",
    "evidence": [
     "e1"
    ],
@@ -427,7 +428,7 @@
    "classification": "Musk's own statement"
   },
   {
-   "script_text": "On September 28, 2008, the fourth Falcon 1 reached orbit, the first privately built liquid-fuelled rocket to do it.",
+   "script_text": "On September 28, 2008, the fourth Falcon 1 reached orbit, the first privately developed liquid-fuelled rocket to do it.",
    "evidence": [
     "e5",
     "n4",
@@ -481,21 +482,30 @@
    "classification": "verified achievement"
   },
   {
-   "script_text": "In 2025, Falcon 9 flew 165 missions, every one successful.",
-   "evidence": [
-    "e14",
-    "n18",
-    "n19"
-   ],
-   "classification": "verified achievement"
-  },
-  {
-   "script_text": "A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720.",
+   "script_text": "A 2018 NASA analysis put the Space Shuttle at about $54,500 per kilogram to low orbit. Falcon 9's advertised price worked out to about $2,720 per kilogram, roughly twenty times cheaper.",
    "evidence": [
     "e16",
-    "n20"
+    "n20",
+    "v1"
    ],
    "classification": "verified analysis (list price, not cost)"
+  },
+  {
+   "script_text": "That's a list price, not SpaceX's internal cost.",
+   "evidence": [
+    "e16",
+    "v1"
+   ],
+   "classification": "verified analysis (list price, not cost)",
+   "event_date": "2018-07-08"
+  },
+  {
+   "script_text": "And the same NASA paper credits commercial launch companies for the drop, saying reuse hadn't yet cut costs.",
+   "evidence": [
+    "v1"
+   ],
+   "classification": "research finding",
+   "event_date": "2018-07-08"
   },
   {
    "script_text": "SpaceX's own filing calls it critical to cutting launch costs by 99% or more.",
@@ -539,12 +549,12 @@
    "classification": "verified achievement"
   },
   {
-   "script_text": "But that flight's booster diverted to a splashdown in the Gulf instead of being caught.",
+   "script_text": "But that flight's booster was diverted offshore and exploded in the Gulf instead of being caught.",
    "evidence": [
-    "p5",
+    "v2",
     "n28",
     "e21",
-    "e22"
+    "p5"
    ],
    "classification": "verified limitation"
   },
@@ -556,7 +566,7 @@
    "classification": "verified (official audit)"
   },
   {
-   "script_text": "Moving super-cold propellant between two vehicles in space has never been done.",
+   "script_text": "As of NASA's March 2026 audit, moving super-cold propellant between two vehicles in space had never been done.",
    "evidence": [
     "e23"
    ],
@@ -570,8 +580,9 @@
    "classification": "verified fact"
   },
   {
-   "script_text": "NASA now plans its first landing for 2028.",
+   "script_text": "NASA now plans its next crewed landing for 2028, with landers from SpaceX and Blue Origin.",
    "evidence": [
+    "v3",
     "e25"
    ],
    "classification": "engineering target (NASA plan)"
@@ -605,7 +616,7 @@
    "classification": "verified engineering fact"
   },
   {
-   "script_text": "One engineer's estimates put an orbital data centre at two to three times the cost of one on Earth.",
+   "script_text": "One engineer's cost model put an orbital data centre at two to over three times the cost of one on Earth.",
    "evidence": [
     "e35",
     "n36",
@@ -622,6 +633,16 @@
    ],
    "classification": "research finding",
    "event_date": "2026-11-17"
+  },
+  {
+   "script_text": "Falcon 9 made orbit roughly twenty times cheaper at list price, and that's on the record.",
+   "evidence": [
+    "e16",
+    "n20",
+    "v1"
+   ],
+   "classification": "verified analysis (list price, not cost)",
+   "event_date": "2018-07-08"
   }
  ],
  "rules": {
@@ -650,14 +671,14 @@
   "4": {
    "passages": [
     "By August 2026, one single booster had flown 37 times.",
-    "That's roughly twenty times cheaper."
+    "Falcon 9's advertised price worked out to about $2,720 per kilogram, roughly twenty times cheaper."
    ],
-   "why": "Numbers measure the central claim: reuse counts and cost per kilogram, each with a dated source.",
+   "why": "Numbers measure the central claim: reuse counts and list price per kilogram, each with a dated source.",
    "result": "PASS"
   },
   "5": {
    "passages": [
-    "So here's the question. Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?"
+    "That raises a bigger question. Could Musk's biggest impact be less flashy than Mars: changing what humanity can afford to build beyond Earth?"
    ],
    "why": "States the central question early and withholds the answer until the final chapter.",
    "result": "PASS"
@@ -680,7 +701,7 @@
   },
   "8": {
    "passages": [
-    "Moving super-cold propellant between two vehicles in space has never been done.",
+    "As of NASA's March 2026 audit, moving super-cold propellant between two vehicles in space had never been done.",
     "In a vacuum, heat can only escape by radiating away, so radiators get huge."
    ],
    "why": "Explains why each step is genuinely hard (cryogenic transfer in orbit, radiative cooling) rather than calling it complicated.",
@@ -689,7 +710,7 @@
   "9": {
    "passages": [
     "Musk later said a fourth failure would have been game over.",
-    "But that flight's booster diverted to a splashdown in the Gulf instead of being caught.",
+    "But that flight's booster was diverted offshore and exploded in the Gulf instead of being caught.",
     "And I found no record of a caught ship flying again."
    ],
    "why": "Stakes are concrete: company survival in 2008, and today the whole beyond-Earth plan rests on unproven reuse.",
@@ -704,18 +725,19 @@
   },
   "11": {
    "passages": [
-    "Now the surprising part. By August 2026, one single booster had flown 37 times."
+    "By August 2026, one single booster had flown 37 times.",
+    "And the same NASA paper credits commercial launch companies for the drop, saying reuse hadn't yet cut costs."
    ],
-   "why": "Rewards the viewer with a figure most people do not know: one booster flying 37 missions.",
+   "why": "Two surprises: one booster flying 37 missions, and NASA's own paper crediting commercial launch, not reuse, for the price drop.",
    "result": "PASS"
   },
   "12": {
    "passages": [
-    "That's roughly twenty times cheaper.",
-    "One caution: that's a list price, not SpaceX's internal cost.",
+    "Falcon 9's advertised price worked out to about $2,720 per kilogram, roughly twenty times cheaper.",
+    "That's a list price, not SpaceX's internal cost.",
     "On November 14, 2026, the tower caught the ship itself, a world first."
    ],
-   "why": "States verified results precisely and labels the price caveat, separating achievement from marketing.",
+   "why": "States verified results precisely and labels the list-price caveat and the paper's view on reuse, separating achievement from marketing.",
    "result": "PASS"
   },
   "13": {
@@ -727,17 +749,17 @@
   },
   "14": {
    "passages": [
-    "For launch, yes. Reuse made orbit roughly twenty times cheaper, and that's on the record.",
-    "his legacy is the one already proven: the rocket that comes back."
+    "Falcon 9 made orbit roughly twenty times cheaper at list price, and that's on the record.",
+    "If not, his legacy is the one already proven: cheaper launch, and the rocket that comes back."
    ],
-   "why": "Answers the opening question directly, and the price-tag opening becomes the meaning of the ending.",
+   "why": "Answers the opening question with what the record supports, cheaper launch at list price, and turns the price-tag opening into the meaning of the ending.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "I'll track those three numbers flight by flight, with the sources on screen. If you want evidence before hype, subscribe."
+    "Until then, judge every Starship headline by those three numbers."
    ],
-   "why": "The subscribe line is earned by a specific, evidence-based tracking promise that grows out of the story.",
+   "why": "Earns the subscription without asking: viewers leave with three numbers to test every Starship headline, the evidence-first habit the channel offers.",
    "result": "PASS"
   }
  },
@@ -751,19 +773,19 @@
    "result": "PASS"
   },
   "3": {
-   "evidence": "Verified results (orbit in 2008, \"By August 2026, one single booster had flown 37 times.\", NASA's cost analysis) come before Starship, refuelling and orbital data centres, each labelled \"a target, not a result\" or a proposal.",
+   "evidence": "Verified results (orbit in 2008, \"By August 2026, one single booster had flown 37 times.\", NASA's cost analysis) come before Starship, refuelling and orbital data centres, each labelled \"That's a target, not a result.\" or a proposal.",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The opening \"The plan died on a price tag.\" is resolved by \"Reuse made orbit roughly twenty times cheaper, and that's on the record.\" and the central question is answered explicitly.",
+   "evidence": "The opening \"The plan died on a price tag.\" is resolved by \"Falcon 9 made orbit roughly twenty times cheaper at list price, and that's on the record.\" and the central question is answered explicitly, with reuse kept as SpaceX's bet.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "The ending \"I'll track those three numbers flight by flight, with the sources on screen.\" positions the creator as the evidence-first investigator viewers return to.",
+   "evidence": "The ending \"Until then, judge every Starship headline by those three numbers.\" leaves viewers a reusable test, the evidence-first habit they return to this channel for.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Varied sentence lengths, one analogy (\"Imagine scrapping an airliner after every flight.\"), clear chapter transitions and about 740 spoken words estimated at under six minutes.",
+   "evidence": "Varied sentence lengths, one analogy (\"Imagine scrapping most of an airliner after every flight.\"), varied chapter transitions and about 742 spoken words estimated at under six minutes.",
    "result": "PASS"
   }
  },
@@ -773,20 +795,23 @@
   "No public record found that the ship-to-ship propellant transfer test has happened; searches point to early 2027",
   "The 37-flight record is the latest found (25 Aug 2026); it may have been extended since",
   "SpaceX's 99% cost claim comes via press coverage of its S-1, not the filing itself (sec.gov blocked)",
-  "spacex.com, Reuters, AP, FCC and sec.gov were blocked in this session",
   "Musk's heat-rejection reply (21 Mar 2026 presentation) was single-sourced and removed",
-  "The orbital data-centre cost ratio is given as two to three times because the engineer's own calculator now shows about 2.1x while IEEE Spectrum reported about 3x",
-  "'No caught ship has flown again' rests on finding no report of one"
+  "The orbital data-centre cost ratio is given as two to over three times: the engineer's own calculator now shows about 2.1x, while IEEE Spectrum and Astronomy reported his earlier estimate as more than three times",
+  "'No caught ship has flown again' rests on finding no report of one",
+  "NASA's 2018 paper credits the twenty-fold drop to commercial launch and says reuse had not yet cut cost; SpaceX publishes no figure for what reuse saves",
+  "The $2,720/kg figure uses Falcon 9's $62M list price with its 22,800 kg maximum (expendable) payload",
+  "spacex.com, Reuters, FCC and sec.gov were blocked in the original research session; AP's report was read via ADN (re-opened 2 Dec 2026)",
+  "The propellant-transfer status is dated to NASA's March 2026 audit; NASA has not said which company's lander will fly the 2028 landing"
  ],
  "independence_note": "Key verdicts rest on NASA (2018 analysis), NASA's Inspector General (March 2026) and Tier-2 outlets (Space.com, Scientific American, Astronomy, NBC News); SpaceX statements are labelled as company claims.",
  "counterarguments": [
   {
    "objection": "Reuse savings are overstated: Falcon 9's low price may reflect pricing strategy, and refurbishment costs are not public.",
-   "evidence": "The script itself labels $2,720/kg as an advertised list price, not SpaceX's internal cost, and claims only the direction (roughly twenty times below the Shuttle) from NASA's 2018 analysis."
+   "evidence": "The script labels $2,720/kg as an advertised list price, not SpaceX's internal cost, and says the same NASA paper credits commercial launch, not reuse, for the twenty-fold drop; reuse is presented as SpaceX's bet."
   },
   {
    "objection": "Starship's successes prove full reuse is already here.",
-   "evidence": "No caught ship has flown again, the booster on the ship-catch flight was lost, and ship-to-ship propellant transfer has not been demonstrated per NASA's Inspector General."
+   "evidence": "No caught ship has flown again, the booster on the ship-catch flight fell into the Gulf and exploded (AP), and ship-to-ship propellant transfer had not been demonstrated as of NASA's Inspector General audit (March 2026)."
   }
  ],
  "renewals": [
@@ -857,10 +882,36 @@
  ],
  "series": "The Next Engineering Challenge",
  "future": {
-  "proven": "Booster reuse is routine (one booster flew 37 times by August 2026) and NASA's 2018 analysis put Falcon 9's list price about twenty times below the Shuttle per kilogram; Starship has reached orbit and the tower has caught both stages on separate flights.",
+  "proven": "Booster reuse is routine (one booster flew 37 times by August 2026); NASA's 2018 analysis put Falcon 9's list price about twenty times below the Shuttle per kilogram and credited commercial launch, not reuse; Starship has reached orbit and the tower has caught both stages on separate flights.",
   "unsolved": "Reflight of a caught Starship, ship-to-ship propellant transfer in orbit, Starship's real cost per kilogram, and the thermal economics of orbital data centres.",
   "next_milestone": "The first reflight of a caught Starship and the first ship-to-ship cryogenic propellant transfer demonstration.",
   "success_looks_like": "Starships flying repeatedly with orbital refuelling and a published cost per kilogram far below Falcon 9.",
   "could_prevent": "Failures in propellant transfer, slow turnaround of caught ships, and radiator mass making orbital computing uneconomic."
- }
+ },
+ "revision_log": [
+  {
+   "weakness": "Audit 2 Dec 2026 (blocking): 'Reuse made orbit roughly twenty times cheaper' contradicts the cited NASA paper, which credits commercial launch and says reuse 'has not so far actually cut cost'",
+   "change": "Reuse chapter now: list price about $2,720 per kilogram, roughly twenty times cheaper; 'That's a list price, not SpaceX's internal cost.'; 'And the same NASA paper credits commercial launch companies for the drop, saying reuse hadn't yet cut costs.' Verdict now 'Falcon 9 made orbit roughly twenty times cheaper at list price, and that's on the record. Reuse is SpaceX's bet for the next drop.' (NTRS PDF re-opened 2 Dec, v1) The overclaim 'But the direction is clear, and it's verified.' was removed."
+  },
+  {
+   "weakness": "Audit: the booster loss was softened to SpaceX's 'diverted to a splashdown'",
+   "change": "Now 'But that flight's booster was diverted offshore and exploded in the Gulf instead of being caught.' (AP via ADN re-opened 2 Dec, v2)"
+  },
+  {
+   "weakness": "Audit: 'Imagine scrapping an airliner after every flight. That was spaceflight.' ignored Shuttle reuse; Audit: '$65 million each' generalised Musk's 'cheapest US rocket that could do it'",
+   "change": "Now 'Imagine scrapping most of an airliner after every flight.'; 'Almost every rocket was used once and thrown away.' 'The cheapest suitable American rocket cost about $65 million, and he needed at least two.'; 'privately built' → 'privately developed'"
+  },
+  {
+   "weakness": "Audit: undated 'has never been done' and ambiguous 'first landing for 2028'; Audit: 'two to three times' understated the published estimate (more than three times)",
+   "change": "'As of NASA's March 2026 audit, ... had never been done.'; 'NASA now plans its next crewed landing for 2028, with landers from SpaceX and Blue Origin.' (NASA page re-opened 2 Dec, v3) 'One engineer's cost model put an orbital data centre at two to over three times the cost of one on Earth.'"
+  },
+  {
+   "weakness": "Audit: template signposts shared with the India-China documentary ('So here's the question', 'Now the surprising part', 'So, back to the question')",
+   "change": "Now 'That raises a bigger question.', no signpost before the 37-flight fact, 'So what changed?', 'Time for the verdict.'"
+  },
+  {
+   "weakness": "Generic close ('I'll track those three numbers...', 'If you want evidence before hype, subscribe.'); length then rose to about 376 s",
+   "change": "Ends on a viewer takeaway: 'Until then, judge every Starship headline by those three numbers.' Cut 'That means separating...', 'Engineers point to the hard part.', 'Here's the record.', 'That was most of spaceflight.' and the 165-missions line; about 742 spoken words"
+  }
+ ]
 }

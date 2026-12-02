@@ -2,14 +2,14 @@
  "id": "reel_05_koppar",
  "kind": "reel",
  "number": 5,
- "version": "v3 (rewritten after re-verification: board around a bought-in module, one of two boards works) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped)",
+ "version": "v3 (rewritten after re-verification: board around a bought-in module, one of two boards works) → v4 (official checker pass: length at 140 wpm, payoff in closing lines, every sentence mapped) → v5 (2 Dec 2026 audit corrections: every company claim attributed to Koppar; 'every automatic check' narrowed to 'every check the company runs'; the AI-assisted review disclosed; Koppar's own 'legal, not good' line credited; first-person close removed)",
  "topic": "Koppar's AI-designed LTE modem board: passed every check, still had twelve problems",
  "event_date": "Design review 6 Nov 2026; bring-up post 28 Nov 2026; RealPCB benchmark update 30 Nov 2026",
  "series": "Beyond the AI Hype",
  "cover_text": "Passed every check. Still broken.",
- "rate_wpm": 140,
- "clean": "An AI designed a 4G modem board. It passed every automatic check, yet had twelve problems. Startup Koppar wants plain English to become circuit boards. Its AI chose parts and routed the board around a bought-in modem. A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot. People fixed them and redrew the copper by hand. One of two boards now makes calls. Next, a third revision could test those lessons. Until then, rule checks make a board legal, not good. That gap is what I'll keep testing.",
- "annotated": "[Curious] An AI designed a 4G modem board. [Emphasize] It passed every automatic check, yet had twelve problems. [Investigative] Startup Koppar wants plain English to become circuit boards. Its AI chose parts and routed the board around a bought-in modem. [Serious] A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot. [Lower voice] People fixed them and redrew the copper by hand. [Subtle smile] One of two boards now makes calls. [Curious] Next, a third revision could test those lessons. [Slow down] Until then, rule checks make a board legal, not good. [Hold eye contact] That gap is what I'll keep testing.",
+ "rate_wpm": 145,
+ "clean": "Koppar says its AI designed a 4G board. It passed every check the company runs, yet had twelve problems. The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. People fixed them and redrew the copper by hand. Koppar says one of two boards now makes calls. Next, a third revision could test those lessons. As Koppar puts it, rule checks make a board legal, not good.",
+ "annotated": "[Curious] Koppar says its AI designed a 4G board. [Emphasize] It passed every check the company runs, yet had twelve problems. [Investigative] The startup wants plain English to become circuit boards. Its AI chose parts and routed copper around a bought-in modem. [Serious] The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot. [Lower voice] People fixed them and redrew the copper by hand. [Subtle smile] Koppar says one of two boards now makes calls. [Curious] Next, a third revision could test those lessons. [Slow down] [Hold eye contact] As Koppar puts it, rule checks make a board legal, not good.",
  "topic_scores": {
   "Timeliness": [
    8,
@@ -67,22 +67,22 @@
  "hooks": [
   {
    "category": "Bold defensible claim",
-   "text": "An AI designed a 4G modem board.",
+   "text": "Koppar says its AI designed a 4G board.",
    "scores": [
     8,
+    8,
     9,
     8,
+    7,
+    7,
     8,
-    6,
-    6,
-    9,
     9
    ],
    "rejected": null
   },
   {
    "category": "Numerical surprise",
-   "text": "Twelve problems. Zero errors flagged by the checks.",
+   "text": "Twelve problems. Zero errors flagged by the company's checks.",
    "scores": [
     8,
     7,
@@ -127,7 +127,7 @@
   },
   {
    "category": "Contradiction",
-   "text": "It passed every automatic check. It still couldn't take a SIM card properly.",
+   "text": "It passed every check its maker runs. Its SIM slot still faced backwards.",
    "scores": [
     8,
     8,
@@ -291,20 +291,20 @@
    "rejected": null
   }
  ],
- "winner_reason": "Top acceptable hook (63/80), one point ahead of the contradiction hook (62/80); it is accurate ('a 4G modem board', not the modem chip itself), clear in under two seconds, and the contradiction arrives in the very next sentence.",
+ "winner_reason": "Top acceptable hook (64/80): attributed ('Koppar says'), accurate ('a 4G board' built around a bought modem module, not the modem chip), clear in under two seconds, and the contradiction arrives in the very next sentence.",
  "performance": {
   "opening_expression": "Open, intrigued face, like presenting a result.",
   "opening_energy": "Medium-high, curious.",
   "emotional_progression": "Intrigue → surprise (twelve problems) → understanding (what checks miss) → respect for the human fix → clear-eyed takeaway → forward curiosity.",
   "emphasis": [
-   "every automatic check",
+   "Koppar says",
+   "every check the company runs",
    "twelve problems",
-   "35 ohms",
-   "50",
+   "35-ohm",
+   "backwards",
    "by hand",
    "one of two",
-   "legal, not good",
-   "review itself"
+   "legal, not good"
   ],
   "pauses": [
    "after 'twelve problems'",
@@ -313,10 +313,10 @@
   "pace": "About 145 wpm; slower on 'legal, not good'.",
   "eye_contact": "On lens; glance at an imaginary board on 'antenna lines'.",
   "closing_expression": "Focused, slight nod.",
-  "closing_delivery": "Steady and direct."
+  "closing_delivery": "Slower and level on Koppar's own line; let 'legal, not good' land as the lesson."
  },
- "instagram": "An AI designed a 4G modem board that passed every automatic check, and still had twelve problems, from 35-ohm antenna lines to a SIM slot facing the wrong way. People fixed them and redrew the copper by hand. One of two boards now makes calls. Legal isn't the same as good.",
- "linkedin": "Koppar's LTE modem board is a useful case study in AI-assisted hardware. From a one-page spec, its AI selected parts and laid out a four-layer board around a Quectel EC25 module. The first revision passed KiCad design-rule checks with zero errors, yet a datasheet review found twelve issues, including 35-ohm antenna feeds where 50 ohms was specified and a SIM slot facing into the board. All twelve were fixed and the copper redrawn by hand; one of two assembled boards registers on 4G and makes calls (voice falls back to 3G). Rule checks prove a design is legal, not that it is good: the next frontier is automating the engineering review itself.",
+ "instagram": "Koppar says its AI designed a 4G modem board that passed every check the company runs, and still had twelve problems, from 35-ohm antenna lines to a SIM slot facing the wrong way. The founder's review, done with an AI coding assistant, caught them; people fixed them and redrew the copper by hand. Koppar says one of two boards now makes calls. In its own words: legal isn't the same as good.",
+ "linkedin": "Koppar's LTE modem board is a useful case study in AI-assisted hardware (all figures are the company's own). From a one-page spec, its AI selected parts and laid out a four-layer board around a Quectel EC25 module. The first revision passed every check Koppar runs, including KiCad design-rule checks with zero errors, yet a datasheet review by the founder with Claude Code found twelve issues, including 35-ohm antenna feeds where 50 ohms was specified and a SIM slot facing into the board. All twelve were fixed and the copper redrawn by hand; one of two assembled boards registers on 4G and makes calls (voice falls back to 3G). As Koppar puts it, rule checks say a design is legal, not that it is good: the next frontier is automating the engineering review itself.",
  "hashtags": [
   "#PCBDesign",
   "#HardwareEngineering",
@@ -325,25 +325,26 @@
  ],
  "claims": [
   {
-   "script_text": "An AI designed a 4G modem board.",
+   "script_text": "Koppar says its AI designed a 4G board.",
    "evidence": [
     "k1",
-    "k2"
+    "k8"
    ],
    "classification": "company-reported result",
    "event_date": "2026-11-06"
   },
   {
-   "script_text": "It passed every automatic check, yet had twelve problems.",
+   "script_text": "It passed every check the company runs, yet had twelve problems.",
    "evidence": [
     "k3",
+    "k8",
     "k4"
    ],
    "classification": "company-reported result",
    "event_date": "2026-11-06"
   },
   {
-   "script_text": "Startup Koppar wants plain English to become circuit boards.",
+   "script_text": "The startup wants plain English to become circuit boards.",
    "evidence": [
     "k9"
    ],
@@ -351,19 +352,21 @@
    "event_date": "2026-12-01"
   },
   {
-   "script_text": "Its AI chose parts and routed the board around a bought-in modem.",
+   "script_text": "Its AI chose parts and routed copper around a bought-in modem.",
    "evidence": [
     "k1",
+    "k8",
     "k7"
    ],
    "classification": "company-reported result",
    "event_date": "2026-11-06"
   },
   {
-   "script_text": "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot.",
+   "script_text": "The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot.",
    "evidence": [
     "k4",
-    "k7"
+    "k3",
+    "k11"
    ],
    "classification": "company-reported result",
    "event_date": "2026-11-06"
@@ -371,19 +374,19 @@
   {
    "script_text": "People fixed them and redrew the copper by hand.",
    "evidence": [
-    "k2",
-    "k8"
+    "k8",
+    "k2"
    ],
    "classification": "company-reported result",
    "event_date": "2026-11-28"
   },
   {
-   "script_text": "One of two boards now makes calls.",
+   "script_text": "Koppar says one of two boards now makes calls.",
    "evidence": [
     "k8",
     "k2"
    ],
-   "classification": "prototype",
+   "classification": "company-reported result",
    "event_date": "2026-11-28"
   },
   {
@@ -393,64 +396,72 @@
    ],
    "classification": "forecast",
    "event_date": "2026-11-28"
+  },
+  {
+   "script_text": "As Koppar puts it, rule checks make a board legal, not good.",
+   "evidence": [
+    "k3"
+   ],
+   "classification": "company-reported result",
+   "event_date": "2026-11-06"
   }
  ],
  "rules": {
   "1": {
    "passages": [
-    "An AI designed a 4G modem board."
+    "Koppar says its AI designed a 4G board."
    ],
-   "why": "An AI producing physical hardware is an unexpected opening that interrupts the scroll.",
+   "why": "An AI producing physical hardware is an unexpected opening that interrupts the scroll, attributed from the first words.",
    "result": "PASS"
   },
   "2": {
    "passages": [
-    "An AI designed a 4G modem board.",
-    "It passed every automatic check, yet had twelve problems."
+    "Koppar says its AI designed a 4G board.",
+    "It passed every check the company runs, yet had twelve problems."
    ],
-   "why": "Bold but accurate: it designed a board around a bought module and passed Koppar's own checks.",
+   "why": "Bold but attributed: Koppar says its AI designed the board, and it passed the company's own checks.",
    "result": "PASS"
   },
   "3": {
    "passages": [
-    "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+    "The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot."
    ],
-   "why": "Authority comes from the published engineering review against component datasheets, not from marketing.",
+   "why": "Authority comes from the published engineering review against component datasheets, with its AI assistance disclosed.",
    "result": "PASS"
   },
   "4": {
    "passages": [
-    "It passed every automatic check, yet had twelve problems.",
-    "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+    "It passed every check the company runs, yet had twelve problems.",
+    "The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot."
    ],
    "why": "Twelve problems and 35 versus 50 ohms show exactly how far the design was from working.",
    "result": "PASS"
   },
   "5": {
    "passages": [
-    "It passed every automatic check, yet had twelve problems."
+    "It passed every check the company runs, yet had twelve problems."
    ],
-   "why": "How can a board pass every check and still be wrong? The review answers it.",
+   "why": "How can a board pass every check its maker runs and still be wrong? The review answers it.",
    "result": "PASS"
   },
   "6": {
    "passages": [
-    "Startup Koppar wants plain English to become circuit boards."
+    "The startup wants plain English to become circuit boards."
    ],
    "why": "A named company with a clear goal is the protagonist.",
    "result": "PASS"
   },
   "7": {
    "passages": [
-    "Startup Koppar wants plain English to become circuit boards."
+    "The startup wants plain English to become circuit boards."
    ],
    "why": "The ambition is concrete: describe a board in plain English, get a manufacturable design.",
    "result": "PASS"
   },
   "8": {
    "passages": [
-    "Its AI chose parts and routed the board around a bought-in modem.",
-    "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+    "Its AI chose parts and routed copper around a bought-in modem.",
+    "The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot."
    ],
    "why": "The difficulty: routing a real radio board where rule checks cannot judge impedance or orientation.",
    "result": "PASS"
@@ -459,28 +470,28 @@
    "passages": [
     "People fixed them and redrew the copper by hand."
    ],
-   "why": "Stakes: without human fixes the board would not work, so 'AI-designed' is only partly true.",
+   "why": "Stakes: without human fixes the board would not have worked, so 'AI-designed' is only partly true.",
    "result": "PASS"
   },
   "10": {
    "passages": [
-    "Its AI chose parts and routed the board around a bought-in modem."
+    "Its AI chose parts and routed copper around a bought-in modem."
    ],
    "why": "Explains the actual process: the AI selects parts and routes copper around a ready-made modem module.",
    "result": "PASS"
   },
   "11": {
    "passages": [
-    "A review found antenna lines at 35 ohms instead of 50, and a backwards SIM slot."
+    "The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot."
    ],
    "why": "The surprise is how basic, yet invisible to checks, the errors were.",
    "result": "PASS"
   },
   "12": {
    "passages": [
-    "One of two boards now makes calls."
+    "Koppar says one of two boards now makes calls."
    ],
-   "why": "States the verified, limited result honestly: one of two assembled boards works.",
+   "why": "States the limited, company-reported result honestly: one of two assembled boards works.",
    "result": "PASS"
   },
   "13": {
@@ -492,42 +503,42 @@
   },
   "14": {
    "passages": [
-    "Until then, rule checks make a board legal, not good."
+    "As Koppar puts it, rule checks make a board legal, not good."
    ],
-   "why": "Resolves the opening paradox in one memorable line: legal is not the same as good.",
+   "why": "Resolves the opening paradox with Koppar's own, credited line: passing checks means legal, not good.",
    "result": "PASS"
   },
   "15": {
    "passages": [
-    "That gap is what I'll keep testing."
+    "As Koppar puts it, rule checks make a board legal, not good."
    ],
-   "why": "The follow reason grows from the story: the creator keeps testing that gap.",
+   "why": "Earns the follow with a lesson viewers can apply to any AI-made design, without a generic call to action.",
    "result": "PASS"
   }
  },
  "gates": {
   "1": {
-   "evidence": "Rather than 'AI builds hardware', the angle is the gap between checks and reality: \"Until then, rule checks make a board legal, not good.\"",
+   "evidence": "Rather than 'AI builds hardware', the angle is the gap between checks and reality: \"As Koppar puts it, rule checks make a board legal, not good.\"",
    "result": "PASS"
   },
   "2": {
-   "evidence": "The paradox in \"It passed every automatic check, yet had twelve problems.\" carries through the process, the review findings and the fix, then extends to the next revision.",
+   "evidence": "The paradox in \"It passed every check the company runs, yet had twelve problems.\" carries through the process, the review findings and the fix, then extends to the next revision.",
    "result": "PASS"
   },
   "3": {
-   "evidence": "The documented review and \"One of two boards now makes calls.\" come before the conditional \"Next, a third revision could test those lessons.\"",
+   "evidence": "The documented review and \"Koppar says one of two boards now makes calls.\" come before the conditional \"Next, a third revision could test those lessons.\"",
    "result": "PASS"
   },
   "4": {
-   "evidence": "The opening AI-designed board that passed every check is answered by \"Until then, rule checks make a board legal, not good.\" and the human fix.",
+   "evidence": "The opening AI-designed board that passed every company check is answered by \"As Koppar puts it, rule checks make a board legal, not good.\" and the human fix.",
    "result": "PASS"
   },
   "5": {
-   "evidence": "\"That gap is what I'll keep testing.\" gives a concrete reason to return for the follow-up.",
+   "evidence": "\"As Koppar puts it, rule checks make a board legal, not good.\" leaves viewers with a test for every AI-design headline: legal is not the same as good, the series' evidence-first lens.",
    "result": "PASS"
   },
   "6": {
-   "evidence": "Short spoken sentences, two concrete technical details, no acronyms beyond SIM and 4G; 96 spoken words, estimated 44 seconds at 140 wpm.",
+   "evidence": "Short spoken sentences, two concrete technical details, no acronyms beyond SIM and 4G, every company claim attributed; 97 spoken words, estimated about 43 seconds at 145 wpm.",
    "result": "PASS"
   }
  },
@@ -536,7 +547,10 @@
   "Two of the twelve findings (no test points, no recovery) followed the spec's own instructions; parts-list errors and four open items fall outside the twelve",
   "Only one of two boards works; its module was hand-soldered; voice calls fall back to 3G with VoLTE off; no compliance testing reported",
   "The design review was done with Claude Code (an Anthropic tool)",
-  "Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found"
+  "Independent coverage is thin (RuntimeWire, Hacker News); no IEEE Spectrum or Hackaday coverage found",
+  "Every fact is self-reported by Koppar (blog, repository, homepage); there is no independent hands-on test of the working board",
+  "The review that found the twelve problems was itself AI-assisted (Claude Code) plus the founder's visual check",
+  "Which board number works is reported inconsistently across Koppar's files, so the script names none"
  ],
  "independence_note": "Esuna Labs' RealPCB benchmark (Tier 2) independently hosts the board as a task; RuntimeWire reported the founder's account.",
  "future": {
@@ -554,6 +568,28 @@
   {
    "sentence": 5,
    "type": "unexpected obstacle"
+  }
+ ],
+ "revision_log": [
+  {
+   "weakness": "Audit 2 Dec 2026: 'An AI designed a 4G modem board.' was an unattributed company claim",
+   "change": "Hook now 'Koppar says its AI designed a 4G board.' (8-word opening clause); 'Koppar says' also added to the working-board line"
+  },
+  {
+   "weakness": "Audit: 'It passed every automatic check' overstated 'every check Koppar runs'",
+   "change": "Now 'It passed every check the company runs, yet had twelve problems.' (bring-up post re-opened 2 Dec, k8)"
+  },
+  {
+   "weakness": "Audit: the script hid that the review was AI-assisted",
+   "change": "Now 'The founder's AI-assisted review found 35-ohm antenna lines, not 50, and a backwards SIM slot.' (design-review post re-opened 2 Dec, k3; RuntimeWire k11)"
+  },
+  {
+   "weakness": "Audit: 'rule checks make a board legal, not good' was Koppar's own line used without credit",
+   "change": "Now 'As Koppar puts it, rule checks make a board legal, not good.'"
+  },
+  {
+   "weakness": "First-person close 'That gap is what I'll keep testing.' (and the creator does not test boards)",
+   "change": "Removed; the reel ends on Koppar's credited lesson. Routing line tightened; rate_wpm 145 as in the pace guidance"
   }
  ]
 }

@@ -1,5 +1,5 @@
 script_id,n,category,hook,Scroll-stopping potential,Immediate clarity,Factual defensibility,Curiosity gap,Originality,Emotional relevance,Natural spoken delivery,Payoff compatibility,total_80,status
-reel_01_claude,1,Bold defensible claim,An AI found a crack in quantum-safe encryption.,9,8,8,9,7,7,8,10,66,WINNER
+reel_01_claude,1,Bold defensible claim,AI found a theoretical crack in quantum-safe encryption.,9,8,9,9,7,7,8,10,67,WINNER
 reel_01_claude,2,Numerical surprise,This attack would need more than two to the power of a thousand quantum operations.,7,6,9,7,7,4,6,8,54,
 reel_01_claude,3,Authority plus numerical evidence,Twenty-one cryptographers just reviewed an AI's attack on quantum-safe encryption.,7,7,8,8,6,5,7,8,56,
 reel_01_claude,4,Extraordinary engineering challenge,Build encryption that survives quantum computers. Then an AI goes looking for the crack.,7,6,8,8,7,6,7,8,57,
@@ -11,13 +11,13 @@ reel_01_claude,9,Scientific discovery,An AI discovered a new quantum algorithm a
 reel_01_claude,10,Historical comparison,"In 1994, Shor's algorithm doomed RSA. In 2026, an AI went after its replacement.",8,7,6,8,8,6,7,7,57,REJECTED: the Shor history is not in the evidence register for this script and 'went after' overstates a galactic-cost attack
 reel_01_claude,11,Counterintuitive revelation,The scariest-sounding encryption news of the year changes nothing you should do today.,8,8,8,8,7,7,8,7,61,
 reel_01_claude,12,Prediction versus reality,Headlines said AI broke quantum-safe encryption. The experts' verdict: galactic cost.,8,7,8,8,7,6,7,9,60,
-reel_01_claude,13,Hidden technical mechanism,The attack works on structured lattices. Plainer lattices are untouched.,5,5,9,6,6,3,6,7,47,
+reel_01_claude,13,Hidden technical mechanism,The attack works on structured lattices. Anthropic found no speed-up on plainer ones.,5,5,9,6,6,3,6,7,47,
 reel_01_claude,14,Unexpected limitation,The AI's attack is real. Running it would take more than the universe has.,8,8,6,8,7,6,8,8,59,"REJECTED: 'more than the universe has' is a paraphrase of an expert's analogy, not a measured claim"
 reel_01_claude,15,Future consequence,"If this attack improves, the world's new encryption standards may need upgrades.",7,7,8,7,6,6,7,8,56,
 reel_02_gemini,1,Bold defensible claim,Google's AI may have cracked a 1950s puzzle.,8,9,8,8,6,6,9,9,63,WINNER
-reel_02_gemini,2,Numerical surprise,"Eight lights. That's all any solid shape needs, if this proof holds.",8,7,8,9,7,6,8,8,61,
+reel_02_gemini,2,Numerical surprise,"Eight lights. That's all any convex shape needs, if this proof holds.",8,7,8,9,7,6,8,8,61,
 reel_02_gemini,3,Authority plus numerical evidence,Google researchers say Gemini cut a proven bound from fourteen to eight.,6,7,9,7,5,4,7,8,53,
-reel_02_gemini,4,Extraordinary engineering challenge,Prove something about every possible shape in the universe. That's the job.,7,6,8,8,7,6,7,7,56,
+reel_02_gemini,4,Extraordinary engineering challenge,Prove something about every possible convex shape. That's the job.,7,6,8,8,7,6,7,7,56,
 reel_02_gemini,5,Contradiction,"Mathematicians knew the answer was eight. For decades, nobody could prove it.",8,8,8,8,6,6,8,8,60,
 reel_02_gemini,6,Verified achievement,A machine checker says this AI-found proof has no gaps.,6,6,7,7,6,5,7,7,51,
 reel_02_gemini,7,Societal consequence,"If AI can prove theorems humans couldn't, what happens to mathematics?",7,7,5,8,5,7,8,5,52,"REJECTED: overstates: one claimed, unreviewed proof does not show AI out-proving humans in general"
@@ -32,9 +32,9 @@ reel_02_gemini,15,Future consequence,The next big theorem might be proved by a m
 reel_03_deepseek,1,Bold defensible claim,DeepSeek's $5.6 million AI had a footnote.,9,8,9,9,8,7,9,10,69,WINNER
 reel_03_deepseek,2,Numerical surprise,"Of 671 billion parameters, DeepSeek wakes only 37 billion at a time.",7,7,9,8,7,4,7,7,56,
 reel_03_deepseek,3,Authority plus numerical evidence,"DeepSeek's own report: $5.576 million, final run only, research excluded.",7,6,10,8,6,5,6,9,57,
-reel_03_deepseek,4,Extraordinary engineering challenge,Build a top AI model on chips your country can no longer buy.,8,8,8,8,7,6,8,7,60,
+reel_03_deepseek,4,Extraordinary engineering challenge,"Train a top AI model on 2,048 chips. Meta used about eleven times the compute.",8,8,8,8,7,6,8,7,60,
 reel_03_deepseek,5,Contradiction,India has thousands of AI chips sitting cheap. Researchers barely got any of the subsidy.,8,7,9,8,8,8,7,8,63,
-reel_03_deepseek,6,Verified achievement,"A young Chinese team trained a frontier-class model on 2,048 restricted chips.",7,7,8,7,6,6,7,7,55,
+reel_03_deepseek,6,Verified achievement,"DeepSeek trained a frontier-class model on 2,048 Nvidia H800 chips.",7,7,8,7,6,6,7,7,55,
 reel_03_deepseek,7,Societal consequence,"The country that funds research, not chips, may build the next DeepSeek.",7,7,7,7,7,7,7,8,57,
 reel_03_deepseek,8,Human ambition,India wants its own DeepSeek. Here's what it's actually missing.,8,9,8,8,6,8,8,9,64,
 reel_03_deepseek,9,Scientific discovery,The trick behind DeepSeek: most of the model stays asleep.,8,8,8,8,7,5,8,7,59,
@@ -42,7 +42,7 @@ reel_03_deepseek,10,Historical comparison,"In 2023, India spent 0.84% of GDP on 
 reel_03_deepseek,11,Counterintuitive revelation,India's problem isn't AI chips anymore.,8,9,7,9,8,7,9,8,65,
 reel_03_deepseek,12,Prediction versus reality,Everyone said DeepSeek cost $5.6 million. Its own report says otherwise.,8,8,9,8,7,6,8,9,63,
 reel_03_deepseek,13,Hidden technical mechanism,DeepSeek switches on only 37 billion of its 671 billion parameters per token.,6,6,9,7,6,4,6,7,51,
-reel_03_deepseek,14,Unexpected limitation,India bought the GPUs. Its researchers got 0.8% of the subsidy.,8,8,9,8,8,8,8,9,66,
+reel_03_deepseek,14,Unexpected limitation,India subsidised the GPUs. Its researchers got 0.8% of the subsidy.,8,8,9,8,8,8,8,9,66,
 reel_03_deepseek,15,Future consequence,"If India funds researchers, its own DeepSeek could follow.",6,8,7,6,5,7,8,8,55,
 reel_04_samsung,1,Bold defensible claim,"Ninety-nine percent sounds perfect. On a factory line, it's failure.",9,9,8,9,8,7,9,10,69,WINNER
 reel_04_samsung,2,Numerical surprise,A robot that's right 99% of the time finishes a 100-step job about a third of the time.,8,6,9,9,7,6,6,9,60,
@@ -59,11 +59,11 @@ reel_04_samsung,12,Prediction versus reality,Samsung's humanoid is reportedly co
 reel_04_samsung,13,Hidden technical mechanism,A hundred steps at 99% each leaves you with 37%. That's the humanoid problem.,7,7,9,7,7,5,7,9,58,
 reel_04_samsung,14,Unexpected limitation,Samsung's humanoid has a board demo. What it doesn't have is a published success rate.,7,7,9,8,6,5,7,9,58,
 reel_04_samsung,15,Future consequence,"If humanoids hit 99.99%, factory work changes for millions.",6,7,4,7,5,8,7,6,50,REJECTED: 'changes for millions' is speculative and unsupported by any cited source
-reel_05_koppar,1,Bold defensible claim,An AI designed a 4G modem board.,8,9,8,8,6,6,9,9,63,WINNER
-reel_05_koppar,2,Numerical surprise,Twelve problems. Zero errors flagged by the checks.,8,7,8,9,7,5,7,9,60,
+reel_05_koppar,1,Bold defensible claim,Koppar says its AI designed a 4G board.,8,8,9,8,7,7,8,9,64,WINNER
+reel_05_koppar,2,Numerical surprise,Twelve problems. Zero errors flagged by the company's checks.,8,7,8,9,7,5,7,9,60,
 reel_05_koppar,3,Authority plus numerical evidence,The design checks found zero errors. The datasheet review found twelve.,7,7,9,8,7,5,7,9,59,
 reel_05_koppar,4,Extraordinary engineering challenge,Turn one page of English into a working phone-network board. That's the goal.,7,7,8,7,7,6,7,7,56,
-reel_05_koppar,5,Contradiction,It passed every automatic check. It still couldn't take a SIM card properly.,8,8,8,9,7,6,8,8,62,
+reel_05_koppar,5,Contradiction,It passed every check its maker runs. Its SIM slot still faced backwards.,8,8,8,9,7,6,8,8,62,
 reel_05_koppar,6,Verified achievement,An AI-designed board just made a phone call.,8,9,6,8,7,7,9,6,60,REJECTED: 'AI-designed' alone overstates it: people fixed twelve problems and redrew the copper before it worked
 reel_05_koppar,7,Societal consequence,"If AI designs hardware, who catches its mistakes?",7,8,7,8,6,7,8,8,59,
 reel_05_koppar,8,Human ambition,One founder wants you to describe a circuit board and get it built.,7,7,8,7,6,7,7,7,56,
@@ -75,7 +75,7 @@ reel_05_koppar,13,Hidden technical mechanism,Its antenna lines were 35 ohms. The
 reel_05_koppar,14,Unexpected limitation,The AI chose the parts. Humans had to redraw the copper.,7,8,9,7,6,5,8,8,58,
 reel_05_koppar,15,Future consequence,The next AI breakthrough in hardware is reviewing its own work.,6,7,7,7,6,5,7,8,53,
 youtube_01_elon_musk,1,Bold defensible claim,Musk's biggest achievement may not be Mars. It may be the price of getting off Earth.,8,8,8,9,7,7,8,10,65,
-youtube_01_elon_musk,2,Numerical surprise,SpaceX made reaching orbit roughly twenty times cheaper than the Space Shuttle.,8,8,8,7,6,5,8,9,59,
+youtube_01_elon_musk,2,Numerical surprise,"Falcon 9's list price is roughly twenty times below the Space Shuttle's, per kilogram.",8,8,8,7,6,5,8,9,59,
 youtube_01_elon_musk,3,Authority plus numerical evidence,"NASA's own numbers: $54,500 per kilogram on the Shuttle, about $2,720 on Falcon 9.",6,6,9,6,6,4,6,8,51,
 youtube_01_elon_musk,4,Extraordinary engineering challenge,Catch a falling skyscraper with a pair of mechanical arms. SpaceX did it twice.,9,7,7,8,8,7,8,6,60,REJECTED: 'did it twice' blurs booster and ship catches and invites a false impression of routine full reuse
 youtube_01_elon_musk,5,Contradiction,Musk wanted Mars. What he actually changed is the price of everything before Mars.,8,7,8,8,7,6,8,9,61,
