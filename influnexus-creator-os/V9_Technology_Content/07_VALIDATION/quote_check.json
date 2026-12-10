@@ -1,0 +1,2069 @@
+{
+ "package": "V9_Technology_Content",
+ "checked": 257,
+ "pages": 187,
+ "network_fetches": 175,
+ "summary": {
+  "MATCH": 206,
+  "MISSING": 30,
+  "UNREACHABLE": 21
+ },
+ "rows": [
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e1",
+   "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e2",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e3",
+   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e4",
+   "url": "https://cirg.org/statements/1/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e5",
+   "url": "https://cirg.org/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e6",
+   "url": "https://cirg.org/statements/1/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e7",
+   "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e8",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e9",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e10",
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e11",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e12",
+   "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e13",
+   "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e14",
+   "url": "https://news.ycombinator.com/item?id=50707834",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e15",
+   "url": "https://thenextweb.com/news/anthropic-cryptography-result-theoretical-not-rsa",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e16",
+   "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_01_claude.evidence.json",
+   "id": "e17",
+   "url": "https://cirg.org/statements/1/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e1",
+   "url": "https://arxiv.org/abs/2611.32334",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e2",
+   "url": "https://arxiv.org/pdf/2611.32334v1",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e3",
+   "url": "https://arxiv.org/pdf/2611.32334v1",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e4",
+   "url": "https://arxiv.org/pdf/2611.32334v3",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e5",
+   "url": "https://arxiv.org/pdf/2611.32334v2",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e6",
+   "url": "https://arxiv.org/src/2611.32334v3/anc/README.txt",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e7",
+   "url": "https://arxiv.org/abs/2112.10698",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e8",
+   "url": "https://arxiv.org/abs/1811.08962",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e9",
+   "url": "https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e10",
+   "url": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e11",
+   "url": "https://x.com/GoogleResearch/status/2127502796509651115",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e12",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e13",
+   "url": "https://arxiv.org/src/2611.32334v3/anc/hadwiger_3d_lean.tar.gz",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e14",
+   "url": "https://arxiv.org/abs/2611.32334",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_02_gemini.evidence.json",
+   "id": "e15",
+   "url": "https://interestingengineering.com/ai-robotics/gemini-assisted-proof-hadwiger-covering-conjecture",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e1",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e2",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e3",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e4",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e5",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e6",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e7",
+   "url": "https://www.nature.com/articles/d41586-025-03015-6",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e8",
+   "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09422-z/MediaObjects/41586_2025_9422_MOESM1_ESM.pdf",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e9",
+   "url": "https://newsletter.semianalysis.com/p/deepseek-debates",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e10",
+   "url": "https://www.koreatimes.co.kr/world/20250130/how-tech-start-up-deepseek-emerged-as-unlikely-game-changer-in-us-china-ai-war",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e11",
+   "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e12",
+   "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e13",
+   "url": "https://api-docs.deepseek.com/news/news250120",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e14",
+   "url": "https://api-docs.deepseek.com/news/news250120",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e15",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e16",
+   "url": "https://fortune.com/2026/04/24/deepseek-v4-ai-model-price-performance-china-open-source/",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e17",
+   "url": "https://www.koreatimes.co.kr/world/20260425/chinas-deepseek-rolls-out-a-long-anticipated-update-of-its-ai-model",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e18",
+   "url": "https://api-docs.deepseek.com/news/news260910",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e19",
+   "url": "https://x.com/deepseek_ai",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e20",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2012355",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e21",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e22",
+   "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+   "verdict": "UNREACHABLE",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e23",
+   "url": "https://indiantelevision.com/regulators/indiaai-mission-backs-20-homegrown-ai-models-allocates-93-lakh-gpu-hours/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e24",
+   "url": "https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e25",
+   "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e26",
+   "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e27",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e28",
+   "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+   "verdict": "UNREACHABLE",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_03_deepseek.evidence.json",
+   "id": "e29",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-company-says-breakthroughs-enabled-creating-a-leading-edge-ai-model-with-11x-less-compute-deepseeks-optimizations-highlight-limits-of-us-sanctions",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e1",
+   "url": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e2",
+   "url": "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e3",
+   "url": "https://www.mt.co.kr/en/industry/2026/11/29/2026112909581614979",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e4",
+   "url": "https://www.mt.co.kr/en/industry/2026/11/29/2026112909581614979",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e5",
+   "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e6",
+   "url": "https://www.techrepublic.com/article/news-samsung-first-humanoid-robot-ces-2027/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e7",
+   "url": "https://biz.heraldcorp.com/article/10889505",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e8",
+   "url": "https://www.mt.co.kr/en/industry/2026/09/30/2026093017115087406",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e9",
+   "url": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e10",
+   "url": "https://biz.heraldcorp.com/article/10889505",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e11",
+   "url": "https://motion.cs.illinois.edu/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e12",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261119/korean-tech-giants-take-different-paths-in-humanoid-robot-race",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e13",
+   "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e14",
+   "url": "https://news.samsung.com/global/samsung-electronics-to-become-largest-shareholder-in-rainbow-robotics",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e15",
+   "url": "https://techcrunch.com/2024/12/30/samsung-pays-181m-to-become-largest-shareholder-of-rainbow-robotics",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e16",
+   "url": "https://thenextweb.com/news/samsung-robotics-division-rx",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e17",
+   "url": "https://www.koreajoongangdaily.com/business/samsungs-next-hire-a-robot-that-never-clocks-out/12928887",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e18",
+   "url": "https://www.therobotreport.com/why-dexterity-is-physical-ai-real-bottleneck/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "e19",
+   "url": "https://www.androidauthority.com/samsung-humanoid-robot-ces-2027-3736373/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "n1",
+   "url": "https://research.samsung.com/saif",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "n2",
+   "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8b%b1-%ec%8b%9c%ed%94%84%ed%8a%b8-%ec%a3%bc%ec%a0%9c%eb%a1%9c-%ec%82%bc%ec%84%b1-ai-%ed%8f%ac%eb%9f%bc-2026-%ea%b0%9c%ec%b5%9c",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "n3",
+   "url": "https://www.youtube.com/watch?v=Velq-bBfX-o",
+   "verdict": "UNREACHABLE",
+   "http": 429,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "n4",
+   "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-2027%eb%85%84-%ec%a0%95%ea%b8%b0-%ec%9e%84%ec%9b%90-%ec%9d%b8%ec%82%ac",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "n5",
+   "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ec%82%ac%ec%9e%a5%eb%8b%a8-%ec%9d%b8%ec%82%ac-2",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "n6",
+   "url": "https://foundationcapital.com/what-it-takes-to-build-ai-agents-that-actually-work/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "n7",
+   "url": "https://tech.yahoo.com/articles/dont-too-excited-ai-agents-184045312.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_04_samsung.evidence.json",
+   "id": "n8",
+   "url": "https://news.samsung.com/global/samsung-electronics-announces-strategy-to-transition-global-manufacturing-into-ai-driven-factories-by-2030",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k1",
+   "url": "https://koppar.ai/blog/lte-modem-design-review/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k2",
+   "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k3",
+   "url": "https://koppar.ai/blog/lte-modem-design-review/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k4",
+   "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k5",
+   "url": "https://koppar.ai/blog/lte-modem-design-review/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k6",
+   "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REVIEW.md",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k7",
+   "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/spec.txt",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k8",
+   "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k9",
+   "url": "https://koppar.ai/",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k10",
+   "url": "https://esunalabs.com/realpcb/",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k11",
+   "url": "https://runtimewire.com/article/koppar-founder-says-ai-modem-review-caught-errors-beyond-cle-709c05",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k12",
+   "url": "https://news.ycombinator.com/item?id=50677822",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k13",
+   "url": "https://technewsreel.com/software-and-development/koppar-ai-validates-ai-designed-lte-modem-after-human-review",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k14",
+   "url": "https://github.com/Koppar-AI/koppar-lte-modem/blob/main/REV-C.md",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k15",
+   "url": "https://x.com/koppar_ai/status/2126683125099151602",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "reel_05_koppar.evidence.json",
+   "id": "k16",
+   "url": "https://koppar.ai/blog/lte-modem-design-review/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e1",
+   "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e2",
+   "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e3",
+   "url": "https://physicstoday.aip.org/news/spacex-rocket-reaches-orbit-after-fourth-attempt",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e4",
+   "url": "https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e5",
+   "url": "https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e6",
+   "url": "https://www.space.com/25355-elon-musk-60-minutes-interview.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e7",
+   "url": "https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e8",
+   "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e9",
+   "url": "https://webarchive.library.unt.edu/dentonfracking/20141031014021id_/http://www.wired.com/2012/10/ff-elon-musk-qa/all",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e10",
+   "url": "https://www.scientificamerican.com/blog/observations/spacex-completes-successful-first-test-launch-of-falcon-9-rocket/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e11",
+   "url": "https://www.space.com/31420-spacex-rocket-landing-success.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e12",
+   "url": "https://www.space.com/36291-spacex-used-rocket-launch-landing-success.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e13",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e14",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e15",
+   "url": "https://aiaa.org/?p=37589",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e16",
+   "url": "https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e17",
+   "url": "https://www.scientificamerican.com/article/spacex-catches-a-falling-starship-a-first-in-spaceflight-history/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e18",
+   "url": "https://techcrunch.com/2026/05/22/spacex-launches-starship-v3-for-the-first-time-but-loses-booster-on-return/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e19",
+   "url": "https://space.com/space-exploration/launches-spacecraft/spacexs-starship-megarocket-makes-the-softest-splashdown-ever-after-launching-next-gen-starlink-satellites-in-flight-13-test-video",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e20",
+   "url": "https://www.opb.org/article/2026/09/28/spacexs-starship-launches-on-first-orbital-mission-from-texas/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e21",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e22",
+   "url": "https://www.adn.com/nation-world/2026/11/13/spacexs-starship-soars-into-orbit-after-booster-explosion-prevents-an-unprecedented-double-catch/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e23",
+   "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e24",
+   "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e25",
+   "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e26",
+   "url": "https://oig.nasa.gov/news/artemis-lander-program-faces-schedule-delays-and-unmitigated-crew-safety-risks",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e27",
+   "url": "https://www.nbcnews.com/science/space/spacex-prioritizes-moon-before-mars-musk-says-rcna258168",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e28",
+   "url": "https://www.scientificamerican.com/article/spacex-plans-to-launch-one-million-satellites-to-power-orbital-ai-data/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e29",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/spacex-unveils-11-million-square-foot-gigasat-factory-a-new-manufacturing-facility-for-space-based-data-centers-aims-for-1-gw-year-of-space-ai-compute-by-late-2027-from-its-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e30",
+   "url": "https://techcrunch.com/2026/05/20/the-spacex-ipo-filing-ai-bets-starship-dreams-elon-musk/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e31",
+   "url": "https://techcrunch.com/2026/05/20/the-spacex-ipo-filing-ai-bets-starship-dreams-elon-musk/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e32",
+   "url": "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e33",
+   "url": "https://www.ktvu.com/news/elon-musks-spacex-posts-541m-loss-starlink-subscribers-surge",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e34",
+   "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e35",
+   "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e36",
+   "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e37",
+   "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e38",
+   "url": "https://www.tomshardware.com/uk/tech-industry/spacex-details-its-ai1-compute-satellite",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "e39",
+   "url": "https://www.nbcnews.com/science/space/spacex-prioritizes-moon-before-mars-musk-says-rcna258168",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n1",
+   "url": "https://www.nasa.gov/sites/default/files/files/SP-2014-617.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n2",
+   "url": "https://www.faa.gov/about/office_org/headquarters_offices/ast/media/Developments%20and%20Concepts%20January%202009.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n3",
+   "url": "https://techcrunch.com/2008/09/29/spacex-falcon-1-makes-history-this-evening",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n4",
+   "url": "https://www.faa.gov/about/office_org/headquarters_offices/ast/media/Developments%20and%20Concepts%20January%202009.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n6",
+   "url": "https://techcrunch.com/2008/09/29/spacex-falcon-1-makes-history-this-evening",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n7",
+   "url": "https://www.discovermagazine.com/the-sciences/space-x-makes-it-to-space",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n8",
+   "url": "https://www.cbsnews.com/news/tesla-and-spacex-elon-musks-industrial-empire/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n9",
+   "url": "https://www.cbsnews.com/news/tesla-and-spacex-elon-musks-industrial-empire/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n10",
+   "url": "https://oig.nasa.gov/docs/IG-13-016.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n11",
+   "url": "https://www.nasa.gov/sites/default/files/files/SP-2014-617.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n12",
+   "url": "https://satnews.com/2008/12/23/billions-of-bucks-for-spacex-orbital-from-nasa-for-iss-services-to-be-rendered/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n13",
+   "url": "https://www.theverge.com/2015/12/21/10640306/spacex-elon-musk-rocket-landing-success",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n15",
+   "url": "https://www.theverge.com/2017/3/30/15117096/spacex-launch-reusable-rocket-success-falcon-9-landing",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n17",
+   "url": "https://www.bgr.com/2273946/spacex-falcon-9-rocket-booster-reuse-37th-time/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n19",
+   "url": "https://www.jalopnik.com/2067687/spacex-half-orbital-rocket-launches-2025/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n20",
+   "url": "https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n22",
+   "url": "https://www.pbs.org/newshour/science/in-engineering-feat-by-spacex-mechanical-arms-catch-starship-booster-back-at-its-launch-pad",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n24",
+   "url": "https://www.aljazeera.com/news/2026/9/28/spacexs-showpiece-starship-rocket-reaches-orbit-for-first-time",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n25",
+   "url": "https://spacepolicyonline.com/?p=91790",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n26",
+   "url": "https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n27",
+   "url": "https://interestingengineering.com/space/spacex-starship-ship-42-first-upper-stage-catch",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n28",
+   "url": "https://spacepolicyonline.com/?p=91790",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n29",
+   "url": "https://x.com/elonmusk/status/2020640004628742577",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n30",
+   "url": "https://www.bnnbloomberg.ca/business/2026/02/09/spacex-prioritizes-lunar-self-growing-city-over-mars-project-musk-says/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n31",
+   "url": "https://www.scientificamerican.com/article/elon-musk-says-spacex-to-prioritize-landing-on-the-moon-instead-of-mars-city/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n32",
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-113A1.txt",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n33",
+   "url": "https://www.geekwire.com/2026/spacex-fcc-million-data-center-satellites/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n34",
+   "url": "https://www.theregister.com/2026/02/05/spacex_1m_satellite_datacenter/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n35",
+   "url": "https://www.nasa.gov/pdf/473486main_iss_atcs_overview.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n36",
+   "url": "https://andrewmccalip.com/space-datacenters",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n37",
+   "url": "https://spectrum.ieee.org/orbital-data-centers",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n38",
+   "url": "https://isstracker.pl/en/news/spacex-podaje-szczegoly-dotyczace-satelitow-orbitalnych-dla-centrow-danych,SXpYs",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n39",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040364/spaceexplorationtechnologib.htm",
+   "verdict": "UNREACHABLE",
+   "http": 403,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "n40",
+   "url": "https://www.spacex.com/vehicles/falcon-1/",
+   "verdict": "UNREACHABLE",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "p1",
+   "url": "https://x.com/SpaceX/status/2104560708969259344",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "p2",
+   "url": "https://x.com/SpaceX/status/2104563035486499043",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "p3",
+   "url": "https://x.com/SpaceX/status/2121715216597827756",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "p4",
+   "url": "https://x.com/SpaceX/status/2122814338893332591",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "p5",
+   "url": "https://x.com/SpaceX/status/2121376372576915909",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "p6",
+   "url": "https://x.com/elonmusk/status/2121630197611208994",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "p7",
+   "url": "https://x.com/elonmusk/status/2121746382402797892",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "v1",
+   "url": "https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "v2",
+   "url": "https://www.adn.com/nation-world/2026/11/13/spacexs-starship-soars-into-orbit-after-booster-explosion-prevents-an-unprecedented-double-catch/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "v3",
+   "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_01_elon_musk.evidence.json",
+   "id": "v4",
+   "url": "https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y1",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y2",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y3",
+   "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09422-z/MediaObjects/41586_2025_9422_MOESM1_ESM.pdf",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y4",
+   "url": "https://newsletter.semianalysis.com/p/deepseek-debates",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y5",
+   "url": "https://www.chinatalk.media/p/deepseek-ceo-interview-with-chinas",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y6",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y7",
+   "url": "https://www.koreatimes.co.kr/world/20260425/chinas-deepseek-rolls-out-a-long-anticipated-update-of-its-ai-model",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y8",
+   "url": "https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y9",
+   "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y10",
+   "url": "https://www.gov.cn/lianbo/bumen/202410/content_6978191.htm",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y11",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2012355",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y12",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y13",
+   "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+   "verdict": "UNREACHABLE",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y14",
+   "url": "https://indiantelevision.com/regulators/indiaai-mission-backs-20-homegrown-ai-models-allocates-93-lakh-gpu-hours/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y15",
+   "url": "https://api.worldbank.org/v2/country/CHN;IND/indicator/SP.POP.SCIE.RD.P6?format=json&mrv=4",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y16",
+   "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y17",
+   "url": "https://api.worldbank.org/v2/country/CHN;IND/indicator/GB.XPD.RSDV.GD.ZS?format=json&mrv=4",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y18",
+   "url": "https://www.news.cn/fortune/20261016/f2f7261d79624492a6f935265ceeb8ac/c.html",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y19",
+   "url": "https://www.tribuneindia.com/news/business/private-sector-leads-indias-rd-spending-for-first-time-as-total-investment-reaches-rs-2-45-lakh-crore-in-fy24/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y20",
+   "url": "https://ncses.nsf.gov/pubs/nsb202333/publication-output-by-region-country-or-economy-and-by-scientific-field",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y21",
+   "url": "https://en.people.cn/n3/2026/1119/c90000-20520801.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y22",
+   "url": "https://www.policyedge.in/p/wipo-more-indians-seek-patents-but-indias-patent-office-grants-fewer-as-applications-pile-up",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y23",
+   "url": "https://www.wipo.int/web-publications/world-intellectual-property-indicators-2025-highlights/en/patents-highlights.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y24",
+   "url": "https://techcrunch.com/2024/02/29/india-semiconductor-investments-fab-facility/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y25",
+   "url": "https://www.trendforce.com/news/2026/07/20/news-tatas-india-fab-reportedly-to-launch-at-90nm-instead-of-28nm-commercial-production-delayed-to-mid-2028/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y26",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2258116",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y27",
+   "url": "https://www.entrepreneur.com/en-in/news-and-trends/pm-narendra-modi-inaugurates-microns-semiconductor/503087",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y28",
+   "url": "https://www.tribuneindia.com/news/business/semicon-2025-first-made-in-india-chip-presented-to-pm-modi",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y29",
+   "url": "https://www.techinsights.com/blog/techinsights-finds-smic-7nm-n2-huawei-mate-60-pro",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y30",
+   "url": "https://cnevpost.com/2026/02/04/global-ev-battery-market-share-2025/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y31",
+   "url": "https://www.heavyindustries.gov.in/sites/default/files/2026-03/rsauq3908.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y32",
+   "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y33",
+   "url": "https://api.worldbank.org/v2/country/CHN;IND;WLD/indicator/NV.IND.MANF.CD?format=json&mrv=4",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y34",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1947230",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y35",
+   "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-research-development-and-innovation-rdi-scheme-to-scale-up-research-development-and-innovation-in-strategic-and-sunrise-domains/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y36",
+   "url": "https://ianslive.in/india-4th-in-hurun-global-list-with-61-unicorns--20260626121623",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y37",
+   "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+   "verdict": "UNREACHABLE",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n1",
+   "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_1_research_development.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n2",
+   "url": "https://www.etvbharat.com/en/technology/india-holds-worlds-2nd-largest-ai-talent-pool-but-much-of-it-is-leaving-for-better-opportunities-enn26041702530",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n3",
+   "url": "https://techcrunch.com/2024/12/26/deepseeks-new-ai-model-appears-to-be-one-of-the-best-open-challengers-yet/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n4",
+   "url": "https://docs.nvidia.com/nemo/automodel/model-coverage/large-language-models/deepseek-ai/DeepSeek-V3",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n5",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2298884",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n6",
+   "url": "https://www.business-standard.com/opinion/columns/india-s-r-d-inflection-moment-126083000775_1.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n7",
+   "url": "https://www.stats.gov.cn/english/PressRelease/202610/t20261019_1965621.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n8",
+   "url": "https://www.stats.gov.cn/english/PressRelease/202510/t20251010_1961462.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n9",
+   "url": "https://www.wipo.int/pressroom/en/articles/2026/article_0017.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n10",
+   "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-941-2026-en-world-intellectual-property-indicators-2026.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n11",
+   "url": "https://www.wipo.int/edocs/statistics-country-profile/en/in.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n12",
+   "url": "https://www.ibtimes.co.uk/chinas-manufacturing-dominance-global-shift-1810921",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n13",
+   "url": "https://www.businesstoday.in/latest/economy/story/make-in-india-why-indias-manufacturing-gains-look-stronger-against-a-turbulent-decade-560803-2026-10-10",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n14",
+   "url": "https://www.therobotreport.com/5-million-robots-now-working-factories-worldwide-ifr-reports/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n15",
+   "url": "https://www.sneresearch.com/en/insight/release_view/586/page/0",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n16",
+   "url": "https://kr-asia.com/chinas-ev-battery-makers-widen-lead-to-over-70-global-share",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n17",
+   "url": "https://www.heavyindustries.gov.in/sites/default/files/2026-03/lsauq_5077.pdf",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n18",
+   "url": "https://www.pv-magazine-india.com/2026/03/25/land-acquisition-completed-for-40-gwh-capacity-awarded-under-pli-acc-scheme",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n19",
+   "url": "https://pc.watch.impress.co.jp/docs/news/1528837.html",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n20",
+   "url": "https://www.outlookbusiness.com/corporate/tata-electronics-to-start-indias-first-chip-fab-with-90nm-technology",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n21",
+   "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-micron-technologys-semiconductor-assembly-test-and-packaging-atmp-facility-in-sanandgujarat/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n22",
+   "url": "https://www.deccanherald.com/business/five-startups-cross-1-billion-valuation-mark-in-h1-2026-says-tracxn-4052265",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "n23",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y38",
+   "url": "https://www.policyedge.in/p/private-industry-lifts-indias-rd-spending-as-research-intensity-reaches-084",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y39",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2229397",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": false
+  },
+  {
+   "file": "youtube_02_india_china.evidence.json",
+   "id": "y40",
+   "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+   "verdict": "UNREACHABLE",
+   "http": 200,
+   "cached": false
+  }
+ ]
+}
