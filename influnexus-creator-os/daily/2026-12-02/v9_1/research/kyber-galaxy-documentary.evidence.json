@@ -235,7 +235,8 @@
   "access": "opened (main session curl, 2 Dec 2026)",
   "independent_verification": "TechRadar (F2); fcc.gov returned HTTP 403",
   "limitations": "FCC order not opened (403)",
-  "confidence": "MEDIUM"
+  "confidence": "MEDIUM",
+  "recheck": "Re-check 10 Dec 2026: page returns HTTP 404; not used in the script."
  },
  {
   "id": "F2",

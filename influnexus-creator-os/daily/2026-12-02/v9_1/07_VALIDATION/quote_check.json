@@ -1,0 +1,1045 @@
+{
+ "package": "daily/2026-12-02/v9_1",
+ "checked": 129,
+ "pages": 38,
+ "network_fetches": 0,
+ "summary": {
+  "MATCH": 125,
+  "MISSING": 2,
+  "UNREACHABLE": 2
+ },
+ "rows": [
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z1",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z2",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z3",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z4",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z5",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z6",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z6b",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z6c",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z7",
+   "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z8",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z9",
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z10",
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z11",
+   "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b0f0232e65ca0fe164a66ee_Zero_Energy_Cyber_Report.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "D1",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "D2",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "D3",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "D4",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "D5",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "D6",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "D7",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "D8",
+   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z12",
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z13",
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aisi-zero-energy-cyber-range.evidence.json",
+   "id": "Z14",
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R1",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R2",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R3",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R4",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R5",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R6",
+   "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R7",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R8",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R9",
+   "url": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R10",
+   "url": "https://www.theregister.com/systems/2026/12/01/the-trainium4-choo-choo-is-still-rolling-down-the-track-with-bigger-promises-than-before/5313830",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "amazon-ergo-trainium3sr.evidence.json",
+   "id": "R11",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G1",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G2",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G3",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G4",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G5",
+   "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G6",
+   "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G6b",
+   "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G7",
+   "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G8",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "aws-greenlight-formal-logic-agents.evidence.json",
+   "id": "G9",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B1",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B2",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B3",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B4",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B5",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B6",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B7",
+   "url": "https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report/",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B8",
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices/",
+   "verdict": "MISSING",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B9",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "bnef-battery-prices-rise-2026.evidence.json",
+   "id": "B10",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C2",
+   "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C3",
+   "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C4",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C5",
+   "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C6",
+   "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C7",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C8",
+   "url": "https://www.thedeepview.com/articles/new-google-open-model-speeds-cancer-research",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C9",
+   "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "deepmind-cellgemma-car-t.evidence.json",
+   "id": "C10",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "eu-bev-outsell-petrol-12-months.evidence.json",
+   "id": "U1",
+   "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "eu-bev-outsell-petrol-12-months.evidence.json",
+   "id": "U2",
+   "url": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "eu-bev-outsell-petrol-12-months.evidence.json",
+   "id": "U3",
+   "url": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "eu-bev-outsell-petrol-12-months.evidence.json",
+   "id": "U4",
+   "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "eu-bev-outsell-petrol-12-months.evidence.json",
+   "id": "U5",
+   "url": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "eu-bev-outsell-petrol-12-months.evidence.json",
+   "id": "U6",
+   "url": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "eu-bev-outsell-petrol-12-months.evidence.json",
+   "id": "U7",
+   "url": "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K1",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K2",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K3",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K4",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K5",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K6",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K7",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K8",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K9",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K10",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K11",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K12",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K13",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K14",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K15",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "K16",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "F1",
+   "url": "https://www.space.com/space-exploration/satellites/green-light-for-starmind-spacex-gets-approval-to-launch-1-million-ai-satellites",
+   "verdict": "UNREACHABLE",
+   "http": 404,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "F2",
+   "url": "https://www.techradar.com/pro/this-will-be-a-great-asset-to-america-and-the-world-elon-musk-hails-much-appreciated-fcc-approval-for-spacex-to-deploy-1-million-data-center-satellites-into-orbit",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "e21",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/the-view-from-the-tower-watch-starship-come-in-for-chopsticks-catch-in-epic-slo-mo-video",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "e28",
+   "url": "https://www.scientificamerican.com/article/spacex-plans-to-launch-one-million-satellites-to-power-orbital-ai-data/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "e34",
+   "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "e35",
+   "url": "https://www.astronomy.com/science/ai-outgrows-earth/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "n26",
+   "url": "https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "n32",
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-113A1.txt",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "n34",
+   "url": "https://www.theregister.com/2026/02/05/spacex_1m_satellite_datacenter/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "n35",
+   "url": "https://www.nasa.gov/pdf/473486main_iss_atcs_overview.pdf",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "n36",
+   "url": "https://andrewmccalip.com/space-datacenters",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "n37",
+   "url": "https://spectrum.ieee.org/orbital-data-centers",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "p1",
+   "url": "https://x.com/SpaceX/status/2104560708969259344",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "p3",
+   "url": "https://x.com/SpaceX/status/2121715216597827756",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "kyber-galaxy-documentary.evidence.json",
+   "id": "p4",
+   "url": "https://x.com/SpaceX/status/2122814338893332591",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nasa-bridgerna-foundation-model.evidence.json",
+   "id": "N1",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nasa-bridgerna-foundation-model.evidence.json",
+   "id": "N2",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nasa-bridgerna-foundation-model.evidence.json",
+   "id": "N3",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nasa-bridgerna-foundation-model.evidence.json",
+   "id": "N4",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nasa-bridgerna-foundation-model.evidence.json",
+   "id": "N5",
+   "url": "https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nasa-bridgerna-foundation-model.evidence.json",
+   "id": "N6",
+   "url": "https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nasa-bridgerna-foundation-model.evidence.json",
+   "id": "N7",
+   "url": "https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nasa-bridgerna-foundation-model.evidence.json",
+   "id": "N8",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K1",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K2",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K3",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K4",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K5",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K6",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K7",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K8",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K9",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K10",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K11",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K12",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K13",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K14",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K15",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "K16",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "F1",
+   "url": "https://www.space.com/space-exploration/satellites/green-light-for-starmind-spacex-gets-approval-to-launch-1-million-ai-satellites",
+   "verdict": "UNREACHABLE",
+   "http": 404,
+   "cached": true
+  },
+  {
+   "file": "nvidia-spacex-kyber-galaxy-orbital-compute.evidence.json",
+   "id": "F2",
+   "url": "https://www.techradar.com/pro/this-will-be-a-great-asset-to-america-and-the-world-elon-musk-hails-much-appreciated-fcc-approval-for-spacex-to-deploy-1-million-data-center-satellites-into-orbit",
+   "verdict": "MATCH",
+   "http": 200,
+   "cached": true
+  }
+ ]
+}

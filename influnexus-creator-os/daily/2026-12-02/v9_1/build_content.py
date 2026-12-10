@@ -990,6 +990,9 @@ def package_json() -> dict:
         "dropped": [{"slug": "eu-bev-outsell-petrol-12-months", "reason": "only Tier-2 reports; Ember's primary report not found, so not verified to the gate"}],
         "candidate_pool_size": len(cand),
         "traction_file": "research/traction_and_timestamps.json",
+        "traction_queries": {"reel_1": ["CellGemma"], "reel_2": ["BloombergNEF battery", "battery pack prices"], "reel_3": ["AWS Greenlight"],
+                             "reel_4": ["BridgeRNA"], "reel_5": ["Amazon Ergo", "Trainium3SR"], "doc_1": ["Kyber Galaxy"],
+                             "doc_2": ["Zero Energy AISI", "GPT-6 Astra"]},
         "traction_note": "Observed public traction (Hacker News, 2 Dec): Amazon Ergo 1,484 points / 595 comments; CellGemma 245 / 71; others under 10 or none. Reddit and X engagement UNKNOWN. Ergo is ranked fifth despite the most traction because its numbers are Amazon's own and its audience is developers; traction is evidence of interest, not a ranking rule.",
         "notes": "Candidate pools: research/candidates_A.json and candidates_B.json. Scores are editorial judgements, not predictions.",
     }

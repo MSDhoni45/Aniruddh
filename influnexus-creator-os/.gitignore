@@ -10,3 +10,4 @@ footage/processed/*
 !footage/processed/.gitkeep
 subtitles/*.srt
 .env
+.cache/

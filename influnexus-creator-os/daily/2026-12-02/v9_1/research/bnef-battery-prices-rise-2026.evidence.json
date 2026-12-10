@@ -95,7 +95,8 @@
   "access": "opened",
   "independent_verification": "Tier 2 outlet",
   "limitations": "Relies on BNEF",
-  "confidence": "HIGH"
+  "confidence": "HIGH",
+  "recheck": "Re-check 10 Dec 2026 (creatoros evidence verify-quotes): quote no longer found on the live page; the claims it supports also cite BNEF's own release (B1, MATCH)."
  },
  {
   "id": "B8",
@@ -109,7 +110,8 @@
   "access": "opened",
   "independent_verification": "n/a",
   "limitations": "Real-terms figures are restated each year; do not compute 108→117 as the 5% rise",
-  "confidence": "HIGH"
+  "confidence": "HIGH",
+  "recheck": "Re-check 10 Dec 2026: exact wording not found (the page headline says $108); background only, not cited by any script sentence."
  },
  {
   "source": "BloombergNEF press release",

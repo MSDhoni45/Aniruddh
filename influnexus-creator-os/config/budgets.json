@@ -1,0 +1,6 @@
+{
+ "_note": "Per-run model budgets (USD, reported session cost). Over budget = find the expensive stage and move it to a script or a smaller model. Baseline: the 2 Dec isolated end-to-end run cost $18.57.",
+ "daily-v9.1-run": {"usd_per_run": 6.0, "stages": {"research": 2.0, "writing": 2.5, "fact-check": 1.0, "deterministic-checks": 0.0}},
+ "standalone-script": {"usd_per_run": 1.5},
+ "backlog-repair": {"usd_per_run": 4.0}
+}

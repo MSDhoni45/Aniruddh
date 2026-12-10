@@ -9,6 +9,8 @@ Every run is stateless: it needs nothing from an earlier conversation. All state
 
 ## V9.1 daily workflow (AUTHORITATIVE from 2026-12-02; spec: `editorial/v9-policy.md`)
 
+Token policy (10 Dec 2026): deterministic work runs as commands, not model reasoning: `creatoros evidence verify-quotes` (every quote checked on its page), `creatoros evidence traction` (Hacker News; Reddit/X UNKNOWN), `creatoros evidence timestamps`, the validator, `creatoros runlog notify-check`. Research subagents use a smaller model; one top-model fact-check judges only meaning. Costs go in `creatoros costs add`; `creatoros costs report` compares runs with `config/budgets.json` (exit 8 = over budget).
+
 V9.1 is the single content specification. Every section below this one is historical: it governs only packages dated
 before it was superseded, and no active workflow reads it as its authoritative input. GCI-8's storytelling and evidence
 checks still run, inside V9.1, through `creatoros editorial-check`.

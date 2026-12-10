@@ -43,6 +43,14 @@ def main(argv=None) -> int:
     p.add_argument("-n", type=int, default=5)
     p = sub.add_parser("recording", help="script and delivery notes only (Prepare for recording)"); p.add_argument("--date")
     p = sub.add_parser("switch", help="archive today's package before replacing it (Different topic)"); p.add_argument("--date")
+    p = sub.add_parser("evidence", help="deterministic evidence checks, no model: verify-quotes | timestamps | traction")
+    p.add_argument("action", choices=["verify-quotes", "timestamps", "traction"]); p.add_argument("--package", required=True)
+    p.add_argument("--since", default=""); p.add_argument("--out", default="")
+    p = sub.add_parser("costs", help="model-usage ledger: add a measured cost, or report against config/budgets.json")
+    p.add_argument("action", choices=["add", "report"]); p.add_argument("--workload", default=""); p.add_argument("--stage", default="")
+    p.add_argument("--model", default=""); p.add_argument("--basis", default="reported-session-cost"); p.add_argument("--usd", type=float)
+    p.add_argument("--input-tokens", type=int, default=0); p.add_argument("--output-tokens", type=int, default=0)
+    p.add_argument("--cache-read-tokens", type=int, default=0); p.add_argument("--run-id", default=""); p.add_argument("--source", default="")
     p = sub.add_parser("runlog", help="run records: start (duplicate guard, window, budgets), end, delivery, status")
     p.add_argument("event", choices=["start", "end", "delivery", "status", "stages", "correct", "notify-check"]); p.add_argument("--date")
     p.add_argument("--field", default=""); p.add_argument("--value", default="")
@@ -161,6 +169,42 @@ def main(argv=None) -> int:
         except KeyError:
             pass
         _print({"archived": str(dst), "next": "pick the next eligible candidate, verify it, write a new package.json"})
+    elif a.cmd == "costs":
+        from .research import costs
+        log = config.path("logs", "costs.jsonl")
+        try:
+            if a.action == "add":
+                _print(costs.add(log, a.workload, a.stage, a.model, a.basis, a.usd, a.input_tokens, a.output_tokens,
+                                 a.cache_read_tokens, a.run_id, a.source))
+            else:
+                res = costs.report(log, json.loads(config.path("config", "budgets.json").read_text(encoding="utf-8")))
+                _print(res)
+                return 8 if any(r.get("over_budget") is True for w in res.values() for r in w["runs"].values()) else 0
+        except ValueError as e:
+            print(str(e), file=sys.stderr)
+            return 2
+    elif a.cmd == "evidence":
+        from pathlib import Path as _P
+        from .research import evidence_tools as et
+        pkg = _P(a.package)
+        if a.action == "verify-quotes":
+            res = et.verify_quotes(pkg)
+        elif a.action == "timestamps":
+            res = et.timestamps(pkg)
+        else:
+            q = dict(json.loads((pkg / "package.json").read_text(encoding="utf-8")).get("traction_queries") or {})
+            for f in sorted((pkg / "content").glob("*.json")):
+                d = json.loads(f.read_text(encoding="utf-8"))
+                q.setdefault(d["id"], d.get("traction_queries") or [d["topic"].split(":")[0][:60]])
+            res = et.traction(q, a.since or json.loads((pkg / "package.json").read_text(encoding="utf-8"))["research_window"]["start_utc"])
+        if a.out:
+            _P(a.out).write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        _print({k: v for k, v in res.items() if k != "rows"} if isinstance(res, dict) and "rows" in res else res)
+        if a.action == "verify-quotes":
+            for r in res["rows"]:
+                if r["verdict"] != "MATCH":
+                    print(f"{r['verdict']}: {r['file']} {r['id']} {r['url']}")
+            return 0 if res["summary"]["MISSING"] == 0 else 3
     elif a.cmd == "runlog" and a.event == "status":
         from .research import runstatus
         res = runstatus.status(config.path("logs", "runs.jsonl"), a.date or ist_today())
