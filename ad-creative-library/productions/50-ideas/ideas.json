@@ -1,0 +1,2060 @@
+[
+ {
+  "brand": "IKEA",
+  "country": "Sweden",
+  "sector": "Home",
+  "title": "The flat-pack house",
+  "seconds": 22,
+  "reference": "1 Emirates gift plane",
+  "support": "Airbnb; New Balance",
+  "cuts": "7 shots, about 3 s each; late, shaky last shot",
+  "idea": "A whole house is delivered as one flat box, and the neighbours build it with one giant hex key.",
+  "look": "overcast Nordic daylight, documentary, pale grey street with one blue and yellow accent",
+  "product": "IKEA box, hex key and furniture, right through",
+  "sound": "Street and lorry only to 6 s; every panel lands with a wooden thud; 0.4 s silence at 16.5; big soft thump as the roof drops at 17; one accordion phrase to the end",
+  "risk": "House must unfold like panels, not morph; hands on the hex key",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Wide, almost still: a flatbed lorry lowers a cardboard box the size of a tennis court onto an empty plot between two ordinary red wooden houses, plain brown box with a small blue and yellow IKEA logo"
+   },
+   {
+    "t": "3-6",
+    "pic": "From behind a neighbour in a yellow raincoat: people peel the cardboard lid back, flat white house walls lie stacked inside"
+   },
+   {
+    "t": "6-9",
+    "pic": "Low angle: six neighbours push a hex key as long as a car round like a ship's capstan"
+   },
+   {
+    "t": "9-13",
+    "pic": "A complete pale timber house wall with windows tilts upright on ropes, people tiny below"
+   },
+   {
+    "t": "13-18",
+    "pic": "Wide: the gabled roof is lowered by crane onto the finished little timber house, crowd steps back"
+   },
+   {
+    "t": "18-22",
+    "pic": "Evening, phone-like long lens from across the street: warm lit windows, a family already at the table inside, one single leftover wooden dowel in a man's open palm in the foreground"
+   }
+  ]
+ },
+ {
+  "brand": "LEGO",
+  "country": "Denmark",
+  "sector": "Toys",
+  "title": "The barefoot crossing",
+  "seconds": 22,
+  "reference": "12 iPhone spec film (calm against chaos)",
+  "support": "Meta; Selfridges; McDonald's",
+  "cuts": "16 cuts, 1.0-1.8 s, one 4 s hold",
+  "idea": "At 2 am a parent crosses a floor covered in LEGO bricks in a full bomb-disposal suit.",
+  "look": "dark house, one torch beam, warm night light, saturated bricks as the only colour",
+  "product": "LEGO bricks fill every frame; small castle at the end",
+  "sound": "Breathing inside the helmet from 0; slow heartbeat; one brick clicks at 9; dead silence 15.6-16; a tiny crunch at 16; lullaby music box to the end",
+  "risk": "Bricks must be real shapes; suit looks real, not costume",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Close on a heavy bomb-disposal helmet visor in the dark, torch light and colourful bricks reflected in it"
+   },
+   {
+    "t": "3-6",
+    "pic": "Wide low angle over a living-room carpet covered in hundreds of colourful LEGO bricks like a minefield, the padded green bomb suit figure at the far door"
+   },
+   {
+    "t": "6-9",
+    "pic": "Macro at floor level: a huge padded boot hovers a centimetre above one red brick"
+   },
+   {
+    "t": "9-13",
+    "pic": "The suited parent lies flat on their stomach sliding a brick aside with long tweezers, sweat on the face behind the visor"
+   },
+   {
+    "t": "13-17",
+    "pic": "The suited figure stands frozen on one leg, arms out, a sleepy dog watches from the sofa"
+   },
+   {
+    "t": "17-22",
+    "pic": "Child's bedroom doorway: the suited figure gently lays a teddy beside a sleeping child under a duvet, a small LEGO castle on the night table, next to a bare foot-shaped gap in the bricks"
+   }
+  ]
+ },
+ {
+  "brand": "Sony",
+  "country": "Japan",
+  "sector": "Audio",
+  "title": "The noise is pigeons",
+  "seconds": 22,
+  "reference": "13 Prada Galleria (locked wides) then 16 Ralph Lauren (silence, then the hit)",
+  "support": "Dyson; Le Labo",
+  "cuts": "6 shots, 3-5 s, still camera",
+  "idea": "City noise is a flock of pigeons sitting all over one commuter, until one tap sends them all away.",
+  "look": "cool grey winter London, black headphones, no strong colour until sunlight at the end",
+  "product": "Sony over-ear headphones: hero at 10-13 s",
+  "sound": "0-10 real traffic, drills and hundreds of cooing birds building; tap at 12; wings burst 0.6 s; then near silence for 5 s with only one soft piano line; end on breath",
+  "risk": "Birds must not merge; face calm and natural",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Locked wide: a commuter in a grey coat waits at a crossing, at least fifty pigeons sit on the head, shoulders, arms and briefcase, passers-by do not react"
+   },
+   {
+    "t": "4-7",
+    "pic": "Side view on a packed underground platform, same person, still covered with pigeons, one pecks at the ear"
+   },
+   {
+    "t": "7-10",
+    "pic": "Close on a tired face between two fat pigeons, eyes closed"
+   },
+   {
+    "t": "10-13",
+    "pic": "Macro: a finger taps the ear cup of matte black Sony over-ear headphones, a pigeon feather drifting past"
+   },
+   {
+    "t": "13-17",
+    "pic": "Wide: every pigeon explodes upward at once in a spiral, the person perfectly still in the middle"
+   },
+   {
+    "t": "17-22",
+    "pic": "Locked wide of the same crossing, empty and sunlit, the person alone and smiling slightly, one white feather landing on the shoulder"
+   }
+  ]
+ },
+ {
+  "brand": "Google Maps",
+  "country": "United States",
+  "sector": "Technology",
+  "title": "The blue dot walks you home",
+  "seconds": 23,
+  "reference": "2 TruHauz (one unbroken take, one thing fixed in frame)",
+  "support": "DJI; Oatly",
+  "cuts": "1 continuous take, following from behind",
+  "idea": "The blue dot is real: a glowing blue ball rolls ahead of a lost traveller and leads them home through a night city.",
+  "look": "rainy Lisbon-like night, amber street lamps, one saturated blue light source",
+  "product": "The white-ringed blue dot is in every second",
+  "sound": "Rain and footsteps throughout; the dot hums softly and chirps at corners at 6 and 12; accordion fades in at 15; door latch at 21 is the last sound",
+  "risk": "Dot must stay the same size and light the wet stones correctly",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Traveller with a backpack stands lost in heavy rain at a dark crossroads, a glowing blue ball with a thick white ring the size of a football lights up on the wet cobbles at their feet"
+   },
+   {
+    "t": "4-8",
+    "pic": "Seen from behind, the glowing blue ball rolls ahead up a narrow tiled alley, blue light on wet walls, traveller follows"
+   },
+   {
+    "t": "8-12",
+    "pic": "The ball bounces down a long stone staircase, blue reflections on every wet step, a cat jumps aside"
+   },
+   {
+    "t": "12-16",
+    "pic": "The ball waits at a red pedestrian light beside the traveller's shoes, a yellow tram passing"
+   },
+   {
+    "t": "16-20",
+    "pic": "The ball rolls across an empty tiled square under strings of lights, traveller now running and smiling"
+   },
+   {
+    "t": "20-23",
+    "pic": "The ball rests on a doormat and dims, a door opens with warm light and an older parent opens their arms"
+   }
+  ]
+ },
+ {
+  "brand": "Rolex",
+  "country": "Switzerland",
+  "sector": "Watches",
+  "title": "The lighthouse keeps time",
+  "seconds": 20,
+  "reference": "19 Hublot teaser (withhold, 87% black)",
+  "support": "Samsung; Bugatti",
+  "cuts": "4 shots, 4-6 s, almost no camera movement",
+  "idea": "Seen from above, a lighthouse beam sweeping round twelve rocks in a dark sea is the second hand of a watch.",
+  "look": "black sea, one gold beam, deep green water",
+  "product": "Watch only appears in the last 6 s",
+  "sound": "Low sea and wind; one soft tick on each rock the beam crosses, from 0; ticks stop at 13.4; single deep bell as the watch appears at 14; ticking returns alone",
+  "risk": "Dial and hands must be correct: 12 markers, plausible time, sweep hand; real logo crown",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Night, black storm sea, a white lighthouse on a round rock, one long golden beam cutting the darkness"
+   },
+   {
+    "t": "4-9",
+    "pic": "Straight top view: the lighthouse is the centre, its thin beam reaches across dark green sea to a perfect ring of twelve small rocks, like a watch dial"
+   },
+   {
+    "t": "9-14",
+    "pic": "Same top view, a tiny wooden sailing ship follows the beam safely between two rocks at the edge of the ring"
+   },
+   {
+    "t": "14-20",
+    "pic": "Straight top view macro filling the whole frame: the round black dial and green bezel of a real Rolex Submariner without date, twelve luminous hour markers exactly where the rocks were, slim gold second hand at the same angle as the lighthouse beam, water drops on the glass, dark sea-green background"
+   }
+  ]
+ },
+ {
+  "brand": "Dior",
+  "country": "France",
+  "sector": "Fashion",
+  "title": "The garden wears a dress",
+  "seconds": 21,
+  "reference": "20 Laverne perfume (one flowing move)",
+  "support": "Hermès; Bugatti",
+  "cuts": "1 flowing move with one hidden join in petals",
+  "idea": "A gardener's flower beds, seen from above, are a full-skirted evening dress, and the wind lifts it.",
+  "look": "dawn mist, blush pink and pale grey, one white glove",
+  "product": "The dress is the last 8 s",
+  "sound": "Birds and shears 0-6; solo cello from 6; wind rises 11-13; 0.4 s hush; strings open as the dress lifts at 13.5; soft fabric rustle to end",
+  "risk": "Petals must hold their shape while becoming cloth",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "A gardener in grey apron and white gloves clips one pink rose in a misty chateau garden at dawn"
+   },
+   {
+    "t": "4-8",
+    "pic": "Camera rises over clipped hedges and rows of pink and white roses, paths curving like seams"
+   },
+   {
+    "t": "8-11",
+    "pic": "Straight aerial view: the whole garden is exactly the shape of a cinched-waist, very full-skirted gown, made of flower beds, tiny gardener at the hem"
+   },
+   {
+    "t": "11-14",
+    "pic": "Wind passes over the dress-shaped garden and thousands of loose pink and white petals rise together from the beds, holding the shape of a full skirt in the air"
+   },
+   {
+    "t": "14-21",
+    "pic": "A model in a cinched-waist, full, floor-length haute couture gown made of real pink and white rose petals turns slowly on the empty lawn in front of the chateau, petals drifting from the hem, no products, no bottles"
+   }
+  ]
+ },
+ {
+  "brand": "Hermès",
+  "country": "France",
+  "sector": "Luxury",
+  "title": "The ribbon gallops",
+  "seconds": 20,
+  "reference": "16 Ralph Lauren (light runs like a fuse, horses)",
+  "support": "Ferrero Rocher; Byredo",
+  "cuts": "11 shots, 1.0-2.8 s",
+  "idea": "An orange ribbon escapes and gallops through Paris like a horse until it ties itself round a box.",
+  "look": "early grey Paris, everything muted, one orange line",
+  "product": "Orange ribbon always, orange box at end",
+  "sound": "Only hoofbeats, from 0, matched to the ribbon's moves; brass enters at 7; hooves stop dead at 16; one leather creak and a bow pulled tight at 17",
+  "risk": "Ribbon must stay one ribbon, brown and orange, correct box",
+  "frames": [
+   {
+    "t": "0-2",
+    "pic": "Macro: a brown and orange ribbon on a leather workbench twitches and lifts its end like a horse raising its head"
+   },
+   {
+    "t": "2-5",
+    "pic": "The ribbon leaps through an open workshop window over the zinc roofs of Paris at dawn, shaped like a galloping horse drawn with one line"
+   },
+   {
+    "t": "5-9",
+    "pic": "Low angle: the horse-shaped orange ribbon gallops along wet cobbles, a cyclist looks back"
+   },
+   {
+    "t": "9-13",
+    "pic": "The ribbon horse jumps over a green cafe table, waiter frozen with tray, cups rattling"
+   },
+   {
+    "t": "13-16",
+    "pic": "Wide: the ribbon horse rears up on Pont Alexandre III against the pale sky"
+   },
+   {
+    "t": "16-20",
+    "pic": "A gloved hand holds out an orange box with brown edge, the ribbon ties itself round it in a bow and is still"
+   }
+  ]
+ },
+ {
+  "brand": "Louis Vuitton",
+  "country": "France",
+  "sector": "Luxury travel",
+  "title": "Down into the trunk",
+  "seconds": 25,
+  "reference": "5 FreShine slide (first-person ride, something passes the lens every 1.5 s)",
+  "support": "Duolingo; Squarespace",
+  "cuts": "1 continuous first-person take, joins hidden in black drawer edges",
+  "idea": "You step into an old travel trunk and ride down through its drawers, and every drawer is another country.",
+  "look": "brown canvas frame edges always visible; each drawer has one colour: gold, blue, green, red",
+  "product": "Monogram trunk is the frame of every place",
+  "sound": "Latches clack 0-1; wooden lift motor all the way; each drawer opens with its own real sound (sand, train, monsoon, snow) every 4 s; brass bell at 22",
+  "risk": "Monogram pattern will need a real photo reference; hidden joins must match speed",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "First-person view: two gloved hands open the brass latches of an upright vintage monogram canvas wardrobe trunk in a dim attic, golden light spills out"
+   },
+   {
+    "t": "3-7",
+    "pic": "Point of view moving down between trunk drawers like a lift shaft, a drawer slides open and inside is a whole golden desert with a camel caravan at sunset"
+   },
+   {
+    "t": "7-11",
+    "pic": "Next drawer: a blue-tiled railway platform with a steam train passing, seen through the trunk's brown canvas frame"
+   },
+   {
+    "t": "11-15",
+    "pic": "Next drawer: monsoon jungle with a green river and a wooden boat, rain dripping over the drawer's brass edge"
+   },
+   {
+    "t": "15-20",
+    "pic": "Next drawer: a snowy mountain village at night with tiny lit windows, snow blowing out of the drawer toward the lens"
+   },
+   {
+    "t": "20-25",
+    "pic": "The drawer front opens onto a sunlit hotel terrace above the sea, hands place the same trunk, now closed, on the terrace floor"
+   }
+  ]
+ },
+ {
+  "brand": "Adidas",
+  "country": "Germany",
+  "sector": "Sport",
+  "title": "The crossing gets up",
+  "seconds": 20,
+  "reference": "21 Bleu de Chanel (11 shots, about 1 s, percussive)",
+  "support": "Vans; Nike",
+  "cuts": "15 cuts, 0.7-1.8 s, on footsteps",
+  "idea": "Three white stripes peel off a zebra crossing, chase a runner through the city and land on their jacket.",
+  "look": "wet black asphalt at blue hour, black, white and one red traffic light",
+  "product": "Three stripes all through; jacket and shoe at the end",
+  "sound": "Walk-signal beeps become the beat at 2; footsteps are the drums; everything stops at 15.6 for 0.4 s; slap, slap, slap as the stripes land",
+  "risk": "Always exactly three stripes",
+  "frames": [
+   {
+    "t": "0-2",
+    "pic": "Low angle macro on wet black asphalt: exactly three painted white stripes of a zebra crossing peel up at their ends like thick tape"
+   },
+   {
+    "t": "2-5",
+    "pic": "Exactly three long parallel straight white stripes, evenly spaced, fly low over the road right behind a runner in a plain black tracksuit, motion blur"
+   },
+   {
+    "t": "5-8",
+    "pic": "High side view: the same three parallel white stripes bend together round a line of cars like a race track, headlights glowing, runner ahead"
+   },
+   {
+    "t": "8-11",
+    "pic": "The three parallel white stripes loop like a ribbon road round a street lamp, the runner jumps a barrier through the loop"
+   },
+   {
+    "t": "11-15",
+    "pic": "Tunnel, side view: the runner and the three parallel white stripes neck and neck, strong motion blur, light streaks"
+   },
+   {
+    "t": "15-20",
+    "pic": "The runner stops under a street lamp, three clean white stripes now down the sleeve of the black adidas jacket, behind them a zebra crossing with a gap where three stripes are missing"
+   }
+  ]
+ },
+ {
+  "brand": "Puma",
+  "country": "Germany",
+  "sector": "Sport",
+  "title": "The shadow is faster",
+  "seconds": 20,
+  "reference": "18 Cartier teaser (wait, small clue, look)",
+  "support": "Lacoste; Nike",
+  "cuts": "5 shots, 3-5 s, clue before the runner sees it",
+  "idea": "A sprinter trains alone at sunset, and their shadow on the wall is a running puma.",
+  "look": "burnt orange wall, long black shadows, nothing else",
+  "product": "Shoes at 7 and 16 s; the cat is the shadow",
+  "sound": "Breath and spikes on track only; low purr hidden at 5; stops at 13.6; one paw thud at 14; single drum pattern to end",
+  "risk": "Shadow must join at the runner's feet and move with them",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Wide locked: a lone sprinter in plain sportswear crouches in starting blocks beside a huge orange concrete wall at sunset, long shadow on the wall is a normal human"
+   },
+   {
+    "t": "4-8",
+    "pic": "The sprinter runs, the giant shadow on the orange wall is now a leaping puma in full stretch, joined at the feet"
+   },
+   {
+    "t": "8-12",
+    "pic": "Close: Puma running shoes hit the red track, the shadow of paws under them"
+   },
+   {
+    "t": "12-16",
+    "pic": "The sprinter stops, bends over breathing, the puma shadow has stopped too and turns its head to look at the runner"
+   },
+   {
+    "t": "16-20",
+    "pic": "The sprinter smiles and holds out a hand to the wall, the puma shadow lowers its head to touch it"
+   }
+  ]
+ },
+ {
+  "brand": "The North Face",
+  "country": "United States",
+  "sector": "Outdoor",
+  "title": "Expedition to the freezer aisle",
+  "seconds": 24,
+  "reference": "9 Woolmark (serious genre film for a silly subject)",
+  "support": "Meta; Lyft; McDonald's",
+  "cuts": "18 cuts, 1.0-2.0 s",
+  "idea": "Three mountaineers in full kit climb a supermarket freezer aisle as if it were Everest, for the last tub of ice cream.",
+  "look": "cold blue freezer light, blowing frost, three bright jackets",
+  "product": "Jackets in every shot",
+  "sound": "Howling wind and radio crackle 0-14 played straight; axe hits; at 17 wind cuts to supermarket jingle and a till beep; wind returns at 21",
+  "risk": "Keep it deadpan; rope and hands",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Three mountaineers in bright yellow, red and black The North Face down jackets, goggles frosted, roped together, lean into a blizzard, location unclear"
+   },
+   {
+    "t": "3-7",
+    "pic": "Reveal: they are in a normal supermarket freezer aisle, frost blowing out of open freezers, shopping trolley in the background"
+   },
+   {
+    "t": "7-11",
+    "pic": "Close: an ice axe bites into thick frost on a freezer shelf beside frozen peas"
+   },
+   {
+    "t": "11-15",
+    "pic": "One climber hangs from a rope on the top freezer shelf reaching for a plain tub of ice cream"
+   },
+   {
+    "t": "15-19",
+    "pic": "A shopper in slippers with a basket stands beside them, reaches past and waits politely"
+   },
+   {
+    "t": "19-24",
+    "pic": "Wide: the three climbers stand on top of the freezer cabinet as on a summit, holding the ice cream tub up, supermarket strip lights above"
+   }
+  ]
+ },
+ {
+  "brand": "Uniqlo",
+  "country": "Japan",
+  "sector": "Clothing",
+  "title": "Folding the seasons",
+  "seconds": 22,
+  "reference": "3 Eurowings (4 calm shots, soft glow)",
+  "support": "COS; Aesop",
+  "cuts": "5 shots, 4-5 s",
+  "idea": "A shop assistant folds up the seasons, a sunset, a snowfield, a spring meadow, and puts them neatly on the shelf.",
+  "look": "calm Japanese daylight, white shop, soft colour stacks",
+  "product": "Folded knitwear stack and shop shelf",
+  "sound": "Real place sound for each season, folded away into silence with each fold; one koto note per fold; last fold at 17; shop door bell",
+  "risk": "Landscape must fold like cloth with clean creases",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "A shop assistant in a navy apron stands small in a huge real autumn valley at sunset and lifts the corner of the landscape itself, real trees, river and hills bending up like a bed sheet, plain clean white floor visible underneath"
+   },
+   {
+    "t": "4-9",
+    "pic": "The real valley with its tiny real trees and river is folded in half in the assistant's arms like a big blanket, edges neat, pure white studio space where the land was"
+   },
+   {
+    "t": "9-13",
+    "pic": "In a snowy landscape the assistant folds the real snowfield with tiny fir trees and a tiny village into a square, white studio floor beneath"
+   },
+   {
+    "t": "13-17",
+    "pic": "The assistant smooths the last crease of a folded real cherry blossom hillside, tiny pink trees still standing on the top fold"
+   },
+   {
+    "t": "17-22",
+    "pic": "Bright minimal Uniqlo store wall of folded sweaters in graded colours, the assistant slides the folded sunset valley into the last gap"
+   }
+  ]
+ },
+ {
+  "brand": "Porsche",
+  "country": "Germany",
+  "sector": "Cars",
+  "title": "One curve",
+  "seconds": 20,
+  "reference": "7 LVMH windows (fast cuts on the beat)",
+  "support": "Anthropic; Ferrari",
+  "cuts": "20 pictures, 0.7 s each, then one 5 s hold",
+  "idea": "One curve keeps the same place in the frame through a wave, a dune, a cat's back and a hill, and the last one is a 911.",
+  "look": "colour wheel order: blue, green, gold, red, black; last shot silver",
+  "product": "Car only in last 5 s, same curve",
+  "sound": "One plucked string per cut, rising; cut to nothing at 14.4; flat-six start-up at 15; idle to end",
+  "risk": "The curve must line up in every frame; done in the edit with stills and small motion",
+  "frames": [
+   {
+    "t": "0-1",
+    "pic": "A single smooth blue ocean swell, centred, filling the full width of the frame at mid height, seen exactly side-on, its upper outline is one single smooth arc: rising quickly at the left, highest just left of centre, then one long gentle slope down to the right, the exact outline of a Porsche 911 roof"
+   },
+   {
+    "t": "1-3",
+    "pic": "One bare green grass hill against plain sky, centred, filling the full width of the frame at mid height, seen exactly side-on, its upper outline is one single smooth arc: rising quickly at the left, highest just left of centre, then one long gentle slope down to the right, the exact outline of a Porsche 911 roof"
+   },
+   {
+    "t": "3-5",
+    "pic": "One golden sand dune against plain sky, centred, filling the full width of the frame at mid height, seen exactly side-on, its upper outline is one single smooth arc: rising quickly at the left, highest just left of centre, then one long gentle slope down to the right, the exact outline of a Porsche 911 roof"
+   },
+   {
+    "t": "5-7",
+    "pic": "The back of a sleeping ginger cat lying with its head at the left, plain wall behind, centred, filling the full width of the frame at mid height, seen exactly side-on, its upper outline is one single smooth arc: rising quickly at the left, highest just left of centre, then one long gentle slope down to the right, the exact outline of a Porsche 911 roof"
+   },
+   {
+    "t": "7-9",
+    "pic": "A polished cello body lying on its side in the dark, centred, filling the full width of the frame at mid height, seen exactly side-on, its upper outline is one single smooth arc: rising quickly at the left, highest just left of centre, then one long gentle slope down to the right, the exact outline of a Porsche 911 roof"
+   },
+   {
+    "t": "9-11",
+    "pic": "The back of a grey whale rising out of calm sea, centred, filling the full width of the frame at mid height, seen exactly side-on, its upper outline is one single smooth arc: rising quickly at the left, highest just left of centre, then one long gentle slope down to the right, the exact outline of a Porsche 911 roof"
+   },
+   {
+    "t": "11-13",
+    "pic": "One smooth red desert rock against plain sky, centred, filling the full width of the frame at mid height, seen exactly side-on, its upper outline is one single smooth arc: rising quickly at the left, highest just left of centre, then one long gentle slope down to the right, the exact outline of a Porsche 911 roof"
+   },
+   {
+    "t": "13-15",
+    "pic": "A thin line of light along the edge of a dark planet, centred, filling the full width of the frame at mid height, seen exactly side-on, its upper outline is one single smooth arc: rising quickly at the left, highest just left of centre, then one long gentle slope down to the right, the exact outline of a Porsche 911 roof"
+   },
+   {
+    "t": "15-20",
+    "pic": "A silver Porsche 911 seen exactly side-on, large, filling the full width of the frame at mid height in a dark studio, rim light drawing its roofline as the same single arc"
+   }
+  ]
+ },
+ {
+  "brand": "Ferrari",
+  "country": "Italy",
+  "sector": "Cars",
+  "title": "The day the red left",
+  "seconds": 24,
+  "reference": "14 Cartier 2025 (magic builds through a city)",
+  "support": "Ferrero Rocher; Asics",
+  "cuts": "14 shots, 1.2-2.5 s",
+  "idea": "All the red in an Italian hill town drains away in streams, runs downhill and becomes one car.",
+  "look": "town slowly turns grey, the only red is the flow; warm stone",
+  "product": "Car from 18 s",
+  "sound": "Quiet market sounds; trickle of liquid from 3; streams join as a rising hum; 0.4 s silence at 17.6; V12 bark at 18; echoes through the lanes",
+  "risk": "Flow must read as light silk paint, never blood: glossy, bright, floating above ground",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Macro: a bright red tomato on a market stall turns pale grey, a ribbon of glossy red colour lifts off it like floating silk paint"
+   },
+   {
+    "t": "3-7",
+    "pic": "Italian hill town lane: red shutters, a red Vespa and geraniums lose their colour as glossy red ribbons float off them"
+   },
+   {
+    "t": "7-10",
+    "pic": "A person in a cafe looks surprised as the red leaves their lipstick and scarf in a thin floating ribbon"
+   },
+   {
+    "t": "10-14",
+    "pic": "Aerial: dozens of bright red ribbons of colour stream through a grey stone hill town toward the main square"
+   },
+   {
+    "t": "14-18",
+    "pic": "In the square the ribbons whirl together into a glossy red shape, townspeople standing back in grey clothes"
+   },
+   {
+    "t": "18-24",
+    "pic": "A gleaming red Ferrari 12-cylinder coupe stands in the grey town square, the only red thing in the picture, a child in grey points at it"
+   }
+  ]
+ },
+ {
+  "brand": "Toyota",
+  "country": "Japan",
+  "sector": "Cars",
+  "title": "The dig",
+  "seconds": 24,
+  "reference": "11 Mercedes x Coca-Cola (close details first, hero held back)",
+  "support": "Microsoft; Mahindra",
+  "cuts": "15 shots, 1.0-2.5 s",
+  "idea": "Archaeologists in the far future brush the sand off a Hilux as if it were a dinosaur, and it starts.",
+  "look": "dusty gold desert, white dust suits, dull metal",
+  "product": "Truck details from 3 s, whole truck at 14 s",
+  "sound": "Brushes and wind only; tense strings from 6; silence 16.6-17; starter motor, cough, engine at 17; the team falls back; dust settles",
+  "risk": "Truck shape must stay correct; future look kept simple",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Macro: a soft brush sweeps sand away from a small curved piece of buried metal in a grid of strings"
+   },
+   {
+    "t": "3-7",
+    "pic": "Archaeologists in white futuristic dust suits kneel round an excavation pit in a desert, labelled strings, scanning lamps"
+   },
+   {
+    "t": "7-10",
+    "pic": "Close: gloved fingers brush sand from a tailgate, the letters TOYOTA pressed in the metal appear"
+   },
+   {
+    "t": "10-14",
+    "pic": "High wide shot: a complete old Hilux pickup lies half uncovered in the pit like a dinosaur skeleton, tiny team around it"
+   },
+   {
+    "t": "14-18",
+    "pic": "Inside the dusty cabin an archaeologist carefully turns the key, sand falling from the dashboard"
+   },
+   {
+    "t": "18-24",
+    "pic": "The headlights blaze on through dust, the team jumps back, the dusty Hilux drives up out of the pit"
+   }
+  ]
+ },
+ {
+  "brand": "Volvo",
+  "country": "Sweden",
+  "sector": "Cars",
+  "title": "Belted in",
+  "seconds": 21,
+  "reference": "13 Prada Galleria (locked frame)",
+  "support": "Estée Lauder; Gucci; Audi",
+  "cuts": "8 matching locked shots, 2.4 s each, last 4 s",
+  "idea": "The same passenger seat, the same click of the belt, for everything a family can't bear to break.",
+  "look": "soft Scandinavian daylight, tan leather, seasons change in the window",
+  "product": "The three-point belt in every frame",
+  "sound": "Belt click at the start of every shot is the rhythm; no music till 15; humming driver; last click at 17 is slower",
+  "risk": "Camera and seat identical in all shots: done from one plate",
+  "frames": [
+   {
+    "t": "0-2",
+    "pic": "Locked camera from the driver's side: tan leather passenger seat of a Volvo with a three-storey white wedding cake sitting upright, seat belt across it"
+   },
+   {
+    "t": "2-5",
+    "pic": "Same exact frame: a tuba wearing the seat belt, autumn trees in the window"
+   },
+   {
+    "t": "5-7",
+    "pic": "Same exact frame: a large snowman with carrot nose wearing the seat belt, snow in the window"
+   },
+   {
+    "t": "7-10",
+    "pic": "Same exact frame: a goldfish bowl with one orange fish wearing the seat belt, rain on the window"
+   },
+   {
+    "t": "10-13",
+    "pic": "Same exact frame: a tall potted olive tree wearing the seat belt, summer light"
+   },
+   {
+    "t": "13-16",
+    "pic": "Same exact frame: a big shaggy dog wearing a dog harness and the seat belt, looking at camera"
+   },
+   {
+    "t": "16-18",
+    "pic": "Same exact frame: the seat is empty, the belt hangs, evening light"
+   },
+   {
+    "t": "18-21",
+    "pic": "Same exact frame: an elderly grandmother with a small suitcase on her lap clicks the seat belt and smiles at the driver"
+   }
+  ]
+ },
+ {
+  "brand": "Amul",
+  "country": "India",
+  "sector": "Food",
+  "title": "Butter sledge",
+  "seconds": 20,
+  "reference": "8 Equidim miniatures on fabric",
+  "support": "Olipop; Prada",
+  "cuts": "6 macro shots, 2.5-4 s",
+  "idea": "Tiny children sledge down a hot paratha mountain on a slab of butter.",
+  "look": "golden food macro, steam as mountain mist, tiny bright woollens",
+  "product": "Butter slab is the sledge; pack in frame 6",
+  "sound": "Sizzle is the wind; children's laughter tiny and far; dhol starts at 6; quiet at 14.6; splat of melted butter at 15; one satisfied breath",
+  "risk": "Figures must look like living tiny people, not toys; butter melts, keeps shape",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Macro landscape: a stack of golden parathas rises like a snow mountain, steam drifting like mist, a yellow slab of butter on the peak"
+   },
+   {
+    "t": "3-6",
+    "pic": "Tiny children in bright Indian woollen caps climb the flaky paratha layers with ropes, living people two centimetres tall"
+   },
+   {
+    "t": "6-10",
+    "pic": "Four tiny children ride the yellow slab of butter like a sledge down the hot paratha slope, a melted golden trail behind"
+   },
+   {
+    "t": "10-14",
+    "pic": "The butter sledge jumps off a crisp fold in slow motion, golden droplets in the air"
+   },
+   {
+    "t": "14-17",
+    "pic": "The sledge slides to a stop in a pool of melted butter, tiny children laughing"
+   },
+   {
+    "t": "17-20",
+    "pic": "A normal-sized hand tears the paratha, on a steel plate in a warm Indian kitchen with an Amul Butter pack beside it, tiny children waving from the rim"
+   }
+  ]
+ },
+ {
+  "brand": "Fevicol",
+  "country": "India",
+  "sector": "Adhesive",
+  "title": "The sun won't set",
+  "seconds": 24,
+  "reference": "6 Lacoste detective (small clue, comic pay-off)",
+  "support": "Oatly; Uber",
+  "cuts": "10 shots, 1.5-3.5 s",
+  "idea": "A boy glues the setting sun to the horizon so the cricket match never has to end.",
+  "look": "endless golden hour, long shadows, Indian beach village",
+  "product": "White and blue glue tub at 6 s and at end",
+  "sound": "Commentary-like crowd murmur, waves; squeeze of glue at 6; everyone's sounds pause at 10; crowd cheer at 13; snoring from 18; roosters confused at 22",
+  "risk": "Sun kept simple and round; crowd natural",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Wide: beach cricket match in an Indian fishing village, the big orange sun touching the sea horizon, a boy fielder looks worried at the sun"
+   },
+   {
+    "t": "4-8",
+    "pic": "The boy wades out holding a small white tub with blue Fevicol label and a brush, dabs white glue on the horizon line under the huge sun"
+   },
+   {
+    "t": "8-12",
+    "pic": "Low angle: the sun trembles, tries to sink and cannot, strings of white glue between sun and sea"
+   },
+   {
+    "t": "12-16",
+    "pic": "The cricket match goes on in golden light, players cheering, wicketkeeper diving"
+   },
+   {
+    "t": "16-20",
+    "pic": "Everyone lies asleep on the sand in bright sunset light with caps over their faces, umpire asleep standing up, the sun still stuck"
+   },
+   {
+    "t": "20-24",
+    "pic": "A white crescent moon waits impatiently beside the sun just above the sea, the boy sits on the tub, shrugging"
+   }
+  ]
+ },
+ {
+  "brand": "Taj Hotels",
+  "country": "India",
+  "sector": "Hospitality",
+  "title": "One umbrella",
+  "seconds": 21,
+  "reference": "4 Cartier cutdown (one clean visual joke) stretched to a story",
+  "support": "Virgin Atlantic; Bentley",
+  "cuts": "7 shots, 2-4 s",
+  "idea": "A Taj doorman opens an umbrella for one guest, and it keeps opening until all of Mumbai's seafront is dry.",
+  "look": "monsoon grey-blue, warm hotel windows, white and gold uniform",
+  "product": "Doorman's welcome and the hotel front throughout",
+  "sound": "Heavy rain from 0; umbrella ratchet clicks, each deeper, 6-13; rain stops at 13.4; a single santoor; one sneeze from a street dog at 18",
+  "risk": "Umbrella must stay one object as it grows; building recognisable",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Monsoon downpour at night outside a grand domed stone seafront hotel in Mumbai, a guest hurries from a taxi, soaked"
+   },
+   {
+    "t": "3-6",
+    "pic": "A turbaned doorman in white and gold uniform raises a black umbrella over the guest with a calm smile"
+   },
+   {
+    "t": "6-10",
+    "pic": "The umbrella keeps growing, now covering the steps, the taxi and a surprised chai seller"
+   },
+   {
+    "t": "10-14",
+    "pic": "Aerial: one enormous black umbrella covers the hotel front and the whole seafront promenade, rain pouring off its edge in curtains"
+   },
+   {
+    "t": "14-18",
+    "pic": "Beneath it hundreds of people, scooters, balloon sellers and dogs stand dry and look up in wonder"
+   },
+   {
+    "t": "18-21",
+    "pic": "The doorman, holding the thin umbrella handle with one gloved hand, bows slightly and opens the hotel door with the other"
+   }
+  ]
+ },
+ {
+  "brand": "boAt",
+  "country": "India",
+  "sector": "Audio",
+  "title": "Skyline equaliser",
+  "seconds": 20,
+  "reference": "7 LVMH windows (cuts on the beat)",
+  "support": "Rockstar Games; New Balance",
+  "cuts": "22 cuts on the beat, 0.8 s",
+  "idea": "One press on the earbuds and Mumbai's towers jump up and down like the bars of an equaliser.",
+  "look": "night, black city, red and white windows only",
+  "product": "Earbuds at 0-2 and 16-20 s",
+  "sound": "Muffled street 0-2; beat drops at 2, about 74 bpm; each tower lands on a kick; all sound cut at 15.6 for 0.4 s; bass drop at 16",
+  "risk": "Towers move as rigid blocks, no cracks, nobody in danger",
+  "frames": [
+   {
+    "t": "0-1",
+    "pic": "Macro: a thumb presses a black boAt earbud with red ring into an ear, city lights blurred behind"
+   },
+   {
+    "t": "1-4",
+    "pic": "Night over black water: ten identical dark glass towers stand in a perfectly even row, all the same low height, like the bars of a switched-off equaliser"
+   },
+   {
+    "t": "4-7",
+    "pic": "Same view: the same ten towers have shot up to wildly different heights exactly like equaliser bars, each filled from the bottom with glowing red windows and white at the tip, perfect reflections in the water"
+   },
+   {
+    "t": "7-9",
+    "pic": "Rooftop at the edge of the city: water tanks and washing lines jump in the air, a family dances, behind them the red tower bars at new heights"
+   },
+   {
+    "t": "9-12",
+    "pic": "Street level: autorickshaws hop in time, headlights flashing"
+   },
+   {
+    "t": "12-14",
+    "pic": "Low angle straight up between two towers rising and falling"
+   },
+   {
+    "t": "14-17",
+    "pic": "Same row of towers: the bars now form one smooth perfect sound wave from low to high to low, glowing red, mirrored in the water"
+   },
+   {
+    "t": "17-20",
+    "pic": "Back on the train doorway: a young person with boAt earbuds nods, eyes closed, normal calm skyline behind"
+   }
+  ]
+ },
+ {
+  "brand": "Swiggy Instamart",
+  "country": "India",
+  "sector": "Quick delivery",
+  "title": "The dosa is still in the air",
+  "seconds": 22,
+  "reference": "12 iPhone spec film (slow object in the air, race around it)",
+  "support": "BYD; Zomato; Red Bull",
+  "cuts": "16 cuts, 0.7-1.8 s; the dosa in 5 of them",
+  "idea": "A cook tosses a dosa, sees there is no coconut for the chutney, and the order arrives before the dosa lands.",
+  "look": "hot kitchen amber against orange rider jacket, night street",
+  "product": "Orange delivery bag and jacket from 5 s",
+  "sound": "Sizzle; toss whoosh at 2 and time slows to a low drone; scooter sound at normal speed; doorbell at 16; silence; dosa lands flat with a slap at 19",
+  "risk": "Real delivery times are not claimed; caption says it is a joke",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "A home cook in a small Indian kitchen tosses a big golden dosa from a pan high into the air"
+   },
+   {
+    "t": "3-6",
+    "pic": "Extreme slow motion: the dosa turns in the air near the ceiling, the cook below notices an empty coconut bowl and grabs a phone"
+   },
+   {
+    "t": "6-10",
+    "pic": "A rider in an orange Swiggy jacket weaves a scooter through a night market, orange bag on the back"
+   },
+   {
+    "t": "10-13",
+    "pic": "Back in the kitchen: the dosa has turned only a little further, a spoon and drops of batter hang in the air, a grandmother watches it over her glasses"
+   },
+   {
+    "t": "13-17",
+    "pic": "The rider runs up apartment stairs three at a time holding a coconut in an orange bag"
+   },
+   {
+    "t": "17-22",
+    "pic": "The cook slides a bowl of fresh white coconut chutney onto the table just as the dosa lands perfectly on the plate"
+   }
+  ]
+ },
+ {
+  "brand": "Mahindra",
+  "country": "India",
+  "sector": "Cars",
+  "title": "Wild Thar",
+  "seconds": 23,
+  "reference": "3 Eurowings (still, long observation) mixed with a wildlife film",
+  "support": "Bugatti; Caterpillar",
+  "cuts": "8 long-lens shots, 2-4 s",
+  "idea": "A wildlife film crew hides in the grass for days to film a shy wild Thar coming to the river to drink.",
+  "look": "dawn mist, long lens, dry grass blurred in front",
+  "product": "Thar seen through grass at 5 s, clear at 14 s",
+  "sound": "Birdsong, whispering breath, camera shutter; low engine like a growl at 5; splash at 11; twig snaps at 17 and everything stops; engine bolts at 18",
+  "risk": "Vehicle behaves like an animal by movement only; no face added",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "A wildlife film crew in camouflage netting lies in tall dry grass at dawn, huge telephoto lens, holding their breath"
+   },
+   {
+    "t": "4-8",
+    "pic": "Very long lens, heavily blurred grass in the foreground covering half the picture: only the grille and round headlamps of a dark red Mahindra Thar peer out of the mist between trees like a shy animal"
+   },
+   {
+    "t": "8-12",
+    "pic": "The dark red Thar stands with its front wheels in a misty river, nose lowered to the water as if drinking, wild deer drinking calmly beside it"
+   },
+   {
+    "t": "12-16",
+    "pic": "A tiny child-size red ride-on version of the same Thar, knee-high, hurries out of the grass after it like a calf and stops close to its big wheel, egrets around"
+   },
+   {
+    "t": "16-19",
+    "pic": "Close: a crew member's boot snaps a twig, the crew freeze"
+   },
+   {
+    "t": "19-23",
+    "pic": "The big Thar and the tiny one race away up a rocky slope side by side, water and dust flying, deer running with them"
+   }
+  ]
+ },
+ {
+  "brand": "Haldiram's",
+  "country": "India",
+  "sector": "Snacks",
+  "title": "The bhujia harvest",
+  "seconds": 20,
+  "reference": "8 Equidim miniatures on fabric",
+  "support": "Sephora; Our Place",
+  "cuts": "6 macro shots, 3 s, last 4 s",
+  "idea": "Tiny farmers harvest fields of golden bhujia as if it were wheat.",
+  "look": "late sun on gold, red scarves as accent",
+  "product": "Bhujia is the landscape; red pack at end",
+  "sound": "Wind through dry stalks that is really crunch; sickle swishes; folk flute at 5; 0.3 s silence at 15.7; one huge crunch at 16",
+  "risk": "Bhujia must look like the real thin sev; people alive, not dolls",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "A field at sunset in which every plant is a tall crisp crinkly strand of deep-fried golden bhujia sev, thick noodle-like oily crunchy strands with spice specks, not wheat, no ears of grain, a tiny farmer in a red turban walks between strands taller than himself"
+   },
+   {
+    "t": "4-7",
+    "pic": "Tiny women in bright saris cut thick crinkly golden sev strands with sickles, crumbs and spice flying in backlight, clearly fried bhujia, not wheat"
+   },
+   {
+    "t": "7-10",
+    "pic": "A tiny bullock cart piled high with tangled golden sev strands rolls between whole roasted peanuts as big as boulders and green curry leaves as big as boats"
+   },
+   {
+    "t": "10-13",
+    "pic": "Tiny farmers toss the bhujia into the wind to winnow it, gold dust in the sun"
+   },
+   {
+    "t": "13-16",
+    "pic": "They pour the harvest from baskets over a white ceramic cliff"
+   },
+   {
+    "t": "16-20",
+    "pic": "Real scale: a hand lifts a pinch of bhujia from a white bowl beside a red Haldiram's pack on a train window table, tiny farmers wiping their brows on the rim"
+   }
+  ]
+ },
+ {
+  "brand": "Jaipur Rugs",
+  "country": "India",
+  "sector": "Craft",
+  "title": "One blue knot",
+  "seconds": 24,
+  "reference": "17 Drawing Prada (one world drawn into another)",
+  "support": "Asics; OpenAI",
+  "cuts": "9 shots, 2-3.5 s",
+  "idea": "Each knot a weaver ties makes something real appear in the desert: one blue knot, one lake.",
+  "look": "dry sand and white cloth, colour arrives knot by knot",
+  "product": "Loom and rug from first to last shot",
+  "sound": "Loom beat, thread pull and comb thump are the music from 0; each knot is followed by a new real sound (water, birds, leaves); pause at 17; full sarangi at 18",
+  "risk": "Weaver's hands and loom must be believable",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Close: weathered hands of a Rajasthani weaver tie one bright blue knot on a loom of bare white threads"
+   },
+   {
+    "t": "4-8",
+    "pic": "Outside the open wall of the hut, in empty cracked desert, a small round blue pond appears"
+   },
+   {
+    "t": "8-11",
+    "pic": "Close: the hands tie green knots, comb beats them down"
+   },
+   {
+    "t": "11-15",
+    "pic": "Beyond the loom green palms and grass rise around the pond, goats arriving"
+   },
+   {
+    "t": "15-19",
+    "pic": "The weaver looks up from the loom, a line of red and pink flowers blooming to the door"
+   },
+   {
+    "t": "19-24",
+    "pic": "Aerial: the oasis in the desert has exactly the pattern and borders of the finished rug, weaver standing at its fringe edge"
+   }
+  ]
+ },
+ {
+  "brand": "PlayStation",
+  "country": "Japan",
+  "sector": "Games",
+  "title": "The building plays",
+  "seconds": 22,
+  "reference": "3 Eurowings (only the lights glow)",
+  "support": "Epic Games (Fortnite); Samsung",
+  "cuts": "6 shots, 3-4.5 s",
+  "idea": "Neighbours who have never met play each other all night, using the windows of two tower blocks as the screen.",
+  "look": "deep blue night, windows as pixels, four coloured shapes",
+  "product": "Controller at 3 s and 19 s",
+  "sound": "Night hum, far train; button clicks from 3, windows clack like lights; synth pulse builds; blackout and silence at 16; whole block cheers through glass at 17",
+  "risk": "Shapes exact: triangle, circle, cross, square",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Night: two plain concrete tower blocks face each other, almost all windows dark, one window lights up"
+   },
+   {
+    "t": "4-7",
+    "pic": "Close: hands on a white PlayStation controller in a dark living room, the opposite tower seen through the window"
+   },
+   {
+    "t": "7-11",
+    "pic": "The windows of the opposite tower light in coloured blocks like a giant simple game, a bright square moving down"
+   },
+   {
+    "t": "11-15",
+    "pic": "Wide: both towers alive with glowing triangle, circle, cross and square shapes made of lit windows"
+   },
+   {
+    "t": "15-18",
+    "pic": "All windows suddenly black, one single window lit with a small silhouette raising both arms"
+   },
+   {
+    "t": "18-22",
+    "pic": "Balconies full of neighbours in pyjamas waving at each other across the gap, controllers in hand, warm light"
+   }
+  ]
+ },
+ {
+  "brand": "Netflix",
+  "country": "United States",
+  "sector": "Entertainment",
+  "title": "They tuck you in",
+  "seconds": 22,
+  "reference": "10 Cartier 2026 (night visitors, quiet mischief)",
+  "support": "Prada; Gucci",
+  "cuts": "12 shots, 1.2-2.8 s",
+  "idea": "When you fall asleep in front of the screen, the characters climb out and put you to bed.",
+  "look": "dark room, red and blue screen light, warm lamp",
+  "product": "Screen glow and red N light on it",
+  "sound": "Dramatic battle sound from TV; snore at 3, battle stops mid-shout; tiptoes, armour squeaks, shushing; blanket rustle at 15; two soft low thuds at 21",
+  "risk": "All characters invented; no real show or actor",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Living room at night: a person asleep on the sofa, mouth a little open, popcorn on the chest, TV light on the face"
+   },
+   {
+    "t": "3-6",
+    "pic": "On the TV a medieval battle has stopped, a knight in dented armour leans to the glass and looks out at the sleeper"
+   },
+   {
+    "t": "6-10",
+    "pic": "The knight climbs out of the TV screen into the living room, an astronaut in a white suit helping them down, a detective in trench coat behind"
+   },
+   {
+    "t": "10-14",
+    "pic": "The three tiptoe over the carpet, the detective with a finger to the lips, the knight holding their own armour quiet"
+   },
+   {
+    "t": "14-18",
+    "pic": "The astronaut lays a knitted blanket over the sleeper, the knight takes the popcorn, eats one"
+   },
+   {
+    "t": "18-22",
+    "pic": "Room calm, sleeper tucked in, on the TV the knight, astronaut and detective sit squeezed on one sofa watching the sleeper, red glow"
+   }
+  ]
+ },
+ {
+  "brand": "Spotify",
+  "country": "Sweden",
+  "sector": "Music",
+  "title": "Every carriage a different song",
+  "seconds": 24,
+  "reference": "5 FreShine slide (one continuous move, something wipes the lens)",
+  "support": "DJI; Rockstar Games",
+  "cuts": "1 sideways take; carriage walls are the joins",
+  "idea": "The camera slides along a night train, and every carriage is living inside its own song.",
+  "look": "black night outside; each carriage one colour; green exit light",
+  "product": "Green light and phone at both ends",
+  "sound": "Each wall is a hard change of music: strings, techno, qawwali-style chorus, punk, lullaby, every 4 s; train rhythm never stops under them; last carriage silent, then one press",
+  "risk": "Original music for each; joins exactly on the walls",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Side view into a dark train carriage: a tired commuter alone with earphones, small green light on a phone screen"
+   },
+   {
+    "t": "3-7",
+    "pic": "Next carriage, seen through the cut-away side: a full ballroom, dancers in evening dress, chandeliers swinging, golden light"
+   },
+   {
+    "t": "7-11",
+    "pic": "Next carriage: a packed techno club, violet strobe light and smoke"
+   },
+   {
+    "t": "11-15",
+    "pic": "Next carriage: a village wedding with drummers, marigold flowers and orange cloth"
+   },
+   {
+    "t": "15-19",
+    "pic": "Next carriage: under water, blue light, a cellist floating and playing among fish"
+   },
+   {
+    "t": "19-24",
+    "pic": "Long wide exterior: the whole night train crosses a bridge, each window row a different glowing colour, reflected in black water, first carriage now green"
+   }
+  ]
+ },
+ {
+  "brand": "WhatsApp",
+  "country": "United States",
+  "sector": "Messaging",
+  "title": "Two birds, two ticks",
+  "seconds": 22,
+  "reference": "14 Cartier 2025 (small animals carry the story)",
+  "support": "UNICEF; Emirates; Olipop",
+  "cuts": "8 shots, 2-4 s",
+  "idea": "A message crosses the sea as two small grey birds, and they turn blue the moment it is read.",
+  "look": "grey sea and sky, then one clear blue",
+  "product": "The two ticks shape made by the birds",
+  "sound": "Voice-note breath at 0, no words understood; wings and sea wind; one note per landing; wind drops at 16; two chirps as they turn blue at 17; laughter",
+  "risk": "Birds land with wings forming tick shapes naturally",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "An elderly fisherman on a grey harbour wall presses a thumb on an old phone and speaks to it, two small grey birds lift off beside him"
+   },
+   {
+    "t": "3-7",
+    "pic": "The two grey birds fly close together low over a stormy grey sea"
+   },
+   {
+    "t": "7-10",
+    "pic": "The two birds rest on the rail of a container ship in rain, leaning against each other"
+   },
+   {
+    "t": "10-14",
+    "pic": "The two birds weave between glass towers of a foreign city at dusk"
+   },
+   {
+    "t": "14-18",
+    "pic": "The two grey birds land side by side on a washing line outside a kitchen window, a nurse in uniform inside picks up a phone and holds it to the ear"
+   },
+   {
+    "t": "18-22",
+    "pic": "The nurse laughs with wet eyes, on the line the two birds have turned bright blue, wings raised so that they form two tick marks"
+   }
+  ]
+ },
+ {
+  "brand": "Singapore Airlines",
+  "country": "Singapore",
+  "sector": "Airline",
+  "title": "Eight window shades",
+  "seconds": 21,
+  "reference": "1 Emirates gift plane (calm cabin glide)",
+  "support": "Samsung; Mango; Stripe",
+  "cuts": "1 slow glide, 8 windows, 2.4 s each",
+  "idea": "Along one aircraft cabin, each window shade that lifts shows a different season of the world.",
+  "look": "warm dim cabin, each window a painting of light",
+  "product": "Cabin, seats and batik uniform in frame all the time",
+  "sound": "Soft cabin hush; each shade slides with the same click; each window adds one instrument; at 17 all play together; seat-belt chime ends it",
+  "risk": "Aircraft always calm and level, no weather danger; batik pattern from a real photo",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Slow glide along a dim quiet aircraft cabin, a row of closed white window shades, a cabin attendant's hand in blue batik sleeve lifts the first"
+   },
+   {
+    "t": "3-6",
+    "pic": "The oval aircraft window filled with cherry blossom hills in pink morning light, light falling on an empty seat"
+   },
+   {
+    "t": "6-9",
+    "pic": "Next oval window: green rice terraces in golden rain light"
+   },
+   {
+    "t": "9-12",
+    "pic": "Next oval window: a red and gold autumn forest below"
+   },
+   {
+    "t": "12-15",
+    "pic": "Next oval window: a snowy mountain range under green northern lights"
+   },
+   {
+    "t": "15-21",
+    "pic": "Wide down the cabin: all the shades are open, a beam of different coloured light from each window crosses the aisle, an attendant in a blue batik sarong kebaya walks through the beams"
+   }
+  ]
+ },
+ {
+  "brand": "Burger King",
+  "country": "United States",
+  "sector": "Fast food",
+  "title": "The dragon's kitchen",
+  "seconds": 23,
+  "reference": "9 Woolmark (genre played straight)",
+  "support": "Laverne; Mahindra; Lyft",
+  "cuts": "17 cuts, 0.9-2.2 s",
+  "idea": "Knights cross the land to the dragon's cave, not to fight it, but to get their burgers flame-grilled.",
+  "look": "dark stone, torch orange, real armour",
+  "product": "Burger from 15 s, paper crowns at end",
+  "sound": "War drums and armour; dragon breath builds 10-14; silence at 14.4; fire roar at 15 becoming a sizzle; a bell rings at 19",
+  "risk": "Dragon photoreal, calm; food appetising",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Exhausted armoured knights with torches climb to a huge dark cave in a storm"
+   },
+   {
+    "t": "4-8",
+    "pic": "Inside the cave an enormous dragon opens one golden eye, a small knight in front of it"
+   },
+   {
+    "t": "8-12",
+    "pic": "Close: the knight raises, not a sword, but a long fork with raw burger patties on a shield"
+   },
+   {
+    "t": "12-16",
+    "pic": "The dragon breathes a careful, narrow flame over patties on a row of shields, knights shielding their eyes"
+   },
+   {
+    "t": "16-19",
+    "pic": "Close: a flame-grilled burger with char marks, lettuce, tomato, sesame bun, handed over in a steel gauntlet, smoke rising"
+   },
+   {
+    "t": "19-23",
+    "pic": "Wide: a long queue of knights and their horses waits politely at the cave, the dragon wears a gold paper crown and holds out the next burger on a claw"
+   }
+  ]
+ },
+ {
+  "brand": "Heinz",
+  "country": "United States",
+  "sector": "Food",
+  "title": "The white suit",
+  "seconds": 22,
+  "reference": "9 Woolmark (genre played straight) with 16 Ralph Lauren (silence, then the hit)",
+  "support": "McDonald's; Meta; Lyft",
+  "cuts": "15 shots, 1.0-2.4 s, one 3 s slow-motion hold",
+  "idea": "In a Western town everybody runs for cover when a stranger in a spotless white suit walks in eating a hot dog with Heinz ketchup.",
+  "look": "sun-bleached dust, brown wood, one white suit and one red",
+  "product": "Glass Heinz bottle at 3 s and 19 s; red ketchup all through",
+  "sound": "Wind, spurs, a creaking sign; shutters slam 6-9; heartbeat; total silence 12-15 while the drop falls; soft plop at 15; harmonica and one relieved cheer from everyone",
+  "risk": "Real actor feel, no real star; drop slow and thick; bottle label correct",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Wide: a dusty wooden Western main street at noon, a lone stranger in a spotless white three-piece suit and white hat stands at the far end holding a hot dog with a thick line of ketchup"
+   },
+   {
+    "t": "3-7",
+    "pic": "Low angle: white boots walk through dust, on the saloon table in the foreground stands a glass Heinz Tomato Ketchup bottle, townspeople staring at the hot dog"
+   },
+   {
+    "t": "7-10",
+    "pic": "Townspeople run indoors, shutters close, a barber pulls his customer inside, a horse looks away"
+   },
+   {
+    "t": "10-13",
+    "pic": "Extreme close-up: one thick red drop of ketchup hangs from the end of the hot dog above the white lapel, the stranger's narrowed eyes behind it"
+   },
+   {
+    "t": "13-17",
+    "pic": "Slow motion: the stranger leans back like dodging a bullet, the red drop falls past the white suit by a centimetre, dust hanging in the sun"
+   },
+   {
+    "t": "17-22",
+    "pic": "The drop has landed on a french fry held out by a small child on the porch, suit still perfectly white, the whole town cheers from windows, Heinz bottle beside the child"
+   }
+  ]
+ },
+ {
+  "brand": "Oreo",
+  "country": "United States",
+  "sector": "Snacks",
+  "title": "The high dive",
+  "seconds": 20,
+  "reference": "8 Equidim miniatures (tiny action on the product)",
+  "support": "Nike; New Balance",
+  "cuts": "9 shots, 1.2-3.5 s",
+  "idea": "In a packed stadium of tiny people, an Oreo makes the perfect dive into a glass of milk.",
+  "look": "competition-pool blue, white milk, black biscuit",
+  "product": "Oreo and milk from 3 s",
+  "sound": "Echoing pool hall, whistle; crowd hush at 9; near silence as it falls 11-13; a tiny splash at 13; roar; spoon chime",
+  "risk": "Embossed biscuit correct; crowd alive",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Wide: a small Olympic-style diving arena on a kitchen table, stands full of tiny living spectators around a tall glass of milk"
+   },
+   {
+    "t": "3-6",
+    "pic": "Low angle up a ten-metre diving tower: a single Oreo biscuit stands on its edge at the end of the board"
+   },
+   {
+    "t": "6-9",
+    "pic": "Tiny judges in blazers lean forward, a tiny coach bites a towel"
+   },
+   {
+    "t": "9-12",
+    "pic": "Slow motion: the Oreo spins edge-on through the air above the glass, crowd blurred"
+   },
+   {
+    "t": "12-15",
+    "pic": "Macro from the side of the glass: the Oreo enters the milk upright with almost no splash, a crown of white drops"
+   },
+   {
+    "t": "15-20",
+    "pic": "Under the milk line the Oreo floats up, tiny crowd standing and cheering, a normal-sized child's hand reaches in for it"
+   }
+  ]
+ },
+ {
+  "brand": "KitKat",
+  "country": "Switzerland",
+  "sector": "Snacks",
+  "title": "The statues take a break",
+  "seconds": 22,
+  "reference": "10 Cartier 2026 (quiet mischief across a city)",
+  "support": "Hermès; Byredo",
+  "cuts": "12 shots, 1.2-2.5 s",
+  "idea": "Someone snaps a KitKat on a park bench, and every statue in the city sits down for a break.",
+  "look": "soft European morning, bronze and stone, one red wrapper",
+  "product": "Snap at 1 s, red wrapper at 0, 12 and 20 s",
+  "sound": "City birds; SNAP at 1 is the only hit; stone creaks, bronze sighs, relaxed bass line from 5; clock strikes at 17; scrape as all climb back; silence",
+  "risk": "Statues stay bronze and stone; general statues, no real person",
+  "frames": [
+   {
+    "t": "0-2",
+    "pic": "Macro: two hands snap a KitKat finger in two over its red wrapper, crumbs flying, park bench behind"
+   },
+   {
+    "t": "2-6",
+    "pic": "A bronze general on a plinth lowers his arm, sighs and sits down on the edge of the plinth, legs dangling"
+   },
+   {
+    "t": "6-10",
+    "pic": "Four stone caryatid women holding up a balcony step out, stretch their necks and backs"
+   },
+   {
+    "t": "10-13",
+    "pic": "A marble discus thrower lies on the grass with the discus as a pillow, joggers pass without noticing"
+   },
+   {
+    "t": "13-17",
+    "pic": "A bronze horse without its rider drinks from the fountain, the bronze general shares the bench with the person, who offers a KitKat finger"
+   },
+   {
+    "t": "17-22",
+    "pic": "The person stands up and leaves, all statues are back in place, but the general now has a red KitKat wrapper in his bronze hand"
+   }
+  ]
+ },
+ {
+  "brand": "Dyson",
+  "country": "United Kingdom",
+  "sector": "Appliances",
+  "title": "Walking the tornado",
+  "seconds": 22,
+  "reference": "4 Cartier cutdown (one joke) with 13 Prada (dry street walk)",
+  "support": "Oatly; Hyundai",
+  "cuts": "8 shots, 2-3.5 s",
+  "idea": "A person walks a small, badly behaved tornado on a lead through London, then takes it home to dry their hair.",
+  "look": "grey London morning, dry comedy, magenta accent on the machine",
+  "product": "Hairdryer at 15-20 s",
+  "sound": "Lead jingles, gusts, hats fly; no music till 8, then light bassoon; click at 15 and the wind becomes smooth air; sigh",
+  "risk": "Tornado stays dog-sized and playful; no damage",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "A calm person in a long coat walks down a London terrace street holding a dog lead, on the end is a knee-high spinning tornado"
+   },
+   {
+    "t": "3-6",
+    "pic": "The little tornado pulls toward a pile of autumn leaves and sucks them up happily, the person is dragged"
+   },
+   {
+    "t": "6-9",
+    "pic": "Sudden rain, the person's hair is soaking wet, the little tornado shakes itself like a wet dog and sprays a neighbour with an umbrella"
+   },
+   {
+    "t": "9-13",
+    "pic": "At the front door the person holds the red lead and points inside, the small tornado waits on the doormat like a dog"
+   },
+   {
+    "t": "13-17",
+    "pic": "Bathroom, person in a white bathrobe with wet hair: the small tornado stretches thin and pours itself into the round hollow ring of a grey and magenta Dyson Supersonic hairdryer held out like an open kennel"
+   },
+   {
+    "t": "17-22",
+    "pic": "Mirror: person in the bathrobe dries smooth shiny hair in one even stream of air, the empty red lead hangs on the door hook"
+   }
+  ]
+ },
+ {
+  "brand": "Samsung",
+  "country": "South Korea",
+  "sector": "Technology",
+  "title": "Fold it and go",
+  "seconds": 22,
+  "reference": "11 Mercedes x Coca-Cola (clean actions, one gesture each)",
+  "support": "COS; Mango; Hyundai",
+  "cuts": "11 shots, 1.2-2.8 s",
+  "idea": "On moving day one person folds the piano, the sofa and the bed in half and puts them in a pocket.",
+  "look": "bright empty flat, clean daylight, soft pastel",
+  "product": "Foldable phone from 15 s",
+  "sound": "Each fold has the sound of the real thing in small (piano chord, springs, door) plus the same clean click; no music until 10; last click at 17 is the phone",
+  "risk": "Objects fold cleanly like card, stay solid",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "A young person in a sunny flat full of furniture and one empty backpack, a moving van waits below"
+   },
+   {
+    "t": "3-6",
+    "pic": "They take a black upright piano by its side and fold it in half like a book, keys closing on themselves"
+   },
+   {
+    "t": "6-9",
+    "pic": "They fold a green sofa into a neat square, then again, now the size of a cushion"
+   },
+   {
+    "t": "9-12",
+    "pic": "They fold the floor lamp, the bicycle and the bed, small neat squares stacked in one hand"
+   },
+   {
+    "t": "12-16",
+    "pic": "Close: tiny folded squares of furniture slide into a jeans pocket"
+   },
+   {
+    "t": "16-22",
+    "pic": "In the empty sunlit room they open a slim Samsung Galaxy Z Fold phone, light from the wide screen on the face, bare walls behind"
+   }
+  ]
+ },
+ {
+  "brand": "Canon",
+  "country": "Japan",
+  "sector": "Cameras",
+  "title": "The patient one",
+  "seconds": 23,
+  "reference": "13 Prada Galleria (one locked frame)",
+  "support": "Samsung; UNICEF; Bugatti",
+  "cuts": "1 locked frame, 6 seasons dissolving, then 2 shots",
+  "idea": "A wildlife photographer waits so long and so still that birds nest on them, all for one click.",
+  "look": "one pond, four seasons",
+  "product": "White telephoto lens in every frame",
+  "sound": "Season sounds flow into each other: frogs, rain, dry leaves, wind; no music; total silence at 18.6; one shutter click at 19; a splash",
+  "risk": "Same person, same position; body never looks ill or dead",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Locked wide: a photographer in green sits on a stool by a misty spring pond, eye to a camera with a big white Canon lens"
+   },
+   {
+    "t": "3-7",
+    "pic": "Same exact frame, summer: tall reeds have grown round them, a dragonfly on the lens, a frog on the knee"
+   },
+   {
+    "t": "7-11",
+    "pic": "Same exact frame, autumn: red leaves cover hat and shoulders, a squirrel hides a nut in the pocket"
+   },
+   {
+    "t": "11-15",
+    "pic": "Same exact frame, winter: thick snow on hat and lens, a robin on the hat, breath visible"
+   },
+   {
+    "t": "15-19",
+    "pic": "Same exact frame, spring again: a bird's nest with chicks on the hat, one finger moves to the shutter, a brilliant blue kingfisher on a branch"
+   },
+   {
+    "t": "19-23",
+    "pic": "Extreme sharp close-up photograph of the kingfisher diving, a crown of water drops, the photographer smiling reflected in one drop"
+   }
+  ]
+ },
+ {
+  "brand": "Nivea",
+  "country": "Germany",
+  "sector": "Skin care",
+  "title": "The cracked desert",
+  "seconds": 20,
+  "reference": "20 Laverne perfume (one long move, then the product)",
+  "support": "Asics; Emirates",
+  "cuts": "1 pull-back with one hidden join in white cloud",
+  "idea": "A desert of cracked earth turns out to be the back of a hand in winter, and the snow that heals it is cream.",
+  "look": "brown and dry, then white and blue",
+  "product": "Blue tin at 14-20 s",
+  "sound": "Dry wind, creaking earth; first soft thud of a flake at 6; warm low choir; everything hushes at 13; tin lid click at 14; slow breath",
+  "risk": "No medical claim; skin natural, all ages",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Low flight over an endless desert of cracked dry earth, a tiny traveller with a scarf walks across it"
+   },
+   {
+    "t": "4-8",
+    "pic": "Big soft white flakes start to fall and melt into the cracks, the traveller looks up"
+   },
+   {
+    "t": "8-12",
+    "pic": "High view: thick soft white cream-like snow spreads over the cracked brown plain, the cracks closing, the tiny traveller at the edge"
+   },
+   {
+    "t": "12-15",
+    "pic": "Macro reveal: the same tiny traveller stands on the knuckles of a giant older hand, its dry skin lines are the desert cracks, a wave of white cream flows over the back of the hand toward them"
+   },
+   {
+    "t": "15-20",
+    "pic": "Two hands hold a round blue Nivea tin at a frosty window, a thumb on the open white cream, snow outside"
+   }
+  ]
+ },
+ {
+  "brand": "Pampers",
+  "country": "United States",
+  "sector": "Baby care",
+  "title": "Soft landing",
+  "seconds": 24,
+  "reference": "12 iPhone spec film (thriller tension, comic calm)",
+  "support": "Meta; Epic Games (Fortnite); Red Bull",
+  "cuts": "16 cuts, 1.0-2.2 s",
+  "idea": "Putting a sleeping baby into the cot is run like a Moon landing, with the whole family as mission control.",
+  "look": "dark flat lit by baby monitors, blue and green screens, warm night light",
+  "product": "Pampers pack on the shelf; nappy change kit in mission bay",
+  "sound": "Whispered count, no clear words; radio beeps; heartbeat; floorboard creak at 12; total silence 16-17; soft touch at 17; silent cheering",
+  "risk": "Baby always safe, clothed in a sleepsuit, empty cot, natural face",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Dark living room turned into mission control: grandparents in headsets behind laptops and baby monitors, faces lit blue and green"
+   },
+   {
+    "t": "3-7",
+    "pic": "A tired parent in pyjamas walks down a dark hall in slow motion like an astronaut, a sleeping baby in a white sleepsuit on the shoulder"
+   },
+   {
+    "t": "7-11",
+    "pic": "A grandfather in a headset holds up a flat hand: stop, a toy lies on the floor under the parent's raised slipper"
+   },
+   {
+    "t": "11-15",
+    "pic": "Overhead: the parent lowers the sleeping baby toward the white cot, like a lander over the Moon"
+   },
+   {
+    "t": "15-19",
+    "pic": "Macro: the baby's back touches the smooth white sheet, tiny hand opens, stays asleep"
+   },
+   {
+    "t": "19-24",
+    "pic": "The whole family in the living room celebrates in complete silence, papers in the air, hugging, a Pampers pack on the desk"
+   }
+  ]
+ },
+ {
+  "brand": "DHL",
+  "country": "Germany",
+  "sector": "Logistics",
+  "title": "The box never stops",
+  "seconds": 20,
+  "reference": "21 Bleu de Chanel (about 1 s a shot, cut on movement)",
+  "support": "Le Labo; On; Ducati",
+  "cuts": "18 cuts, 0.8-1.4 s, every cut on the hand-over",
+  "idea": "One yellow box is passed from hand to hand round the world without ever slowing down.",
+  "look": "each place one strong light, one constant yellow",
+  "product": "Box in the centre of every frame, red letters",
+  "sound": "Each catch is a drum hit from a different country; tempo grows; one beat of nothing at 16; door bell; box set down softly",
+  "risk": "Box same size, same centre, moving left to right in all shots",
+  "frames": [
+   {
+    "t": "0-2",
+    "pic": "A tailor in a small workshop hands a bright yellow DHL box to the right, box in the centre of the picture"
+   },
+   {
+    "t": "2-4",
+    "pic": "A rider on horseback on a snowy Mongolian plain takes the yellow box, same position in the picture"
+   },
+   {
+    "t": "4-6",
+    "pic": "A boat driver in a floating market passes the yellow box to the right"
+   },
+   {
+    "t": "6-9",
+    "pic": "A dancer in a carnival costume spins and passes the yellow box on"
+   },
+   {
+    "t": "9-11",
+    "pic": "A deep-sea ship's crew member in orange passes the yellow box in heavy spray"
+   },
+   {
+    "t": "11-13",
+    "pic": "Two cyclists in a desert exchange the yellow box at speed"
+   },
+   {
+    "t": "13-16",
+    "pic": "A courier in red and yellow uniform jumps the last steps of a stairway with the yellow box"
+   },
+   {
+    "t": "16-20",
+    "pic": "A grandmother at a small mountain house door receives the yellow box in both hands, complete calm, evening light"
+   }
+  ]
+ },
+ {
+  "brand": "Mastercard",
+  "country": "United States",
+  "sector": "Payments",
+  "title": "Two umbrellas",
+  "seconds": 20,
+  "reference": "13 Prada Galleria (long, still, graphic)",
+  "support": "Anthropic; Audi",
+  "cuts": "6 top views, 3-4 s",
+  "idea": "From above, a red umbrella and a yellow umbrella keep missing each other in a grey crowd until they overlap.",
+  "look": "wet grey street from above, hundreds of black umbrellas, two colours",
+  "product": "The two overlapping circles at the end",
+  "sound": "Rain on umbrellas; two instruments, one for each colour, never together; rain stops at 15.6; both play one chord at 16; small tap beep at 19",
+  "risk": "Only one red and one yellow; circles overlap exactly at the end",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Straight top view of a wet grey crossing full of black umbrellas, one round red umbrella at the left edge"
+   },
+   {
+    "t": "3-6",
+    "pic": "Straight top view of a station square, black umbrellas, one round yellow umbrella at the right edge"
+   },
+   {
+    "t": "6-10",
+    "pic": "Top view: red and yellow umbrellas pass on either side of a tram without seeing each other"
+   },
+   {
+    "t": "10-13",
+    "pic": "Top view of a stair: the red goes up, the yellow goes down, one black umbrella between them"
+   },
+   {
+    "t": "13-16",
+    "pic": "Top view: black umbrellas thin out, the red and yellow umbrella face each other across an empty shining square"
+   },
+   {
+    "t": "16-20",
+    "pic": "Top view: the red and the yellow umbrella side by side, edges overlapping into two crossing circles with orange in the middle, two pairs of shoes below"
+   }
+  ]
+ },
+ {
+  "brand": "Michelin",
+  "country": "France",
+  "sector": "Tyres and food",
+  "title": "The road on the plate",
+  "seconds": 21,
+  "reference": "8 Equidim miniatures (product as landscape)",
+  "support": "Volvo Trucks; Our Place",
+  "cuts": "8 shots, 1.8-3.5 s",
+  "idea": "A chef plates a dish like a mountain road, and a tiny car races through the sauce without slipping.",
+  "look": "dark restaurant, one spotlight, glossy sauce",
+  "product": "Tyres in macro at 7 and 13 s",
+  "sound": "Kitchen whispers; plate set down; tiny engine at 4; tyre squeal that is really a fork on china at 11; pause at 16; bell on the pass at 17",
+  "risk": "Car tiny but real; sauce looks edible",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Overhead: a chef's hand with a spoon pulls one shining dark sauce line in bends across a wide white plate"
+   },
+   {
+    "t": "3-6",
+    "pic": "A tiny real 1960s blue rally car, five centimetres long, dirty, with a tiny living driver at the wheel, no logos, climbs over the plate rim with headlights on"
+   },
+   {
+    "t": "6-9",
+    "pic": "Macro at road level: the tiny car's black rubber Michelin tyres with real tread grip in the wet glossy sauce bend like a mountain road, drops flying, driver visible"
+   },
+   {
+    "t": "9-13",
+    "pic": "The tiny car climbs a winding track on a mountain of potato puree through a forest of herbs, salt falling like snow, headlights in the dust"
+   },
+   {
+    "t": "13-17",
+    "pic": "The tiny car brakes exactly at the edge of the plate, one wheel over the rim, the giant chef's face above with raised eyebrow"
+   },
+   {
+    "t": "17-21",
+    "pic": "The plate goes over the dining table in white gloves, guests lean in, faint tyre tracks in the sauce"
+   }
+  ]
+ },
+ {
+  "brand": "Faber-Castell",
+  "country": "Germany",
+  "sector": "Stationery",
+  "title": "The drawn dog",
+  "seconds": 23,
+  "reference": "15 Drawing Prada (hand-drawn creature in a real street)",
+  "support": "Prada; Asics; Lacoste",
+  "cuts": "9 shots, 2-3.5 s",
+  "idea": "A dog drawn on a wall in red pencil follows a girl home through the city, because she is holding its stick: the pencil.",
+  "look": "soft real street, pale walls, one red line drawing",
+  "product": "Red pencil in the girl's hand in every shot",
+  "sound": "Pencil scratch is the dog's voice, steps and bark; light piano from 5; wall ends at 13 and the scratch stops; new line drawn at 17; happy scratches",
+  "risk": "Dog stays a flat pencil line on surfaces",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "A girl in a yellow raincoat finishes a simple red pencil line drawing of a dog on a big sheet of paper taped to a long pale wall"
+   },
+   {
+    "t": "3-7",
+    "pic": "The drawn red dog runs flat along the wall beside the girl, tail wagging, looking at the red pencil in her hand"
+   },
+   {
+    "t": "7-10",
+    "pic": "The drawn dog jumps from wall to a parked white van to a poster, always flat, passers-by smile"
+   },
+   {
+    "t": "10-14",
+    "pic": "The wall ends at a wide empty road, the drawn dog sits at the last corner of the wall, looking sad, the girl on the other side"
+   },
+   {
+    "t": "14-18",
+    "pic": "The girl kneels and draws one red line on paper laid across the crossing, the dog runs along it"
+   },
+   {
+    "t": "18-23",
+    "pic": "Bedroom at night: the drawn dog sleeps in a drawn basket on the paper above her bed, a tin of Faber-Castell pencils below, red pencil much shorter"
+   }
+  ]
+ },
+ {
+  "brand": "Barilla",
+  "country": "Italy",
+  "sector": "Food",
+  "title": "The pasta orchestra",
+  "seconds": 22,
+  "reference": "16 Ralph Lauren (dark stage, warm gold, one big hit)",
+  "support": "Google; Sephora; Aesop",
+  "cuts": "12 shots, 1.2-2.6 s",
+  "idea": "A full orchestra tunes up and plays, and every instrument is made of pasta.",
+  "look": "dark theatre, warm gold, deep blue curtain",
+  "product": "Pasta shapes in macro; blue box at the end",
+  "sound": "Only dry pasta sounds: snaps, taps, spaghetti plucked like strings 0-9; real strings join at 9; full stop at 16; one snap of spaghetti at 17; water boils",
+  "risk": "Instruments readable; fingers",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Dark opera stage: conductor in black tails raises one long uncooked spaghetti as a baton, behind him violins made of folded golden lasagne sheets with spaghetti strings"
+   },
+   {
+    "t": "3-6",
+    "pic": "Macro: a harpist's fingers pluck a harp strung with golden spaghetti"
+   },
+   {
+    "t": "6-9",
+    "pic": "Close: brass players blow horns that are clearly giant ridged rigatoni tubes and large conchiglie shells of matt dry golden pasta, spotlight shining through"
+   },
+   {
+    "t": "9-13",
+    "pic": "Wide: a full orchestra in evening dress and every instrument is made of dry golden pasta: lasagne violins, farfalle on the music stands, fusilli bassoons, rigatoni organ pipes rising behind, warm dusty light"
+   },
+   {
+    "t": "13-17",
+    "pic": "Drummer strikes a drum of a giant lasagne sheet, flour bursts up in backlight"
+   },
+   {
+    "t": "17-22",
+    "pic": "A home kitchen: a cook holds the same spaghetti as a baton over a boiling pot, a blue Barilla box on the counter, family waiting at the table"
+   }
+  ]
+ },
+ {
+  "brand": "Samsonite",
+  "country": "United States",
+  "sector": "Travel",
+  "title": "The carousel derby",
+  "seconds": 22,
+  "reference": "12 iPhone spec film (race, comedy)",
+  "support": "Nike; Jordan Brand; Ducati",
+  "cuts": "19 cuts, 0.7-1.6 s",
+  "idea": "Suitcases race round the airport carousel like horses at a derby, and the whole arrivals hall bets with its eyes.",
+  "look": "airport white with racing-green and gold light",
+  "product": "Samsonite case is number one, from start gate to owner",
+  "sound": "Bored airport hum; bell at 3 and gate bang; hooves made from wheel sounds; crowd rises; photo-finish silence at 16; handle click at 18",
+  "risk": "No faces on cases; clear hero case in one colour",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Tired passengers wait at an airport baggage carousel, the rubber flaps still closed like a starting gate"
+   },
+   {
+    "t": "3-6",
+    "pic": "Low front view at belt level: rubber flaps burst open and six suitcases charge at the camera side by side with motion blur, a dark blue Samsonite in front"
+   },
+   {
+    "t": "6-9",
+    "pic": "Fast side tracking shot at belt level: suitcases lean into the bend like race horses, luggage tags streaming like manes, background streaked with speed"
+   },
+   {
+    "t": "9-13",
+    "pic": "Passengers in wide hats with binoculars and rolled-up boarding passes jump and shout"
+   },
+   {
+    "t": "13-17",
+    "pic": "Extreme slow motion side view: the blue Samsonite and an old brown leather case nose to nose at a white finish line on the belt, dust flying"
+   },
+   {
+    "t": "17-22",
+    "pic": "The owner lifts the winning blue Samsonite, a wreath of flowers round its handle, crowd applauding, a cleaner sweeps confetti"
+   }
+  ]
+ },
+ {
+  "brand": "Ray-Ban",
+  "country": "Italy",
+  "sector": "Eyewear",
+  "title": "Lower the sun",
+  "seconds": 20,
+  "reference": "18 Cartier teaser (small move, held look)",
+  "support": "Gentle Monster; Google",
+  "cuts": "7 shots, 2-3.5 s",
+  "idea": "Each time someone slides their sunglasses down, the sun goes down with them.",
+  "look": "hard noon to pink dusk to night, all in one street",
+  "product": "Glasses in every shot",
+  "sound": "Cicadas at noon; a tiny squeak as the glasses slide = the light bends; crickets; slide up, cicadas again; three quick slides 12-15; silence; click of folding at 17",
+  "risk": "Light on the face must change with the sky",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "Noon on a dusty American desert motel forecourt, a cool person in black Ray-Ban Wayfarer sunglasses leans on a wall, hard short shadows"
+   },
+   {
+    "t": "3-6",
+    "pic": "Close: one finger slides the sunglasses a little down the nose, the light on the face turns orange"
+   },
+   {
+    "t": "6-9",
+    "pic": "Same place at sunset: huge sun on the horizon, long shadows, a motel guest with sun cream looks up confused"
+   },
+   {
+    "t": "9-12",
+    "pic": "The person pushes the glasses up: bright noon again, a neon sign flickers on and off"
+   },
+   {
+    "t": "12-16",
+    "pic": "Close: glasses low on the nose, eyes looking over them, stars reflected in the black lenses"
+   },
+   {
+    "t": "16-20",
+    "pic": "Night: the person folds the glasses, the whole sky full of stars, the motel guests asleep on their sunbeds, neon light on"
+   }
+  ]
+ },
+ {
+  "brand": "Bateel",
+  "country": "Saudi Arabia",
+  "sector": "Gourmet dates",
+  "title": "The perfect heist",
+  "seconds": 22,
+  "reference": "9 Woolmark (genre) with 19 Hublot (black, one gleam)",
+  "support": "Laverne; Selfridges; Virgin Atlantic",
+  "cuts": "15 shots, 1.0-2.2 s",
+  "idea": "Master thieves break into a vault, walk past the diamonds and steal one box of dates.",
+  "look": "black, laser red, then warm gold",
+  "product": "Date and box from 11 s",
+  "sound": "Clicks, breath, rope; low pulse from 3; alarm lamp hum; silence at 14 as the box opens; a soft bite at 16; oud phrase; footsteps leave calmly",
+  "risk": "Dates glossy and natural; box style from a real photo",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "A figure in black lowers on a wire into a white marble vault crossed by thin red laser beams"
+   },
+   {
+    "t": "3-6",
+    "pic": "Close: a gloved ear and fingers at a big steel vault dial"
+   },
+   {
+    "t": "6-9",
+    "pic": "The round vault door opens, shelves of diamonds and gold bars glitter"
+   },
+   {
+    "t": "9-13",
+    "pic": "The two thieves walk straight past the diamonds without looking, toward one lit pedestal"
+   },
+   {
+    "t": "13-17",
+    "pic": "Close: a gloved hand opens an elegant dark brown Bateel box, rows of glossy stuffed dates lit like jewels"
+   },
+   {
+    "t": "17-22",
+    "pic": "The thieves sit on a pile of gold bars, masks up, calmly sharing the dates with small coffee cups, a guard joins them and takes one"
+   }
+  ]
+ },
+ {
+  "brand": "Jumeirah",
+  "country": "United Arab Emirates",
+  "sector": "Hotels",
+  "title": "The hotel sets sail",
+  "seconds": 22,
+  "reference": "1 Emirates gift plane (impossible thing filmed by a bystander)",
+  "support": "BYD; Volvo Trucks",
+  "cuts": "6 shots, 3-4.5 s, late shaky reaction",
+  "idea": "One night the sail-shaped hotel on the Dubai shore lifts anchor and glides out to sea.",
+  "look": "blue dusk, gold windows, calm water",
+  "product": "The Burj Al Arab from first to last shot",
+  "sound": "Beach evening, waves; deep ship's horn at 4; ropes, chain; people murmur; hush at 13; wind fills cloth with a boom at 14; horn far away",
+  "risk": "Building stays whole and level; guests calm; a real photo as reference",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Dusk on a quiet Dubai beach, the white sail-shaped Burj Al Arab hotel on its small island, a couple walking a dog in front"
+   },
+   {
+    "t": "4-7",
+    "pic": "On the hotel's terrace, staff in white uniform pull in a thick rope and a brass anchor, calm and proud"
+   },
+   {
+    "t": "7-11",
+    "pic": "From the beach, phone-like framing: the whole tower is moving slowly to the left, leaving a white wake, people stand up"
+   },
+   {
+    "t": "11-14",
+    "pic": "High balcony: guests in evening dress at a railing with tea, the shore lights sliding away behind them"
+   },
+   {
+    "t": "14-18",
+    "pic": "Aerial: the tall white sail building glides on dark blue sea with a long wake, small wooden dhows with lamps escort it"
+   },
+   {
+    "t": "18-22",
+    "pic": "Far long-lens view past a child's shoulder on the beach: the lit sail tiny on the horizon beside the first moonlight"
+   }
+  ]
+ },
+ {
+  "brand": "Havaianas",
+  "country": "Brazil",
+  "sector": "Footwear",
+  "title": "Every step is a beach",
+  "seconds": 20,
+  "reference": "4 Cartier cutdown and 12 iPhone spec (one relaxed hero)",
+  "support": "Levi's; Perrier",
+  "cuts": "11 shots, 1.2-2.5 s",
+  "idea": "Someone in flip-flops walks through a frozen city, and every step turns the snow into beach.",
+  "look": "blue-grey winter against patches of yellow sun",
+  "product": "Flip-flops in close-up every second shot",
+  "sound": "Winter wind; each flap of the sandal brings one second of beach, waves and samba guitar, then wind again; steps speed up; all beach from 15",
+  "risk": "Feet and toes natural; footprints clear",
+  "frames": [
+   {
+    "t": "0-2",
+    "pic": "Macro: a bare foot in a yellow Havaianas flip-flop comes down on a snowy city pavement, a splash of golden sand and sunlight spreads from it"
+   },
+   {
+    "t": "2-5",
+    "pic": "Grey winter street: a person in shorts and open shirt walks calmly among freezing commuters in dark coats"
+   },
+   {
+    "t": "5-8",
+    "pic": "Behind them a trail of beach footprints: patches of sand, a crab, small shells in the snow"
+   },
+   {
+    "t": "8-12",
+    "pic": "On a crowded grey metro train, sand round their feet, one commuter takes off a glove in the warm light"
+   },
+   {
+    "t": "12-15",
+    "pic": "Commuters step onto the sand patches one after another, coats opening, a small palm growing between two parked cars"
+   },
+   {
+    "t": "15-20",
+    "pic": "Wide: the whole frozen square is a sunny beach in the shape of a path of footprints, office workers play footvolley with briefcases as goal"
+   }
+  ]
+ },
+ {
+  "brand": "DJI",
+  "country": "China",
+  "sector": "Drones",
+  "title": "The lost balloon",
+  "seconds": 24,
+  "reference": "2 TruHauz (one flight, point of view)",
+  "support": "Our Place; Oatly; Red Bull",
+  "cuts": "1 continuous drone flight",
+  "idea": "A child lets go of a red balloon, and a small drone flies across the city to bring it home.",
+  "look": "golden evening city, one red dot",
+  "product": "Drone seen at 4 s and 20 s",
+  "sound": "Child's gasp; soft propellers as a voice; wind rises with height; balloon squeak; clouds quiet at 13; string caught with a pluck at 16; laughter",
+  "risk": "Balloon same shape; drone model from a real photo; no danger near people",
+  "frames": [
+   {
+    "t": "0-3",
+    "pic": "A child on a rooftop reaches up as a red balloon floats out of the hand, warm evening light"
+   },
+   {
+    "t": "3-7",
+    "pic": "A small grey DJI drone lifts off a table beside the child and follows the red balloon over the rooftops"
+   },
+   {
+    "t": "7-11",
+    "pic": "Point of view of the drone: the red balloon ahead between tall glass towers, sun flashing"
+   },
+   {
+    "t": "11-15",
+    "pic": "The red balloon and the small drone alone above soft clouds, very quiet, sun low"
+   },
+   {
+    "t": "15-19",
+    "pic": "The balloon's white string is hooked round the drone's arm, both sink back toward the city lights"
+   },
+   {
+    "t": "19-24",
+    "pic": "Rooftop at blue hour: the drone hovers low, the child takes the string, other lit rooftops all around"
+   }
+  ]
+ },
+ {
+  "brand": "Twinings",
+  "country": "United Kingdom",
+  "sector": "Tea",
+  "title": "Where the fog comes from",
+  "seconds": 21,
+  "reference": "20 Laverne perfume (one slow move) with 16 (hush)",
+  "support": "Jo Malone; Bugatti; Hyundai",
+  "cuts": "5 shots, 3.5-5 s",
+  "idea": "The whole London fog rises from one cup of tea on one windowsill.",
+  "look": "soft grey fog, amber tea, red bus",
+  "product": "Cup and tea box at start and end",
+  "sound": "Kettle whistle becomes a ship's horn; fog mutes the city: bells and buses far off; hush at 14; one sip at 15.4; a sigh, birds, city wakes",
+  "risk": "Skyline believable; steam moves like steam",
+  "frames": [
+   {
+    "t": "0-4",
+    "pic": "Dawn: a white cup of amber tea steams on an old attic windowsill above London roofs, a Twinings box beside it"
+   },
+   {
+    "t": "4-8",
+    "pic": "The steam flows over the sill and down the roof tiles like a slow waterfall"
+   },
+   {
+    "t": "8-12",
+    "pic": "Aerial: thick white fog fills the streets of London, only church spires and a clock tower rise out of it"
+   },
+   {
+    "t": "12-16",
+    "pic": "Street in fog: a red double-decker bus glows, commuters stop, close their eyes and breathe in, shoulders dropping"
+   },
+   {
+    "t": "16-21",
+    "pic": "At the window an old person lifts the cup, sips, and behind them the fog over the whole city is drawn back into the cup, sunrise over clear London"
+   }
+  ]
+ }
+]
