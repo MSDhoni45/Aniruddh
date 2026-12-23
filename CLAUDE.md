@@ -66,7 +66,7 @@ After any change, commit `daily/DATE/`, the `research/*.jsonl` databases and `lo
   need evidence. Scheduled runs keep the main session thin and hand research to one fresh subagent (RUNBOOK "Cost control").
 
 ## Ad creative library (separate from the daily script work)
-`ad-creative-library/` is the saved reference for brand ad films and reels: 22 analysed reels, 360 brands, 315 brand films read frame by frame, a playbook and `ideas.md`. For any
+`ad-creative-library/` is the saved reference for brand ad films and reels: 22 analysed reels, 360 brands, 315 brand films read frame by frame, measured voice, sound, camera and colour (`sound-and-voice.md`), a sorted index (`brand-films-index.md`), a Higgsfield guide (`higgsfield.md`), a playbook and `ideas.md`. For any
 request about ads, brand films, reel concepts, storyboards or video prompts, read `ad-creative-library/README.md` and `playbook.md`
 first and look the brand up in `brands.jsonl` and `brand-films.jsonl`. Make or post nothing before the creator approves the idea. The daily-script rules above do not apply to ad work, except never inventing facts.
 No reel video files are stored in the repository.

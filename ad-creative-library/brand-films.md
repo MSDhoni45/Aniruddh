@@ -2,6 +2,7 @@
 
 315 films, one per brand, from each brand's own Instagram page. Built from `brand-films.jsonl` by `build_films.py`; edit the .jsonl.
 Quality is an editorial 1-5 score as an advert reference. Times are in seconds. Product share is an estimate by eye.
+Lines marked software come from speech and sound recognition and were not checked by ear; opening words can contain recognition errors.
 
 ## Study these first (5 out of 5)
 
@@ -121,6 +122,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Plane is a small shape on the horizon while the text stays; people in the foreground look on. It just stops.
 - **Steal:** Put the setup line on screen from frame one and hold the payoff word back until the exact moment the subject enters the frame, over one real unedited take.
 - **Weak:** Footage is so dark that the aircraft is mostly a silhouette, and the last 4 s hold after the subject has gone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; sudden hits at 2.2 s; -14.0 LUFS
+- **Camera measured:** locked 76%, not readable 24%
+- **Colours:** #302E29 36%, #16140F 29%, #49463E 24%, #716556 9%, #E8E6E2 2%; brightness 53/255, warm
 
 ### Airbnb (5/5)
 [Film](https://www.instagram.com/reel/DhQ3IEsh8SP/), posted 2026-12-22, 13.5 s, montage, 6 shots measured (avg 2.23 s), viewed at 2 frames/s, seasonal
@@ -136,6 +141,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 11-13: two people hold the potato A in deadpan pose, word complete, no logo.
 - **Steal:** Lock a short word in one screen position and film a real object standing in for a different letter in every shot.
 - **Weak:** No brand or booking message on screen, and the landscape frame is small on a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 99 bpm; -14.1 LUFS
+- **Camera measured:** locked 78%, not readable 22%
+- **Colours:** #161213 32%, #B8B7AF 21%, #48362B 17%, #DDDBD4 15%, #896B5E 15%; brightness 105/255, warm
 
 ### Aston Martin (3/5)
 [Film](https://www.instagram.com/reel/DhIl1dsOblk/), posted 2026-12-19, 14.8 s, product demo, 9 shots measured (avg 1.63 s), viewed at 2 frames/s, seasonal
@@ -151,6 +160,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 11.5-14.5: about 3 s of static logo on black.
 - **Steal:** Mirror the first and last shots (rear centred, front centred) and put the material close-ups between them.
 - **Weak:** The logo card takes a fifth of the film, and nothing explains the glittering finish.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; -14.0 LUFS
+- **Camera measured:** locked 34%, push in 31%, not readable 36%
+- **Colours:** #06070A 50%, #222021 21%, #434142 17%, #6E6965 8%, #A6A9A5 3%; brightness 36/255, neutral
 
 ### Audi (5/5)
 [Film](https://www.instagram.com/reel/DhLEhdqoGb3/), posted 2026-12-20, 37.1 s, event, 47 shots measured (avg 0.79 s), viewed at 2 frames/s
@@ -166,6 +179,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Locked wide, one player in front of a low black car, held about 1.5 s, no logo card.
 - **Steal:** Build one perfect symmetrical wide, keep the camera locked all day, and cut between different people and products standing on the same mark.
 - **Weak:** Players and car models are never named on screen.
+- **Voice (software):** person speaking on camera, English and German, first word at 0 s, 42 words, voice 35% of film, 197 words a minute, recognition good, opens "Let's get the car handover started. It's time to welcome FC Bayern!"
+- **Sound (software):** music most of it; from 1.5 s; about 110 bpm; sudden hits at 33.0 s; -14.1 LUFS
+- **Camera measured:** locked 26%, pan/track right 9%, pull out 6%, pan/track left 4%, tilt/rise up 3%, not readable 50%
+- **Colours:** #120D0E 34%, #443B40 25%, #72656E 17%, #EFF6F9 14%, #AFA7A7 10%; brightness 88/255, neutral
 
 ### Bentley (5/5)
 [Film](https://www.instagram.com/reel/DhLSFxuy88M/), posted 2026-12-20, 46.3 s, film, 20 shots measured (avg 2.31 s), viewed at 2 frames/s
@@ -181,6 +198,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 40-46: light glints draw the wings, 'BENTLEY' appears and holds for about 4 s.
 - **Steal:** Let a child ask the product fact as a question ('How old is this car?') and answer it over close-ups, so the specification becomes a family moment.
 - **Weak:** Six seconds of logo in a 46 s cutdown, and no line telling viewers where to see the full film.
+- **Voice (software):** person speaking on camera, Portuguese, first word at 2.6 s, 68 words, voice 44% of film, 202 words a minute, recognition good, opens "O meu nome é Tiago Freix e sou especialista em carros antigos"
+- **Sound (software):** music most of it; from 0.0 s; about 110 bpm; C major; -14.3 LUFS
+- **Camera measured:** locked 16%, pull out 11%, pan/track left 3%, not readable 70%
+- **Colours:** #0A0B0D 28%, #878278 23%, #332B25 21%, #615545 18%, #BBBAB2 10%; brightness 77/255, warm
 
 ### BMW (4/5)
 [Film](https://www.instagram.com/reel/DhQcL61h-Di/), posted 2026-12-22, 57.4 s, creator or talking head, 26 shots measured (avg 2.2 s), viewed at 2 frames/s
@@ -196,6 +217,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Presenter stops in front of the building, "This has been HecChatsWhips, thank you for watching."
 - **Steal:** Put the person small in front of the biggest object in the first frame, then prove each claim with the matching picture: say it moves five metres and show it moving.
 - **Weak:** Last 7.6 s are one slow outdoor sign-off with no new information.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 170 words, voice 96% of film, 185 words a minute, recognition good, opens "This is one of BMW's most advanced driving simulators."
+- **Sound (software):** music little or none; near silence at 4.4-4.8, 15.6-16.2, 17.1-17.6, 36.6-37.0, 38.1-38.4 s; sudden hits at 4.8, 10.9, 16.2, 19.2, 30.4, 37.0 s; -14.4 LUFS
+- **Camera measured:** locked 41%, push in 5%, pan/track left 4%, not readable 49%
+- **Colours:** #9FA6AE 23%, #1D1B20 22%, #78757A 21%, #4D4549 19%, #D7D6CE 15%; brightness 114/255, neutral
 
 ### Booking.com (4/5)
 [Film](https://www.instagram.com/reel/DhSyoqrx22L/), posted 2026-12-23, 15.2 s, meme or skit, 2 shots measured (avg 7.55 s), viewed at 2 frames/s, seasonal
@@ -211,6 +236,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Still on the sleeping skier, helmet logo small; stops with no card, loops easily.
 - **Steal:** Stage one absurd costume in a normal public place, film it as a casual selfie, and print the brand small on the prop instead of adding a logo.
 - **Weak:** The brand is easy to miss and the scene does not develop after 8 s.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; A major; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #AB9F9C 32%, #261B22 20%, #71524B 17%, #D8CCA5 16%, #203E8A 16%; brightness 115/255, neutral
 
 ### Bugatti (5/5)
 [Film](https://www.instagram.com/reel/Dg2k2QSRPgd/), posted 2026-12-12, 25.1 s, film, 8 shots measured (avg 3.12 s), viewed at 2 frames/s, seasonal
@@ -226,6 +255,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White wordmark held still on black for about 2 s.
 - **Steal:** Match one natural detail with one product detail in the same weather: snow on pine, then snow on paint, so the product belongs to the place.
 - **Weak:** Only one 3 s shot shows the car moving, and there is no close view of its face.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 75 bpm; sudden hits at 8.3 s; -14.1 LUFS
+- **Camera measured:** locked 67%, push in 13%, tilt/rise up 6%, pan/track left 5%, not readable 10%
+- **Colours:** #0F1319 29%, #C1D3DD 22%, #677478 20%, #353F43 15%, #92A6AF 15%; brightness 105/255, cool
 
 ### BYD (5/5)
 [Film](https://www.instagram.com/reel/DhAO8ZqhaRh/), posted 2026-12-16, 55.1 s, film, 38 shots measured (avg 1.45 s), viewed at 2 frames/s, seasonal
@@ -241,6 +274,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Three brand logos in the same sky as the opening, station roof in the corner.
 - **Steal:** Prove a speed claim inside a race: show the bad number on the real screen, give people a job to finish, then show the good number on the same screen.
 - **Weak:** Landscape film, so the battery numbers that prove the claim are small on a phone.
+- **Voice (software):** voiceover, English, first word at 2.4 s, 58 words, voice 37% of film, 169 words a minute, recognition good, opens "Christmas Eve, the most magical day of the year."
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; sounds: Brass instrument 30.5 s, Trumpet 30.0 s, Harmonica 39.5 s, Orchestra 9.5 s, Trombone 40.5 s; sudden hits at 23.9 s; -14.1 LUFS
+- **Camera measured:** locked 40%, push in 9%, tilt/rise up 7%, tilt/drop down 6%, not readable 35%
+- **Colours:** #0E0F14 55%, #182833 23%, #535F5E 10%, #60191B 6%, #9E9F95 6%; brightness 36/255, neutral
 
 ### DAMAC (4/5)
 [Film](https://www.instagram.com/reel/DffIrR4INRE/), posted 2026-11-08, 49.8 s, film, 53 shots measured (avg 0.94 s), viewed at 2 frames/s
@@ -256,6 +293,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Badge on black, held about 3 s.
 - **Steal:** Shoot product and partner's product at the same macro scale and light, and alternate them so one borrows the other's precision.
 - **Weak:** So dark that many shots are unreadable; landscape frame wastes a phone screen; the first shot does not say car or home.
+- **Voice (software):** voiceover, English, first word at 4.9 s, 55 words, voice 43% of film, 154 words a minute, recognition good, opens "In our world, the smallest things matter."
+- **Sound (software):** music most of it; from 0.0 s; about 156 bpm; sounds: Train horn 30.5 s, Train 31.0 s; sudden hits at 2.5, 11.1, 14.0 s; -14.1 LUFS
+- **Camera measured:** locked 55%, push in 9%, tilt/drop down 3%, tilt/rise up 3%, not readable 30%
+- **Colours:** #08080F 51%, #201E21 21%, #3F3734 13%, #6D5C4C 9%, #A0998F 6%; brightness 36/255, neutral
 
 ### Ducati (5/5)
 [Film](https://www.instagram.com/reel/DhNPGEUT2Fx/), posted 2026-12-21, 105.8 s, film, 49 shots measured (avg 2.16 s), viewed at 2 frames/s, seasonal
@@ -271,6 +312,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Black card with Ducati 100 logo, two thank-you lines and "Thank you."
 - **Steal:** Pass one coloured object from person to person through the company, show a clock twice, and hold back the sender's name until the product is finished.
 - **Weak:** Long for a feed: 105.7 s with about 10 s of static thanks at the end; small landscape text.
+- **Voice (software):** voiceover, English, first word at 1.5 s, 19 words, voice 10% of film, 109 words a minute, recognition good, opens "There is a place where dreams take shape and the impossible becomes possible"
+- **Sound (software):** music most of it; from 5.0 s; about 134 bpm; D major; sounds: Accelerating, revving, vroom 92.5 s, Engine 92.5 s; sudden hits at 6.4, 74.8, 90.0, 101.3 s; -14.4 LUFS
+- **Camera measured:** locked 37%, push in 4%, not readable 58%
+- **Colours:** #0E0A0F 39%, #35292C 18%, #744030 18%, #917B63 15%, #BDB89C 12%; brightness 64/255, warm
 
 ### Emaar (4/5)
 [Film](https://www.instagram.com/reel/DhFUG12IMqc/), posted 2026-12-18, 27.4 s, film, 9 shots measured (avg 3.03 s), viewed at 2 frames/s, seasonal
@@ -286,6 +331,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 25-27: event logo with a drawn spark, partner credit, fade to black.
 - **Steal:** Tell the event with one prop: enter, check the watch, look up at the landmark, then cut to 'the clock is ticking'.
 - **Weak:** Eleven seconds of text on black, 40% of the film, after rich costumes; the main attraction is credited in very small type at the end.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 1.5 s; about 89 bpm; -14.1 LUFS
+- **Camera measured:** push in 8%, not readable 92%
+- **Colours:** #03060A 61%, #372E2F 14%, #745550 11%, #9F8683 9%, #C3C0C1 5%; brightness 42/255, neutral
 
 ### Emirates (5/5)
 [Film](https://www.instagram.com/reel/DhP5pIyoDrk/), posted 2026-12-22, 57.2 s, film, 32 shots measured (avg 1.78 s), viewed at 2 frames/s
@@ -301,6 +350,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 54.5-57: steady rising view of the real city with three white logos.
 - **Steal:** Choose one small moving object (a butterfly) and use it to cross the lens at each scene change, then swap it for the product in the same place.
 - **Weak:** The lines are abstract and the film runs nearly a minute; the offer or reason to act is never stated.
+- **Voice (software):** voiceover, English, first word at 0.8 s, 52 words, voice 37% of film, 149 words a minute, recognition good, opens "Every time you're here, something within you awakens."
+- **Sound (software):** music part; from 2.0 s; sounds: Explosion 55.5 s, Scary music 18.5 s, Fireworks 52.5 s; -14.1 LUFS
+- **Camera measured:** push in 11%, tilt/drop down 6%, locked 5%, not readable 74%
+- **Colours:** #9C8C7B 25%, #84634C 20%, #C5B6A2 19%, #2A1712 19%, #55382A 18%; brightness 108/255, warm
 
 ### Eurowings (4/5)
 [Film](https://www.instagram.com/reel/DhSQaYLRQNn/), posted 2026-12-23, 12.9 s, animation or CGI, 4 shots measured (avg 3.21 s), viewed at 2 frames/s, seasonal
@@ -316,6 +369,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Lit plane small against dark sky, still climbing; no card.
 - **Steal:** Rebuild your product entirely out of one seasonal material and simply let it do its normal job in 4 shots.
 - **Weak:** Ends without logo or line; name is hard to read in most shots.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; -14.5 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #15101C 56%, #372628 21%, #6D492D 10%, #EBD281 6%, #B2843C 6%; brightness 49/255, warm
 
 ### Ferrari (5/5)
 [Film](https://www.instagram.com/reel/DhC6jwMtajz/), posted 2026-12-17, 46.1 s, animation or CGI, 1 shots measured (avg 46.04 s), viewed at 1 frames/s
@@ -331,6 +388,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 44-46: anniversary mark held still on black.
 - **Steal:** Pick one line-based drawing style and one resting shape, and make every subject grow out of and fall back into it.
 - **Weak:** Very dark and slow to start, and small in frame; cars are hard to identify and Ferrari is not named by mark until 36 s, apart from the sail at 19 s.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 4.5 s; about 99 bpm; sounds: Car 3.0 s, Motor vehicle (road) 3.0 s, Accelerating, revving, vroom 1.0 s; near silence at 0.0-0.8 s; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #000000 94%, #232627 3%, #515151 1%, #8D8D8D 1%, #EEEEEE 1%; brightness 6/255, neutral
 
 ### Four Seasons (2/5)
 [Film](https://www.instagram.com/reel/DhA-ZPJRQlH/), posted 2026-12-16, 10.8 s, montage, 7 shots measured (avg 1.54 s), viewed at 2 frames/s, seasonal
@@ -346,6 +407,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Widest view of the junction, no logo.
 - **Steal:** Show one landmark in seven clearly different angles of equal length, starting and ending on the same view from farther away.
 - **Weak:** No people close up, no interior and no name on screen: it could be any city video.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 188 bpm; -14.1 LUFS
+- **Camera measured:** push in 32%, tilt/rise up 14%, locked 14%, not readable 40%
+- **Colours:** #44291A 28%, #100606 26%, #71492C 24%, #A77651 14%, #DAC09D 7%; brightness 67/255, warm
 
 ### Harley-Davidson (4/5)
 [Film](https://www.instagram.com/reel/DhN01lzhH4J/), posted 2026-12-21, 30.1 s, product demo, 31 shots measured (avg 0.97 s), viewed at 2 frames/s
@@ -361,6 +426,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Side close-up of engine and tank while riding, legal text still on; stops with no logo card.
 - **Steal:** Alternate a blurred riding shot with a still macro of one badge or part, so each detail is easy to read between bursts of speed.
 - **Weak:** The model name never appears on screen, so without the caption the viewer does not know which bike it is.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 4.0 s; about 85 bpm; sounds: Motorcycle 27.5 s; -14.0 LUFS
+- **Camera measured:** pan/track right 20%, push in 6%, pull out 5%, locked 4%, pan/track left 4%, not readable 61%
+- **Colours:** #171A19 29%, #393E3F 22%, #9A998E 19%, #646865 17%, #CACCBF 14%; brightness 94/255, neutral
 
 ### Honda (3/5)
 [Film](https://www.instagram.com/reel/DhOC3bip-D4/), posted 2026-12-21, 60.3 s, other, 1 shots measured (avg 60.13 s), viewed at 1 frames/s, seasonal
@@ -376,6 +445,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Night view, car glowing, "Happy Honda Days!" still on.
 - **Steal:** Lock the camera, keep one cosy scene and only darken the light in steps, so the product becomes the brightest and warmest thing in the picture.
 - **Weak:** Nothing happens for the first 15 s; most viewers will leave before the light changes.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; near silence at 0.0-0.3 s; sudden hits at 0.8 s; -14.4 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #090A10 43%, #24222A 22%, #3F4454 16%, #6C7179 14%, #A6ADAB 5%; brightness 47/255, cool
 
 ### Hyundai (5/5)
 [Film](https://www.instagram.com/reel/DhP04b6BsGd/), posted 2026-12-22, 15.1 s, animation or CGI, 2 shots measured (avg 7.5 s), viewed at 2 frames/s, seasonal
@@ -391,6 +464,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Envelope resting under moon, a gold comet passes.
 - **Steal:** Pull back at the end to show the whole world was a physical object (card into envelope), and put the joke on that object.
 - **Weak:** No brand or model on screen at all; the handwriting is small.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; sounds: Steelpan 11.0 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #0C1023 45%, #DAD1C9 35%, #C6BAAB 13%, #613C1F 4%, #A88254 3%; brightness 114/255, neutral
 
 ### IndiGo (5/5)
 [Film](https://www.instagram.com/reel/DguidwYTJmX/), posted 2026-12-09, 32.5 s, behind the scenes, 17 shots measured (avg 1.91 s), viewed at 2 frames/s
@@ -406,6 +483,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Dots fly in over the walking shot and become the logo.
 - **Steal:** Mount the camera on the work objects (case, tray, belt) before showing any face, then deliver the faces in a burst.
 - **Weak:** Blank white patches cover the parcel labels and look like an error.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 3.0 s; about 134 bpm; E major; sounds: Aircraft 2.0 s, Fixed-wing aircraft, airplane 2.0 s; -14.1 LUFS
+- **Camera measured:** push in 6%, locked 6%, not readable 88%
+- **Colours:** #CEC7C5 39%, #AAA2A4 22%, #423F5E 14%, #1E1D26 13%, #7D7178 12%; brightness 143/255, neutral
 
 ### Jaguar (4/5)
 [Film](https://www.instagram.com/reel/DhFSiAMtRqQ/), posted 2026-12-18, 19.2 s, film, 14 shots measured (avg 1.37 s), viewed at 2 frames/s
@@ -421,6 +502,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Panel with 'JAGUAR' and a brass magnifier in front, no end card.
 - **Steal:** Repeat one graphic pattern (thin parallel lines) through car, furniture and logo so unrelated shots feel like one design.
 - **Weak:** Empty of people, and nothing on screen says where it is or that you can visit.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 144 bpm; A minor; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** locked 36%, pan/track left 19%, push in 17%, tilt/drop down 12%, not readable 15%
+- **Colours:** #190F12 40%, #996B59 19%, #483638 17%, #CEBAB3 13%, #701C0E 12%; brightness 70/255, warm
 
 ### Kia (3/5)
 [Film](https://www.instagram.com/reel/DhFYO22IkkH/), posted 2026-12-18, 79.7 s, event, 58 shots measured (avg 1.37 s), viewed at 2 frames/s
@@ -436,6 +521,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White card, Kia logo and tagline, held about 2 s.
 - **Steal:** Close a recap with six different people each saying the same two words to camera, one second each.
 - **Weak:** The same caption stays over many unrelated shots, and the car is almost absent.
+- **Voice (software):** person speaking on camera, English, first word at 1.2 s, 139 words, voice 61% of film, 173 words a minute, recognition fair, opens "It's a great feeling to be back in China thanks to Kia."
+- **Sound (software):** music throughout; from 4.0 s; about 125 bpm; E major; near silence at 76.5-76.9, 77.3-77.8 s; sudden hits at 16.7, 24.0, 34.5, 62.1, 76.9, 78.0 s; -14.5 LUFS
+- **Camera measured:** locked 33%, pan/track left 4%, pan/track right 3%, not readable 57%
+- **Colours:** #6D7380 27%, #414351 22%, #A2A3A5 19%, #161B26 18%, #E5E6E1 13%; brightness 112/255, cool
 
 ### Lamborghini (4/5)
 [Film](https://www.instagram.com/reel/DhNVToICtwK/), posted 2026-12-21, 17.7 s, montage, 15 shots measured (avg 1.18 s), viewed at 2 frames/s
@@ -451,6 +540,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Shield logo glowing on black.
 - **Steal:** Drain everything to one cool grey and leave only the brand's red lights in colour, so old footage looks unified.
 - **Weak:** The 25-year anniversary is only in the caption; nothing on screen says it. Horizontal frame is small in a vertical feed.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 65 bpm; sounds: Accelerating, revving, vroom 15.5 s; -14.1 LUFS
+- **Camera measured:** locked 24%, tilt/drop down 7%, not readable 68%
+- **Colours:** #7A7F90 26%, #03060A 25%, #53586C 24%, #2D303F 14%, #AFB1C0 11%; brightness 83/255, cool
 
 ### Land Rover (4/5)
 [Film](https://www.instagram.com/reel/Dgzm7XBheNL/), posted 2026-12-11, 25.8 s, film, 15 shots measured (avg 1.71 s), viewed at 2 frames/s, seasonal
@@ -466,6 +559,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Car drives out to the left, leaving the wordmark over an empty landscape for more than a second.
 - **Steal:** Use one locked landscape as both first and last frame, then let the product leave it so the name is left alone with the view.
 - **Weak:** Nothing specific to this model is shown or named; it could be any luxury winter ad.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 170 bpm; F minor; -14.1 LUFS
+- **Camera measured:** locked 56%, pull out 6%, push in 5%, not readable 32%
+- **Colours:** #ADABAD 30%, #798291 25%, #4B5057 18%, #1F2026 14%, #CECDD5 13%; brightness 130/255, cool
 
 ### Mahindra (5/5)
 [Film](https://www.instagram.com/reel/DhGRYSQxSQS/), posted 2026-12-18, 31.1 s, animation or CGI, 7 shots measured (avg 4.43 s), viewed at 1 frames/s
@@ -481,6 +578,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Metal logo resolves on black with brand name.
 - **Steal:** Reveal in three steps: cause (device), hidden shape moving under a surface, part-details through dust, then the full line-up in one take.
 - **Weak:** No model names on screen for three different vehicles, and the green lightning title clashes with the desert look.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 134 bpm; sounds: Explosion 30.0 s, Gunshot, gunfire 30.0 s, Boat, Water vehicle 8.5 s; near silence at 0.0-0.5, 0.8-1.9, 2.3-2.9, 3.3-4.1, 4.5-4.8 s; sudden hits at 1.8, 2.9, 4.0 s; -14.1 LUFS
+- **Camera measured:** locked 16%, pull out 5%, not readable 80%
+- **Colours:** #11140F 28%, #9C8B72 23%, #7D6649 17%, #58432E 17%, #B4A894 14%; brightness 92/255, warm
 
 ### Marriott (4/5)
 [Film](https://www.instagram.com/reel/DhL0acdhR2b/), posted 2026-12-20, 27.2 s, campaign cutdown, 27 shots measured (avg 1.0 s), viewed at 2 frames/s
@@ -496,6 +597,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Surfer and guest laugh in the water with the hotel behind.
 - **Steal:** Open with a direct shout to someone above and cut to their yes within two seconds; use a splash or underwater blur to jump to the finish.
 - **Weak:** No end card or steps on how to bid, though that is the offer in the post.
+- **Voice (software):** scene dialogue, English, first word at 0.1 s, 17 words, voice 24% of film, 158 words a minute, recognition fair
+- **Sound (software):** music part; from 0.0 s; sounds: Bird 24.5 s, Wild animals 24.5 s, Pigeon, dove 24.5 s, Train 18.5 s, Railroad car, train wagon 18.5 s; -14.1 LUFS
+- **Camera measured:** locked 16%, tilt/rise up 8%, pan/track right 6%, push in 6%, tilt/drop down 3%, not readable 61%
+- **Colours:** #7D938E 29%, #526968 25%, #323E3A 18%, #141618 17%, #B3BCB2 11%; brightness 98/255, neutral
 
 ### McLaren (4/5)
 [Film](https://www.instagram.com/reel/DgdzHzIueG0/), posted 2026-12-03, 18.0 s, montage, 18 shots measured (avg 0.99 s), viewed at 2 frames/s
@@ -511,6 +616,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wordmark on black, about 3.5 s: a fifth of the film.
 - **Steal:** Bookend with the same drone: dive onto the subject at the start, climb away from it at the end.
 - **Weak:** No model name on screen, and the logo hold is too long for an 18 s film.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Train 4.5 s, Train horn 4.5 s, Railroad car, train wagon 4.5 s, Train whistle 4.5 s, Clickety-clack 4.5 s, Clicking 4.5 s; -14.1 LUFS
+- **Camera measured:** locked 46%, not readable 54%
+- **Colours:** #010506 34%, #3F4442 24%, #C6C9B8 16%, #6A6458 14%, #A0977F 11%; brightness 80/255, warm
 
 ### Mercedes-Benz (5/5)
 [Film](https://www.instagram.com/reel/DhTb5z4tQ9Y/), posted 2026-12-23, 17.4 s, film, 9 shots measured (avg 1.93 s), viewed at 2 frames/s, seasonal
@@ -526,6 +635,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Car stands still in the snow, tree glowing; no words.
 - **Steal:** Give the product one impossible-looking passenger that is also a light source, and shoot at blue dusk so it colours every frame.
 - **Weak:** No arrival or person, so 'home for the holidays' lives only in the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 144 bpm; E major; sounds: Jingle, tinkle 5.5 s; sudden hits at 2.4 s; -14.3 LUFS
+- **Camera measured:** push in 32%, pull out 28%, tilt/drop down 8%, not readable 32%
+- **Colours:** #45535F 31%, #61707B 27%, #241F25 22%, #A19184 14%, #D8CBAE 7%; brightness 96/255, neutral
 
 ### MINI (4/5)
 [Film](https://www.instagram.com/reel/DhLLcKDhYt1/), posted 2026-12-20, 55.9 s, film, 40 shots measured (avg 1.39 s), viewed at 2 frames/s
@@ -541,6 +654,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wide aerial of bridge and skyline held about 4.5 s, no text or logo.
 - **Steal:** Drop to plain black with only two or three words at the turning points of a spoken story, then return to the picture.
 - **Weak:** Captions are very small, especially in a horizontal frame, and there is no brand sign-off.
+- **Voice (software):** voiceover, English, first word at 0 s, 202 words, voice 89% of film, 244 words a minute, recognition good, opens "Everybody seems to be a success overnight."
+- **Sound (software):** music throughout; from 1.5 s; about 99 bpm; sudden hits at 35.5 s; -14.7 LUFS
+- **Camera measured:** locked 30%, pull out 28%, not readable 40%
+- **Colours:** #0E0F14 31%, #666364 20%, #373538 19%, #9B9791 16%, #CCCBC7 14%; brightness 88/255, neutral
 
 ### Polestar (4/5)
 [Film](https://www.instagram.com/reel/DhQoyKAO80d/), posted 2026-12-23, 9.9 s, animation or CGI, 1 shots measured (avg 9.76 s), viewed at 2 frames/s, seasonal
@@ -556,6 +673,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Dark poster with lit tree and 'Celebrate it' unchanged for about 4 s.
 - **Steal:** Lock the product and swap only one accessory and one two-word command every half second, then break the rhythm with a lights-off, lights-on payoff.
 - **Weak:** Framing the poster inside a wall makes car and words tiny on a phone, and the last 4 s add nothing.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; sounds: Percussion 0.0 s, Cymbal 0.0 s, Drum 0.5 s, Hi-hat 0.0 s; -14.2 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #53514E 32%, #343330 32%, #191917 19%, #EAEBED 10%, #837F7C 7%; brightness 80/255, neutral
 
 ### Porsche (3/5)
 [Film](https://www.instagram.com/reel/DhNNtR7TFs0/), posted 2026-12-21, 9.9 s, montage, 8 shots measured (avg 1.23 s), viewed at 2 frames/s, seasonal
@@ -571,6 +692,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Car creeping forward with headlights on, coloured lights behind; stops mid-move.
 - **Steal:** Use an existing public light display as the set: park low, expose for the bulbs and let the headlights cross the frame.
 - **Weak:** The 'logging off work' joke is only in the caption; the pictures have no beginning or end.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 94 bpm; -14.1 LUFS
+- **Camera measured:** locked 44%, pan/track left 10%, pull out 10%, not readable 36%
+- **Colours:** #0C0A1C 43%, #617DC8 23%, #212970 21%, #BFD5EE 8%, #755432 6%; brightness 64/255, cool
 
 ### Qatar Airways (4/5)
 [Film](https://www.instagram.com/reel/DhQgbAXAaZs/), posted 2026-12-22, 27.5 s, film, 10 shots measured (avg 2.74 s), viewed at 2 frames/s
@@ -586,6 +711,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Four pilots with folded arms, tail logo behind, held for over 3 s.
 - **Steal:** Tell a delivery as a change of place and weather (night hangar, snow, desert) while keeping the product the one constant colour.
 - **Weak:** The partner's part in the story is only in the caption; no engine or cargo detail is explained.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 89 bpm; -14.2 LUFS
+- **Camera measured:** locked 12%, push in 9%, not readable 79%
+- **Colours:** #90A6B0 32%, #476D8A 24%, #80736A 20%, #513740 13%, #160A10 11%; brightness 108/255, cool
 
 ### Rivian (4/5)
 [Film](https://www.instagram.com/reel/DhONuaqSv3Z/), posted 2026-12-21, 22.5 s, product demo, 8 shots measured (avg 2.79 s), viewed at 2 frames/s, seasonal
@@ -601,6 +730,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Adult and child stand by the trees behind 'Please jingle responsibly'.
 - **Steal:** Cut tap, response, tap, response in extreme close-up before naming the feature, then finish on one long held reaction shot from inside.
 - **Weak:** The feature is not named until 18 s and the phone screen is too blurred to read; without sound the flashing may confuse.
+- **Voice (software):** none recognised
+- **Sound (software):** music part; from 1.0 s; sounds: Jingle bell 5.0 s, Bell 21.0 s, Environmental noise 3.5 s; sudden hits at 0.8, 8.1, 11.5, 13.4 s; -15.7 LUFS
+- **Camera measured:** locked 75%, not readable 25%
+- **Colours:** #232F35 35%, #15171B 34%, #AEC1C8 13%, #3D4F5A 11%, #73878F 8%; brightness 65/255, cool
 
 ### Royal Enfield (5/5)
 [Film](https://www.instagram.com/reel/DhNiqpkI41d/), posted 2026-12-21, 65.0 s, film, 75 shots measured (avg 0.87 s), viewed at 2 frames/s
@@ -616,6 +749,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hug between two helmeted riders, black, cup badge, then the cannon draws itself and the Royal Enfield wordmark lands.
 - **Steal:** Give the ritual before the action half the film: eyes, gloves, hugs and a baby first, start lights only after the midpoint, so the race has stakes.
 - **Weak:** The plinth section looks like a studio or CGI insert and breaks from the documentary footage; no result or name is explained.
+- **Voice (software):** voiceover, English, first word at 13.5 s, 29 words, voice 16% of film, 171 words a minute, recognition good, opens "A reason we never give up."
+- **Sound (software):** music most of it; from 3.5 s; about 144 bpm; sounds: Gunshot, gunfire 35.0 s; sudden hits at 15.5 s; -14.1 LUFS
+- **Camera measured:** locked 16%, push in 13%, pan/track right 4%, pull out 4%, tilt/drop down 3%, not readable 58%
+- **Colours:** #948775 25%, #0B1217 20%, #C9C3B1 20%, #7F5143 19%, #373A40 16%; brightness 102/255, warm
 
 ### Ryanair (3/5)
 [Film](https://www.instagram.com/reel/DhTVEG_AWFS/), posted 2026-12-23, 6.2 s, meme or skit, 1 shots measured (avg 6.08 s), viewed at 2 frames/s
@@ -631,6 +768,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Plane low over the grass, nose already out of frame, both captions still up. No logo.
 - **Steal:** Take one plain shot of the product whose movement acts out the punchline, show the setup line at 0 s and the punchline at 3 s, and stop by 6 s.
 - **Weak:** Depends on knowing the football news; means nothing to anyone else and sells nothing.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 104 bpm; sounds: Ukulele 2.0 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #7FC1F9 30%, #C4E4FA 29%, #476B6B 20%, #739590 15%, #131D2D 6%; brightness 160/255, cool
 
 ### Singapore Airlines (3/5)
 [Film](https://www.instagram.com/reel/DgY1ABkBY6E/), posted 2026-12-01, 59.8 s, interview, 22 shots measured (avg 2.71 s), viewed at 2 frames/s
@@ -646,6 +787,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Crew member finishes 'So, put on your best smile and do your best' and smiles, no logo card.
 - **Steal:** Put a live vote counter on screen and cut one-word answers fast before letting one or two people explain, so opinion becomes a score.
 - **Weak:** Subtitles are tiny for a phone, and the 13 s single-shot answer from 25 s sags.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 168 words, voice 80% of film, 211 words a minute, recognition good, opens "You should find the right balance and that's what makes you stand out."
+- **Sound (software):** music most of it; from 3.0 s; about 117 bpm; near silence at 3.0-3.3, 17.7-18.0 s; sudden hits at 3.4 s; -14.5 LUFS
+- **Camera measured:** locked 70%, not readable 29%
+- **Colours:** #4D506D 34%, #242433 22%, #8C8087 20%, #DCD6CF 12%, #CD9E75 11%; brightness 108/255, cool
 
 ### Tata Motors (3/5)
 [Film](https://www.instagram.com/reel/DgzHQRFttFv/), posted 2026-12-11, 108.7 s, animation or CGI, 61 shots measured (avg 1.78 s), viewed at 2 frames/s
@@ -661,6 +806,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The Hum.ai.n logo with fingerprint holds still for about 4 s on a light background.
 - **Steal:** Show the software benefit as one falling bar: hold a single plain gauge for several seconds until it turns red, then cut to the person it wakes.
 - **Weak:** Far too many slogans and a second ending; the 1:47 am alarm story is over at 50 s and the film runs another 58.
+- **Voice (software):** voiceover, English, first word at 12.3 s, 76 words, voice 29% of film, 146 words a minute, recognition good, opens "Numbers come alive before the road does."
+- **Sound (software):** music throughout; from 2.0 s; about 85 bpm; C major; sounds: Whoosh, swoosh, swish 0.0 s; near silence at 1.4-2.3 s; sudden hits at 2.4, 88.5 s; -14.6 LUFS
+- **Camera measured:** locked 50%, pull out 18%, push in 6%, not readable 26%
+- **Colours:** #0A070F 29%, #DFDFE5 24%, #36333A 18%, #6A6468 14%, #A7A0A4 14%; brightness 105/255, neutral
 
 ### Tesla (2/5)
 [Film](https://www.instagram.com/reel/Dg8YpDlTIj9/), posted 2026-12-14, 32.2 s, event, 15 shots measured (avg 2.14 s), viewed at 1 frames/s
@@ -676,6 +825,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Returns to the opening frame of the car under the ring, so it can loop.
 - **Steal:** Film the simulator from the back seat so the big screen fills the windscreen and the viewer sits in the ride.
 - **Weak:** No on-screen words say where it is or that people can visit; the caption does all of that.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; sounds: Marimba, xylophone 19.0 s, Percussion 19.0 s; near silence at 0.0-0.6 s; sudden hits at 0.8 s; -14.2 LUFS
+- **Camera measured:** push in 38%, locked 23%, not readable 38%
+- **Colours:** #12090B 40%, #372924 21%, #6E5240 20%, #B07D49 12%, #A1ADBC 7%; brightness 58/255, warm
 
 ### Toyota (4/5)
 [Film](https://www.instagram.com/reel/DhGWXBlByPo/), posted 2026-12-18, 12.8 s, animation or CGI, 5 shots measured (avg 2.53 s), viewed at 2 frames/s
@@ -691,6 +844,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Truck fills the frame and passes left to right until only door and front wheel remain. No end card.
 - **Steal:** Split a vertical frame into three wide strips and bring them in one by one, so landscape car shots fit a phone and detail, action and scenery show together.
 - **Weak:** The offer is missing from the picture: nothing on screen tells you how to get the car in the game.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 144 bpm; -14.1 LUFS
+- **Camera measured:** pan/track left 20%, not readable 80%
+- **Colours:** #363434 31%, #151515 30%, #646060 19%, #9F938A 13%, #E5E5E5 8%; brightness 76/255, neutral
 
 ### Virgin Atlantic (5/5)
 [Film](https://www.instagram.com/reel/DhN9_wehEba/), posted 2026-12-21, 32.4 s, film, 20 shots measured (avg 1.62 s), viewed at 2 frames/s
@@ -706,6 +863,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Aisle wide: magician looks off with a smile, card and box on the floor. No logo.
 - **Steal:** Open on the biggest reaction for one second, spend three seconds on brand details as travel shots, then play the event in order until that reaction returns.
 - **Weak:** No captions, so the trick is hard to follow with sound off; the chosen card is never made clear.
+- **Voice (software):** scene dialogue, English, first word at 5.7 s, 29 words, voice 29% of film, 186 words a minute, recognition fair, opens "Think of a card. Yeah, I've got a card in mind to watch"
+- **Sound (software):** music little or none; -14.1 LUFS
+- **Camera measured:** tilt/drop down 26%, locked 16%, not readable 55%
+- **Colours:** #1D1C22 48%, #474045 18%, #816D6D 17%, #B3A69E 13%, #8B2B24 5%; brightness 69/255, neutral
 
 ### Visit Dubai (5/5)
 [Film](https://www.instagram.com/reel/DhP5pIyoDrk/), posted 2026-12-22, 57.2 s, film, 32 shots measured (avg 1.78 s), viewed at 2 frames/s
@@ -721,6 +882,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Real aerial of the Burj Khalifa and lake, camera rising, three partner logos in one white row.
 - **Steal:** Use one small creature or object (here a butterfly) to carry the eye across every location: let it cross the lens at each scene change and end beside the product.
 - **Weak:** Poetic lines say little about visiting, and subtitle text is small over sand; the middle repeats the same person-in-desert pose.
+- **Voice (software):** voiceover, English, first word at 0.8 s, 52 words, voice 37% of film, 149 words a minute, recognition good, opens "Every time you're here, something within you awakens."
+- **Sound (software):** music part; from 2.0 s; sounds: Explosion 55.5 s, Scary music 18.5 s, Fireworks 52.5 s; -14.1 LUFS
+- **Camera measured:** push in 11%, tilt/drop down 6%, locked 5%, not readable 74%
+- **Colours:** #9C8C7B 25%, #84634C 20%, #C5B6A2 19%, #2A1712 19%, #55382A 18%; brightness 108/255, warm
 
 ### Volkswagen (5/5)
 [Film](https://www.instagram.com/reel/DhN4nvxym4R/), posted 2026-12-21, 18.0 s, product demo, 9 shots measured (avg 1.99 s), viewed at 2 frames/s
@@ -736,6 +901,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Same rear wide stays 4 s, red tail-lamp reflections rippling in rain. No logo.
 - **Steal:** Shoot a parked product on wet black ground at dusk with its own lights on, put it in the middle and let its reflection fill the lower half.
 - **Weak:** No line, price or name card; the joke is only in the caption, and it is a car you cannot see moving.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 60 bpm; sounds: Rain 15.0 s, Water 15.0 s, Rain on surface 15.0 s, Raindrop 5.0 s; -14.1 LUFS
+- **Camera measured:** locked 51%, not readable 49%
+- **Colours:** #17171A 54%, #4C4A58 18%, #681F24 12%, #7C90A6 8%, #D3E7F5 7%; brightness 60/255, neutral
 
 ## Beauty, fragrance, personal care, health
 
@@ -753,6 +922,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hands leave; the completed puzzle fills the frame, held still for 3 s.
 - **Steal:** Turn the product range into a thing people must finish, shoot it straight down, and hold the completed image for the last three seconds.
 - **Weak:** No line on screen says whether the puzzle is for sale or a gift; the point stays vague without the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 144 bpm; C major; sounds: Jingle bell 8.5 s; -14.1 LUFS
+- **Camera measured:** locked 5%, pan/track right 5%, not readable 90%
+- **Colours:** #C5B2A7 41%, #E2D8D6 20%, #9C7D77 14%, #301E1E 13%, #6F4B45 12%; brightness 153/255, warm
 
 ### Always (4/5)
 [Film](https://www.instagram.com/reel/Dg1ILU7hK1m/), posted 2026-12-12, 49.1 s, creator or talking head, 19 shots measured (avg 2.58 s), viewed at 2 frames/s
@@ -768,6 +941,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Presenter waves and holds a smile in the chair; no logo or call to action.
 - **Steal:** Open in first person: knock, push the door, and let the expert spin round on the chair to greet the viewer, then let a game wheel pick the topic so the format can repeat weekly.
 - **Weak:** Talks about the back of a pad for 35 s without ever showing one.
+- **Voice (software):** person speaking on camera, English, first word at 3.6 s, 143 words, voice 80% of film, 220 words a minute, recognition good, opens "Welcome back to the Wheel of Formulation."
+- **Sound (software):** music most of it; from 0.5 s; about 156 bpm; -14.8 LUFS
+- **Camera measured:** locked 5%, not readable 95%
+- **Colours:** #AAA39B 33%, #CED2D9 25%, #8E8078 19%, #5E4F4C 11%, #24262F 11%; brightness 145/255, neutral
 
 ### Axe (Lynx) (2/5)
 [Film](https://www.instagram.com/reel/DgXwtHQRzfR/), posted 2026-11-30, 5.0 s, meme or skit, 1 shots measured (avg 5.03 s), viewed at 2 frames/s
@@ -783,6 +960,9 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Can lying on the road, nothing else happens.
 - **Steal:** Use a code or key sequence as the on-screen text and make the product the thing it unlocks.
 - **Weak:** The payoff is a small static can; no reaction, no reason to care.
+- **Voice (software):** no sound file
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #4E433B 30%, #7B6755 30%, #AD957B 20%, #292421 12%, #E7DDCF 7%; brightness 104/255, warm
 
 ### Bodyform (Libresse) (4/5)
 [Film](https://www.instagram.com/reel/Dgzmju_tvZX/), posted 2026-12-11, 74.7 s, animation or CGI, 17 shots measured (avg 4.39 s), viewed at 1 frames/s
@@ -798,6 +978,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 'NEVER JUST A PERIOD' with logo on the thorn pattern, about 3.5 s.
 - **Steal:** Open on one brutally honest sentence, then turn the invisible problem into a small character people can look at.
 - **Weak:** Captions disappear for most of the middle, so the advice is lost with sound off.
+- **Voice (software):** scene dialogue, English, first word at 0.2 s, 151 words, voice 75% of film, 163 words a minute, recognition good, opens "I've thrown up from cramps, missed school, cancelled plans and it's not just cramps."
+- **Sound (software):** music part; from 0.0 s; near silence at 14.9-15.3, 63.1-63.5, 69.1-70.5, 70.6-71.6 s; sudden hits at 4.9, 11.6, 13.1, 14.6, 15.7, 16.8 s; -14.5 LUFS
+- **Camera measured:** locked 31%, not readable 69%
+- **Colours:** #F687AB 35%, #F7C6CF 22%, #AA2E5B 16%, #DB478A 14%, #6F2134 14%; brightness 146/255, neutral
 
 ### Byredo (5/5)
 [Film](https://www.instagram.com/reel/Dg7nCoMNVwR/), posted 2026-12-14, 12.5 s, montage, 16 shots measured (avg 0.78 s), viewed at 2 frames/s, seasonal
@@ -813,6 +997,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Yellow doors meet exactly behind the centred white B, then hold.
 - **Steal:** End on a real-world closing action (doors, lid, shutter) that lands behind your centred logo, after a run of sub-second shots.
 - **Weak:** No product is visible, so new viewers may not know what Byredo sells.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 60 bpm; sounds: Train 1.5 s; -14.1 LUFS
+- **Camera measured:** locked 45%, push in 17%, pull out 7%, not readable 31%
+- **Colours:** #5E3736 27%, #7E7074 26%, #1F1919 23%, #A88A42 12%, #BEBBC6 12%; brightness 92/255, warm
 
 ### CeraVe (4/5)
 [Film](https://www.instagram.com/reel/DhA75N9BfVc/), posted 2026-12-16, 21.4 s, meme or skit, 4 shots measured (avg 5.32 s), viewed at 2 frames/s
@@ -828,6 +1016,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Film title card glowing brighter for 3 s.
 - **Steal:** For a partnership, put your brand's own character (lab coat) into the partner's best-known behaviour and hold one deadpan wide shot; put the joke in a two-line tick and cross caption.
 - **Weak:** White text is hard to read on pale sky, and people who do not know Dune will miss the joke.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.5 s; about 144 bpm; sounds: Scary music 6.5 s; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #9C876D 38%, #BCAA8E 19%, #BBF0FE 18%, #775D45 15%, #2C2E29 9%; brightness 147/255, warm
 
 ### Charlotte Tilbury (2/5)
 [Film](https://www.instagram.com/reel/DhN9wNQBdDe/), posted 2026-12-21, 12.8 s, creator or talking head, 3 shots measured (avg 4.22 s), viewed at 2 frames/s, seasonal
@@ -843,6 +1035,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Holds a sultry look to camera with the brush hand lowered, no card.
 - **Steal:** Give the speaker the tool to hold from the first frame and close with a silent application shot, so the talk ends in use.
 - **Weak:** No subtitles and the product is cropped out at the edge, so with sound off you cannot tell what is being sold.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 23 words, voice 83% of film, 131 words a minute, recognition good, opens "Flawless, pourless blurs all the lines."
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; -15.0 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #E0AEA0 31%, #BB8676 28%, #512626 15%, #77524D 14%, #250F11 12%; brightness 122/255, warm
 
 ### Colgate (2/5)
 [Film](https://www.instagram.com/reel/DhNi635SfuI/), posted 2026-12-21, 35.1 s, campaign cutdown, 26 shots measured (avg 1.35 s), viewed at 2 frames/s
@@ -858,6 +1054,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Joint logo card with date and time, about 1.7 s.
 - **Steal:** If a brand sponsors a show, cut the brand person into the show's own rhythm: question, reaction, answer, applause.
 - **Weak:** Landscape, no subtitles, and the brand is invisible until the last two seconds.
+- **Voice (software):** person speaking on camera, Hindi and English, first word at 0.5 s, 28 words, voice 95% of film, 51 words a minute, recognition fair
+- **Sound (software):** music part; from 1.5 s; -14.1 LUFS
+- **Camera measured:** locked 68%, push in 9%, tilt/drop down 4%, not readable 18%
+- **Colours:** #161725 43%, #6F575E 21%, #C1B226 16%, #C1BEC9 10%, #6A55D0 9%; brightness 84/255, neutral
 
 ### Diptyque (3/5)
 [Film](https://www.instagram.com/reel/DhIfjBlgZmh/), posted 2026-12-19, 7.0 s, product demo, 1 shots measured (avg 6.91 s), viewed at 2 frames/s, seasonal
@@ -873,6 +1073,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Upright elf with the logo printed over its body.
 - **Steal:** Give an object one small human problem and solve it with a hand in one take; use the still moment after it for the logo.
 - **Weak:** White logo over pale wood has low contrast, and it is not clear what is for sale.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.5 s; about 99 bpm; sounds: Opera 4.0 s; near silence at 0.0-0.4 s; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #DDE2EB 33%, #9CA8BD 30%, #C9CCD5 22%, #95878B 12%, #6A4A3F 3%; brightness 189/255, cool
 
 ### Dollar Shave Club (4/5)
 [Film](https://www.instagram.com/reel/DhNwjnNSaGV/), posted 2026-12-21, 25.8 s, meme or skit, 7 shots measured (avg 3.67 s), viewed at 2 frames/s
@@ -888,6 +1092,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Winning razor turned in the fingers under 'WINNER', no logo card.
 - **Steal:** Turn one small product function into a contest with a title, contestant cards, one attempt each from the same camera spot, and a winner card.
 - **Weak:** Intro cards take 8 s of near-identical shots before the first jump; the flying head is tiny and hard to see.
+- **Voice (software):** voiceover, English, first word at 0.0 s, 65 words, voice 80% of film, 190 words a minute, recognition good, opens "In this year's Razer Long Jump, we've got the trusty two blade aka the"
+- **Sound (software):** music little or none; near silence at 12.4-12.8, 14.2-14.7, 17.2-17.9, 19.3-20.0 s; sudden hits at 12.7, 14.7, 16.2, 17.8, 19.8, 22.3 s; -14.2 LUFS
+- **Camera measured:** locked 53%, not readable 48%
+- **Colours:** #747669 40%, #CFCEC6 19%, #B49C91 19%, #242426 11%, #614C3F 11%; brightness 129/255, warm
 
 ### Dove (5/5)
 [Film](https://www.instagram.com/reel/DhGx62zxbik/), posted 2026-12-18, 12.6 s, product demo, 11 shots measured (avg 1.14 s), viewed at 2 frames/s, seasonal
@@ -903,6 +1111,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Pack shot of jar and bottle on white towels with puffs, label facing camera, 1 s. No logo card.
 - **Steal:** Cut a routine into one-second steps in hard sunlight, alternate pack, texture and skin, and match the clothing to the product colour for the final result shot.
 - **Weak:** The caption line is very small, sits over the label and never changes.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 85 bpm; -14.1 LUFS
+- **Camera measured:** push in 26%, locked 8%, not readable 66%
+- **Colours:** #DFDADB 30%, #CAA6A6 30%, #B08270 23%, #74544F 11%, #43221E 7%; brightness 163/255, warm
 
 ### Drunk Elephant (4/5)
 [Film](https://www.instagram.com/reel/DhN7ktQhI9d/), posted 2026-12-21, 7.4 s, product demo, 1 shots measured (avg 7.33 s), viewed at 2 frames/s, seasonal
@@ -918,6 +1130,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Clean bottle with its shadow, still for almost 3 s.
 - **Steal:** Wrap the product fully in ribbon, lock the camera, and pull the ribbon up off screen in 4 s so the label reveals top to bottom, then hold 3 s.
 - **Weak:** Last 3 s have no motion and no message.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; G major; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #D6D7D5 57%, #B1B2B7 20%, #696969 12%, #8D8C93 9%, #7B8F0F 3%; brightness 186/255, neutral
 
 ### Durex (3/5)
 [Film](https://www.instagram.com/reel/Da8g4VNqB-L/), posted 2026-07-18, 26.3 s, creator or talking head, 28 shots measured (avg 0.94 s), viewed at 2 frames/s
@@ -933,6 +1149,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The couple hold each other under the brand sign while the light changes colour, held about 3.5 s.
 - **Steal:** Put the brand line on real signs and props at the event, so every guest's phone video carries it without a caption.
 - **Weak:** Without the caption it is not clear the couple are the ones performing.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; sounds: Trance music 15.0 s; -14.1 LUFS
+- **Camera measured:** push in 30%, locked 8%, not readable 62%
+- **Colours:** #1F151C 25%, #543C3D 23%, #A16859 22%, #B9B9B3 19%, #7036B0 11%; brightness 89/255, neutral
 
 ### Dyson Beauty (4/5)
 [Film](https://www.instagram.com/reel/DhRFopUO3C2/), posted 2026-12-23, 11.2 s, product demo, 2 shots measured (avg 5.57 s), viewed at 2 frames/s
@@ -948,6 +1168,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Picture fades to black with the dryer still held. No logo.
 - **Steal:** Hold the product in one fixed grip, flick the wrist, and swap the attachment in the middle of the flick so it seems to transform.
 - **Weak:** No names for the attachments or what they do, so a newcomer learns nothing.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 51 bpm; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #8D715D 47%, #C89B7F 26%, #F5CEB4 12%, #673D30 9%, #120D0C 6%; brightness 132/255, warm
 
 ### e.l.f. Cosmetics (4/5)
 [Film](https://www.instagram.com/reel/DhOLdsMBTif/), posted 2026-12-21, 8.6 s, product demo, 11 shots measured (avg 0.77 s), viewed at 2 frames/s, seasonal
@@ -963,6 +1187,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Full tree with all six shades; matches the first frame so it can loop.
 - **Steal:** Show the finished result first, then the 3 steps at under 1 s each, then the result again so it loops.
 - **Weak:** No step text, and the balm itself is never opened or worn.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 170 bpm; -14.0 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #3C3121 24%, #16140A 22%, #6A4A3D 21%, #B4A79D 19%, #8F7469 14%; brightness 83/255, warm
 
 ### Estée Lauder (5/5)
 [Film](https://www.instagram.com/reel/DhNbe8NiinP/), posted 2026-12-21, 10.1 s, film, 2 shots measured (avg 4.98 s), viewed at 2 frames/s, seasonal
@@ -978,6 +1206,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hard switch to a flat red card in the same colour family, held about 1.5 s.
 - **Steal:** Lock a symmetrical frame, fill it with your packaging, and jump-cut one costumed person emptying it until nothing is left, then cut to a card in the packaging colour.
 - **Weak:** No product seen or named, so it sells gifting in general.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 99 bpm; C major; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #BCADA5 38%, #740A08 28%, #9D7A61 21%, #70452B 8%, #2E1410 6%; brightness 113/255, warm
 
 ### Fenty Beauty (4/5)
 [Film](https://www.instagram.com/reel/DhOn1fpzzPf/), posted 2026-12-21, 32.4 s, creator or talking head, 38 shots measured (avg 0.85 s), viewed at 1 frames/s
@@ -993,6 +1225,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 31-32: finished face tilts for the camera under the last label. No logo or shopping card.
 - **Steal:** Give every routine step a rhyming three-word label, push the pack at the lens for under a second, then cut straight to it on skin.
 - **Weak:** The new brow gel is never named on screen; the pack name is not readable while in use.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; D minor; -14.5 LUFS
+- **Camera measured:** not readable 98%
+- **Colours:** #CB978B 30%, #A27160 25%, #6B4738 22%, #351F1A 13%, #DDC5C9 11%; brightness 124/255, warm
 
 ### Forest Essentials (2/5)
 [Film](https://www.instagram.com/reel/DhSta7io7sT/), posted 2026-12-23, 60.4 s, creator or talking head, 17 shots measured (avg 3.55 s), viewed at 1 frames/s, seasonal
@@ -1008,6 +1244,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Host opens arms 'Happy Holidays!', then logo draws on over black.
 - **Steal:** Use a gift-box lid opening as the wipe into the title collage.
 - **Weak:** 60 seconds with a slow start and tiny white subtitles that vanish over pale counters.
+- **Voice (software):** person speaking on camera, English, first word at 5.8 s, 141 words, voice 84% of film, 166 words a minute, recognition good, opens "The best part of Christmas is finding the perfect gifts and maybe a little"
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; sudden hits at 5.9 s; -14.1 LUFS
+- **Camera measured:** locked 26%, tilt/rise up 11%, pan/track left 11%, pull out 10%, push in 5%, not readable 36%
+- **Colours:** #8A8183 23%, #D0BDB8 23%, #584342 21%, #B75C4C 18%, #181319 14%; brightness 114/255, warm
 
 ### Gillette (3/5)
 [Film](https://www.instagram.com/reel/DhOtzPxhcIl/), posted 2026-12-22, 36.3 s, creator or talking head, 14 shots measured (avg 2.59 s), viewed at 2 frames/s
@@ -1023,6 +1263,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Player smiles behind the same layout as the opening, "THE ROAD GAMES."; no logo card.
 - **Steal:** Frame the product as one item in a "what I pack" list: open with everything on the table, drop items into the bag from above, zip it shut, then return to the table.
 - **Weak:** Long static holds and mixed yellow light make it feel flat; the shave itself is only a hand on the cheek.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 136 words, voice 99% of film, 227 words a minute, recognition good, opens "What's up, Manor fans? I'm Dejan Striglain."
+- **Sound (software):** music throughout; from 0.5 s; about 94 bpm; -14.4 LUFS
+- **Camera measured:** locked 58%, push in 9%, not readable 34%
+- **Colours:** #89684F 22%, #1B1615 21%, #C19E79 21%, #473D36 19%, #E2C7A2 17%; brightness 110/255, warm
 
 ### Glossier (3/5)
 [Film](https://www.instagram.com/reel/DhRAIvBPygR/), posted 2026-12-22, 14.0 s, meme or skit, 12 shots measured (avg 1.16 s), viewed at 2 frames/s
@@ -1038,6 +1282,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hand scoops the cards up at the left edge, no logo.
 - **Steal:** Film hands doing a satisfying repeat action top-down on a single deep colour, with the product as the only light object.
 - **Weak:** No payoff or explanation, and landscape framing makes it small on a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 99 bpm; sounds: Organ 0.0 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #49050F 58%, #B9A8A6 15%, #9B6D65 9%, #7E4D45 9%, #B08A85 8%; brightness 73/255, warm
 
 ### Harry's (5/5)
 [Film](https://www.instagram.com/reel/DhGIPMbhC5e/), posted 2026-12-18, 104.1 s, creator or talking head, 42 shots measured (avg 2.48 s), viewed at 2 frames/s, seasonal
@@ -1053,6 +1301,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Tight frame of the guest holding the bottle by their chin, caption 'Trust me. I know.'
 - **Steal:** Set one repeatable, on-brand location, put the product on a prop in only one of the two angles, and tie the last line of the story to the product with a pun.
 - **Weak:** 104 s is long for one story; captions are small, and the borrowed film and cartoon clips would need rights.
+- **Voice (software):** person speaking on camera, English, first word at 0.2 s, 320 words, voice 90% of film, 205 words a minute, recognition good, opens "I found generational wealth in a porta potty."
+- **Sound (software):** music part; from 2.5 s; sounds: Finger snapping 98.0 s, Hands 98.0 s; sudden hits at 2.7 s; -14.5 LUFS
+- **Camera measured:** locked 3%, not readable 97%
+- **Colours:** #C7D2D9 41%, #99AAB4 24%, #68818E 14%, #141E2B 11%, #3E5266 9%; brightness 154/255, cool
 
 ### Hims & Hers (4/5)
 [Film](https://www.instagram.com/reel/DhJlxIvIeG2/), posted 2026-12-20, 33.3 s, interview, 22 shots measured (avg 1.51 s), viewed at 1 frames/s
@@ -1068,6 +1320,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wide two-shot of the third man touching their hair, "Manifest it."; stops with no card.
 - **Steal:** Open on the most shocking half-sentence from the best answer, freeze its importance with a black-and-white push-in, then go back to the question.
 - **Weak:** Nothing on screen says who made it or what they sell; subtitles are very small.
+- **Voice (software):** person speaking on camera, English, first word at 0.0 s, 104 words, voice 95% of film, 197 words a minute, recognition good, opens "I had to go the ER because"
+- **Sound (software):** music part; from 4.0 s; sounds: Police car (siren) 1.5 s; near silence at 3.0-3.5, 16.8-17.1 s; sudden hits at 3.6, 17.1, 22.6 s; -14.2 LUFS
+- **Camera measured:** locked 34%, not readable 66%
+- **Colours:** #545150 26%, #88837D 25%, #C2C0BA 22%, #1E1E25 20%, #0D4094 6%; brightness 108/255, neutral
 
 ### Huda Beauty (4/5)
 [Film](https://www.instagram.com/reel/DhDjII4tsak/), posted 2026-12-17, 41.3 s, product demo, 35 shots measured (avg 1.18 s), viewed at 2 frames/s, seasonal
@@ -1083,6 +1339,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hand over the face, then a smile with closed eyes and movement blur; stops without a logo.
 - **Steal:** Keep the face fixed on one side and bring every item right up to the lens on the other, one item per one-second cut, then finish on the wearer's result.
 - **Weak:** Last 11 s are beauty close-ups with no text or product name; the pieces are never named on screen.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 2.5 s; about 156 bpm; sounds: Tap 0.0 s, Door 0.0 s; -19.0 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #E48680 28%, #8B625C 27%, #E8B9C6 19%, #6A443E 16%, #351D1A 10%; brightness 128/255, warm
 
 ### Jo Malone (5/5)
 [Film](https://www.instagram.com/reel/DhE9DJNvpaL/), posted 2026-12-18, 35.1 s, film, 9 shots measured (avg 3.89 s), viewed at 1 frames/s, seasonal
@@ -1098,6 +1358,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Black bottle and tube reflected on wood, blurred flames behind, held 4 s.
 - **Steal:** Build a two-hander where one partner never answers: cut to the same silent reaction shot twice, then let the speaker answer for them with the product name.
 - **Weak:** First 6 s are one static wide.
+- **Voice (software):** scene dialogue, English, first word at 0.6 s, 23 words, voice 29% of film, 135 words a minute, recognition good, opens "Cyprus and grapevine cologne."
+- **Sound (software):** music throughout; from 0.0 s; about 144 bpm; sudden hits at 0.8 s; -14.3 LUFS
+- **Camera measured:** locked 35%, pan/track left 6%, not readable 59%
+- **Colours:** #17110F 41%, #36251C 25%, #947864 13%, #66493A 13%, #BEAC97 9%; brightness 59/255, warm
 
 ### Kiehl's (3/5)
 [Film](https://www.instagram.com/reel/DhA_cEKR2QN/), posted 2026-12-16, 9.9 s, product demo, 5 shots measured (avg 1.95 s), viewed at 2 frames/s, seasonal
@@ -1113,6 +1377,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Box and two jars alone on green, then quick cut to black.
 - **Steal:** Keep camera locked, let the person build the pack shot by hand, then jump-cut them out so only the hero layout is left.
 - **Weak:** No text on what is in the set; picture looks dim with a visible border.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 144 bpm; -14.3 LUFS
+- **Camera measured:** locked 6%, not readable 94%
+- **Colours:** #2B6666 47%, #283E40 18%, #B9536F 16%, #1C1E22 11%, #B08C89 7%; brightness 83/255, neutral
 
 ### L'Oréal Paris (4/5)
 [Film](https://www.instagram.com/reel/DhGIe5qh6S2/), posted 2026-12-18, 8.1 s, campaign cutdown, 9 shots measured (avg 0.89 s), viewed at 2 frames/s
@@ -1128,6 +1396,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Celebrity over the skyline with a large logo across the shoulders.
 - **Steal:** In a very short ad keep the small logo fixed in the same place on every shot, and swap one word of the claim (THICKER, BIGGER, BOLDER) as the eye gets closer.
 - **Weak:** Legal line unreadable, claim words change faster than you can read.
+- **Voice (software):** voiceover, English, first word at 0.1 s, 18 words, voice 98% of film, 137 words a minute, recognition good, opens "Volume Liberty, click mascara for bold volume that feels weightless."
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; -14.1 LUFS
+- **Camera measured:** push in 11%, locked 11%, not readable 79%
+- **Colours:** #C9917B 29%, #191718 20%, #976A5C 19%, #53403D 18%, #D3C5BE 14%; brightness 114/255, warm
 
 ### La Roche-Posay (2/5)
 [Film](https://www.instagram.com/reel/DfsCDwAD9TD/), posted 2026-11-13, 9.9 s, product demo, 1 shots measured (avg 9.73 s), viewed at 2 frames/s
@@ -1143,6 +1415,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Last pack leaves the top, leaving a near-blank frame.
 - **Steal:** Stack a routine as one vertical scroll with the next item always peeking in at the bottom, so the eye keeps moving down.
 - **Weak:** No benefits, no hold on any product, no close, no sound.
+- **Voice (software):** silent file
+- **Sound (software):** music none, silent file
+- **Camera measured:** tilt/drop down 100%, not readable 0%
+- **Colours:** #EBECEE 89%, #AFB9C0 5%, #419FCF 2%, #142B51 2%, #4F6788 1%; brightness 226/255, neutral
 
 ### Lancôme (3/5)
 [Film](https://www.instagram.com/reel/DhImcghs6eh/), posted 2026-12-19, 11.9 s, behind the scenes, 12 shots measured (avg 0.99 s), viewed at 2 frames/s
@@ -1158,6 +1434,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Portrait by a railing, small head turn into the lens, logo up the side.
 - **Steal:** Set the logo vertical along the empty side of a portrait so face and brand share the last frame without a card.
 - **Weak:** No on-screen reason why they are getting ready; the TV show is only in the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 78 bpm; near silence at 6.0-6.9, 7.3-7.9 s; sudden hits at 2.6, 7.9 s; -14.0 LUFS
+- **Camera measured:** locked 20%, not readable 81%
+- **Colours:** #9C8F8B 31%, #78665E 22%, #171517 18%, #BCCACF 16%, #4A3B35 13%; brightness 112/255, warm
 
 ### Laverne (5/5)
 [Film](https://www.instagram.com/reel/DhBQITCx_Q_/), posted 2026-12-16, 34.7 s, film, 23 shots measured (avg 1.5 s), viewed at 2 frames/s
@@ -1173,6 +1453,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White logo over full-screen flames, about 2.5 s.
 - **Steal:** Cut fast for 23 s, then stop cutting: one long walk to camera with the mask coming off exactly when the background explodes, and let the fire become the title card.
 - **Weak:** For a perfume there is no bottle or scent cue; grey 'magnetic' is nearly unreadable on the fire.
+- **Voice (software):** voiceover, English, first word at 32.3 s, 2 words, voice 1% of film, recognition fair, opens "by Laverne."
+- **Sound (software):** music most of it; from 1.0 s; about 144 bpm; sounds: Police car (siren) 0.0 s, Ambulance (siren) 0.0 s, Emergency vehicle 0.0 s; sudden hits at 1.1 s; -14.0 LUFS
+- **Camera measured:** push in 11%, pull out 5%, pan/track left 3%, not readable 81%
+- **Colours:** #051316 30%, #1F3132 23%, #445855 19%, #C6AC81 16%, #758A83 12%; brightness 73/255, neutral
 
 ### Le Labo (5/5)
 [Film](https://www.instagram.com/reel/DhNbdixIVYc/), posted 2026-12-21, 33.4 s, film, 23 shots measured (avg 1.45 s), viewed at 2 frames/s, seasonal
@@ -1188,6 +1472,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Two sets of hands exchange the parcel, black, then logo.
 - **Steal:** Film the same task step by step in several places with matching frames, and cut on the step so different people complete one job.
 - **Weak:** So dark that detail is lost on a phone; first 4 s are only signs.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; C major; -14.0 LUFS
+- **Camera measured:** locked 39%, tilt/drop down 4%, not readable 57%
+- **Colours:** #101010 42%, #32302F 21%, #5A5859 19%, #818386 14%, #B3B8C0 4%; brightness 59/255, neutral
 
 ### Liquid I.V. (4/5)
 [Film](https://www.instagram.com/reel/DhQ3XUsB2_w/), posted 2026-12-22, 5.0 s, meme or skit, 1 shots measured (avg 4.9 s), viewed at 2 frames/s, seasonal
@@ -1203,6 +1491,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Still mug with all text, ready to loop.
 - **Steal:** Use the shape of the product as the diagram: the rim of the cup is the line between two lists.
 - **Weak:** Small white text over pale table and spoon, and the first heading is hard to read against the pack.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; near silence at 0.0-0.5 s; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #B7AD92 31%, #45392A 22%, #584937 20%, #897967 13%, #221510 13%; brightness 103/255, warm
 
 ### MAC (4/5)
 [Film](https://www.instagram.com/reel/DhBaY3gBaI1/), posted 2026-12-16, 15.5 s, product demo, 13 shots measured (avg 1.18 s), viewed at 2 frames/s
@@ -1218,6 +1510,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Sparkling clutch surface, straight stop.
 - **Steal:** Give each colour its own tool and its own mark (ridges, zigzag, waves) and cut when the mark is complete.
 - **Weak:** No makeup on a face, no closing name or logo.
+- **Voice (software):** none recognised
+- **Sound (software):** music part; from 0.0 s; sounds: Rub 7.5 s, Filing (rasp) 7.5 s, Tools 7.5 s; -14.8 LUFS
+- **Camera measured:** locked 38%, pull out 16%, pan/track left 8%, not readable 38%
+- **Colours:** #121013 42%, #675251 19%, #3E2D2D 17%, #EDEFF3 14%, #9D8A8A 8%; brightness 78/255, neutral
 
 ### Mamaearth (4/5)
 [Film](https://www.instagram.com/reel/DhC5Y7lS3WV/), posted 2026-12-17, 8.2 s, animation or CGI, 1 shots measured (avg 8.21 s), viewed at 2 frames/s, seasonal
@@ -1233,6 +1529,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hero still of lotion bottle, balm and jar in snow, mitten gone, light snow.
 - **Steal:** Reveal products by one physical cause: a hand shakes something seasonal and the range falls into its final hero layout in a single take.
 - **Weak:** No offer, name or message at the end; the products landing perfectly upright looks artificial.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 85 bpm; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #CAC5CA 35%, #221F1B 20%, #969193 18%, #5E5B5A 18%, #851A27 9%; brightness 125/255, neutral
 
 ### Maybelline (4/5)
 [Film](https://www.instagram.com/reel/DhQ39pHyK33/), posted 2026-12-22, 74.1 s, creator or talking head, 73 shots measured (avg 1.01 s), viewed at 1 frames/s
@@ -1248,6 +1548,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Laughing face outdoors under the pink logos, then logos on black.
 - **Steal:** Shoot the interview and the application in two opposite light set-ups (pink day, purple night) and keep cutting between them so one simple routine never looks the same twice.
 - **Weak:** No captions on a speech-led film and no on-screen product name.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 236 words, voice 94% of film, 203 words a minute, recognition good, opens "I mean, I've been singing the Maybelline Jingles since I was like three."
+- **Sound (software):** music most of it; from 0.0 s; about 144 bpm; sudden hits at 31.9, 59.3 s; -14.7 LUFS
+- **Camera measured:** push in 5%, tilt/rise up 5%, pan/track left 4%, locked 4%, not readable 79%
+- **Colours:** #22131B 32%, #773B38 22%, #BC7D81 21%, #E8CFCF 19%, #8F3BB2 6%; brightness 101/255, neutral
 
 ### Minimalist (3/5)
 [Film](https://www.instagram.com/reel/Dg-IOsZorlY/), posted 2026-12-15, 9.1 s, animation or CGI, 6 shots measured (avg 1.51 s), viewed at 2 frames/s
@@ -1263,6 +1567,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Logo on plain white, about 2 s.
 - **Steal:** Keep the unreleased product in soft focus and everything around it sharp, and let the "Coming Soon" text stay in place while the picture cuts to white.
 - **Weak:** No date or product type; the last third is almost empty white.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 1.5 s; about 104 bpm; sounds: Whale vocalization 0.0 s; -14.7 LUFS
+- **Camera measured:** locked 16%, not readable 84%
+- **Colours:** #FAFBFC 56%, #D1D4D9 22%, #A7AFB7 14%, #6D6E75 5%, #1E2126 3%; brightness 218/255, neutral
 
 ### Native (4/5)
 [Film](https://www.instagram.com/reel/DhG0JoAC2-X/), posted 2026-12-18, 15.0 s, meme or skit, 10 shots measured (avg 1.48 s), viewed at 2 frames/s, seasonal
@@ -1278,6 +1586,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Couple back in the opening cuddle, holding an uncapped stick, eyes half closed; stops without a logo.
 - **Steal:** Turn the ingredient you left out into an annoying costumed guest, and give the couple's view so the viewer is the one pushing them away.
 - **Weak:** 'Al' reads as 'AI' in the caption font, and the benefit is never stated plainly for anyone who misses the pun.
+- **Voice (software):** scene dialogue, English, first word at 2.3 s, 18 words, voice 57% of film, 129 words a minute, recognition good, opens "Oh hey, hey is it cuddle time?"
+- **Sound (software):** music little or none; sounds: Wild animals 12.5 s, Bird 12.5 s, Pigeon, dove 12.5 s, Spray 0.0 s; near silence at 1.2-1.7, 13.4-13.8 s; sudden hits at 2.4 s; -14.3 LUFS
+- **Camera measured:** locked 17%, not readable 83%
+- **Colours:** #8B715B 26%, #423028 25%, #584D3D 23%, #1F1817 20%, #C5AC91 7%; brightness 78/255, warm
 
 ### Nivea (2/5)
 [Film](https://www.instagram.com/reel/DhI0NhUuRLN/), posted 2026-12-19, 11.2 s, product demo, 3 shots measured (avg 3.68 s), viewed at 2 frames/s
@@ -1293,6 +1605,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Large and mini lotion bottles side by side; no call to action or place to buy.
 - **Steal:** Leave empty space beside the hero, hold two seconds, then pop the small version into the gap; repeat three times with the same framing.
 - **Weak:** Nothing escalates across the three, and it never says 'travel size' or where to buy.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 82 bpm; sudden hits at 2.7, 8.7 s; -14.0 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #E4E8E5 42%, #BEC2BF 33%, #81868A 13%, #1D3EA8 6%, #22285C 6%; brightness 184/255, cool
 
 ### Nykaa (5/5)
 [Film](https://www.instagram.com/reel/DhSnMlZvV5q/), posted 2026-12-23, 60.2 s, creator or talking head, 52 shots measured (avg 1.16 s), viewed at 2 frames/s, seasonal
@@ -1308,6 +1624,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Slow overhead drift across all the kits inside the gold box; no logo card.
 - **Steal:** Wrap a multi-product demo in a tiny story: a forbidden box, a try-on per item with the same three-shot pattern, and a second character who catches them.
 - **Weak:** Thin white captions vanish over bright packs and skin.
+- **Voice (software):** person speaking on camera, English, first word at 1.1 s, 162 words, voice 88% of film, 184 words a minute, recognition fair, opens "Do not open until Christmas. I shouldn't write what if I take a little"
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; sudden hits at 6.4, 9.7, 15.3, 23.1, 35.8, 49.1 s; -15.0 LUFS
+- **Camera measured:** locked 10%, pan/track right 9%, push in 8%, not readable 72%
+- **Colours:** #D09774 27%, #AA6541 26%, #6D361F 25%, #2D180D 16%, #F2D7B9 6%; brightness 109/255, warm
 
 ### NYX (3/5)
 [Film](https://www.instagram.com/reel/DhOSfVYAX-X/), posted 2026-12-21, 43.9 s, creator or talking head, 23 shots measured (avg 1.9 s), viewed at 2 frames/s, seasonal
@@ -1323,6 +1643,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hands folded, then blows a kiss with the finished look.
 - **Steal:** Keep the open pack in frame under the chin while applying, so shade in pan and shade on skin are seen together.
 - **Weak:** Blush section runs 12 s with little change, and no text names the products or steps.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 135 words, voice 100% of film, 185 words a minute, recognition good, opens "The holidays are officially here, which means the best gift sets."
+- **Sound (software):** music throughout; from 0.5 s; about 89 bpm; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #684846 25%, #D5A39F 23%, #8B7A7D 23%, #2F1B1D 15%, #CC6063 14%; brightness 113/255, warm
 
 ### Olaplex (3/5)
 [Film](https://www.instagram.com/reel/DhITiRyuGFu/), posted 2026-12-19, 9.3 s, product demo, 7 shots measured (avg 1.32 s), viewed at 2 frames/s, seasonal
@@ -1338,6 +1662,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Packed case sits still for about 1.5 s; no logo, price or link on screen.
 - **Steal:** Write the message on a real surface in the set (the open lid) and lock the camera, so each item passes the lens label-first and then fills the case.
 - **Weak:** The text is very small on a phone and stays unchanged; there is no payoff beyond a full bag.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; -14.0 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #D1D1CA 31%, #581A1F 29%, #B3ABA7 21%, #9A8B80 13%, #775A54 6%; brightness 138/255, warm
 
 ### Old Spice (3/5)
 [Film](https://www.instagram.com/reel/DhIsrOihOFF/), posted 2026-12-19, 10.5 s, animation or CGI, 2 shots measured (avg 5.23 s), viewed at 2 frames/s
@@ -1353,6 +1681,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Range of four products, one held in a gold trophy, as the script line completes.
 - **Steal:** Animate only the face printed on the pack and leave everything else frozen, so the label becomes the spokesperson.
 - **Weak:** The label barely moves for about five seconds and has no subtitles, so with sound off it reads as a still.
+- **Voice (software):** scene dialogue, English, first word at 0.4 s, 20 words, voice 79% of film, 146 words a minute, recognition good, opens "Okay, okay. What about Shake Kwan?"
+- **Sound (software):** music part; from 2.0 s; sounds: Whistling 9.0 s; near silence at 0.0-0.4, 2.8-3.1, 8.6-8.9 s; sudden hits at 0.8, 3.2, 6.2 s; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #C51520 34%, #50393B 20%, #59645C 16%, #D0D5D1 16%, #D67867 14%; brightness 105/255, warm
 
 ### Rare Beauty (4/5)
 [Film](https://www.instagram.com/reel/DhOFYBpCyGP/), posted 2026-12-21, 12.8 s, product demo, 13 shots measured (avg 0.98 s), viewed at 2 frames/s, seasonal
@@ -1368,6 +1700,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Slow push in until the wrapped gift with red velvet bow fills the lower frame; no logo card.
 - **Steal:** Lock an overhead camera, cut on each finished step of a task at about one second each, and move the camera only on the final result.
 - **Weak:** The product is visible for barely a second and is then hidden; nothing names it.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 104 bpm; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #4E161A 41%, #C25254 26%, #853834 17%, #C1867B 9%, #DED0C0 7%; brightness 88/255, warm
 
 ### Rhode (4/5)
 [Film](https://www.instagram.com/reel/DhQiUqcTgnl/), posted 2026-12-22, 8.0 s, montage, 1 shots measured (avg 8.0 s), viewed at 2 frames/s
@@ -1383,6 +1719,9 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Grid holds with the arm shot active at top centre; stops without a sign-off, which suits a loop.
 - **Steal:** Build a 3x3 grid of stills in one palette and swap just one tile per second, jumping position each time, so the viewer keeps searching.
 - **Weak:** Tiles are small on a phone and no words say the product is a body highlighter; the caption carries that.
+- **Voice (software):** no sound file
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #120B0A 24%, #C7A99B 22%, #947264 22%, #3D241B 17%, #69493B 16%; brightness 88/255, warm
 
 ### Sephora (5/5)
 [Film](https://www.instagram.com/reel/DhOgGgaS6G4/), posted 2026-12-21, 29.3 s, creator or talking head, 27 shots measured (avg 1.08 s), viewed at 2 frames/s
@@ -1398,6 +1737,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Two pencils on a bowl of purple noodles with spring onion, held about 2.5 s.
 - **Steal:** Pick one property of the product (here, shifting colour), build a full recipe in that exact palette, and open on the finished dish before showing how it is made.
 - **Weak:** Only one short swatch shows the liner working and it is never seen on an eye.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; -14.1 LUFS
+- **Camera measured:** locked 9%, not readable 92%
+- **Colours:** #D2D0C0 35%, #AAA197 20%, #4D3D3E 19%, #78686A 16%, #201722 10%; brightness 137/255, warm
 
 ### The Ordinary (4/5)
 [Film](https://www.instagram.com/reel/DhGPTshKEQv/), posted 2026-12-18, 15.6 s, creator or talking head, 3 shots measured (avg 5.18 s), viewed at 2 frames/s
@@ -1413,6 +1756,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hands wring the crushed mass upright, label scrap and white nozzle showing; stops mid-action.
 - **Steal:** Make an exact replica of the pack in a satisfying material, show it intact for one second, then destroy it in a fixed close-up.
 - **Weak:** Nothing after 8 s is new, and the product benefit appears only in the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Crumpling, crinkling 10.0 s, Crushing 5.0 s; near silence at 0.0-1.1 s; sudden hits at 1.0, 12.7 s; -21.4 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #CEA47B 23%, #231B0F 22%, #D5DBCF 21%, #56402A 18%, #8E7155 17%; brightness 122/255, warm
 
 ## Entertainment, media, services, challenger brands, B2B
 
@@ -1430,6 +1777,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Pair walk away from camera, "Sorry, buddy!".
 - **Steal:** Promote a longer work with one complete funny exchange in two long takes instead of a trailer.
 - **Weak:** No film title or where-to-watch on screen, and people are small in the second shot on a phone.
+- **Voice (software):** scene dialogue, English, first word at 0.3 s, 93 words, voice 92% of film, 179 words a minute, recognition good, opens "Don't worry, she's a fucking bitch."
+- **Sound (software):** music little or none; sudden hits at 2.5, 16.4 s; -14.6 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #25221F 24%, #3F3B34 23%, #5B594A 20%, #85826B 18%, #A8AFAE 16%; brightness 90/255, warm
 
 ### Bumble (5/5)
 [Film](https://www.instagram.com/reel/DhLg_1ZSEMo/), posted 2026-12-20, 73.9 s, film, 17 shots measured (avg 4.34 s), viewed at 1 frames/s
@@ -1445,6 +1796,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Man alone on the pavement, smiling and swaying as the other person leaves frame; no card.
 - **Steal:** Shoot the ad as one scene from an invented romcom, with a film-title card on frame one, and let a character thank the brand in a single throwaway line.
 - **Weak:** No app, offer or logo, so viewers who miss the one line may not know who made it.
+- **Voice (software):** scene dialogue, English, first word at 0 s, 205 words, voice 81% of film, 206 words a minute, recognition good, opens "Oh, okay. You're still here!"
+- **Sound (software):** music little or none; sudden hits at 42.6 s; -14.2 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #17161F 35%, #41353C 22%, #725756 19%, #96897F 13%, #CDC5AF 11%; brightness 77/255, neutral
 
 ### Calm (3/5)
 [Film](https://www.instagram.com/reel/DhI7AhDBEO_/), posted 2026-12-19, 9.0 s, other, 1 shots measured (avg 8.93 s), viewed at 2 frames/s
@@ -1460,6 +1815,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Same shelf and text; no end card, loops easily.
 - **Steal:** Name a private habit with one rare word and a kind definition, set over a slow single shot that lasts as long as the reading.
 - **Weak:** Nothing on screen says it is from Calm, so a shared copy carries no brand.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Rain 3.5 s, Water 3.5 s, Rain on surface 3.5 s, Raindrop 3.5 s; -14.0 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #160B0C 62%, #341E19 26%, #644B41 8%, #F6EEE4 2%, #B9A293 2%; brightness 33/255, warm
 
 ### Caterpillar (5/5)
 [Film](https://www.instagram.com/reel/DhGiHkdNdv5/), posted 2026-12-18, 22.4 s, film, 13 shots measured (avg 1.71 s), viewed at 2 frames/s, seasonal
@@ -1475,6 +1834,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Lit truck under the night sky fades to black by 22 s; no logo card.
 - **Steal:** Show the unlit parts, follow the cable to your product, press the button, hold the wide while everything lights, then cut twice as fast.
 - **Weak:** The first 7 s are dim close-ups that do not say what is being set up.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 72 bpm; E minor; -14.1 LUFS
+- **Camera measured:** pan/track right 29%, tilt/rise up 18%, push in 13%, locked 7%, not readable 33%
+- **Colours:** #4568B6 30%, #130C1C 29%, #80A4D1 19%, #2A3261 15%, #7F363A 6%; brightness 76/255, cool
 
 ### Disney (5/5)
 [Film](https://www.instagram.com/reel/DhGWMIGOzDu/), posted 2026-12-18, 18.1 s, campaign cutdown, 18 shots measured (avg 1.0 s), viewed at 2 frames/s
@@ -1490,6 +1853,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hooded villain silhouetted against a white sun moves close and darkens the frame.
 - **Steal:** Place title at half a second, then break a three-word line over three big pictures and speed up before one slow last shot.
 - **Weak:** Very dark on a phone, and no ticket or date line in the picture.
+- **Voice (software):** scene dialogue, English, first word at 0.0 s, 15 words, voice 31% of film, 161 words a minute, recognition fair, opens "The time has come."
+- **Sound (software):** music most of it; from 1.5 s; about 110 bpm; -14.1 LUFS
+- **Camera measured:** locked 14%, tilt/drop down 14%, pull out 7%, push in 5%, not readable 61%
+- **Colours:** #111919 31%, #353433 28%, #69584D 16%, #E9D6B0 13%, #AE8E71 12%; brightness 83/255, warm
 
 ### Epic Games (Fortnite) (5/5)
 [Film](https://www.instagram.com/reel/DhSytkwNIsC/), posted 2026-12-23, 66.6 s, animation or CGI, 66 shots measured (avg 1.01 s), viewed at 2 frames/s
@@ -1505,6 +1872,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Robot turns smiling to the viewer with a raised hand, then a bright flare; no date card seen.
 - **Steal:** Play the partner brand as a horror threat, hold a silhouette fans can guess, then flip the light colour at the comic reveal.
 - **Weak:** The rating box hides the opening, and the game section is a crowd of fast shots; no release date is shown on screen.
+- **Voice (software):** scene dialogue, English, first word at 1.0 s, 34 words, voice 19% of film, 161 words a minute, recognition good, opens "N, we can't run forever."
+- **Sound (software):** music most of it; from 4.5 s; about 125 bpm; sounds: Fowl 63.5 s, Goose 63.5 s, Livestock, farm animals, working animals 63.5 s, Honk 63.5 s, Duck 63.5 s; near silence at 31.2-31.5 s; sudden hits at 43.1 s; -14.1 LUFS
+- **Camera measured:** locked 10%, not readable 90%
+- **Colours:** #12172D 37%, #2D417E 23%, #537DBF 17%, #955827 13%, #D4E8DB 10%; brightness 76/255, cool
 
 ### FIFA (2/5)
 [Film](https://www.instagram.com/reel/DhTVC_bMxG_/), posted 2026-12-23, 11.6 s, animation or CGI, 1 shots measured (avg 11.52 s), viewed at 2 frames/s
@@ -1520,6 +1891,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Final table held about 1.5 s, no end card.
 - **Steal:** Animate a table by letting rows physically slide past each other between dated states, then hold long enough to read.
 - **Weak:** Text is tiny, and no colour or arrows mark who rose or fell.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 144 bpm; G minor; -14.5 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #F00604 72%, #F0F0F0 19%, #D6B7B5 4%, #B07E7A 3%, #242123 2%; brightness 110/255, warm
 
 ### Formula 1 (4/5)
 [Film](https://www.instagram.com/reel/DhQw-BiD5vy/), posted 2026-12-22, 32.3 s, animation or CGI, 3 shots measured (avg 10.72 s), viewed at 1 frames/s
@@ -1535,6 +1910,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Total counter winds back toward zero as Mercedes glows in the sun, so it can loop.
 - **Steal:** Turn a ranking into one endless tracking shot: each entry drives in, its number counts up over it, and a total never stops climbing.
 - **Weak:** Eleven near-identical turns; the differences between the top teams are tiny and there is no final ranking table.
+- **Voice (software):** none recognised
+- **Sound (software):** music part; from 5.0 s; sounds: Helicopter 9.5 s, Train horn 13.5 s, Aircraft 9.5 s, Train 13.5 s, Boat, Water vehicle 28.5 s, Railroad car, train wagon 13.5 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #DDA06E 26%, #BB765B 24%, #756731 23%, #332521 18%, #ECE2D2 8%; brightness 128/255, warm
 
 ### HBO (3/5)
 [Film](https://www.instagram.com/reel/DhQbvkiBlhv/), posted 2026-12-22, 17.2 s, other, 9 shots measured (avg 1.9 s), viewed at 2 frames/s, seasonal
@@ -1550,6 +1929,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Antler man's hurt face as the last line finishes, no card.
 - **Steal:** Open on the loudest line of a scene in close-up, and keep the only wide shot for the physical action.
 - **Weak:** No title, season or where to watch; new viewers must rely on the hashtag. Strong language limits it as an advert model.
+- **Voice (software):** scene dialogue, English, first word at 0.1 s, 51 words, voice 96% of film, 187 words a minute, recognition good, opens "Well at least I'm not the fucking Grinch!"
+- **Sound (software):** music part; from 0.0 s; -14.2 LUFS
+- **Camera measured:** locked 39%, pan/track left 11%, pan/track right 10%, not readable 41%
+- **Colours:** #191210 27%, #4A2D21 24%, #764A3A 22%, #C9B4B1 14%, #9C6D55 13%; brightness 77/255, warm
 
 ### Headspace (4/5)
 [Film](https://www.instagram.com/reel/DhTNLeuxEYg/), posted 2026-12-23, 60.2 s, animation or CGI, 1 shots measured (avg 60.12 s), viewed at 1 frames/s, seasonal
@@ -1565,6 +1948,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Bulbs dimming on 'Exhale'; stops before the last hold, so it can loop into 'Inhale'.
 - **Steal:** Make the product's benefit happen on screen: let one simple object count time (one light per second) while one word tells the viewer what to do.
 - **Weak:** No brand name or mention of the 30% offer in the film; both are only in the post.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 2.5 s; about 170 bpm; E major; sounds: Jingle bell 43.5 s, Jingle, tinkle 59.0 s, Bell 29.5 s, Tools 1.5 s; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #08692C 75%, #608243 11%, #F27C02 5%, #AD89DB 5%, #FCCD4A 5%; brightness 88/255, warm
 
 ### HubSpot (5/5)
 [Film](https://www.instagram.com/reel/DhDShBGIKs_/), posted 2026-12-17, 66.7 s, meme or skit, 5 shots measured (avg 13.32 s), viewed at 1 frames/s, seasonal
@@ -1580,6 +1967,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Santa at the desk stares at the camera beside a pleading elf after 'see what I mean?'
 - **Steal:** Put a well-known character in a real business video format and have each product feature answer one of that character's known problems (the list, checking twice).
 - **Weak:** Never shows the product; viewers must take its claims from the jokes.
+- **Voice (software):** scene dialogue, English, first word at 0.3 s, 184 words, voice 79% of film, 210 words a minute, recognition good, opens "Santa!"
+- **Sound (software):** music little or none; sudden hits at 11.6, 15.9, 17.0, 27.9, 35.3, 41.4 s; -14.1 LUFS
+- **Camera measured:** push in 12%, not readable 88%
+- **Colours:** #655645 26%, #2A221B 25%, #9F9687 23%, #9F1F19 19%, #DBDCD3 7%; brightness 95/255, warm
 
 ### LVMH (4/5)
 [Film](https://www.instagram.com/reel/DhGSE6rRdRF/), posted 2026-12-18, 45.0 s, montage, 54 shots measured (avg 0.83 s), viewed at 2 frames/s, seasonal
@@ -1595,6 +1986,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Pale blue decorated wall, passer-by leaves frame, empty for a moment.
 - **Steal:** Group by brand and repeat wide, medium, detail with one colour each, cutting at a fixed interval, so many places feel like one walk.
 - **Weak:** No title or closing line links the houses to the group; the same rhythm for 45 s gets flat.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.5 s; about 144 bpm; C# major; sounds: Jingle, tinkle 28.0 s, Jingle bell 9.5 s; -14.0 LUFS
+- **Camera measured:** locked 33%, pan/track left 4%, not readable 61%
+- **Colours:** #623A20 26%, #221814 26%, #8E7361 26%, #C6B0A4 13%, #324676 9%; brightness 84/255, warm
 
 ### Lyft (5/5)
 [Film](https://www.instagram.com/reel/DgpsZwMyhPp/), posted 2026-12-07, 54.8 s, meme or skit, 39 shots measured (avg 1.4 s), viewed at 2 frames/s
@@ -1610,6 +2005,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Back at the kerb greeting the skeleton: 'hi b***h', 'what's good?'
 - **Steal:** Take one character with an outdated way of doing the task, and let every step of using the service (phone, driver, belt, music) set up one joke in that character's world.
 - **Weak:** The app and how it works are skipped, and dense references may lose viewers who do not know the show.
+- **Voice (software):** scene dialogue, English, first word at 0.1 s, 148 words, voice 80% of film, 203 words a minute, recognition fair, opens "Where is my horse and buggy horse buggy? Let's go. Oh"
+- **Sound (software):** music part; from 16.5 s; sounds: Horse 9.0 s, Neigh, whinny 9.0 s, Livestock, farm animals, working animals 8.5 s, Doorbell 3.5 s, Chopping (food) 29.5 s, Ding-dong 3.5 s; near silence at 2.8-3.1, 15.2-15.5, 50.1-50.5 s; sudden hits at 3.1, 5.0, 8.3, 12.2, 16.0, 50.5 s; -14.5 LUFS
+- **Camera measured:** locked 12%, pan/track left 3%, not readable 82%
+- **Colours:** #5A4550 26%, #241D26 23%, #9B827A 19%, #D4C1B6 17%, #B657A0 14%; brightness 105/255, neutral
 
 ### Marvel (5/5)
 [Film](https://www.instagram.com/reel/DhPhAPJOAZW/), posted 2026-12-22, 34.6 s, campaign cutdown, 33 shots measured (avg 1.04 s), viewed at 2 frames/s
@@ -1625,6 +2024,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Green title card held still for 3.5 s.
 - **Steal:** Set the dialogue as one thin line of type in the brand colour in the exact centre, slow down for each line, then burst, go black for half a second and land the last line.
 - **Weak:** Some stretches (19-21 s) are so dark that nothing can be seen on a phone.
+- **Voice (software):** scene dialogue, English, first word at 15.3 s, 4 words, voice 2% of film, recognition good, opens "Did you do this?"
+- **Sound (software):** music most of it; from 0.0 s; about 117 bpm; sounds: Scary music 8.0 s, Whoosh, swoosh, swish 27.5 s; near silence at 14.6-15.0 s; sudden hits at 7.5, 14.1, 15.2 s; -14.0 LUFS
+- **Camera measured:** locked 13%, pan/track right 10%, not readable 77%
+- **Colours:** #0C1412 44%, #2B312B 25%, #585C44 15%, #83957E 9%, #D7DECA 7%; brightness 59/255, warm
 
 ### Minecraft (5/5)
 [Film](https://www.instagram.com/reel/DhGP_y4pyEh/), posted 2026-12-18, 50.2 s, creator or talking head, 45 shots measured (avg 1.11 s), viewed at 2 frames/s
@@ -1640,6 +2043,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Close on Mike Tomlin, eyebrows up, breaking into a smile; no logo or call to action.
 - **Steal:** Show only the funniest three to five words as text, and swap the lower half to footage that proves or mocks what was just said.
 - **Weak:** The list is never shown complete at the end, so the ranking has no final payoff.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 177 words, voice 97% of film, 217 words a minute, recognition good, opens "Lanterns S tier s tier no context necessary. It's a beautiful block. Yeah, that's"
+- **Sound (software):** music most of it; from 0.0 s; about 117 bpm; near silence at 37.6-38.3 s; sudden hits at 8.3, 36.8, 38.3 s; -14.1 LUFS
+- **Camera measured:** locked 53%, push in 12%, not readable 36%
+- **Colours:** #1F171E 27%, #533B3D 22%, #845E4B 19%, #A08D85 18%, #E1D2C6 14%; brightness 96/255, warm
 
 ### MrBeast (Feastables) (4/5)
 [Film](https://www.instagram.com/reel/DhDqWlJBFl9/), posted 2026-12-17, 28.0 s, meme or skit, 20 shots measured (avg 1.4 s), viewed at 2 frames/s, seasonal
@@ -1655,6 +2062,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Group laughing with the product cart large in the lower right; stops mid-moment.
 - **Steal:** Start on a doorbell-camera view, put an ordinary worker in front of an absurd welcome, stack escalating rewards every 3-4 s and make the product the last one.
 - **Weak:** The product comes late and the pizza brand is on screen more than the cookie.
+- **Voice (software):** song with words
+- **Sound (software):** music part; from 2.0 s; sounds: Chant 6.5 s, Choir 5.0 s; -14.1 LUFS
+- **Camera measured:** locked 17%, push in 6%, pull out 6%, pan/track left 5%, not readable 65%
+- **Colours:** #171316 28%, #8B7362 21%, #4E3C37 20%, #ADA59C 20%, #993328 12%; brightness 84/255, warm
 
 ### National Geographic (4/5)
 [Film](https://www.instagram.com/reel/DhTRzadOXHd/), posted 2026-12-23, 93.3 s, film, 31 shots measured (avg 3.01 s), viewed at 1 frames/s
@@ -1670,6 +2081,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Bird has left; person stays kneeling with the open net under 'at their ancestral home.'
 - **Steal:** Structure a mission as a trip with map-pin place names, and end on the empty frame after the subject leaves.
 - **Weak:** The history card holds for eight seconds in the middle and slows the trip.
+- **Voice (software):** person speaking on camera, English, first word at 3.9 s, 135 words, voice 54% of film, 161 words a minute, recognition good, opens "My little friends have a very long journey so we are just preemptively giving"
+- **Sound (software):** music most of it; from 0.0 s; about 134 bpm; C major; sounds: Bowed string instrument 38.0 s, Cello 38.0 s, Double bass 35.5 s, New-age music 30.0 s; -14.3 LUFS
+- **Camera measured:** locked 60%, pan/track right 3%, not readable 37%
+- **Colours:** #181818 31%, #46443A 25%, #7A7A7A 19%, #C1C3C0 18%, #618226 7%; brightness 90/255, warm
 
 ### NBA (3/5)
 [Film](https://www.instagram.com/reel/DhTVCmnhsqj/), posted 2026-12-23, 31.3 s, other, 9 shots measured (avg 3.46 s), viewed at 1 frames/s, seasonal
@@ -1685,6 +2100,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Player stands looking at the child sitting by the crowd; stops with no card.
 - **Steal:** Take one small human moment from old footage, crop tight, and subtitle the off-mic words so it plays as a new scene.
 - **Weak:** The games it promotes are never mentioned on screen.
+- **Voice (software):** scene dialogue, English, first word at 0.2 s, 52 words, voice 61% of film, 165 words a minute, recognition good, opens "Oh yeah!"
+- **Sound (software):** music little or none; sounds: Chatter 12.5 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #121319 35%, #2B2A37 24%, #D2B4A0 24%, #824545 10%, #E8EEF3 7%; brightness 87/255, neutral
 
 ### Netflix (4/5)
 [Film](https://www.instagram.com/reel/DhQEzOhuU9B/), posted 2026-12-22, 73.5 s, campaign cutdown, 55 shots measured (avg 1.33 s), viewed at 2 frames/s
@@ -1700,6 +2119,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Sleeping person in the dark, 'zzzzz' in pink; ends as the last letter's joke.
 - **Steal:** Use the alphabet as the edit structure: 0.8 s card, then a line where the key word lights up in the brand colour, so viewers guess the next one.
 - **Weak:** No title or logo on screen, x and y are skipped, and 73 s is long for one device.
+- **Voice (software):** scene dialogue, English, first word at 0.9 s, 121 words, voice 46% of film, 215 words a minute, recognition good, opens "Anya bitch what you know if it's sitting so bad that God won't forgive"
+- **Sound (software):** music part; from 0.0 s; sounds: Whispering 12.5 s; near silence at 8.1-8.4, 8.5-8.8, 9.1-9.4, 12.5-14.2, 17.0-17.9 s; sudden hits at 1.5, 2.9, 5.8, 9.3, 11.5, 14.1 s; -14.2 LUFS
+- **Camera measured:** locked 72%, not readable 28%
+- **Colours:** #060707 60%, #2A1913 20%, #4C3728 12%, #6F5A4D 7%, #C2AFBC 1%; brightness 26/255, warm
 
 ### Nintendo (2/5)
 [Film](https://www.instagram.com/reel/DhMo9LczBJW/), posted 2026-12-21, 4.9 s, animation or CGI, 1 shots measured (avg 4.77 s), viewed at 2 frames/s
@@ -1715,6 +2138,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Same pose; loops without a visible join.
 - **Steal:** Take the brand character's existing idle animation, frame it dead centre and let the caption tie it to today's weather: a 5 s loop with no edit.
 - **Weak:** No joke or game name on screen; it only works with an already loved character.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; -14.3 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #6893BF 44%, #E1EEF9 32%, #A4BAD3 17%, #7D4246 5%, #354CB4 2%; brightness 172/255, cool
 
 ### Olympics (IOC) (2/5)
 [Film](https://www.instagram.com/reel/DhQkcwYh8hu/), posted 2026-12-22, 25.2 s, behind the scenes, 2 shots measured (avg 12.52 s), viewed at 2 frames/s
@@ -1730,6 +2157,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Both still walking and laughing; stops without a card.
 - **Steal:** Keep the camera rolling after the pose and let the outtake carry the clip, with one line on top to frame it.
 - **Weak:** More than half the vertical frame is black, and no names or event appear on screen.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 65 bpm; C major; -14.0 LUFS
+- **Camera measured:** locked 52%, not readable 48%
+- **Colours:** #000204 62%, #283262 17%, #6D473B 10%, #D66F2C 6%, #7D97C8 5%; brightness 34/255, neutral
 
 ### Oura (3/5)
 [Film](https://www.instagram.com/reel/DhOTxQbuhF3/), posted 2026-12-21, 30.1 s, film, 20 shots measured (avg 1.5 s), viewed at 2 frames/s, seasonal
@@ -1745,6 +2176,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Dancers sit back into a tilted group pose with hands forward, held.
 - **Steal:** Open on the hand wearing the product as part of the choreography, then pull out to reveal the full spectacle.
 - **Weak:** The ring disappears for the last 24 seconds and nothing says what it is or does.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 188 bpm; D minor; sounds: Saxophone 1.5 s, Wind instrument, woodwind instrument 1.5 s, Swing music 23.0 s; -14.1 LUFS
+- **Camera measured:** locked 18%, pan/track left 5%, not readable 77%
+- **Colours:** #E1D4E1 39%, #9D0A1D 25%, #CB9690 19%, #9E5D53 12%, #482728 5%; brightness 146/255, warm
 
 ### Peloton (4/5)
 [Film](https://www.instagram.com/reel/DhItUzqAkac/), posted 2026-12-19, 78.7 s, event, 15 shots measured (avg 5.24 s), viewed at 1 frames/s
@@ -1760,6 +2195,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** High wide: instructor and dancers still moving, purple room. It simply stops.
 - **Steal:** Start in black and light one participant per phrase, then flood the whole room with colour, so the crowd arrives as a reveal.
 - **Weak:** The last 28 s repeat similar purple wides, and nothing on screen says how to take the class.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 170 bpm; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #0D0A11 52%, #19164E 18%, #49404D 13%, #3432AD 10%, #908BAC 6%; brightness 35/255, cool
 
 ### PlayStation (2/5)
 [Film](https://www.instagram.com/reel/DhF7NbVjHjN/), posted 2026-12-18, 62.7 s, campaign cutdown, 4 shots measured (avg 15.65 s), viewed at 1 frames/s
@@ -1775,6 +2214,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Small figure on the hilltop looking at the ruins, camp below; just stops.
 - **Steal:** For an anniversary, run the one scene fans remember, uncut and unlabelled, and let the final wide hold for 14 s.
 - **Weak:** Nothing on screen says what game it is or why it is posted now.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 94 bpm; E minor; sounds: Rain 54.0 s, Water 29.0 s, Rain on surface 34.0 s, Raindrop 47.0 s, Ocean 59.0 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #191514 32%, #36261E 31%, #603F2B 19%, #9F653B 12%, #E4A56F 6%; brightness 58/255, warm
 
 ### Premier League (2/5)
 [Film](https://www.instagram.com/reel/DhPrGJChuSL/), posted 2026-12-22, 20.9 s, other, 1 shots measured (avg 20.73 s), viewed at 1 frames/s
@@ -1790,6 +2233,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Blue player lying on the pitch as play carries on; clip just stops.
 - **Steal:** Find one uncut stretch where things keep going wrong, label it in two words, and let it run without edits.
 - **Weak:** Players are tiny, the ball often leaves the crop, and teams or date are never stated.
+- **Voice (software):** voiceover, English, first word at 1.0 s, 39 words, voice 61% of film, 185 words a minute, recognition good, opens "Diame loses out to Chilwell, Heifel touched that by Deandre Yedlin who just about"
+- **Sound (software):** music little or none; -14.2 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #4F8D32 43%, #427B1A 42%, #64668A 6%, #D0AF95 5%, #303240 4%; brightness 106/255, warm
 
 ### Riot Games (4/5)
 [Film](https://www.instagram.com/reel/DhBMoW4vcm9/), posted 2026-12-16, 39.9 s, behind the scenes, 20 shots measured (avg 1.99 s), viewed at 2 frames/s
@@ -1805,6 +2252,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Second speaker finishing 'return for K/DA.', then stops; no card (caption points to the full video).
 - **Steal:** Light the interview in the same colours as the product artwork, then cut to the artwork on the exact word that names it.
 - **Weak:** Speakers are never named on screen and the title text (white on white box) is hard to read.
+- **Voice (software):** person speaking on camera, English, first word at 0.2 s, 86 words, voice 92% of film, 140 words a minute, recognition good, opens "I was a big fan of KDA's first releases."
+- **Sound (software):** music part; from 11.5 s; sounds: Insect 7.5 s; sudden hits at 9.4, 31.7 s; -14.1 LUFS
+- **Camera measured:** pull out 25%, locked 9%, push in 5%, not readable 60%
+- **Colours:** #0A060C 41%, #42242D 20%, #6A4865 19%, #A27A9D 15%, #E3D1E6 6%; brightness 60/255, cool
 
 ### Roblox (3/5)
 [Film](https://www.instagram.com/reel/DhPQrc7BSni/), posted 2026-12-22, 4.8 s, animation or CGI, 1 shots measured (avg 4.67 s), viewed at 2 frames/s, seasonal
@@ -1820,6 +2271,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Same frame, seems built to loop.
 - **Steal:** Print the message on a real-looking object in the scene (a gift tag) instead of a caption, and give it a tiny endless swing.
 - **Weak:** The gift never opens although the tag says now, and there is no event name or date.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; -14.8 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #C5CC38 27%, #D5D8DA 26%, #346397 21%, #976725 17%, #1B161F 9%; brightness 145/255, warm
 
 ### Rockstar Games (5/5)
 [Film](https://www.instagram.com/reel/DhBFt_4vuDY/), posted 2026-12-16, 36.4 s, animation or CGI, 23 shots measured (avg 1.58 s), viewed at 2 frames/s
@@ -1835,6 +2290,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** End card with 'OUT NOW' fades to about 1 s of black.
 - **Steal:** Travel through an abstract space while the names appear, then pull out and reveal that the space was the brand's symbol all along, and let its outline redraw as the product logo.
 - **Weak:** Starts with two small logos on black for 4 s, and the wide frame makes the text small on a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; sounds: Dubstep 7.5 s, Electronic music 7.5 s; -14.1 LUFS
+- **Camera measured:** locked 44%, pull out 19%, not readable 37%
+- **Colours:** #06030B 61%, #31123D 17%, #CE3DE4 10%, #78258A 9%, #E1ACD0 3%; brightness 32/255, cool
 
 ### Salesforce (4/5)
 [Film](https://www.instagram.com/reel/DhQwVIxGXUQ/), posted 2026-12-22, 28.1 s, creator or talking head, 17 shots measured (avg 1.64 s), viewed at 2 frames/s
@@ -1850,6 +2309,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Track map with moving car dots, no words or logo.
 - **Steal:** Alternate one straight person listing real features with colleagues asking for absurd ones, so the feature list becomes the comic rhythm.
 - **Weak:** Captions sit on top of sponsor names on the shirts and are hard to read.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 84 words, voice 85% of film, 211 words a minute, recognition fair, opens "If you could add one thing to the Salesforce Intelligence Center, what would it"
+- **Sound (software):** music little or none; -14.2 LUFS
+- **Camera measured:** locked 14%, push in 10%, not readable 76%
+- **Colours:** #AD9C8F 24%, #2B2733 21%, #775F54 20%, #1E3DAE 17%, #D7D1C4 17%; brightness 114/255, cool
 
 ### Strava (5/5)
 [Film](https://www.instagram.com/reel/DhTbVdYvA0o/), posted 2026-12-23, 80.2 s, film, 55 shots measured (avg 1.46 s), viewed at 2 frames/s
@@ -1865,6 +2328,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Black card with the red quote and drawn route held about 5 s.
 - **Steal:** Turn the product's own data (day count, route line, height graph) into the graphics that carry the story, all in one accent colour.
 - **Weak:** Subtitles are very small in a widescreen frame on a phone, and the day numbers flip too fast to follow at 39-41 s.
+- **Voice (software):** voiceover, English, first word at 0.4 s, 194 words, voice 79% of film, 184 words a minute, recognition good, opens "I don't run only to test my limits or see how far I can"
+- **Sound (software):** music part; from 0.5 s; sudden hits at 4.6, 17.0, 40.3, 44.9 s; -14.6 LUFS
+- **Camera measured:** locked 17%, push in 9%, tilt/rise up 3%, not readable 67%
+- **Colours:** #110D10 28%, #B9AA9C 23%, #947769 19%, #51403C 16%, #E2DDDE 14%; brightness 110/255, warm
 
 ### Stripe (5/5)
 [Film](https://www.instagram.com/reel/DehSJJnNudk/), posted 2026-10-15, 40.1 s, behind the scenes, 34 shots measured (avg 1.18 s), viewed at 2 frames/s
@@ -1880,6 +2347,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Rotating book fades to plum and the thin line mark finishes drawing.
 - **Steal:** Lock the product in one position and swap every rejected version at about 0.4 s, then slow down only when you reach the final one.
 - **Weak:** No sound at all, and no label tells a newcomer these are rejected drafts.
+- **Voice (software):** silent file
+- **Sound (software):** music none, silent file
+- **Camera measured:** locked 46%, not readable 55%
+- **Colours:** #201E2E 64%, #5C6D6E 14%, #3B4352 13%, #B5A081 7%, #82CE36 3%; brightness 58/255, cool
 
 ### The New York Times (3/5)
 [Film](https://www.instagram.com/reel/DhSJS0asLAY/), posted 2026-12-23, 81.7 s, other, 10 shots measured (avg 8.16 s), viewed at 1 frames/s
@@ -1895,6 +2366,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Dimmed exterior with the free-month line held for about 4 s.
 - **Steal:** Give reporter's words and speakers' words two fixed, different text styles so a silent viewer always knows who is talking.
 - **Weak:** Long static holds in the middle; the offer has no visual link to the story.
+- **Voice (software):** scene dialogue, English, first word at 0.4 s, 84 words, voice 62% of film, 100 words a minute, recognition good, opens "You have to knock it off."
+- **Sound (software):** music little or none; sounds: Wind 76.0 s; sudden hits at 45.4, 50.1, 52.3 s; -14.4 LUFS
+- **Camera measured:** locked 78%, not readable 22%
+- **Colours:** #140E17 40%, #56393E 20%, #7D706E 17%, #AEAAB3 16%, #E2E2E2 7%; brightness 82/255, neutral
 
 ### TikTok (4/5)
 [Film](https://www.instagram.com/reel/DhELCyKp_GJ/), posted 2026-12-17, 109.8 s, interview, 46 shots measured (avg 2.38 s), viewed at 2 frames/s
@@ -1910,6 +2385,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wink-like smile to camera, wipe in pink and aqua, TikTok logo on black for 3 s.
 - **Steal:** Turn an app feature into furniture: each search is a real folder pulled from a branded cabinet while the same query types itself into a search bar on screen.
 - **Weak:** 110 s with the same three framings; the answers are short and polite, and subtitles are small.
+- **Voice (software):** person speaking on camera, English, first word at 0.5 s, 247 words, voice 94% of film, 143 words a minute, recognition good, opens "I like this game."
+- **Sound (software):** music most of it; from 4.5 s; about 89 bpm; near silence at 105.9-106.4 s; sudden hits at 106.5 s; -14.1 LUFS
+- **Camera measured:** locked 27%, not readable 69%
+- **Colours:** #E7E5E5 32%, #16151B 22%, #BCAEA8 18%, #394450 15%, #976860 13%; brightness 134/255, neutral
 
 ### Tinder (2/5)
 [Film](https://www.instagram.com/reel/DhQ0V8GOGO3/), posted 2026-12-22, 54.4 s, creator or talking head, 13 shots measured (avg 4.17 s), viewed at 1 frames/s
@@ -1925,6 +2404,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Creator looks at the lens mid-gesture with the mic, title gone. No call to action seen.
 - **Steal:** Keep the numbered claim on screen above the face for the whole time it is argued, so late joiners always know the point.
 - **Weak:** The first point takes 22 s with no picture change, there are no subtitles, and the brand is invisible.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 224 words, voice 100% of film, 248 words a minute, recognition good, opens "Don't hate me."
+- **Sound (software):** music little or none; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #1F1B1F 26%, #C7D6DB 22%, #819BB4 18%, #B97D68 17%, #794F42 17%; brightness 119/255, neutral
 
 ### Uber (5/5)
 [Film](https://www.instagram.com/reel/Dg7vB6AR85N/), posted 2026-12-14, 29.4 s, film, 11 shots measured (avg 2.66 s), viewed at 2 frames/s, seasonal
@@ -1940,6 +2423,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Black card, white name and gold line, held about 3.5 s.
 - **Steal:** Explain the service in one line of ordinary talk, then make the joke depend on that service, and end the scene on a silent reaction before the logo.
 - **Weak:** Opening wide is dim and small on a phone; the car and courier are never seen.
+- **Voice (software):** scene dialogue, English, first word at 0.0 s, 51 words, voice 72% of film, 146 words a minute, recognition good, opens "I don't mind telling you, Prancer is a total diva."
+- **Sound (software):** music most of it; from 2.0 s; about 117 bpm; sudden hits at 7.4, 16.2 s; -14.1 LUFS
+- **Camera measured:** locked 67%, not readable 33%
+- **Colours:** #3E2C23 24%, #654D3A 24%, #100606 24%, #85745D 19%, #B1AC96 9%; brightness 72/255, warm
 
 ### UFC (3/5)
 [Film](https://www.instagram.com/reel/DhQiicwTPlO/), posted 2026-12-22, 45.2 s, interview, 1 shots measured (avg 45.13 s), viewed at 1 frames/s
@@ -1955,6 +2442,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Fighter smiles, 'for sure', last square turns green. No end card.
 - **Steal:** Keep a row of six blank score squares on screen and colour one per answer, so viewers stay for the full score.
 - **Weak:** It never says the game is out or shows it, so the sell is lost after 2 s.
+- **Voice (software):** person speaking on camera, English, first word at 0.0 s, 121 words, voice 95% of film, 170 words a minute, recognition fair, opens "Alright Max, true or false?"
+- **Sound (software):** music little or none; sudden hits at 14.3 s; -14.3 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #151216 49%, #41312F 18%, #9D837B 14%, #85463A 10%, #C5C7C1 9%; brightness 65/255, warm
 
 ### UNICEF (5/5)
 [Film](https://www.instagram.com/reel/DhN1kzTxjEa/), posted 2026-12-21, 67.1 s, film, 34 shots measured (avg 1.97 s), viewed at 2 frames/s
@@ -1970,6 +2461,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Blue logo square and '80 años' hold still on black.
 - **Steal:** Stack the same gesture filmed years apart, one above the other, at the start and again as the last picture before the logo.
 - **Weak:** The hug and caption section runs long, and no action is asked of the viewer.
+- **Voice (software):** person speaking on camera, Spanish, first word at 0.2 s, 71 words, voice 31% of film, 204 words a minute, recognition good, opens "Bueno, yo recuerdo un poco, pero también mi mamá me enseñó unos videos donde"
+- **Sound (software):** music throughout; from 0.0 s; about 170 bpm; A# major; sounds: New-age music 12.5 s; near silence at 19.8-20.2 s; sudden hits at 4.4, 53.4 s; -15.3 LUFS
+- **Camera measured:** locked 44%, not readable 55%
+- **Colours:** #141315 26%, #9B9899 22%, #806864 21%, #4B3D3A 21%, #D2D5D6 10%; brightness 96/255, neutral
 
 ### Volvo Trucks (5/5)
 [Film](https://www.instagram.com/reel/DhSlIuoQm5S/), posted 2026-12-23, 35.1 s, animation or CGI, 20 shots measured (avg 1.75 s), viewed at 2 frames/s
@@ -1985,6 +2480,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White VOLVO on black fades out.
 - **Steal:** Build the set out of the product's own insides, let the hero object travel through it at tiny scale, then pull back to show the whole product.
 - **Weak:** The last 10 s are tiny words on black, nearly a third of the film.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 2.5 s; about 125 bpm; sounds: Whoosh, swoosh, swish 0.0 s, Heart sounds, heartbeat 29.0 s, Scary music 20.5 s, Throbbing 29.0 s; -14.0 LUFS
+- **Camera measured:** pull out 68%, push in 3%, not readable 24%
+- **Colours:** #020305 61%, #282A2C 13%, #515254 11%, #878483 10%, #D7C8BC 4%; brightness 39/255, neutral
 
 ### Warner Bros. (4/5)
 [Film](https://www.instagram.com/reel/DhQ7X2tPN7Z/), posted 2026-12-22, 45.4 s, interview, 15 shots measured (avg 3.01 s), viewed at 1 frames/s
@@ -2000,6 +2499,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Question on screen while Momoa laughs; no end card.
 - **Steal:** Open on the tightest crop of the loudest line, then let the rest play normally, and close with the same idea turned into a question for the comments.
 - **Weak:** No release date or film scene, and the Dune logo is almost invisible against the set.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 139 words, voice 99% of film, 187 words a minute, recognition good, opens "I just had a new idea. Roll the cameras."
+- **Sound (software):** music little or none; near silence at 5.3-5.7, 6.2-6.5 s; sudden hits at 2.5, 7.1, 12.5, 30.1 s; -14.2 LUFS
+- **Camera measured:** locked 16%, not readable 84%
+- **Colours:** #815543 27%, #BD8773 23%, #E1C7C2 22%, #3C2721 21%, #DA1F22 7%; brightness 121/255, warm
 
 ### Whoop (4/5)
 [Film](https://www.instagram.com/reel/DhTVe2fBSGj/), posted 2026-12-23, 42.4 s, interview, 28 shots measured (avg 1.51 s), viewed at 2 frames/s
@@ -2015,6 +2518,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Sentence breaks off at 'Formula 1 is...', then black with the two logos.
 - **Steal:** End the clip in the middle of the most important sentence and go straight to the logo, so people look for the full episode.
 - **Weak:** No on-screen text says it is a podcast (only the caption does) or where to hear the rest; yellow captions run over busy sponsor logos.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 111 words, voice 91% of film, 173 words a minute, recognition good, opens "I remember, I've got this very clear image when I was five-sixth."
+- **Sound (software):** music part; from 2.0 s; sudden hits at 9.1 s; -14.2 LUFS
+- **Camera measured:** locked 53%, pan/track right 4%, pull out 4%, tilt/rise up 4%, push in 3%, not readable 30%
+- **Colours:** #100B0D 35%, #452A27 22%, #981E19 17%, #7C6865 14%, #C1B7AD 12%; brightness 63/255, warm
 
 ### Xbox (4/5)
 [Film](https://www.instagram.com/reel/DgyqQQ6M6Mc/), posted 2026-12-11, 15.6 s, campaign cutdown, 6 shots measured (avg 2.59 s), viewed at 2 frames/s
@@ -2030,6 +2537,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Title card, then Xbox sphere on black for about 0.5 s.
 - **Steal:** Fly through a letter of the title into the scene, and have the character's swipe at the camera wipe to the logo.
 - **Weak:** No gameplay at all, and the logo is on black bars at the start as the picture grows to full frame.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.5 s; about 170 bpm; sounds: Fart 10.0 s, Electric shaver, electric razor 9.5 s, Buzz 9.5 s, Mains hum 9.5 s, Rub 0.0 s, Insect 10.0 s; near silence at 9.0-10.0 s; sudden hits at 10.6 s; -14.2 LUFS
+- **Camera measured:** push in 48%, locked 3%, not readable 49%
+- **Colours:** #357AD2 29%, #AC5E42 25%, #9FBCD5 20%, #1E1212 15%, #EBC73E 11%; brightness 119/255, neutral
 
 ### YouTube (4/5)
 [Film](https://www.instagram.com/reel/DhMlZ30ic12/), posted 2026-12-21, 24.9 s, montage, 37 shots measured (avg 0.67 s), viewed at 3 frames/s
@@ -2045,6 +2556,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Same shot as the start: goggles held up with the car behind, giving a clean loop.
 - **Steal:** Show the finished object in front of its raw material first, race through one action per shot, and end on the identical frame.
 - **Weak:** Steps go by without labels, so why wax and plaster are used is unclear to newcomers.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; -14.6 LUFS
+- **Camera measured:** locked 41%, tilt/drop down 6%, push in 4%, not readable 48%
+- **Colours:** #A09381 23%, #1A1414 21%, #786754 20%, #4F3B30 19%, #D1CDC4 17%; brightness 107/255, warm
 
 ## Food, drink, restaurants, alcohol
 
@@ -2062,6 +2577,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** YouTube card, then a last half-second poster with both players.
 - **Steal:** Place the product in the foreground of every interview angle and give the guests a reason to hand it to each other.
 - **Weak:** Plain background, top-left logo cropped, and the poster frame at the end is too short to read.
+- **Voice (software):** person speaking on camera, Indian language, not identified reliably, first word at 0 s, 50 words, voice 83% of film, recognition weak
+- **Sound (software):** music most of it; from 0.5 s; about 117 bpm; -14.3 LUFS
+- **Camera measured:** locked 21%, not readable 79%
+- **Colours:** #DAD7CB 43%, #201A21 20%, #79513B 19%, #C29460 12%, #3D4F93 6%; brightness 139/255, warm
 
 ### Ben & Jerry's (4/5)
 [Film](https://www.instagram.com/reel/DhJO6rbzpRx/), posted 2026-12-19, 18.1 s, product demo, 30 shots measured (avg 0.6 s), viewed at 2 frames/s
@@ -2077,6 +2596,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Spoon lifts away, half-eaten melting dish holds.
 - **Steal:** Show the finished dish with packs first, then one action per half second, then return to the same framing before the first bite.
 - **Weak:** The label promised a third part (the caption says the outcome) but the text disappears at the pay-off.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; sudden hits at 1.9 s; -14.1 LUFS
+- **Camera measured:** pull out 12%, not readable 88%
+- **Colours:** #C7C6C4 35%, #634E3E 22%, #8F8278 21%, #322118 13%, #CFA259 9%; brightness 135/255, warm
 
 ### Blue Bottle Coffee (4/5)
 [Film](https://www.instagram.com/reel/Dg8bX3oBhRp/), posted 2026-12-14, 15.2 s, product demo, 10 shots measured (avg 1.51 s), viewed at 2 frames/s, seasonal
@@ -2092,6 +2615,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The sprig drawing is replaced by the blue bottle logo in the same spot.
 - **Steal:** Give every shot one finished hand action lasting one second, and swap a small seasonal icon for the logo in the same position at the end.
 - **Weak:** About 40% is text cards, with small typewriter text that is hard to read on a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; -14.1 LUFS
+- **Camera measured:** locked 49%, not readable 51%
+- **Colours:** #292918 28%, #3C3A22 24%, #CAC0AB 19%, #A08D6D 16%, #78623D 13%; brightness 97/255, warm
 
 ### Burger King (5/5)
 [Film](https://www.instagram.com/reel/DhG_QpJx8sE/), posted 2026-12-19, 93.0 s, interview, 56 shots measured (avg 1.66 s), viewed at 2 frames/s
@@ -2107,6 +2634,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hard cut from the chair joke to an orange card that pays it off and gives the visiting deadline.
 - **Steal:** Let the last real joke from an interview become the closing card's call to action, and label staff by years of service on torn-paper tags.
 - **Weak:** 93 s and almost no food; the first line hints at a rebuild, but the lease and the reopening are only explained after 64 s.
+- **Voice (software):** person speaking on camera, English, first word at 0.0 s, 303 words, voice 88% of film, 223 words a minute, recognition good, opens "They're not going nowhere and I'm gonna tell you when they rebuild it."
+- **Sound (software):** music most of it; from 5.5 s; about 94 bpm; sounds: Marimba, xylophone 91.5 s, Percussion 91.5 s; sudden hits at 83.7 s; -14.2 LUFS
+- **Camera measured:** locked 31%, pan/track left 7%, push in 3%, not readable 58%
+- **Colours:** #161616 32%, #9B836F 22%, #6D4737 20%, #C7C7BD 17%, #FB8634 9%; brightness 101/255, warm
 
 ### Cadbury (4/5)
 [Film](https://www.instagram.com/reel/DhNpMwXh6RY/), posted 2026-12-21, 56.6 s, event, 43 shots measured (avg 1.31 s), viewed at 2 frames/s, seasonal
@@ -2122,6 +2653,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Purple end card held about 5 s with logos and search instruction.
 - **Steal:** Hold the branded pack in the same spot of the frame while the location changes behind it, and use each hand-over to cut to the next person.
 - **Weak:** The 'Thank you Cadbury' payoff repeats six times, and no chocolate is shown.
+- **Voice (software):** person speaking on camera, English, first word at 0.2 s, 18 words, voice 11% of film, 172 words a minute, recognition fair, opens "Merry Christmas from Capri."
+- **Sound (software):** music most of it; from 0.0 s; about 117 bpm; D major; sounds: Skateboard 51.0 s, Jingle bell 36.5 s, Percussion 10.0 s; -14.5 LUFS
+- **Camera measured:** locked 19%, pull out 4%, not readable 77%
+- **Colours:** #D0C5C2 31%, #312A2F 23%, #83817E 22%, #E1453E 12%, #5A3696 11%; brightness 122/255, neutral
 
 ### Cheetos (3/5)
 [Film](https://www.instagram.com/reel/DhQ99ObT3FL/), posted 2026-12-22, 8.4 s, creator or talking head, 8 shots measured (avg 1.04 s), viewed at 2 frames/s
@@ -2137,6 +2672,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Fingers with orange dust, then about half a second of black.
 - **Steal:** Close on the product's physical trace (dusted fingers) instead of the pack, and tie it to the caption line ('fingerprints').
 - **Weak:** Gives no clue what is coming or when; first text covers the logo.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.5 s; about 117 bpm; sounds: Tap 1.5 s, Door 1.5 s; near silence at 2.8-3.3, 3.5-4.2 s; sudden hits at 4.1 s; -14.3 LUFS
+- **Camera measured:** locked 30%, not readable 70%
+- **Colours:** #B59589 24%, #1D1617 20%, #DAD1C5 19%, #643E39 19%, #BF553E 18%; brightness 115/255, warm
 
 ### Coca-Cola (5/5)
 [Film](https://www.instagram.com/reel/DhTG13JCeKO/), posted 2026-12-23, 15.1 s, film, 11 shots measured (avg 1.37 s), viewed at 2 frames/s, seasonal
@@ -2152,6 +2691,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Defocused snowy road under the joint logos.
 - **Steal:** Fuse two partners in one gesture (bottle opened on the car's door catch), and let the final shot blur in-camera to become the text background.
 - **Weak:** The car gets more time than the drink on Coca-Cola's own page.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; A# major; -14.1 LUFS
+- **Camera measured:** locked 18%, not readable 82%
+- **Colours:** #8A8C8A 29%, #586066 24%, #1A161A 16%, #CBC5B8 15%, #473736 15%; brightness 106/255, neutral
 
 ### Domino's (4/5)
 [Film](https://www.instagram.com/reel/DhN27YaSPz8/), posted 2026-12-21, 25.2 s, behind the scenes, 27 shots measured (avg 0.93 s), viewed at 2 frames/s
@@ -2167,6 +2710,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Slow angled move over the snowy shopfront with bright windows.
 - **Steal:** Rebuild the storefront in a seasonal craft and show result, then real process with close-up craft details, then lights off for the glow.
 - **Weak:** The last 6 s repeat similar angles, and creator credit is only in the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 156 bpm; sounds: Jingle bell 0.5 s, Bell 0.5 s, Jingle, tinkle 4.0 s; sudden hits at 2.3 s; -14.1 LUFS
+- **Camera measured:** locked 23%, push in 8%, pan/track left 3%, not readable 66%
+- **Colours:** #87766C 28%, #C2AD9F 27%, #5A4740 21%, #2B191C 18%, #943C2C 6%; brightness 108/255, warm
 
 ### Doritos (3/5)
 [Film](https://www.instagram.com/reel/DhQvuwnxcV4/), posted 2026-12-22, 14.4 s, creator or talking head, 2 shots measured (avg 7.17 s), viewed at 2 frames/s
@@ -2182,6 +2729,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Camera dives into the bag until it blurs, which could serve as a transition or loop, no logo.
 - **Steal:** Hold the pack square to lens at chest height while the face does the acting, and end by diving into the bag.
 - **Weak:** 7 s of near-still staring means nothing with the sound off; no explanation of the flavour on screen.
+- **Voice (software):** scene dialogue, English, first word at 7.6 s, 13 words, voice 21% of film, recognition good, opens "Think we can go bigger you can go bigger than this come on"
+- **Sound (software):** music little or none; sounds: Crumpling, crinkling 1.0 s; near silence at 6.7-7.5, 9.1-10.0, 11.2-11.7 s; sudden hits at 7.7, 10.0, 11.7 s; -15.5 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #6A5252 31%, #A38984 22%, #E2C9B8 21%, #1D1A27 20%, #CB5030 6%; brightness 116/255, warm
 
 ### Duolingo (5/5)
 [Film](https://www.instagram.com/reel/DhA_1a6B2AF/), posted 2026-12-16, 12.2 s, animation or CGI, 9 shots measured (avg 1.34 s), viewed at 2 frames/s
@@ -2197,6 +2748,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Screaming Duo card held, all five gems filled.
 - **Steal:** Copy a ritual animation fans know frame by frame, swap in brand shapes, and break it at the reveal with a rude brand line on a held card.
 - **Weak:** Depends on knowing the game; no context for anyone else.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Wind 2.5 s; near silence at 6.3-7.0 s; sudden hits at 6.9 s; -14.2 LUFS
+- **Camera measured:** locked 64%, not readable 36%
+- **Colours:** #E2EEF3 33%, #394D60 27%, #7691C3 17%, #13182A 16%, #D7C748 8%; brightness 138/255, cool
 
 ### Evian (3/5)
 [Film](https://www.instagram.com/reel/DgGnFghyBRW/), posted 2026-11-23, 69.5 s, creator or talking head, 83 shots measured (avg 0.84 s), viewed at 2 frames/s
@@ -2212,6 +2767,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hand holds the glass Evian bottle against white linen, with a push in to the label.
 - **Steal:** Give an event vlog one borrowed graphic language, here race data labels, and use it to name place, origin and product benefit.
 - **Weak:** Too many near-identical food shots; the race-label idea stops at about 54 s, so the last 15 s lose the framing.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 210 words, voice 100% of film, 182 words a minute, recognition good, opens "Las Vegas moves at 100 miles an hour."
+- **Sound (software):** music part; from 14.5 s; -14.2 LUFS
+- **Camera measured:** locked 17%, push in 11%, pan/track right 9%, not readable 62%
+- **Colours:** #100A0D 24%, #834E45 21%, #452C28 20%, #A1826F 19%, #CDBCA9 17%; brightness 89/255, warm
 
 ### Ferrero Rocher (5/5)
 [Film](https://www.instagram.com/reel/Dg-ojlnA4wz/), posted 2026-12-15, 52.5 s, film, 22 shots measured (avg 2.38 s), viewed at 2 frames/s, seasonal
@@ -2227,6 +2786,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Woman pulls a wrapped chocolate from the pocket in the lift, admires it and walks past the lens, leaving the empty lift for the last half second.
 - **Steal:** Dress the carrier in one brand colour and lock the camera wide, letting that dot of colour cross city frames between product close-ups.
 - **Weak:** Deliveries repeat the same hold-the-box gesture, and there is no closing brand card.
+- **Voice (software):** voiceover, English, first word at 1.9 s, 80 words, voice 50% of film, 183 words a minute, recognition fair, opens "Gift giving is my love language, so I look forward to the holidays all"
+- **Sound (software):** music part; from 0.0 s; near silence at 14.3-14.6 s; sudden hits at 8.6, 12.5, 16.5, 18.7, 21.6, 26.8 s; -14.4 LUFS
+- **Camera measured:** locked 64%, not readable 36%
+- **Colours:** #190F0D 27%, #41221A 21%, #83795B 20%, #604C33 18%, #A2A68C 14%; brightness 75/255, warm
 
 ### Gatorade (5/5)
 [Film](https://www.instagram.com/reel/Dg9jLI4g50e/), posted 2026-12-15, 27.6 s, campaign cutdown, 20 shots measured (avg 1.37 s), viewed at 2 frames/s
@@ -2242,6 +2805,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Black card with G and FC Barcelona crest and the partner line, held about 3 s.
 - **Steal:** Use the pack as a portal: open lid, flash to a fast montage, snap the lid shut, then hold one still hero of the pack.
 - **Weak:** Over 5 s of black logo cards at the end; the archive is heavily processed and hard to read at speed.
+- **Voice (software):** none recognised
+- **Sound (software):** music part; from 3.5 s; near silence at 18.3-18.6 s; -14.1 LUFS
+- **Camera measured:** locked 17%, not readable 83%
+- **Colours:** #4D682D 28%, #06060E 28%, #9B8C7D 20%, #5E3B3A 15%, #E7E0D7 9%; brightness 84/255, warm
 
 ### Heinz (4/5)
 [Film](https://www.instagram.com/reel/Dg_BX8eRiwe/), posted 2026-12-15, 10.7 s, product demo, 13 shots measured (avg 0.82 s), viewed at 2 frames/s
@@ -2257,6 +2824,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Charm dangling from fingers with the Heinz sachet visible.
 - **Steal:** Show the finished craft in the first second, then race through steps with brand-colour nails, yarn and pack in every frame.
 - **Weak:** Too quick to follow as a real tutorial; first text overlaps the busy charm.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; sounds: Wind instrument, woodwind instrument 9.5 s, Saxophone 9.5 s; -14.0 LUFS
+- **Camera measured:** locked 33%, not readable 67%
+- **Colours:** #D8D3CA 27%, #B99A87 23%, #906551 18%, #951F24 17%, #542117 16%; brightness 131/255, warm
 
 ### KFC (4/5)
 [Film](https://www.instagram.com/reel/DgyqOVIBDut/), posted 2026-12-11, 28.3 s, meme or skit, 23 shots measured (avg 1.22 s), viewed at 2 frames/s, seasonal
@@ -2272,6 +2843,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Grinder leaves, food box, 'when'.
 - **Steal:** Take a waiter ritual people know (say when) and stretch it past comfort; hold the answer until the last second.
 - **Weak:** No visible spice builds up on the food, and the middle repeats the same view for about 12 s.
+- **Voice (software):** scene dialogue, English, first word at 0.4 s, 22 words, voice 36% of film, recognition weak
+- **Sound (software):** music little or none; sounds: Typewriter 10.5 s, Typing 10.5 s, Camera 25.0 s; -18.7 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #826A60 28%, #2B1D1D 23%, #574038 22%, #AF9583 16%, #D9DFD6 10%; brightness 102/255, warm
 
 ### KitKat (4/5)
 [Film](https://www.instagram.com/reel/DhDjXjAxDgv/), posted 2026-12-17, 69.6 s, montage, 85 shots measured (avg 0.82 s), viewed at 2 frames/s
@@ -2287,6 +2862,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Two logos on red with sparks for 3 s.
 - **Steal:** Make the edit act out the slogan: go fast, stop on a word card, let the shots breathe, then a second card restarts the speed.
 - **Weak:** Too long and too many sources; second half loses the idea and shows leftovers like cropped subtitles and legal text.
+- **Voice (software):** voiceover, English, first word at 7.5 s, 27 words, voice 11% of film, 215 words a minute, recognition good, opens "Sometimes you just need a break."
+- **Sound (software):** music part; from 1.0 s; sounds: Breathing 42.5 s, Skateboard 4.5 s, Snoring 42.5 s, Bird 14.0 s, Bird vocalization, bird call, bird song 0.0 s, Wild animals 0.0 s; near silence at 24.3-24.6, 42.4-42.7 s; sudden hits at 1.5, 24.6, 43.1 s; -14.1 LUFS
+- **Camera measured:** locked 13%, push in 9%, pan/track right 5%, tilt/rise up 3%, not readable 69%
+- **Colours:** #5A4241 23%, #241D1F 21%, #8C7C77 21%, #C0332A 20%, #D9C5B2 16%; brightness 99/255, warm
 
 ### Lindt (4/5)
 [Film](https://www.instagram.com/reel/Dgr9DDfKiEc/), posted 2026-12-08, 8.7 s, animation or CGI, 4 shots measured (avg 2.13 s), viewed at 2 frames/s
@@ -2302,6 +2881,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 6-7.5 pour close-up, then box at 8 s for about half a second.
 - **Steal:** Keep the hero product turning in the centre and fill the frame quarter by quarter with one ingredient per beat, then burst to full screen.
 - **Weak:** The pack gets only about 0.5 s and is slightly soft, too short to read the flavour.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; B minor; sounds: Jingle bell 4.0 s; sudden hits at 3.2, 6.1 s; -14.5 LUFS
+- **Camera measured:** locked 73%, push in 27%, not readable 0%
+- **Colours:** #D7B997 37%, #A15F39 28%, #C7966D 15%, #30140B 10%, #6A3A22 9%; brightness 136/255, warm
 
 ### Liquid Death (4/5)
 [Film](https://www.instagram.com/reel/DfnYeliiuzy/), posted 2026-11-11, 10.6 s, film, 1 shots measured (avg 10.54 s), viewed at 2 frames/s
@@ -2317,6 +2900,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Two remaining cans, closed door, logo.
 - **Steal:** Put the camera where the product lives and let the customer enter its world; use the door closing as the cut to the logo.
 - **Weak:** The support-group joke is only in the caption; nothing on screen gives the cans a reaction.
+- **Voice (software):** none recognised
+- **Sound (software):** music part; from 6.5 s; -14.3 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #B8B2B1 24%, #645765 22%, #90838A 22%, #3F3746 20%, #1B1924 12%; brightness 108/255, cool
 
 ### M&M's (3/5)
 [Film](https://www.instagram.com/reel/DhBZopvBbUe/), posted 2026-12-16, 6.6 s, product demo, 2 shots measured (avg 3.25 s), viewed at 2 frames/s
@@ -2332,6 +2919,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Finished mix, bag leaving frame.
 - **Steal:** Pack for one second, one satisfying pour, one question that makes people tag a friend.
 - **Weak:** No link to the film beyond the pack; the pour just stops.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; -14.0 LUFS
+- **Camera measured:** locked 80%, not readable 20%
+- **Colours:** #2B1311 34%, #673B3D 21%, #C3A998 19%, #D69D3E 16%, #A05B38 11%; brightness 94/255, warm
 
 ### Magnum (4/5)
 [Film](https://www.instagram.com/reel/DhRIfznSalF/), posted 2026-12-22, 5.3 s, product demo, 6 shots measured (avg 0.87 s), viewed at 2 frames/s
@@ -2347,6 +2938,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Third bar broken, stops at once; can loop.
 - **Steal:** Same frame, same gesture, three variants, one question on screen; cut on each break and end without a card so it loops.
 - **Weak:** No brand name or flavour labels, so viewers cannot easily name a favourite.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; -18.3 LUFS
+- **Camera measured:** tilt/rise up 13%, not readable 86%
+- **Colours:** #8B7461 28%, #C4A186 24%, #EFE0B7 19%, #6A4639 18%, #461816 11%; brightness 136/255, warm
 
 ### McDonald's (5/5)
 [Film](https://www.instagram.com/reel/DhBAposJCNZ/), posted 2026-12-16, 19.6 s, film, 15 shots measured (avg 1.3 s), viewed at 2 frames/s
@@ -2362,6 +2957,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Man on the counter eating, product name above, no logo card.
 - **Steal:** Split one sentence over the whole film ('alone in X means...', 'no rules...', 'voilà, product') and light the brand's place like a heist film.
 - **Weak:** Quite dark; ingredients are seen for under two seconds in total.
+- **Voice (software):** scene dialogue, English, first word at 0.4 s, 12 words, voice 19% of film, recognition fair, opens "I'm makin' a mix blurry."
+- **Sound (software):** music throughout; from 3.5 s; about 156 bpm; sounds: Skateboard 7.5 s; sudden hits at 0.8 s; -14.3 LUFS
+- **Camera measured:** pan/track right 21%, locked 6%, not readable 74%
+- **Colours:** #101013 46%, #2E2A2B 22%, #495151 17%, #777973 11%, #CCBCAD 4%; brightness 50/255, neutral
 
 ### Monster Energy (4/5)
 [Film](https://www.instagram.com/reel/DhGD2DCxWbR/), posted 2026-12-18, 14.4 s, other, 9 shots measured (avg 1.59 s), viewed at 2 frames/s
@@ -2377,6 +2976,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Landing beside another rider, back to a view like frame one.
 - **Steal:** Fix the logo to something that stays in the first-person frame (bar, dashboard, wrist) so every second is branded without a title.
 - **Weak:** The 'scrub' the caption asks about is not pointed out on screen.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Car 7.0 s, Motor vehicle (road) 7.0 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #544846 30%, #9ECAF5 23%, #7B6E68 19%, #2C2425 19%, #B5A381 9%; brightness 111/255, neutral
 
 ### Nespresso (4/5)
 [Film](https://www.instagram.com/reel/Dgr7ikBAIsA/), posted 2026-12-08, 9.1 s, meme or skit, 1 shots measured (avg 8.93 s), viewed at 2 frames/s
@@ -2392,6 +2995,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The three finished layers hold to 8 s, then the opening hand-and-holder shot returns at 8.5 s, which makes a near loop.
 - **Steal:** Stack the same locked overhead shot three times and let each strip complete a later recipe step, so the viewer sees the process and the result in one frame.
 - **Weak:** The finished drink is only seen from above in strips; there is no hero shot, and the thin white text gets lost over pale foam and crystals.
+- **Voice (software):** scene dialogue, English, first word at 0.0 s, 7 words, voice 34% of film, recognition fair, opens "Oh God, look at it."
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; G# minor; -14.3 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #B1998E 32%, #D3BCAE 32%, #8E786F 21%, #66483A 10%, #2F1D19 6%; brightness 148/255, warm
 
 ### Oatly (5/5)
 [Film](https://www.instagram.com/reel/DgvspzUvQqw/), posted 2026-12-10, 74.3 s, film, 25 shots measured (avg 2.97 s), viewed at 2 frames/s
@@ -2407,6 +3014,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wide of woman and carton, tiny under the "ONYX" wall sign, held several seconds then faded to black.
 - **Steal:** Turn the pack into a silent character with one gesture (wave, point), and let a straight-faced ordinary person chase it through three locations to the partner's door.
 - **Weak:** The walk at 49-60 s has no new gag, and the partner is only hinted at by a small badge on the carton until the last 10 s.
+- **Voice (software):** scene dialogue, English, first word at 0.2 s, 45 words, voice 16% of film, 230 words a minute, recognition good, opens "Oh my, that thing's got a mind of its own."
+- **Sound (software):** music throughout; from 1.5 s; about 110 bpm; A minor; sounds: Whistling 19.0 s; -14.1 LUFS
+- **Camera measured:** locked 29%, pan/track right 19%, not readable 52%
+- **Colours:** #121713 26%, #303228 22%, #555144 22%, #6F7774 22%, #9CACA5 8%; brightness 73/255, warm
 
 ### Olipop (5/5)
 [Film](https://www.instagram.com/reel/DhImbA3MD_j/), posted 2026-12-19, 15.1 s, animation or CGI, 2 shots measured (avg 7.51 s), viewed at 2 frames/s, seasonal
@@ -2422,6 +3033,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Four holiday cans sit in the snow, held still for about 2 s, no logo card.
 - **Steal:** Hide the scene change inside the product effect: let the sip throw coloured light and particles that fill frame, then clear to a bigger, happier world and tilt down to the pack line-up.
 - **Weak:** The first can appears only at 6.5 s, and the 4.5-6 s pause is almost still.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 1.0 s; about 144 bpm; G major; sounds: Jingle bell 7.5 s; -14.3 LUFS
+- **Camera measured:** tilt/drop down 43%, not readable 57%
+- **Colours:** #CBDEEA 37%, #A3C0DD 36%, #8992AF 13%, #6E5B6D 9%, #272A26 6%; brightness 176/255, cool
 
 ### Oreo (3/5)
 [Film](https://www.instagram.com/reel/DgqbPyTOdgV/), posted 2026-12-07, 4.3 s, meme or skit, 2 shots measured (avg 2.1 s), viewed at 2 frames/s
@@ -2437,6 +3052,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Cookie half-dunked, stops mid action.
 - **Steal:** Write a four-second two-card joke where card one sets a series number and card two is confidently wrong, so people correct it in the comments; show the product ritual underneath.
 - **Weak:** Joke wears off after one view and says nothing about the product.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #734A1B 29%, #766963 23%, #B68577 21%, #361F0F 17%, #BEBCB2 9%; brightness 103/255, warm
 
 ### Pepsi (2/5)
 [Film](https://www.instagram.com/reel/DhLiKNkz49Y/), posted 2026-12-20, 6.4 s, event, 7 shots measured (avg 0.9 s), viewed at 2 frames/s
@@ -2452,6 +3071,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Sugar falling over the cannoli.
 - **Steal:** Keep one offer line fixed for the whole clip and cut a new appetising action under it every second.
 - **Weak:** The drink is almost absent and there is no place or time on screen.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 188 bpm; -14.1 LUFS
+- **Camera measured:** locked 35%, not readable 65%
+- **Colours:** #635052 28%, #25253C 26%, #728EC0 19%, #B38C6C 14%, #DAD6D5 13%; brightness 109/255, cool
 
 ### Perrier (5/5)
 [Film](https://www.instagram.com/reel/DfmYchYo07b/), posted 2026-11-11, 28.1 s, creator or talking head, 29 shots measured (avg 0.96 s), viewed at 2 frames/s
@@ -2467,6 +3090,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Sunglasses back on, looking at the street, mirrors the start.
 - **Steal:** Make the product one rule in a funny "how to do X like a local" list, not the subject; pour it at the halfway point, then leave it standing on the table for the rest.
 - **Weak:** Brand comes in only at 10 s by name and 13 s by sight; ad label is only in the caption.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 65 words, voice 87% of film, 160 words a minute, recognition good, opens "The unspoken rules sitting on a Parisian terrasse."
+- **Sound (software):** music little or none; sudden hits at 3.0, 15.0, 17.2 s; -14.2 LUFS
+- **Camera measured:** locked 23%, push in 12%, pan/track right 4%, not readable 61%
+- **Colours:** #171519 22%, #A49082 22%, #73635B 20%, #CDCCCA 19%, #3D3739 18%; brightness 106/255, warm
 
 ### Poppi (3/5)
 [Film](https://www.instagram.com/reel/Dg-fD8chRW6/), posted 2026-12-15, 50.8 s, creator or talking head, 9 shots measured (avg 5.63 s), viewed at 1 frames/s, seasonal
@@ -2482,6 +3109,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Person at the can wall pushes an orange poppi can right up to the lens until it covers the view.
 - **Steal:** Make every contributor film the same pass-out and pass-in gesture so unrelated phone clips join into one relay, and hand the last one to the viewer.
 - **Weak:** No subtitles for 50 s of speech to camera, and the brand name is mirrored in most shots.
+- **Voice (software):** person speaking on camera, English, first word at 1.0 s, 129 words, voice 64% of film, 238 words a minute, recognition good, opens "Hi, I'm Roxanne and I'm passing the Poppy to someone who might be entire"
+- **Sound (software):** music most of it; from 0.0 s; about 117 bpm; sudden hits at 1.0, 42.6 s; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #4A2F32 29%, #968977 23%, #C6C3BE 21%, #B54145 15%, #4D73A7 12%; brightness 116/255, warm
 
 ### Prime (4/5)
 [Film](https://www.instagram.com/reel/DXZN82ljNDY/), posted 2026-04-21, 100.3 s, interview, 42 shots measured (avg 2.39 s), viewed at 2 frames/s
@@ -2497,6 +3128,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Last taster celebrates with a green "10" over their head next to the host; no logo card.
 - **Steal:** Run one fixed test on many people, pin a big score to each head as it is spoken, mix the marks so they feel honest, and end on a 10.
 - **Weak:** 100 s is long, with repeated actions, and low scores get little explanation.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 247 words, voice 75% of film, 198 words a minute, recognition fair, opens "Will you try this fine protein shake cookies and cream?"
+- **Sound (software):** music most of it; from 0.5 s; about 110 bpm; sounds: Telephone 9.5 s; near silence at 44.9-45.3 s; sudden hits at 5.4, 45.6 s; -14.2 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #30252C 30%, #BFB5AB 25%, #766564 22%, #A71E29 16%, #95B14D 7%; brightness 103/255, warm
 
 ### Pringles (3/5)
 [Film](https://www.instagram.com/reel/DgsS9-yt1oE/), posted 2026-12-08, 8.7 s, product demo, 1 shots measured (avg 8.63 s), viewed at 2 frames/s
@@ -2512,6 +3147,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Fully loaded crisp held close to the lens.
 - **Steal:** Lock the camera and swap only the pack, the dip and the text for each variant so the change itself is the edit; prove strength by lifting a heavy scoop to the lens.
 - **Weak:** Text overlaps the can and is small; no bite or crunch shown.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 94 bpm; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #AA815E 36%, #CDA47F 34%, #7F5836 17%, #E3D4BF 10%, #362319 4%; brightness 143/255, warm
 
 ### Red Bull (5/5)
 [Film](https://www.instagram.com/reel/DhPrrHyBXit/), posted 2026-12-22, 75.0 s, film, 10 shots measured (avg 7.49 s), viewed at 1 frames/s
@@ -2527,6 +3166,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Rider hanging on the car door talking to the people inside, cut off on "NO?".
 - **Steal:** Pin a live number to the subject and let it climb; change its colour when it passes the goal. That gives a one-angle 60 s shot its own suspense.
 - **Weak:** The counter is very small on a phone and the record figure is never shown large or repeated at the end.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Squeal 63.5 s, Rain 25.0 s, Thunder 25.0 s, Rain on surface 25.0 s, Thunderstorm 25.0 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #2D3A55 22%, #79736B 21%, #6191CD 20%, #B1C9E2 20%, #A49A91 17%; brightness 130/255, cool
 
 ### Snickers (2/5)
 [Film](https://www.instagram.com/reel/Dgc0bQ4x5sy/), posted 2026-12-02, 6.2 s, animation or CGI, 2 shots measured (avg 3.04 s), viewed at 2 frames/s
@@ -2542,6 +3185,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 5-6: text and bar disappear, leaving the empty field, which returns to the first frame and can loop.
 - **Steal:** For an announcement, land headline, product and date in the first 2.5 s, then clear the frame to the starting plate so it loops.
 - **Weak:** No idea beyond the announcement; layout sits high and the lower half is empty grass.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 99 bpm; -14.2 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #304429 33%, #15211A 31%, #477436 22%, #D89748 9%, #EFECE4 5%; brightness 76/255, warm
 
 ### Starbucks (4/5)
 [Film](https://www.instagram.com/reel/Dg_u8GrzWLC/), posted 2026-12-16, 11.6 s, product demo, 13 shots measured (avg 0.88 s), viewed at 2 frames/s, seasonal
@@ -2557,6 +3204,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The widest shot of the film: cup, cream peak and red bow against the dark window with lights.
 - **Steal:** Alternate one texture macro with one pack shot at a fixed interval of about 0.9 s, and save the full product view for the last shot.
 - **Weak:** No name, date or sip on screen, so a viewer who skips the caption does not know what it is called or when it is out.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 67 bpm; sounds: Rhythm and blues 2.0 s; -14.1 LUFS
+- **Camera measured:** locked 23%, pan/track left 13%, push in 9%, not readable 56%
+- **Colours:** #C7BDB4 25%, #78242A 20%, #876758 19%, #2C1415 18%, #AD9286 18%; brightness 113/255, warm
 
 ### Wendy's (3/5)
 [Film](https://www.instagram.com/reel/DhGwwmQPmkT/), posted 2026-12-18, 9.1 s, product demo, 1 shots measured (avg 9.01 s), viewed at 2 frames/s, seasonal
@@ -2572,6 +3223,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wide of tree with cup tower on a gift box, held about 2.5 s.
 - **Steal:** Start on one small product and pull back in one move until it proves to be the pattern of the whole scene, with the full-size product entering midway.
 - **Weak:** The offer (free Jr. Frosty) is only in the caption; the last 2.5 s adds nothing.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; -14.1 LUFS
+- **Camera measured:** pull out 100%, not readable 0%
+- **Colours:** #433C33 36%, #2B1E16 23%, #6D6963 20%, #C19572 13%, #B83725 8%; brightness 77/255, warm
 
 ## Home, retail, e-commerce, finance, delivery
 
@@ -2589,6 +3244,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 10.3-11.3: three finished gifts in a row, same text, no logo.
 - **Steal:** Keep one relatable joke line on screen from first to last frame and let a simple how-to run beneath it.
 - **Weak:** The line sits over the bottle labels and there is no Aldi name or price, although the caption has a 25% offer.
+- **Voice (software):** scene dialogue, English, first word at 5.3 s, 11 words, voice 28% of film, recognition good, opens "Hang on a mistletoe, I'm gonna get to know you better"
+- **Sound (software):** music throughout; from 0.0 s; about 99 bpm; F major; sudden hits at 5.1 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #A68D87 30%, #D1BDB6 25%, #542C22 19%, #7E584D 15%, #1B0D0D 10%; brightness 120/255, warm
 
 ### Amazon (4/5)
 [Film](https://www.instagram.com/reel/DhRe8Q6jDJA/), posted 2026-12-23, 46.5 s, other, 4 shots measured (avg 11.6 s), viewed at 1 frames/s, seasonal
@@ -2604,6 +3263,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Driver jogs away down the path towards the van, porch empty.
 - **Steal:** When real footage is the story, keep the take whole, keep the camera watermark, and use only two crop sizes and clear subtitles.
 - **Weak:** The sign that explains why the driver sings is only in the caption, not in the film.
+- **Voice (software):** song with words
+- **Sound (software):** music little or none; sounds: Humming 17.5 s, Singing 35.0 s, Owl 18.5 s, Howl 8.5 s; near silence at 1.8-2.2, 5.8-6.2, 10.8-11.2, 19.1-19.7, 22.4-22.8 s; sudden hits at 2.2, 6.2, 11.2, 13.3, 19.6, 21.7 s; -14.0 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #7A7A7C 33%, #AFA59C 26%, #545457 20%, #1E1D1C 16%, #F3F3F3 5%; brightness 118/255, neutral
 
 ### American Express (3/5)
 [Film](https://www.instagram.com/reel/DhBlQo1sOdo/), posted 2026-12-16, 62.6 s, creator or talking head, 6 shots measured (avg 10.41 s), viewed at 1 frames/s, seasonal
@@ -2619,6 +3282,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Dark blue card: PAUSE. THINK. VERIFY. with icons, Amex logo and "SHARE THIS with someone you care about."
 - **Steal:** Boil advice into three words, give each one an icon, and use the same icons in the intro, each step and the recap card.
 - **Weak:** Thin subtitles cross the busy dress and buttons, and collide with stat cards; numbers appear while speech is about something else.
+- **Voice (software):** person speaking on camera, English, first word at 0.2 s, 166 words, voice 92% of film, 172 words a minute, recognition good, opens "Scammers know the holidays are busy and they use that urgency to get us"
+- **Sound (software):** music little or none; near silence at 0.0-0.3, 5.4-5.7, 10.1-10.6, 11.1-11.5, 11.8-12.2 s; sudden hits at 0.8, 2.3, 5.7, 8.1, 10.6, 12.1 s; -14.7 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #E2F5FB 28%, #593444 27%, #012F80 19%, #91B7EB 17%, #B98E85 9%; brightness 137/255, cool
 
 ### Blinkit (5/5)
 [Film](https://www.instagram.com/reel/DhE_WeSy9oe/), posted 2026-12-18, 62.3 s, meme or skit, 23 shots measured (avg 2.7 s), viewed at 2 frames/s
@@ -2634,6 +3301,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** A 12-pack joke and the line "Check how you ordered", then a yellow card with green and cream 3D "2026 IN A BLINK" title and the call to see your own year.
 - **Steal:** Take one real customer data point, build a deadpan interview around it, and let every serious answer be contradicted by the next shot.
 - **Weak:** White captions over a white set, pale chair and silver cans are hard to read, and the app feature being promoted is never shown.
+- **Voice (software):** scene dialogue, Hinglish, first word at 0 s, 60 words, voice 67% of film, 86 words a minute, recognition fair
+- **Sound (software):** music part; from 0.5 s; near silence at 10.1-11.4, 28.1-28.4, 40.0-40.4, 48.6-49.1, 58.5-58.8 s; sudden hits at 3.8, 11.3, 14.2, 25.0, 28.7, 38.8 s; -14.2 LUFS
+- **Camera measured:** locked 73%, not readable 27%
+- **Colours:** #EDF3FA 47%, #1F1D25 17%, #AEA4AA 17%, #645862 15%, #EFCD51 4%; brightness 169/255, neutral
 
 ### Bosch (3/5)
 [Film](https://www.instagram.com/reel/Dg7azAnCdcP/), posted 2026-12-14, 10.5 s, animation or CGI, 1 shots measured (avg 10.33 s), viewed at 2 frames/s, seasonal
@@ -2649,6 +3320,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 9-10.3: sign held still with greeting and globes.
 - **Steal:** Fly in one move to a blank covered object, pause on it for a second, then uncover the message.
 - **Weak:** The globes and labels, the only link to Bosch, are too small to read on a phone, and no logo appears.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 2.0 s; about 94 bpm; C major; sounds: Rain 8.5 s, Thunderstorm 8.5 s, Rain on surface 8.5 s, Raindrop 8.5 s, Thunder 8.5 s, Water 8.5 s; -14.5 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #141327 26%, #D5ACA0 24%, #30406D 20%, #97706E 18%, #603221 11%; brightness 92/255, neutral
 
 ### Casper (3/5)
 [Film](https://www.instagram.com/reel/DhBTlSYKvMm/), posted 2026-12-16, 12.5 s, creator or talking head, 11 shots measured (avg 1.13 s), viewed at 2 frames/s
@@ -2664,6 +3339,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Mattress with Casper name under lifted duvet, picture dims to near dark.
 - **Steal:** Rush through short daily steps, then stop on one long shot where a natural gesture uncovers the product.
 - **Weak:** Two text layers in small thin type compete, and white on white is hard to read.
+- **Voice (software):** person speaking on camera, English, first word at 0.3 s, 40 words, voice 90% of film, 214 words a minute, recognition good, opens "Not gonna lie, I look forward to bedtime the second I wake up."
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; -14.3 LUFS
+- **Camera measured:** locked 96%, not readable 4%
+- **Colours:** #636056 25%, #878377 22%, #BBB7AE 19%, #3F372F 19%, #171314 15%; brightness 102/255, warm
 
 ### Costco (4/5)
 [Film](https://www.instagram.com/reel/Dg25hDfNajQ/), posted 2026-12-12, 8.5 s, meme or skit, 1 shots measured (avg 8.47 s), viewed at 2 frames/s, seasonal
@@ -2679,6 +3358,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hot dog and soda in front of the tree, hands gone, caption still on.
 - **Steal:** Lock the camera and swap a familiar pair for your product pair, one item at a time; no edit needed.
 - **Weak:** Brand is never named on screen, so it relies on viewers knowing the food court combo.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; sounds: Brass instrument 6.5 s, Wind instrument, woodwind instrument 3.0 s, Clarinet 3.0 s, Trombone 6.0 s; -14.2 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #21170E 26%, #4A3323 23%, #9C8266 22%, #82553C 20%, #D0BEA9 9%; brightness 86/255, warm
 
 ### CRED (5/5)
 [Film](https://www.instagram.com/reel/DeJuPttTz59/), posted 2026-10-06, 67.4 s, film, 33 shots measured (avg 2.04 s), viewed at 2 frames/s
@@ -2694,6 +3377,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Black square icon becomes the CRED FOUNDATION logo on white.
 - **Steal:** Put a larger-than-life speaker in full character inside a very ordinary place, and let a bystander interrupt to keep a lesson funny.
 - **Weak:** Subtitles are tiny and thin for a phone, and the picture is landscape.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 138 words, voice 74% of film, 167 words a minute, recognition good, opens "Alas, not all of us have the fortune required for the fresh mountain air"
+- **Sound (software):** music most of it; from 12.0 s; about 125 bpm; near silence at 52.8-53.1 s; sudden hits at 4.0, 12.5, 29.4, 33.6, 50.4, 52.0 s; -14.1 LUFS
+- **Camera measured:** locked 4%, not readable 96%
+- **Colours:** #17171E 30%, #262C3C 26%, #474D5F 24%, #767B8C 14%, #F3F3F3 6%; brightness 69/255, cool
 
 ### eBay (4/5)
 [Film](https://www.instagram.com/reel/DhTNx6Gzy7n/), posted 2026-12-23, 26.3 s, creator or talking head, 30 shots measured (avg 0.87 s), viewed at 2 frames/s, seasonal
@@ -2709,6 +3396,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Creator blows a kiss, then makes a heart with both hands close to the lens.
 - **Steal:** Pull items from real follower comments, show each on one repeated card design, and break up the list with short close-far poses.
 - **Weak:** Items stay as screenshots; no gift, parcel or receiver is shown.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 116 words, voice 100% of film, 266 words a minute, recognition good, opens "I asked you one question, but things got a little extra fester."
+- **Sound (software):** music little or none; -14.1 LUFS
+- **Camera measured:** locked 27%, not readable 73%
+- **Colours:** #736362 30%, #951C25 25%, #A69DA1 18%, #2B2229 18%, #EEF0ED 8%; brightness 102/255, warm
 
 ### Etsy (3/5)
 [Film](https://www.instagram.com/reel/DhODhzKBGIB/), posted 2026-12-21, 27.5 s, product demo, 22 shots measured (avg 1.24 s), viewed at 2 frames/s, seasonal
@@ -2724,6 +3415,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hand places the same finished bird on the napkin and lets go, the same shot as the opening.
 - **Steal:** Open and close on the same finished shot so the how-to loops, with one fixed background for all steps.
 - **Weak:** About 13 of 27 seconds are scissor shots; the finished bird has a dark green ribbon while the how-to ties a red one; no on-screen words say it can be bought or who made it.
+- **Voice (software):** song with words
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; -14.1 LUFS
+- **Camera measured:** push in 13%, not readable 87%
+- **Colours:** #D6A187 41%, #B0816F 23%, #D0CCCB 17%, #775142 10%, #302A1C 9%; brightness 153/255, warm
 
 ### Flipkart (4/5)
 [Film](https://www.instagram.com/reel/Dg7eeD_yqeb/), posted 2026-12-14, 23.6 s, creator or talking head, 22 shots measured (avg 1.07 s), viewed at 2 frames/s
@@ -2739,6 +3434,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Person in full outfit waves, turns side-on and starts to leave frame.
 - **Steal:** Lay items down one by one on the same overhead spot so the set builds, then cut straight to them worn together.
 - **Weak:** Black line of text is lost over dark items; no product names or prices.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; -14.0 LUFS
+- **Camera measured:** locked 46%, not readable 54%
+- **Colours:** #A49798 39%, #D0C8B6 21%, #7B5B4D 19%, #422528 13%, #AF8448 9%; brightness 139/255, warm
 
 ### Harrods (4/5)
 [Film](https://www.instagram.com/reel/DhDO3EjTQOn/), posted 2026-12-17, 27.9 s, creator or talking head, 14 shots measured (avg 1.98 s), viewed at 2 frames/s, seasonal
@@ -2754,6 +3453,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Close portrait with earring and necklace, line "but timeless enough to wear for the years to come.", then a steady look into the lens; no logo.
 - **Steal:** Paint nails and lips one strong colour and dress the presenter in plain black, so every gesture leads the eye to a small product.
 - **Weak:** No piece is named or priced and there is no closing brand frame; the script is generic, and thin white subtitles sit on pale skin.
+- **Voice (software):** person speaking on camera, English, first word at 0.5 s, 92 words, voice 94% of film, 213 words a minute, recognition good, opens "You know I love getting dressed up and wear better to find the glitz"
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; sudden hits at 5.5, 14.3 s; -14.6 LUFS
+- **Camera measured:** locked 12%, not readable 88%
+- **Colours:** #181416 33%, #B87C67 23%, #D6A894 19%, #7B5749 14%, #3A322F 11%; brightness 92/255, warm
 
 ### Hasbro (3/5)
 [Film](https://www.instagram.com/reel/DhQ5VQDi69N/), posted 2026-12-22, 70.3 s, behind the scenes, 33 shots measured (avg 2.13 s), viewed at 2 frames/s
@@ -2769,6 +3472,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hasbro 3D logo on blue flares out in white and cyan light; the logo animation runs about 9.5 s after a short black.
 - **Steal:** Film a dull logistics job as a character moving house, and match each fact with a shot of the hands-on work.
 - **Weak:** 9 s logo ending and a landscape talking head; the arrival is shown before the leaving is finished, so the journey has no peak.
+- **Voice (software):** person speaking on camera, English, first word at 0.0 s, 171 words, voice 85% of film, 173 words a minute, recognition good, opens "We are in Patucket, Rhode Island getting ready to move the iconic Mr. and"
+- **Sound (software):** music part; from 5.0 s; sudden hits at 38.6 s; -14.1 LUFS
+- **Camera measured:** locked 26%, push in 9%, pull out 7%, not readable 58%
+- **Colours:** #937466 26%, #1A1B1E 25%, #554436 24%, #BFC4C7 15%, #0F5186 11%; brightness 91/255, neutral
 
 ### IKEA (4/5)
 [Film](https://www.instagram.com/reel/Dg77TBxqfBq/), posted 2026-12-15, 27.2 s, product demo, 6 shots measured (avg 4.49 s), viewed at 1 frames/s
@@ -2784,6 +3491,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The robot leaves and the hat, clothes and drawers sit in place, with one garment sleeve still swinging, under the last line.
 - **Steal:** Pin each claim to a real edge in the shot, at that edge's angle, and use a turning product panel as the wipe into the factory.
 - **Weak:** "Less components" should be "Fewer components", and the first 6 s show almost no movement or colour.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Whoosh, swoosh, swish 5.5 s, Railroad car, train wagon 17.0 s, Train 17.0 s, Clicking 17.0 s, Clickety-clack 17.0 s, Ocean 7.0 s; near silence at 0.7-2.8, 3.0-6.0 s; sudden hits at 1.9, 5.6, 6.7, 25.8 s; -14.2 LUFS
+- **Camera measured:** locked 30%, not readable 70%
+- **Colours:** #8B7E66 32%, #CACDC2 20%, #A4A79A 19%, #21282F 16%, #565456 13%; brightness 130/255, warm
 
 ### John Lewis (4/5)
 [Film](https://www.instagram.com/reel/DhGyayRtn96/), posted 2026-12-19, 52.5 s, campaign cutdown, 24 shots measured (avg 2.18 s), viewed at 2 frames/s, seasonal
@@ -2799,6 +3510,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Pink show title writes on over flat green with brand name and the call to watch the full episode.
 - **Steal:** Give each speaker a caption colour and pin a small show badge in one corner so any clip reads as part of a series.
 - **Weak:** The result is loose: there is no clear winner before the end card, and products on the set are never pointed out.
+- **Voice (software):** scene dialogue, English, first word at 0.4 s, 138 words, voice 93% of film, 171 words a minute, recognition good, opens "Oh! Oh! Oh!"
+- **Sound (software):** music little or none; sounds: Ding 51.0 s; near silence at 0.0-0.3, 9.2-9.5, 25.3-25.6, 40.2-40.5, 48.0-48.3 s; sudden hits at 0.8, 9.8, 26.5, 33.9, 40.6, 48.3 s; -14.1 LUFS
+- **Camera measured:** locked 27%, not readable 73%
+- **Colours:** #1D1C1F 27%, #C5AE99 24%, #89695C 20%, #403E4F 19%, #35934F 10%; brightness 94/255, warm
 
 ### KitchenAid (4/5)
 [Film](https://www.instagram.com/reel/DhQN4o3iSND/), posted 2026-12-22, 55.0 s, creator or talking head, 25 shots measured (avg 2.19 s), viewed at 2 frames/s
@@ -2814,6 +3529,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The creator bites, chews, then lifts the patty again and looks off to the side at it, with the stack in front. No logo.
 - **Steal:** Dress the presenter, cloth and bowls in one cool colour family so the warm food and white tool are the only things that stand out.
 - **Weak:** The 13.5 s grating shot is far longer than anything else and repeats itself; the tool vanishes for the last 18 s, and "cordless" never appears on screen.
+- **Voice (software):** person speaking on camera, English, first word at 1.2 s, 186 words, voice 94% of film, 217 words a minute, recognition good, opens "My cheddar, scallion hash brown patties are perfect for a cozy fall breakfast at"
+- **Sound (software):** music part; from 16.5 s; sounds: Bathtub (filling or washing) 0.0 s, Water tap, faucet 0.0 s; near silence at 14.6-14.9, 53.4-53.9 s; sudden hits at 6.2, 14.9, 48.4, 51.7 s; -15.0 LUFS
+- **Camera measured:** locked 46%, pull out 13%, not readable 41%
+- **Colours:** #5A4936 30%, #2B1F18 28%, #798370 19%, #BE7C39 12%, #BFBE97 11%; brightness 91/255, warm
 
 ### Klarna (2/5)
 [Film](https://www.instagram.com/reel/De9U6BdT3zB/), posted 2026-10-26, 31.7 s, interview, 5 shots measured (avg 6.33 s), viewed at 1 frames/s
@@ -2829,6 +3548,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Speaker clasps hands on "and significant effects on our lives." then the clip stops.
 - **Steal:** Save the punch-in for the one line that matters, and return to the wide straight after.
 - **Weak:** No name, title, brand or data graphic, so the strongest fact ("six times as many people") passes as plain captions at 8 s.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 64 words, voice 48% of film, 251 words a minute, recognition good, opens "If you want someone to do something, make it easy."
+- **Sound (software):** music little or none; near silence at 6.6-6.9, 9.4-9.7, 13.6-14.1, 21.2-21.6, 29.1-29.5 s; sudden hits at 7.0, 9.8, 14.1, 20.0, 21.6, 23.1 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #584031 31%, #905F3A 24%, #2E221C 23%, #C68B39 14%, #B9958A 7%; brightness 88/255, warm
 
 ### Le Creuset (4/5)
 [Film](https://www.instagram.com/reel/DhQcJiHRWmf/), posted 2026-12-22, 28.3 s, product demo, 7 shots measured (avg 4.03 s), viewed at 1 frames/s
@@ -2844,6 +3567,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hands bend the half loaf so the crumb opens towards the camera.
 - **Steal:** Keep one overhead frame and cut on the lid: raw dough in, lid on, lid off, risen loaf in the same position.
 - **Weak:** The pot has the least screen time of any key object and its best moment, lifting the lid, shows a loaf that is still pale.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 82 bpm; A# major; sudden hits at 8.2 s; -14.0 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #ACACAA 36%, #93867C 27%, #756257 22%, #D1CEC8 9%, #3A2E2B 7%; brightness 143/255, warm
 
 ### Lego (5/5)
 [Film](https://www.instagram.com/reel/DhOOdDrOqgJ/), posted 2026-12-22, 16.0 s, film, 9 shots measured (avg 1.76 s), viewed at 2 frames/s
@@ -2859,6 +3586,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White card: red logo, "Editions" written by an unseen pen, emblem at right.
 - **Steal:** Hide the star's face behind the centred product for the first 2-3 s, so the reveal of the person and the product share one frame.
 - **Weak:** The date and set are not on screen; "Jan 1st" is only in the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; sounds: Mandolin 0.0 s, Plucked string instrument 8.5 s; -14.2 LUFS
+- **Camera measured:** push in 45%, locked 42%, not readable 13%
+- **Colours:** #141A23 37%, #2B4D64 24%, #F1F3F1 17%, #848373 14%, #6B4623 9%; brightness 90/255, neutral
 
 ### LG (5/5)
 [Film](https://www.instagram.com/reel/DhFRZ8rAhnx/), posted 2026-12-18, 84.4 s, behind the scenes, 87 shots measured (avg 0.97 s), viewed at 2 frames/s
@@ -2874,6 +3605,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White card "Life's Good." then the LG logo.
 - **Steal:** Write the product's captions as private worries ("Don't drop it") and change its eyes to match, so a machine carries a full emotional arc.
 - **Weak:** At 84 s it is long: the arc ends at 59 s and the bonus section adds 23 s of similar robot poses. It says nothing about what the robot does at home or work.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 28 words, voice 11% of film, 174 words a minute, recognition good, opens "Hi, I'm Cloyd."
+- **Sound (software):** music throughout; from 4.5 s; about 110 bpm; sounds: Plop 60.5 s; near silence at 3.5-3.9, 60.7-61.1, 62.8-63.2, 63.7-65.9, 67.8-68.1 s; sudden hits at 0.8, 3.9, 41.4, 61.1, 63.2, 65.7 s; -11.2 LUFS
+- **Camera measured:** locked 19%, tilt/drop down 4%, not readable 75%
+- **Colours:** #090A10 51%, #35303C 19%, #6C6771 13%, #AAA6A3 10%, #E7E8E3 6%; brightness 60/255, neutral
 
 ### Lidl (5/5)
 [Film](https://www.instagram.com/reel/DhIGe2hNvXG/), posted 2026-12-19, 18.9 s, meme or skit, 15 shots measured (avg 1.25 s), viewed at 2 frames/s, seasonal
@@ -2889,6 +3624,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Slow top-down slide from shallots and parsnips to carrots and roast potatoes, no text.
 - **Steal:** Lock one huge price in a fixed place and change only the food behind it, one dish per cut.
 - **Weak:** The offer's limits (which vegetables, 4 packs per person, in store) are only in the caption, and there is no logo or date at the end.
+- **Voice (software):** person speaking on camera, English, first word at 1.3 s, 38 words, voice 64% of film, 188 words a minute, recognition good, opens "and we've got a price drop on the Christmas veggies that you will not"
+- **Sound (software):** music most of it; from 0.0 s; about 110 bpm; sudden hits at 9.6 s; -14.6 LUFS
+- **Camera measured:** pan/track right 39%, locked 21%, not readable 40%
+- **Colours:** #D0B7AA 26%, #963327 21%, #BE8155 19%, #4D383A 17%, #CC3524 16%; brightness 118/255, warm
 
 ### Marks & Spencer (4/5)
 [Film](https://www.instagram.com/reel/DhSsLyIBJdn/), posted 2026-12-23, 10.1 s, product demo, 3 shots measured (avg 3.33 s), viewed at 2 frames/s, seasonal
@@ -2904,6 +3643,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The fork leaves the top of the frame and the cut slice stays, with crumbs, for about 1 s.
 - **Steal:** Tell the food story in three macros: whole, slice pulled out, bite lifted away, and let the fork's exit end the film.
 - **Weak:** No name, price or brand on screen; without the caption it could be anyone's cake, and the first 2 s are nearly a still.
+- **Voice (software):** voiceover, English, first word at 0.6 s, 22 words, voice 78% of film, 169 words a minute, recognition good, opens "This is not just a cake."
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; E major; -14.2 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #100606 41%, #341A14 22%, #5D3928 18%, #8C6346 12%, #C7A479 6%; brightness 46/255, warm
 
 ### Mattel (Barbie) (2/5)
 [Film](https://www.instagram.com/reel/DhEBIq9PboI/), posted 2026-12-17, 13.1 s, meme or skit, 8 shots measured (avg 1.62 s), viewed at 2 frames/s, seasonal
@@ -2919,6 +3662,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** TV with dancing Barbie over the decorated shelf.
 - **Steal:** Hold one short text list on screen for the whole reel and let each cut show one line of the mood.
 - **Weak:** No pyjamas or snow outside are shown although the text promises them; text sits across the objects.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; C major; -14.2 LUFS
+- **Camera measured:** locked 58%, not readable 42%
+- **Colours:** #A77785 29%, #E3BED6 26%, #744248 24%, #2E1C1B 19%, #6635ED 3%; brightness 118/255, neutral
 
 ### Meesho (3/5)
 [Film](https://www.instagram.com/reel/DhSlrkPRLE7/), posted 2026-12-23, 22.3 s, product demo, 14 shots measured (avg 1.58 s), viewed at 2 frames/s
@@ -2934,6 +3681,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Orange "m" and "meesho" on dark purple, held about 3 s.
 - **Steal:** Promise the payoff in words ("Wait for the glow...") while showing the product switched off, then cut to it on.
 - **Weak:** No price or size, no room view, and a 4 s logo card (18% of the film), which the measured file shows as silent.
+- **Voice (software):** voiceover, Hinglish, first word at 0 s, 81 words, voice 79% of film, recognition good, opens "Can you believe, यह moon lamp मुझे Mishu पर मिला?"
+- **Sound (software):** music little or none; -14.1 LUFS
+- **Camera measured:** locked 54%, pan/track right 12%, push in 8%, not readable 26%
+- **Colours:** #D1CCC7 24%, #91857D 23%, #524B46 19%, #4B063B 18%, #181714 16%; brightness 105/255, neutral
 
 ### Myntra (4/5)
 [Film](https://www.instagram.com/reel/DhSK5Tct2U0/), posted 2026-12-23, 44.6 s, film, 27 shots measured (avg 1.65 s), viewed at 2 frames/s
@@ -2949,6 +3700,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Slow push-in on the seated man, then a black card with both logos and a pink "SHOP NOW" button, fading out from 44 s.
 - **Steal:** Give each outfit one quiet habit (paint, coffee, magazine) and one line of script, and darken the light from outfit to outfit like a day passing.
 - **Weak:** Subtitles are too small and thin, and the third section is so dark that the garments lose shape.
+- **Voice (software):** voiceover, English, first word at 0.9 s, 60 words, voice 46% of film, 176 words a minute, recognition good, opens "The world knows your name, your number, your deadlines."
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; F major; sudden hits at 1.0, 2.8, 4.1, 7.4, 10.0, 12.6 s; -14.2 LUFS
+- **Camera measured:** push in 18%, locked 12%, pull out 6%, pan/track right 3%, not readable 60%
+- **Colours:** #0B1012 49%, #34312E 19%, #695B4F 14%, #928982 12%, #BFBFBF 6%; brightness 58/255, neutral
 
 ### Our Place (5/5)
 [Film](https://www.instagram.com/reel/DhOYJEIyco-/), posted 2026-12-21, 28.3 s, animation or CGI, 6 shots measured (avg 4.7 s), viewed at 1 frames/s, seasonal
@@ -2964,6 +3719,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Overhead table with the brand name floating in the stew, held about 4 s.
 - **Steal:** Build the end logo out of the food inside the product, so the last product shot is also the brand card.
 - **Weak:** No cookware is noticeable for the first 12 s, which is over 40% of the film.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; F major; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #6A503C 26%, #99704E 22%, #4B2E1A 21%, #23140C 21%, #BC9A79 10%; brightness 80/255, warm
 
 ### Philips (4/5)
 [Film](https://www.instagram.com/reel/Dg7eaa9TABw/), posted 2026-12-14, 84.9 s, interview, 42 shots measured (avg 2.02 s), viewed at 2 frames/s
@@ -2979,6 +3738,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 81-84.8: Philips logo and line on blue, after the last scene shrinks into the letters.
 - **Steal:** Prove recovery with a physical act: show the patient lifting heavy sacks while they say 'I can lift heavy things again'.
 - **Weak:** Six seconds of title card and map before any person appears; the strong line 'I was scared' only comes at 12 s.
+- **Voice (software):** person speaking on camera, Indonesian, first word at 12.9 s, 86 words, voice 49% of film, 125 words a minute, recognition good, opens "dibilang takut-takut, nggak biasa aku sakit kayak gitu nggak pernah. Makanya istri saya suruh"
+- **Sound (software):** music most of it; from 0.0 s; about 144 bpm; near silence at 20.8-21.4, 22.6-23.1, 43.6-44.0 s; sudden hits at 14.7, 16.8, 23.3, 34.6, 39.1, 46.7 s; -14.3 LUFS
+- **Camera measured:** locked 42%, pull out 3%, pan/track right 3%, not readable 52%
+- **Colours:** #CCC5CF 26%, #91827F 23%, #231F22 20%, #544B54 19%, #005DD3 13%; brightness 113/255, cool
 
 ### PhonePe (4/5)
 [Film](https://www.instagram.com/reel/DhADHJAkSNT/), posted 2026-12-16, 48.9 s, creator or talking head, 2 shots measured (avg 24.4 s), viewed at 1 frames/s
@@ -2994,6 +3757,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 47-48.8: PhonePe card sits in S tier, 'S tier hands down.', straight face.
 - **Steal:** Rank four true everyday things first, including one low score, and place the brand last so its top score feels earned.
 - **Weak:** Brand arrives after 42 s and the beep is not shown with a real payment; many viewers will have left.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 131 words, voice 74% of film, 217 words a minute, recognition good, opens "Hi guys, today we are ranking things that are weirdly satisfying."
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; near silence at 23.5-23.8 s; sudden hits at 23.8 s; -14.4 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #232224 48%, #AE9E98 18%, #645957 17%, #EFEFEF 11%, #DABE7E 6%; brightness 99/255, warm
 
 ### Pottery Barn (3/5)
 [Film](https://www.instagram.com/reel/DhQmaNssgFn/), posted 2026-12-22, 118.2 s, creator or talking head, 39 shots measured (avg 3.03 s), viewed at 1 frames/s, seasonal
@@ -3009,6 +3776,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 116-118: she stands in the wardrobe doorway and speaks to camera; no logo.
 - **Steal:** Open a real door at the start of each section so the viewer keeps wanting to see the next room.
 - **Weak:** Two minutes with no captions or product names; the collection items are not told apart from her own things.
+- **Voice (software):** person speaking on camera, English, first word at 0.5 s, 396 words, voice 98% of film, 206 words a minute, recognition good, opens "I live in a barn and I think it's literally the coolest place ever"
+- **Sound (software):** music little or none; near silence at 0.0-0.5, 17.9-18.8, 23.9-24.2, 29.1-29.5, 33.2-33.7 s; sudden hits at 0.8, 15.1, 18.7, 29.5, 31.3, 33.7 s; -14.1 LUFS
+- **Camera measured:** pan/track right 22%, locked 17%, pan/track left 7%, not readable 52%
+- **Colours:** #A49992 25%, #CCC8C1 22%, #766B6A 21%, #4B413F 20%, #1F1A20 12%; brightness 123/255, warm
 
 ### Revolut (3/5)
 [Film](https://www.instagram.com/reel/DgcpF5fNlR0/), posted 2026-12-02, 19.8 s, film, 10 shots measured (avg 1.97 s), viewed at 2 frames/s
@@ -3024,6 +3795,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Three strips of the building at night with the sign glowing; cuts out on it.
 - **Steal:** Film the brand sign going from off to on at the start, and use it again in a new layout for the ending.
 - **Weak:** The caption says the best part is the people, yet no person appears; another company's name is readable on the building.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.5 s; about 144 bpm; sounds: Trance music 8.5 s; near silence at 0.4-1.2 s; sudden hits at 1.6, 5.2, 16.7 s; -14.1 LUFS
+- **Camera measured:** push in 21%, not readable 78%
+- **Colours:** #090A0C 54%, #292427 20%, #5A4D50 10%, #EAD4AF 9%, #9B8D96 7%; brightness 51/255, neutral
 
 ### Selfridges (5/5)
 [Film](https://www.instagram.com/reel/DhISJBFxQaG/), posted 2026-12-19, 48.7 s, film, 34 shots measured (avg 1.43 s), viewed at 2 frames/s, seasonal
@@ -3039,6 +3814,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Man skips away down a London pavement with bags swinging, fade to black at 48 s.
 - **Steal:** Give a store visit a character from a known film genre, start and finish at the same sign, and cut from grabbing a garment straight to wearing it.
 - **Weak:** No on-screen names or prices, and the exact collections cannot be told apart without the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 170 bpm; A# major; sounds: Trumpet 44.5 s, Brass instrument 0.0 s, Trombone 0.0 s, Jazz 14.0 s; -14.1 LUFS
+- **Camera measured:** pull out 13%, locked 5%, push in 4%, tilt/rise up 3%, not readable 76%
+- **Colours:** #A98E79 22%, #1E1313 22%, #4B2E26 20%, #C8C5BA 20%, #7B5444 17%; brightness 102/255, warm
 
 ### SHEIN (3/5)
 [Film](https://www.instagram.com/reel/DhS3FdKsURi/), posted 2026-12-23, 6.8 s, montage, 8 shots measured (avg 0.84 s), viewed at 2 frames/s
@@ -3054,6 +3833,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Satin blouse on hanger, no sign-off.
 - **Steal:** Show the full bundle spinning first, then cut through each item at 0.7 s in an identical locked frame with hard window light so the material sparkles.
 - **Weak:** No price, name or worn look, so a viewer cannot tell which item is which without the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 89 bpm; G minor; -14.1 LUFS
+- **Camera measured:** locked 7%, not readable 92%
+- **Colours:** #483C34 33%, #706155 23%, #231A18 22%, #AC9A86 16%, #EAE6DD 6%; brightness 90/255, warm
 
 ### SMEG (4/5)
 [Film](https://www.instagram.com/reel/DhOQaFatFHH/), posted 2026-12-21, 30.6 s, creator or talking head, 25 shots measured (avg 1.22 s), viewed at 2 frames/s, seasonal
@@ -3069,6 +3852,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Close on machine with both mugs under the words 'happy holidays!'.
 - **Steal:** Pin a small sketch of the finished piece on screen while the product is introduced, so viewers wait to compare plan and result.
 - **Weak:** No coffee is ever made, and white one-word captions wash out over the pale machine.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 137 words, voice 100% of film, 270 words a minute, recognition good, opens "I'm making a coffee set inspired by my latest obsession,"
+- **Sound (software):** music little or none; -14.3 LUFS
+- **Camera measured:** locked 48%, push in 4%, not readable 48%
+- **Colours:** #B6A396 23%, #897B72 22%, #634F45 20%, #D5D1CA 20%, #332B25 15%; brightness 131/255, warm
 
 ### Swiggy (3/5)
 [Film](https://www.instagram.com/reel/DhKeRo0xrJ_/), posted 2026-12-20, 11.8 s, meme or skit, 5 shots measured (avg 2.33 s), viewed at 2 frames/s
@@ -3084,6 +3871,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Finger on the last pile, onion; stops with no punchline card.
 - **Steal:** Take one ordinary order to an absurd level of care (sort every strand by hand) and film it like a plain phone inventory, pointing at each pile.
 - **Weak:** Nothing on screen ties it to Swiggy and the joke depends on the caption or voice.
+- **Voice (software):** voiceover, Hinglish or Hindi, first word at 0.1 s, 22 words, voice 91% of film, 124 words a minute, recognition good, opens "इसमें आए हैं आफ पनीर नूडल्स नूडल्स इसमें टोटल 19 फुट, 29 पनीर के"
+- **Sound (software):** music little or none; near silence at 2.4-2.8, 5.0-5.7, 10.2-10.6 s; sudden hits at 2.8, 5.6, 10.6 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #B8C0C4 26%, #969B9A 23%, #736F67 18%, #49453F 17%, #221F20 16%; brightness 123/255, neutral
 
 ### Target (4/5)
 [Film](https://www.instagram.com/reel/DhQi1I2MNVN/), posted 2026-12-22, 69.5 s, creator or talking head, 45 shots measured (avg 1.54 s), viewed at 2 frames/s, seasonal
@@ -3099,6 +3890,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Presenter staggers out right with the stack of wrapped gifts, leaving an empty craft room.
 - **Steal:** Give the shopping trip a named person, three ticked traits and a clock, then make each product answer one trait and cut to it landing in the cart.
 - **Weak:** The swap section from 38 to 58 s is long, static and reads out full product names, stalling the 30-minute race.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 175 words, voice 78% of film, 193 words a minute, recognition good, opens "Today's gift that we're shopping for is for my neighbor."
+- **Sound (software):** music most of it; from 5.0 s; about 110 bpm; sudden hits at 30.9, 36.8, 60.7 s; -14.3 LUFS
+- **Camera measured:** locked 8%, push in 3%, not readable 89%
+- **Colours:** #968690 26%, #282021 24%, #5F5253 24%, #C2BACA 18%, #991817 8%; brightness 103/255, neutral
 
 ### Temu (4/5)
 [Film](https://www.instagram.com/reel/DhQp0Xsv_fr/), posted 2026-12-22, 21.4 s, product demo, 12 shots measured (avg 1.78 s), viewed at 2 frames/s
@@ -3114,6 +3909,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Tidy unit alone in the room with the mirror side facing us and the coats peeking out behind.
 - **Steal:** Open with a one-second rotation that turns an ordinary object into something else, then give each hidden function its own close-up before showing one person use them all.
 - **Weak:** White text over a pale wall is thin and hard to read, and no size or price appears.
+- **Voice (software):** song with words
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; F# major; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #AA8769 25%, #C8B19E 24%, #7C573D 19%, #E0DDD8 17%, #382117 15%; brightness 141/255, warm
 
 ### Tesco (4/5)
 [Film](https://www.instagram.com/reel/DhOQfkluCtq/), posted 2026-12-21, 46.9 s, creator or talking head, 34 shots measured (avg 1.38 s), viewed at 2 frames/s, seasonal
@@ -3129,6 +3928,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Creator mid-sentence in front of the Tesco Extra sign, eyes closing, no card.
 - **Steal:** Put the final price on screen before the shop starts, then add one item per second into the same trolley and finish by touching each item again.
 - **Weak:** No running total or final receipt on screen, so the £1.06 is claimed but never proved.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 145 words, voice 78% of film, 239 words a minute, recognition good, opens "What if I told you that you could feed eight people Christmas dinner for"
+- **Sound (software):** music little or none; sounds: Pigeon, dove 24.0 s, Bird 24.0 s, Wild animals 24.0 s; sudden hits at 6.5, 15.0, 16.6, 29.3, 37.7 s; -14.3 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #C6CBD0 25%, #B09984 25%, #8B6958 20%, #56433C 18%, #231E1F 11%; brightness 130/255, warm
 
 ### Visa (5/5)
 [Film](https://www.instagram.com/reel/Dgy39hCAxk2/), posted 2026-12-11, 29.4 s, event, 35 shots measured (avg 0.84 s), viewed at 2 frames/s
@@ -3144,6 +3947,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Player shrinks into the V, ball flies, then a static blue logo card for about 3.5 s.
 - **Steal:** Cut the subject out of a printed artwork and float it, scaled up, over a live shot of the same room, and use the brand's letter shape as the mask between scenes.
 - **Weak:** Art flashes by so fast that no single piece or artist's work can be taken in, and what Visa does here is never said.
+- **Voice (software):** person speaking on camera, Portuguese, first word at 8.3 s, 29 words, voice 40% of film, 147 words a minute, recognition good, opens "Mas o mais importante é mostrar que tudo o que a mulher quiser fazer"
+- **Sound (software):** music throughout; from 0.5 s; about 156 bpm; near silence at 0.9-1.3 s; sudden hits at 1.7, 3.8, 16.5 s; -14.2 LUFS
+- **Camera measured:** push in 13%, locked 11%, pan/track right 5%, pan/track left 5%, pull out 3%, not readable 63%
+- **Colours:** #222CB7 27%, #181217 23%, #CDD3CD 19%, #784631 16%, #B88B6D 15%; brightness 93/255, cool
 
 ### Walmart (3/5)
 [Film](https://www.instagram.com/reel/DhQYKsxKC7l/), posted 2026-12-22, 5.9 s, meme or skit, 1 shots measured (avg 5.8 s), viewed at 2 frames/s, seasonal
@@ -3159,6 +3966,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Same image held; no sign-off, loops easily.
 - **Steal:** Combine one product and one seasonal object into a single invented word, show the object, put the word on screen from frame one and stop within 6 s.
 - **Weak:** No brand or product cue on screen.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 65 bpm; sounds: Jingle bell 4.0 s; -17.0 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #8D8478 46%, #635D50 25%, #D1CFCB 14%, #353223 11%, #974220 4%; brightness 123/255, warm
 
 ### West Elm (4/5)
 [Film](https://www.instagram.com/reel/DhNwGYiBXqs/), posted 2026-12-21, 17.7 s, creator or talking head, 8 shots measured (avg 2.2 s), viewed at 2 frames/s, seasonal
@@ -3174,6 +3985,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Quiet wide of lamp, decanter and glasses; no call to action.
 - **Steal:** Hold the same body pose at the same spot and cut from empty to fully dressed inside the first second, then let an opening door be the second reveal.
 - **Weak:** The thin small caption sits over busy shelves and is hard to read; the amber grade hides the true wood colour.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 75 bpm; sounds: Harmonica 3.5 s, Saxophone 0.0 s; -14.0 LUFS
+- **Camera measured:** locked 24%, not readable 76%
+- **Colours:** #1F0602 23%, #BA8653 23%, #512409 20%, #E0AB6E 18%, #8D4F18 16%; brightness 92/255, warm
 
 ### Zepto (3/5)
 [Film](https://www.instagram.com/reel/DhM11zKhpF3/), posted 2026-12-21, 64.8 s, creator or talking head, 13 shots measured (avg 4.98 s), viewed at 1 frames/s
@@ -3189,6 +4004,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Presenter smiles, magnet in one hand, other hand gesturing down and out of frame; no end card.
 - **Steal:** Unbox a small physical object that triggers the app, and show the tap and the resulting screen in one unbroken close-up.
 - **Weak:** The payoff (tap and screen) comes at 40 s, glare hides the screen, and 18 s of uncaptioned talking comes first.
+- **Voice (software):** person speaking on camera, English, first word at 1.2 s, 136 words, voice 65% of film, 195 words a minute, recognition good, opens "Look what I just got."
+- **Sound (software):** music little or none; sounds: Crumpling, crinkling 7.0 s; sudden hits at 1.2, 17.8, 21.8, 26.9, 29.5, 30.9 s; -15.4 LUFS
+- **Camera measured:** locked 4%, not readable 95%
+- **Colours:** #B4AC9C 36%, #958983 19%, #C7CDD1 17%, #351C34 15%, #6B4F4B 13%; brightness 140/255, warm
 
 ### Zomato (5/5)
 [Film](https://www.instagram.com/reel/DgugerQSmxI/), posted 2026-12-09, 115.0 s, meme or skit, 27 shots measured (avg 4.26 s), viewed at 1 frames/s
@@ -3204,6 +4023,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Flatmate walks away down the stairs, then black with 'to be continued.....'.
 - **Steal:** Build suspense about who is at the door, then make the brand's delivery person the false alarm, so the product is the joke and not an interruption.
 - **Weak:** Yellow subtitles are tiny and thin, hard to read on a phone; the 21-53 s argument is long.
+- **Voice (software):** scene dialogue, Hinglish, first word at 0.0 s, 313 words, voice 93% of film, 177 words a minute, recognition fair
+- **Sound (software):** music little or none; near silence at 40.0-40.3, 43.1-43.5, 47.9-48.2, 49.4-49.8, 51.1-51.4 s; sudden hits at 7.7, 17.9, 20.3, 26.8, 29.4, 34.2 s; -14.3 LUFS
+- **Camera measured:** locked 7%, not readable 91%
+- **Colours:** #9BAABA 28%, #7F8286 25%, #635C5C 19%, #17171D 17%, #3A3033 11%; brightness 105/255, cool
 
 ## Luxury fashion, jewellery, watches
 
@@ -3221,6 +4044,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Night wide of the lit courts from 26.2 s; white logo holds while the picture dims towards black.
 - **Steal:** Slip a half-second product close-up between every three or four action shots (5, 11, 15, 16, 22 s here), and order the montage from hazy day to floodlit night so a plotless recap still progresses.
 - **Weak:** Each watch gets about half a second, too short to study; no text says what the event or achievement is without the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; near silence at 0.0-0.3 s; -14.1 LUFS
+- **Camera measured:** pull out 34%, tilt/rise up 9%, push in 7%, pan/track right 6%, locked 6%, not readable 37%
+- **Colours:** #101517 26%, #4E6B79 23%, #413E38 20%, #979086 17%, #D0CDBE 14%; brightness 93/255, neutral
 
 ### Balenciaga (5/5)
 [Film](https://www.instagram.com/reel/Dgr2NLuywzZ/), posted 2026-12-08, 15.1 s, film, 27 shots measured (avg 0.56 s), viewed at 2 frames/s
@@ -3236,6 +4063,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Low-angle under the Arc, the guide lifts a phone and leans out of frame as if filming themselves; no logo card.
 - **Steal:** Put the logo on a prop with a job (a reporter's mic flag) and let the presenter play a role, so the brand is on screen in every talking shot without a logo card.
 - **Weak:** The new bag in the second half is not explained; cuts are so fast that the Place BALENCIAGA sign joke is nearly unreadable.
+- **Voice (software):** scene dialogue, French, first word at 0.6 s, 25 words, voice 49% of film, 202 words a minute, recognition good, opens "Salut c'est Hugo, je vous emmène pour une petite balade en bateau sur la"
+- **Sound (software):** music part; from 4.0 s; sounds: Cap gun 5.0 s, Gunshot, gunfire 5.0 s; sudden hits at 6.7 s; -14.1 LUFS
+- **Camera measured:** locked 14%, pan/track left 4%, not readable 81%
+- **Colours:** #7C706C 25%, #1B1817 24%, #4A403D 23%, #AFB5B9 22%, #D67E3C 6%; brightness 98/255, warm
 
 ### Boucheron (3/5)
 [Film](https://www.instagram.com/reel/Dg4_UneTjl5/), posted 2026-12-13, 7.6 s, product demo, 3 shots measured (avg 2.49 s), viewed at 2 frames/s, seasonal
@@ -3251,6 +4082,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Pendant alone in snow, light eased up, no logo.
 - **Steal:** Set a warm-metal product half-buried in a cold single-colour ground and move a soft shadow off it during the shot, so light is the only action.
 - **Weak:** No brand mark, no scale and no ending beat; it could be any pendant.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Thunderstorm 5.0 s, Thunder 5.0 s, Ocean 0.0 s, Waves, surf 0.0 s, Train 3.5 s, Rain 5.0 s; -14.1 LUFS
+- **Camera measured:** tilt/drop down 33%, not readable 67%
+- **Colours:** #BAC5D5 49%, #98A6B8 19%, #717D91 13%, #495367 12%, #292C37 7%; brightness 156/255, cool
 
 ### Bulgari (4/5)
 [Film](https://www.instagram.com/reel/DhDckyFRFGU/), posted 2026-12-17, 17.0 s, event, 17 shots measured (avg 1.0 s), viewed at 2 frames/s
@@ -3266,6 +4101,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Drone-like high wide of the gate, then a hard cut to a small white logo on black for about 1 s.
 - **Steal:** Shoot one person in one outfit at one location in ten poses and five shot sizes, cut each at exactly one second, and put the two product macros just past the middle.
 - **Weak:** No story or progression; poses repeat and shots could be in any order.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; sudden hits at 0.8 s; -14.2 LUFS
+- **Camera measured:** push in 31%, locked 30%, tilt/rise up 5%, not readable 35%
+- **Colours:** #7B513B 24%, #130D0A 22%, #A2745F 21%, #B0A891 17%, #472D1D 16%; brightness 88/255, warm
 
 ### Cartier (5/5)
 [Film](https://www.instagram.com/reel/DhLad7JygiL/), posted 2026-12-20, 17.1 s, animation or CGI, 2 shots measured (avg 8.5 s), viewed at 2 frames/s, seasonal
@@ -3281,6 +4120,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hard cut from the cub looking at us to white Cartier script on black, 2 s.
 - **Steal:** Let a character cause the reveal: start on the closed box, have the animal knock it so it slides, opens and turns to face the camera, all in one take, then hold the product composition for the last half.
 - **Weak:** The last 6 s are nearly static, and the caption names Santos while the first watch revealed is a different shape, so the hero is split.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; sudden hits at 2.2 s; -14.1 LUFS
+- **Camera measured:** locked 12%, not readable 88%
+- **Colours:** #101013 40%, #A89788 25%, #393336 15%, #765F56 12%, #5E1713 7%; brightness 69/255, warm
 
 ### Chanel (4/5)
 [Film](https://www.instagram.com/reel/DhQO4UDAgtd/), posted 2026-12-22, 8.3 s, campaign cutdown, 9 shots measured (avg 0.91 s), viewed at 2 frames/s, seasonal
@@ -3296,6 +4139,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Static gift tower on a glass cake stand with a white double-C mark.
 - **Steal:** Treat the product as another category: dust the logo on doughnuts, serve the gifts on a cake stand, and let the handover of a bakery box be the product reveal.
 - **Weak:** No actual product shown, so what to buy is left to the caption hashtags.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; sudden hits at 6.2 s; -14.2 LUFS
+- **Camera measured:** pull out 30%, locked 20%, pan/track right 13%, not readable 37%
+- **Colours:** #AD9D97 29%, #C7C3CA 24%, #886F64 20%, #110F12 19%, #55413C 9%; brightness 126/255, warm
 
 ### Chopard (3/5)
 [Film](https://www.instagram.com/reel/DhIDwiGJix_/), posted 2026-12-19, 10.1 s, animation or CGI, 1 shots measured (avg 10.0 s), viewed at 2 frames/s, seasonal
@@ -3311,6 +4158,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Pendant back at left, light cooled, back to the opening picture.
 - **Steal:** Swap one element of a familiar toy (a carousel horse) for the product and return light and position to the first frame so the film loops cleanly.
 - **Weak:** The product stays small; no close-up of the diamonds and no brand mark.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 1.0 s; about 156 bpm; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #B4A4A0 29%, #E6DDCA 22%, #D5C19E 18%, #CDC6C7 15%, #837A7C 15%; brightness 184/255, warm
 
 ### Coach (3/5)
 [Film](https://www.instagram.com/reel/DhRWBgOyMQ6/), posted 2026-12-23, 15.1 s, event, 22 shots measured (avg 0.68 s), viewed at 2 frames/s, seasonal
@@ -3326,6 +4177,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Night shot of illuminated COACH letters mirrored in water, held about 1.2 s.
 - **Steal:** Show each activity as a three-shot chain (being made, handed over, worn or shown to camera) and use a real lit sign reflected in water as the end logo.
 - **Weak:** No on-screen place or dates, which an open-until event needs; only the caption has them.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; -14.1 LUFS
+- **Camera measured:** push in 31%, locked 11%, pan/track left 5%, tilt/drop down 5%, pull out 4%, not readable 45%
+- **Colours:** #8D7250 25%, #1D1914 23%, #544028 19%, #BBA07F 17%, #D0CFC9 15%; brightness 108/255, warm
 
 ### Givenchy (4/5)
 [Film](https://www.instagram.com/reel/DhSCrJ3BorJ/), posted 2026-12-23, 10.5 s, product demo, 4 shots measured (avg 2.6 s), viewed at 2 frames/s, seasonal
@@ -3341,6 +4196,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Yellow flower mule keeps drifting under the logo.
 - **Steal:** Open on the prop that supports the product, cut to a full second of black, then reveal the product balanced on that same prop.
 - **Weak:** One second of black at 1.5 s risks losing scrollers, and the shoe is never seen whole.
+- **Voice (software):** person speaking on camera, Spanish, first word at 5.3 s, 8 words, voice 39% of film, recognition good, opens "Los dedos a la mano derecha, pero no..."
+- **Sound (software):** music little or none; sounds: White noise 0.0 s, Static 0.0 s, Fireworks 2.5 s; -15.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #140D0B 24%, #551E13 22%, #CEB18B 21%, #9C120F 19%, #977357 14%; brightness 78/255, warm
 
 ### Gucci (5/5)
 [Film](https://www.instagram.com/reel/DhNpNfxh4Lj/), posted 2026-12-21, 15.1 s, film, 9 shots measured (avg 1.67 s), viewed at 2 frames/s, seasonal
@@ -3356,6 +4215,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Packed lift held 3.6 s with the logo over it while the main character side-eyes the others.
 - **Steal:** Build a three-beat loop (arrive, press button, get interrupted) in one fixed set, repeat it with more people each time, and put the logo on the payoff shot instead of an end card.
 - **Weak:** The door-close icon is small and quick, so some viewers may miss why they are pressing it.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 94 bpm; sudden hits at 4.4 s; -15.2 LUFS
+- **Camera measured:** locked 47%, not readable 53%
+- **Colours:** #1A110E 41%, #402C23 28%, #6A4C42 15%, #A2865D 12%, #BEB7B5 4%; brightness 57/255, warm
 
 ### Hermès (5/5)
 [Film](https://www.instagram.com/reel/Dg90TppBZad/), posted 2026-12-15, 15.1 s, film, 11 shots measured (avg 1.36 s), viewed at 2 frames/s, seasonal
@@ -3371,6 +4234,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Darkened forest, two blurred rings jumping, small line of text in the middle.
 - **Steal:** Remove the person and make two products the characters: product A moves, cut to product B copying it, in one repeated locked frame.
 - **Weak:** The rings are tiny in the wide frames and hard to identify as jewellery; the brand name never appears.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 156 bpm; -14.1 LUFS
+- **Camera measured:** pan/track right 35%, locked 28%, not readable 37%
+- **Colours:** #151818 38%, #2E302C 26%, #4E5245 16%, #79765F 13%, #BCA780 6%; brightness 60/255, warm
 
 ### IWC (4/5)
 [Film](https://www.instagram.com/reel/DgyaBiqoV1r/), posted 2026-12-11, 15.1 s, animation or CGI, 6 shots measured (avg 2.5 s), viewed at 2 frames/s
@@ -3386,6 +4253,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Tagline fades, IWC logo over stars.
 - **Steal:** Make the story object the same size and position as the product, then dissolve one into the other (star to dial).
 - **Weak:** The caption's story (looking for the Fox) contradicts the fox being there from frame one; the second half is a standard product spin.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; C major; sudden hits at 0.8 s; -14.4 LUFS
+- **Camera measured:** locked 57%, pull out 17%, not readable 26%
+- **Colours:** #0A0D15 41%, #182E43 23%, #4D555D 13%, #8B8E8F 12%, #C4D0D5 10%; brightness 63/255, cool
 
 ### Loewe (4/5)
 [Film](https://www.instagram.com/reel/DgNRNSkIJjl/), posted 2026-11-26, 4.0 s, product demo, 4 shots measured (avg 0.99 s), viewed at 2 frames/s
@@ -3401,6 +4272,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Bag hangs centred in the scale against blurred oranges, clasp sharp.
 - **Steal:** Put the luxury item in an ordinary place whose colours match it (red bag on tomatoes, then weighed on a fruit scale), four one-second close-ups, no text.
 - **Weak:** So short and tight that you never see the whole bag worn or how it opens.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; -14.1 LUFS
+- **Camera measured:** pull out 51%, not readable 49%
+- **Colours:** #1F0E12 31%, #5F1F20 22%, #8A7F73 21%, #84493F 18%, #BCB79B 8%; brightness 73/255, warm
 
 ### Loro Piana (3/5)
 [Film](https://www.instagram.com/reel/DhLY_rzgYnW/), posted 2026-12-20, 6.6 s, product demo, 1 shots measured (avg 6.48 s), viewed at 2 frames/s, seasonal
@@ -3416,6 +4291,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Scarf still moving on the chair, no text.
 - **Steal:** For fabric, lock the camera, light it with hard side sun and let only the wind move the product; show the logo in the first two seconds and then take it away.
 - **Weak:** No event or change; nothing rewards watching to the end.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Thunderstorm 0.0 s, Thunder 0.0 s, Wind 3.0 s, Rain 0.0 s, Ocean 2.0 s, Wind noise (microphone) 2.5 s; -14.2 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #A68F70 34%, #28211E 26%, #4D2922 17%, #623D2C 14%, #826041 9%; brightness 87/255, warm
 
 ### Louis Vuitton (4/5)
 [Film](https://www.instagram.com/reel/Dg1uH44NQ8R/), posted 2026-12-12, 45.3 s, event, 52 shots measured (avg 0.87 s), viewed at 2 frames/s
@@ -3431,6 +4310,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Drone title finishes writing itself, then a quiet wide of the red-carpeted pier.
 - **Steal:** In an event film give every guest one gesture (wave, heart, selfie) held under a second, then finish on the location spelling the event name so no end card is needed.
 - **Weak:** The exhibition itself is hardly shown; guests are not named on screen.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; D major; -14.1 LUFS
+- **Camera measured:** pan/track left 6%, locked 6%, push in 4%, not readable 79%
+- **Colours:** #18131E 49%, #472C36 19%, #795659 14%, #A38488 12%, #CFBAAF 6%; brightness 62/255, neutral
 
 ### Moncler (4/5)
 [Film](https://www.instagram.com/reel/Dg7kQnZod7P/), posted 2026-12-14, 15.1 s, campaign cutdown, 1 shots measured (avg 15.0 s), viewed at 2 frames/s
@@ -3446,6 +4329,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White snow haze with 'BEYOND PERFORMANCE' in the centre.
 - **Steal:** Shoot one slow-motion action whose own debris (snow, dust, water) fills the frame, and use that natural blank as the title card.
 - **Weak:** The badge sits on top of the jacket the whole time and hides the product; white subtitles vanish on white snow.
+- **Voice (software):** voiceover, English, first word at 0.7 s, 29 words, voice 67% of film, 173 words a minute, recognition good, opens "Beyond limitations is living on your edge in everything that you do."
+- **Sound (software):** music little or none; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #BEB3B2 30%, #192128 26%, #D7CAC7 21%, #8F8C96 15%, #524C58 8%; brightness 134/255, neutral
 
 ### Omega (3/5)
 [Film](https://www.instagram.com/reel/DhNiQCpiqji/), posted 2026-12-21, 10.1 s, product demo, 7 shots measured (avg 1.43 s), viewed at 2 frames/s, seasonal
@@ -3461,6 +4348,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Static logo on dark red for 2.2 s, which is over a fifth of the film.
 - **Steal:** Give each shot one light sweep: start the product nearly black, let a highlight cross it, cut as it reaches full brightness, change angle, finish on the full product.
 - **Weak:** No person, scale or festive cue beyond the red; logo card is long for a 10 s film.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; sudden hits at 4.4 s; -14.1 LUFS
+- **Camera measured:** locked 55%, push in 23%, pan/track left 9%, not readable 13%
+- **Colours:** #5B0604 38%, #890405 19%, #211A1D 19%, #7F737F 15%, #BFB9BE 10%; brightness 60/255, warm
 
 ### Pandora (4/5)
 [Film](https://www.instagram.com/reel/DhIZFJCCqNh/), posted 2026-12-19, 12.1 s, product demo, 5 shots measured (avg 2.4 s), viewed at 2 frames/s, seasonal
@@ -3476,6 +4367,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hand pulls drawer 24 and the film stops before we see inside.
 - **Steal:** Build one single-colour drawer wall and use the pull as the cut: pull, blur, product in hand. End on the last drawer half open.
 - **Weak:** No brand name on screen, and the unopened last drawer may read as cut off rather than a tease.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; sounds: Violin, fiddle 6.5 s, Bowed string instrument 6.5 s; -14.3 LUFS
+- **Camera measured:** push in 23%, not readable 77%
+- **Colours:** #F2B6AB 38%, #E7998C 33%, #D16F5D 18%, #3E1E1B 7%, #EAE8E5 4%; brightness 170/255, warm
 
 ### Patek Philippe (3/5)
 [Film](https://www.instagram.com/reel/DhN_xQXAcng/), posted 2026-12-21, 105.5 s, animation or CGI, 12 shots measured (avg 8.79 s), viewed at 1 frames/s
@@ -3491,6 +4386,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Logo in rose-gold light on black, about 2.5 s.
 - **Steal:** To prove an archive claim, show the whole document, blur it, and lift out the one handwritten line that matters while the subtitle explains it.
 - **Weak:** 105 s of slow stills with no watch, and the opening gives no question or surprise.
+- **Voice (software):** voiceover, English, first word at 0.8 s, 228 words, voice 81% of film, 160 words a minute, recognition good, opens "A short history of Patek Philippe in Japan."
+- **Sound (software):** music throughout; from 0.0 s; about 188 bpm; F minor; sudden hits at 98.6 s; -14.3 LUFS
+- **Camera measured:** locked 74%, not readable 26%
+- **Colours:** #0D0E10 27%, #8C8277 23%, #57524D 18%, #312E2C 17%, #CABEB1 15%; brightness 87/255, warm
 
 ### Prada (5/5)
 [Film](https://www.instagram.com/reel/DhDpmTEBSWS/), posted 2026-12-18, 54.5 s, film, 34 shots measured (avg 1.6 s), viewed at 2 frames/s, seasonal
@@ -3506,6 +4405,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Fox close-up with a sour sideways look, then about 3 s of flat pale blue card with "Drawing Prada".
 - **Steal:** Make the product the object each character wants. Cut in threes: animal sees it, close-up of the product, comic reaction, so every product shot has a story reason.
 - **Weak:** Four separate stories intercut in 54 s make it hard to follow who is who; the end card holds long with nothing new.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; D major; sounds: Scary music 10.0 s; -14.1 LUFS
+- **Camera measured:** locked 30%, not readable 69%
+- **Colours:** #9C9DA2 31%, #1F1820 24%, #C5C6C8 19%, #563C3E 14%, #876C6A 12%; brightness 116/255, neutral
 
 ### Ralph Lauren (4/5)
 [Film](https://www.instagram.com/reel/DhI1ht8hV8J/), posted 2026-12-19, 45.8 s, event, 37 shots measured (avg 1.23 s), viewed at 2 frames/s, seasonal
@@ -3521,6 +4424,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Malone and children in front of a green 'HAPPY HOLIDAYS' wall, camera pulling back, subtitle 'Happy holidays!'
 - **Steal:** Dress a real group in one colour code (red, navy, white, tartan) in every location so quick city changes still look like one film; label each place with the same type style.
 - **Weak:** The cancer charity is mentioned in one subtitle and never shown; opening is generic.
+- **Voice (software):** person speaking on camera, English, first word at 4.3 s, 32 words, voice 23% of film, 181 words a minute, recognition good, opens "One year ago I wrote a song with Ralph Lauren in partnership with the"
+- **Sound (software):** music throughout; from 0.0 s; about 89 bpm; C major; sudden hits at 4.0, 14.7 s; -14.1 LUFS
+- **Camera measured:** pull out 13%, locked 12%, tilt/rise up 7%, pan/track right 6%, pan/track left 5%, not readable 58%
+- **Colours:** #1A1A1D 36%, #3B312D 23%, #714734 19%, #9C7D60 13%, #C5BEB6 9%; brightness 71/255, warm
 
 ### Swarovski (4/5)
 [Film](https://www.instagram.com/reel/DhGBssKBK-V/), posted 2026-12-18, 15.1 s, animation or CGI, 5 shots measured (avg 3.01 s), viewed at 2 frames/s
@@ -3536,6 +4443,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** All five figures lined up on the plinth, slow pull back, joint logo above in the sky window.
 - **Steal:** Give each product variant its own entrance action, and hide the join to the next one in that action (a beam flash, a falling shield), then finish on the full line-up under the logo.
 - **Weak:** The first 2 s show an empty room, and no size or price cue tells you these are small collectables.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; G major; -14.1 LUFS
+- **Camera measured:** push in 12%, not readable 88%
+- **Colours:** #E5E9F0 54%, #B2C1DA 21%, #8CA4C7 14%, #676786 7%, #312C36 4%; brightness 198/255, cool
 
 ### TAG Heuer (3/5)
 [Film](https://www.instagram.com/reel/DhLSDfwhiBs/), posted 2026-12-20, 92.3 s, montage, 153 shots measured (avg 0.6 s), viewed at 2 frames/s
@@ -3551,6 +4462,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Laughing driver sprayed on the podium fades to black, then shield, tagline and F1 logo hold about 3 s.
 - **Steal:** For a recap, repeat one small pattern per place: a location sign, the action, a face, the trophy or party. The viewer always knows where they are without captions.
 - **Weak:** 92 s at this rate is tiring, the watch itself is rare, and viewers who do not follow F1 get no labels.
+- **Voice (software):** voiceover, English, first word at 1.3 s, 175 words, voice 72% of film, 158 words a minute, recognition good, opens "Formula One in 2026 begins."
+- **Sound (software):** music throughout; from 0.0 s; about 94 bpm; G minor; sounds: Whoosh, swoosh, swish 90.0 s; -14.1 LUFS
+- **Camera measured:** locked 14%, push in 13%, pull out 9%, pan/track right 6%, not readable 56%
+- **Colours:** #101016 27%, #745D55 21%, #3B3337 21%, #988E85 17%, #D6D4C8 14%; brightness 90/255, warm
 
 ### Tiffany & Co. (4/5)
 [Film](https://www.instagram.com/reel/DhIYvWYhKBb/), posted 2026-12-19, 15.1 s, animation or CGI, 1 shots measured (avg 15.02 s), viewed at 2 frames/s
@@ -3566,6 +4481,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Box level, both hearts resting on the lid; ready to loop.
 - **Steal:** Turn two products into a balance: let each one's touch tip the brand's box, then settle to level. Make it 5 s and loop it.
 - **Weak:** The restart at 5 s and 10 s is a visible jump because the push in resets.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 99 bpm; B minor; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #57807A 38%, #0D1F26 23%, #3A6560 21%, #234142 13%, #76AEAE 5%; brightness 84/255, neutral
 
 ### Titan (Tanishq) (3/5)
 [Film](https://www.instagram.com/reel/DhDMFu4SVfr/), posted 2026-12-17, 21.3 s, film, 16 shots measured (avg 1.32 s), viewed at 2 frames/s
@@ -3581,6 +4500,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Logo mark draws itself above the brand name on the pale blue card, about 3.5 s.
 - **Steal:** Alternate one shot of the jewel on skin with one macro of the same piece off the body, matched in angle, so viewers get both scale and detail.
 - **Weak:** The sideways portraits look arbitrary and the dark corner logo gets lost over hair.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; F minor; near silence at 0.0-0.4, 17.8-18.2 s; sudden hits at 0.8, 4.0 s; -14.0 LUFS
+- **Camera measured:** locked 27%, pull out 19%, pan/track right 18%, tilt/drop down 5%, not readable 30%
+- **Colours:** #D0C9C7 35%, #B89685 23%, #D3EAF3 21%, #8E6554 11%, #3E2A26 10%; brightness 173/255, warm
 
 ### Tory Burch (4/5)
 [Film](https://www.instagram.com/reel/DhLlTjUpB1x/), posted 2026-12-20, 7.9 s, product demo, 1 shots measured (avg 7.83 s), viewed at 2 frames/s, seasonal
@@ -3596,6 +4519,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Slippers fill the frame, sequins catching light.
 - **Steal:** Dress box, ribbon, tissue and table in one colour family, let the pack open itself in under 3 s, then spend the rest pushing in on the product.
 - **Weak:** No sense of the shoe worn or from the side.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sudden hits at 1.4 s; -16.9 LUFS
+- **Camera measured:** push in 100%, not readable 0%
+- **Colours:** #181A19 34%, #3B3F10 27%, #606034 16%, #8B8961 13%, #B2AF91 11%; brightness 74/255, warm
 
 ### Van Cleef & Arpels (3/5)
 [Film](https://www.instagram.com/reel/Dgu9UBYgMKh/), posted 2026-12-09, 8.7 s, film, 5 shots measured (avg 1.72 s), viewed at 2 frames/s
@@ -3611,6 +4538,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Logo over soft-focus meadow stems at dusk, about 2.8 s.
 - **Steal:** Shoot the logo background on the same set at the same light, out of focus, so the end card feels like part of the film.
 - **Weak:** The caption promises a pink-to-green colour change that is hardly visible in the frames.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; sudden hits at 6.8 s; -15.4 LUFS
+- **Camera measured:** locked 31%, pan/track right 19%, tilt/rise up 19%, not readable 31%
+- **Colours:** #9E8D8C 29%, #0F1023 22%, #705F60 20%, #363044 15%, #C8B9B9 14%; brightness 100/255, neutral
 
 ## Sportswear, mass fashion, streetwear, eyewear
 
@@ -3628,6 +4559,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Small adidas mark until about 26.4 s, then about 1.5 s of plain black.
 - **Steal:** Literalise the athlete's slang ('cook') into a whole set, then serve the product in that world: camera inside the oven, the shoes slide in like a dish.
 - **Weak:** Very small subtitles in a 4:3 frame, and the shoe gets only two short looks.
+- **Voice (software):** voiceover, English, first word at 0.4 s, 40 words, voice 30% of film, recognition good, opens "What if I cooked in a different way?"
+- **Sound (software):** music part; from 0.0 s; sounds: Steam 2.0 s, Hiss 5.0 s, Skateboard 10.5 s; -14.1 LUFS
+- **Camera measured:** locked 24%, push in 4%, not readable 72%
+- **Colours:** #08080F 42%, #292A33 19%, #6B7A73 18%, #425158 16%, #B8B796 6%; brightness 54/255, neutral
 
 ### Arc'teryx (4/5)
 [Film](https://www.instagram.com/reel/Dg8Dk0ex0W1/), posted 2026-12-14, 35.9 s, campaign cutdown, 2 shots measured (avg 17.92 s), viewed at 1 frames/s
@@ -3643,6 +4578,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Small skier glides across a plain slope, then logo on black for 2 s.
 - **Steal:** Alternate what it feels like (POV) with how small they are (far wide with the person as a dot) to show scale and risk without a word.
 - **Weak:** It never names the film or skier on screen, so a teaser has no title to look for; the 23-30 s wide is long.
+- **Voice (software):** scene dialogue, English, first word at 0.7 s, 4 words, voice 3% of film, recognition fair
+- **Sound (software):** music little or none; sounds: Wind 13.0 s, Ocean 13.0 s, Waves, surf 13.0 s, Wind noise (microphone) 13.0 s; -15.2 LUFS
+- **Camera measured:** tilt/drop down 41%, locked 20%, not readable 40%
+- **Colours:** #6A798C 43%, #7D8FA7 31%, #AAB4C5 15%, #020409 8%, #333D4B 3%; brightness 125/255, cool
 
 ### Aritzia (3/5)
 [Film](https://www.instagram.com/reel/DhTHVR6By1C/), posted 2026-12-23, 52.3 s, creator or talking head, 13 shots measured (avg 4.02 s), viewed at 1 frames/s, seasonal
@@ -3658,6 +4597,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Finger moving over the colour swatch stand, stops without a logo card.
 - **Steal:** Give a store tour one repeated touch gesture. Shoot from the hand's point of view and line up the finger with a far sign so it looks as if it is played like a key.
 - **Weak:** With the sound off the idea does not explain itself, and 52 s is long; the up-to-50%-off offer appears only in the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Breathing 38.5 s, Snoring 38.5 s, Fireworks 3.0 s, Explosion 3.0 s, Firecracker 3.0 s, Ocean 11.5 s; sudden hits at 9.6, 43.6 s; -18.3 LUFS
+- **Camera measured:** locked 57%, not readable 43%
+- **Colours:** #876E65 25%, #574342 22%, #201A1F 19%, #A49B9F 19%, #D2C4B4 14%; brightness 109/255, warm
 
 ### Asics (5/5)
 [Film](https://www.instagram.com/reel/Dg6-PnKBgQL/), posted 2026-12-14, 24.1 s, animation or CGI, 10 shots measured (avg 2.4 s), viewed at 2 frames/s
@@ -3673,6 +4616,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Full textile with the finished looping path, small additions still popping up; no logo card.
 - **Steal:** Reveal the logo shape by removing material: have scissors or hands uncover a line in close-ups, then cut wide to show it draws the brand mark.
 - **Weak:** Without the caption nobody learns the brand or the designer; no end mark.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.5 s; about 94 bpm; sounds: Ukulele 18.0 s; sudden hits at 1.3 s; -14.1 LUFS
+- **Camera measured:** locked 21%, not readable 79%
+- **Colours:** #48736A 42%, #D7D1C4 22%, #35514B 19%, #7F9B91 16%, #AF4851 2%; brightness 126/255, neutral
 
 ### Bata (2/5)
 [Film](https://www.instagram.com/reel/DfcYzNkTkz9/), posted 2026-11-07, 21.7 s, creator or talking head, 9 shots measured (avg 2.39 s), viewed at 2 frames/s
@@ -3688,6 +4635,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Static end card with logo, tagline and shop address, about 2.5 s.
 - **Steal:** Hide the joins between takes of one talking set-up with a light-leak flash coloured to match the occasion, placed at the end of each sentence.
 - **Weak:** A shoe advert where no shoe is ever handled or worn; the message is a generic greeting.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 51 words, voice 81% of film, 174 words a minute, recognition good, opens "Hi guys, this is Rakul wishing you all a very very happy Diwali."
+- **Sound (software):** music throughout; from 0.5 s; about 125 bpm; D# major; -14.4 LUFS
+- **Camera measured:** push in 22%, locked 14%, not readable 63%
+- **Colours:** #EBE3E5 34%, #67351E 25%, #A65844 17%, #C2A295 16%, #2C140F 7%; brightness 142/255, warm
 
 ### Calvin Klein (4/5)
 [Film](https://www.instagram.com/reel/DhGKhCeNym4/), posted 2026-12-18, 35.5 s, creator or talking head, 19 shots measured (avg 1.86 s), viewed at 1 frames/s, seasonal
@@ -3703,6 +4654,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 32-34: opens the jacket, practises greeting the parents, then stands in the finished look. No logo card.
 - **Steal:** Lock one phone frame, start with the least dressed state, and let each jump cut add exactly one garment with one short spoken line, ending on the full outfit.
 - **Weak:** The subtitles are small and thin, and get lost over the pale knit and the white bed.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 79 words, voice 67% of film, 201 words a minute, recognition good, opens "My family invited me for Christmas dinner, so let's get dressed."
+- **Sound (software):** music throughout; from 0.0 s; about 104 bpm; sudden hits at 5.1, 15.2 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #A5A6A2 32%, #CACCC3 26%, #62544F 16%, #867B75 14%, #22242D 12%; brightness 142/255, neutral
 
 ### Converse (4/5)
 [Film](https://www.instagram.com/reel/Dg7uIAhICbh/), posted 2026-12-14, 30.1 s, film, 44 shots measured (avg 0.68 s), viewed at 3 frames/s
@@ -3718,6 +4673,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The person sits in the tunnel, legs out in the shoes, under the collab logo, held about 1.8 s.
 - **Steal:** Build one unmistakable graphic set (a glowing tube) as the home base and keep returning to it between messy phone-style clips.
 - **Weak:** Landscape in a vertical feed makes shoe detail small, and the two characters' link is only implied.
+- **Voice (software):** voiceover, English, first word at 1.6 s, 80 words, voice 76% of film, 212 words a minute, recognition good, opens "So what if we've never met? We're like two pieces of the same broken"
+- **Sound (software):** music most of it; from 0.0 s; about 134 bpm; sounds: Cymbal 0.0 s, Hi-hat 0.0 s, Percussion 0.0 s; sudden hits at 1.2 s; -14.1 LUFS
+- **Camera measured:** pull out 13%, push in 8%, locked 4%, pan/track left 3%, not readable 73%
+- **Colours:** #5A4245 24%, #1C181E 24%, #8F6B70 23%, #BC9C9C 17%, #DAD7DC 12%; brightness 105/255, neutral
 
 ### Corteiz (5/5)
 [Film](https://www.instagram.com/reel/Dfpn7rbtbm8/), posted 2026-11-12, 120.6 s, film, 36 shots measured (avg 3.35 s), viewed at 1 frames/s
@@ -3733,6 +4692,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Logo on black for about 4.5 s, then black.
 - **Steal:** Use a point-of-view device (binocular mask with whip pans) as the engine: watcher, find, reaction, repeat. Dress every person found in the collection, and keep the hero product for last.
 - **Weak:** Two minutes, landscape-type frame, no subtitles, and the date and place are only in the caption.
+- **Voice (software):** scene dialogue, English, first word at 2.9 s, 334 words, voice 75% of film, 222 words a minute, recognition good, opens "So since you found this"
+- **Sound (software):** music part; from 49.5 s; near silence at 111.8-112.4, 112.8-113.3, 113.6-114.9 s; sudden hits at 1.7, 3.1, 23.4, 25.2, 41.8, 114.8 s; -14.6 LUFS
+- **Camera measured:** locked 39%, not readable 59%
+- **Colours:** #0F1318 30%, #4D544F 22%, #282E30 18%, #848572 16%, #BFBB9A 15%; brightness 78/255, warm
 
 ### COS (5/5)
 [Film](https://www.instagram.com/reel/DhNIp3St5_-/), posted 2026-12-21, 8.1 s, animation or CGI, 1 shots measured (avg 8.03 s), viewed at 2 frames/s, seasonal
@@ -3748,6 +4711,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** About 1.5 s of stillness on the jumpers hugging, centred on red. No logo.
 - **Steal:** Give two sizes of your product one human gesture: let them float in close, settle into a flat lay, then fold together as a hug, all in one unbroken shot.
 - **Weak:** No logo or product name in the picture, so a reshared copy is unbranded.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 188 bpm; sounds: Jingle bell 2.0 s, Bell 2.0 s; -14.6 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #250707 38%, #60090D 27%, #BDAFA9 14%, #594440 11%, #8C7B76 10%; brightness 60/255, warm
 
 ### Crocs (4/5)
 [Film](https://www.instagram.com/reel/DhGRxEQxOXf/), posted 2026-12-18, 51.5 s, interview, 14 shots measured (avg 3.67 s), viewed at 1 frames/s, seasonal
@@ -3763,6 +4730,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The first person again, smiling, orange clog-shaped bag above their head; no logo card.
 - **Steal:** Turn the product into the interview tool, frame people low, and pop a cut-out of each item named into the empty top third.
 - **Weak:** No spoken subtitles, so with sound off the answers are lost; 51 s is long for one gag.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 145 words, voice 91% of film, 187 words a minute, recognition good, opens "This is the microphone? Okay. I have never done this before."
+- **Sound (software):** music throughout; from 4.0 s; about 144 bpm; near silence at 1.4-1.8, 4.4-4.8 s; sudden hits at 4.8, 21.7 s; -14.7 LUFS
+- **Camera measured:** locked 47%, not readable 53%
+- **Colours:** #A89485 25%, #C9C5BC 21%, #806B5B 21%, #1E1716 17%, #524238 16%; brightness 118/255, warm
 
 ### Gap (4/5)
 [Film](https://www.instagram.com/reel/DhQqGWJRSNx/), posted 2026-12-22, 7.7 s, product demo, 8 shots measured (avg 0.95 s), viewed at 2 frames/s
@@ -3778,6 +4749,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Burgundy striped socks held still for nearly 2 s; the same sock as the first frame, so it loops.
 - **Steal:** Lock the camera, mark the feet, and swap only one item per cut so colourways change on the body; begin and end on the same colour for a clean loop.
 - **Weak:** No product name, price or logo on screen; softness, the point of the product, is only implied.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 89 bpm; sounds: Percussion 0.5 s, Drum 4.0 s, Drum kit 0.5 s, Snare drum 4.0 s, Bass drum 0.5 s; -14.0 LUFS
+- **Camera measured:** locked 9%, not readable 90%
+- **Colours:** #C4C2C9 43%, #150E15 21%, #715D56 16%, #958884 12%, #433637 8%; brightness 123/255, neutral
 
 ### Gentle Monster (5/5)
 [Film](https://www.instagram.com/reel/DgwB-L1zlGp/), posted 2026-12-10, 17.5 s, animation or CGI, 6 shots measured (avg 2.92 s), viewed at 2 frames/s
@@ -3793,6 +4768,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The closed case shrinks to a dot at 14.5 s and the three-brand logo line appears in the same spot, held for about 2.5 s with legal text.
 - **Steal:** Show each feature with one short line the product would say to you, and place it over a macro of the part that does it; make the last line double as the ending ('You have arrived.' as the glasses land in the case).
 - **Weak:** Function text is very small and pale on grey, easy to miss on a phone; nobody wears the glasses.
+- **Voice (software):** voiceover, English, first word at 0.6 s, 9 words, voice 16% of film, recognition good, opens "Your flight is on time. Playing your soundtrack now."
+- **Sound (software):** music most of it; from 6.5 s; about 144 bpm; -8.6 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #181B1E 38%, #9A9997 28%, #363939 16%, #C3C5C2 9%, #676866 9%; brightness 90/255, neutral
 
 ### Gymshark (4/5)
 [Film](https://www.instagram.com/reel/DhD3TV0Ipik/), posted 2026-12-17, 41.4 s, creator or talking head, 24 shots measured (avg 1.72 s), viewed at 2 frames/s
@@ -3808,6 +4787,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Speaker close-up on 'EVEN HARDER THAN BEFORE.', then about 1.3 s of black.
 - **Steal:** Place the one key word per sentence huge and behind the subject, small connecting words beside it, so captions become the set design.
 - **Weak:** The b-roll is generic gym gloom and the brand is nearly absent on screen.
+- **Voice (software):** person speaking on camera, English, first word at 0.0 s, 129 words, voice 75% of film, 250 words a minute, recognition good, opens "I think it's more important to have this wiring in your head of like,"
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; D major; sudden hits at 6.3, 31.5, 38.4 s; -14.2 LUFS
+- **Camera measured:** locked 49%, not readable 52%
+- **Colours:** #091016 51%, #31333A 16%, #C1A086 13%, #6F6B6C 12%, #E0DED4 9%; brightness 68/255, neutral
 
 ### H&M (3/5)
 [Film](https://www.instagram.com/reel/Dg0jOxmxE0u/), posted 2026-12-11, 36.4 s, event, 21 shots measured (avg 1.73 s), viewed at 2 frames/s
@@ -3823,6 +4806,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Singer from behind in the open-back dress, clapping towards the balcony, with The New York Times logo over the picture.
 - **Steal:** Open with three stacked panels, place on top, person in the middle, scale below, to set the whole scene in under three seconds.
 - **Weak:** It is a New York Times trailer: H&M is only in the caption and the black dress disappears into a black room.
+- **Voice (software):** person speaking on camera, English, first word at 0.5 s, 22 words, voice 28% of film, 131 words a minute, recognition fair, opens "Good night, you're doing good tonight."
+- **Sound (software):** music part; from 10.0 s; sounds: Applause 33.0 s, Violin, fiddle 26.0 s, Bowed string instrument 26.0 s; near silence at 27.4-28.8 s; sudden hits at 28.7 s; -14.1 LUFS
+- **Camera measured:** locked 24%, push in 5%, not readable 71%
+- **Colours:** #01060A 61%, #1B2121 16%, #413E38 13%, #6E6358 8%, #B1A694 2%; brightness 28/255, neutral
 
 ### Hoka (4/5)
 [Film](https://www.instagram.com/reel/DhDfEvkgM_D/), posted 2026-12-17, 31.6 s, campaign cutdown, 36 shots measured (avg 0.88 s), viewed at 2 frames/s
@@ -3838,6 +4825,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Runner walking up toward the camera with the title and both logos on top.
 - **Steal:** Cut from medium to tight close-up in the middle of a spoken line so the last words land on the face; colour the subtitles in the same accent as the end title.
 - **Weak:** No speaker is named, and the shoes are almost never seen.
+- **Voice (software):** person speaking on camera, English, first word at 3.6 s, 59 words, voice 62% of film, 181 words a minute, recognition good, opens "The energy was so electric."
+- **Sound (software):** music most of it; from 0.0 s; about 134 bpm; -14.2 LUFS
+- **Camera measured:** locked 14%, pan/track right 3%, not readable 83%
+- **Colours:** #19171A 39%, #3D3335 21%, #625B62 17%, #8C8791 16%, #C3C4BC 7%; brightness 72/255, neutral
 
 ### Jordan Brand (5/5)
 [Film](https://www.instagram.com/reel/DhTHQyjRACo/), posted 2026-12-23, 15.1 s, meme or skit, 6 shots measured (avg 2.5 s), viewed at 2 frames/s
@@ -3853,6 +4844,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Cheap-ad collage held for 3.5 s with the person touching or pointing at the shoes and the coin turning.
 - **Steal:** Fill the space around a square film with a permanent parody shop frame (sign on top, web address below), so any paused frame is a complete ad.
 - **Weak:** The film window is under half the screen, so the shoes stay small.
+- **Voice (software):** scene dialogue, English, first word at 0 s, 30 words, voice 79% of film, 151 words a minute, recognition good, opens "That bad Lucas will get you all tuned up."
+- **Sound (software):** music most of it; from 0.0 s; about 110 bpm; near silence at 13.9-14.2 s; sudden hits at 8.9 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #DDC789 32%, #27170F 24%, #6A311E 21%, #817668 13%, #B15731 10%; brightness 108/255, warm
 
 ### Lacoste (5/5)
 [Film](https://www.instagram.com/reel/DhI0KeOh5CG/), posted 2026-12-19, 20.2 s, animation or CGI, 13 shots measured (avg 1.54 s), viewed at 2 frames/s, seasonal
@@ -3868,6 +4863,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Detective slips behind the turning phone-booth panel into the hidden space; no logo card. Open ending.
 - **Steal:** Turn the brand's archive object into a missing item and its logo animal into the unseen suspect, then stop the episode as the detective enters the secret door.
 - **Weak:** No title or 'to be continued' on screen, so the ending feels cut off without the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 144 bpm; -14.0 LUFS
+- **Camera measured:** push in 26%, locked 18%, pull out 10%, pan/track right 9%, not readable 37%
+- **Colours:** #3B2D18 25%, #6B4E31 22%, #1B1518 21%, #957757 17%, #BFC3C0 15%; brightness 84/255, warm
 
 ### Lenskart (3/5)
 [Film](https://www.instagram.com/reel/DhAruKZJj0j/), posted 2026-12-16, 61.3 s, meme or skit, 46 shots measured (avg 1.33 s), viewed at 2 frames/s
@@ -3883,6 +4882,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 'BLU' fades on navy and is replaced by the white Lenskart logo, about 1 s.
 - **Steal:** Write the script as one running sentence and give every phrase its own card, swapping black / white / blue-grid backgrounds so the eye resets each second; keep one live-action gag for the product.
 - **Weak:** 53 seconds before any product, small landscape frame on a vertical feed, and heavy use of borrowed TV and cartoon clips we could not licence.
+- **Voice (software):** voiceover, English, first word at 0.4 s, 168 words, voice 83% of film, 197 words a minute, recognition good, opens "We are currently in a very committed relationship with our screens."
+- **Sound (software):** music most of it; from 0.5 s; about 117 bpm; near silence at 0.0-0.4, 53.0-53.5, 57.4-58.2, 58.3-58.7 s; sudden hits at 0.8, 4.7, 13.3, 18.6, 30.2, 38.0 s; -14.1 LUFS
+- **Camera measured:** locked 48%, pull out 3%, pan/track left 3%, not readable 46%
+- **Colours:** #131218 43%, #F9FBF8 27%, #3B5E90 15%, #674E3D 10%, #A89990 5%; brightness 106/255, cool
 
 ### Levi's (5/5)
 [Film](https://www.instagram.com/reel/DgsSJgnxF_R/), posted 2026-12-08, 19.5 s, film, 26 shots measured (avg 0.75 s), viewed at 2 frames/s
@@ -3898,6 +4901,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Pair together, then hard cut to black with the two logos, about 1.4 s.
 - **Steal:** Lock one wide angle, shoot it empty and then with people in different spots, and use it as the opener and as a jump-cut chorus halfway.
 - **Weak:** Very dark overall; the first tee is only clear at 4 s.
+- **Voice (software):** song with words
+- **Sound (software):** music throughout; from 2.0 s; about 99 bpm; sudden hits at 0.8 s; -14.2 LUFS
+- **Camera measured:** locked 24%, pull out 3%, not readable 73%
+- **Colours:** #0A1116 53%, #1F2B38 24%, #444D50 12%, #777D78 7%, #B4BFB2 3%; brightness 41/255, cool
 
 ### Mango (5/5)
 [Film](https://www.instagram.com/reel/DhFalDiD4D4/), posted 2026-12-18, 12.0 s, product demo, 3 shots measured (avg 3.96 s), viewed at 2 frames/s, seasonal
@@ -3913,6 +4920,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 10-11.5 s: gift card sits still in its red paper box, card text acts as end card.
 - **Steal:** Build products as layered paper pop-ups in a book, lock the camera overhead, and let each page turn be the transition; keep the offer for the last spread.
 - **Weak:** Card brand name and URL are very small on a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; F minor; -14.1 LUFS
+- **Camera measured:** tilt/drop down 100%, not readable 0%
+- **Colours:** #C3C5C2 46%, #958E8C 16%, #1E1619 15%, #605754 12%, #5A1418 11%; brightness 131/255, warm
 
 ### New Balance (5/5)
 [Film](https://www.instagram.com/reel/DfxDBCkxIfc/), posted 2026-11-15, 68.6 s, film, 43 shots measured (avg 1.59 s), viewed at 2 frames/s
@@ -3928,6 +4939,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Truck and sign slide out of frame, the camera keeps moving past the trees, and the white NB logo appears for the last 3.5 s.
 - **Steal:** Hide what is being made behind close-ups for about 48 s, then reveal it by having the maker walk out of the way in one unbroken shot.
 - **Weak:** Viewers who do not know the player will not know what CF means; landscape shape is small on a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; E minor; sounds: Train 65.5 s, Train horn 65.0 s; sudden hits at 13.6, 19.7 s; -14.1 LUFS
+- **Camera measured:** locked 7%, push in 6%, not readable 85%
+- **Colours:** #121212 40%, #3F3227 19%, #6B5A47 16%, #96886E 14%, #C2BDA3 10%; brightness 71/255, warm
 
 ### Nike (5/5)
 [Film](https://www.instagram.com/reel/Df8Tj7uNwUe/), posted 2026-11-19, 15.1 s, animation or CGI, 7 shots measured (avg 2.14 s), viewed at 2 frames/s
@@ -3943,6 +4958,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Joint logo still on red for about 4.6 s.
 - **Steal:** Find a part of the product with the same layout as a famous ritual (five pairs of lace holes = five start lights) and play the ritual on it with one light change per second.
 - **Weak:** First 3.4 s are nearly black and the logo card takes almost a third of the film.
+- **Voice (software):** none recognised
+- **Sound (software):** music part; from 4.5 s; sounds: Race car, auto racing 11.0 s, Motor vehicle (road) 11.0 s, Car 11.0 s, Lawn mower 2.0 s; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #E41E29 40%, #060004 37%, #4C0D08 11%, #951610 9%, #FAEDE4 3%; brightness 49/255, warm
 
 ### Oakley (3/5)
 [Film](https://www.instagram.com/reel/DhFYMGeNMr2/), posted 2026-12-18, 23.5 s, event, 28 shots measured (avg 0.84 s), viewed at 2 frames/s
@@ -3958,6 +4977,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White logo and Chinese line snap from vertical blur to sharp and hold on black.
 - **Steal:** When the product is worn on the face, stack three horizontal strips of different wearers in one vertical frame, all heads level, to show many users in under a second.
 - **Weak:** Five seconds pass before the glasses appear, and no model is named or singled out.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; sudden hits at 0.8 s; -14.1 LUFS
+- **Camera measured:** locked 10%, push in 7%, not readable 78%
+- **Colours:** #17141E 24%, #4D4865 21%, #ABA9AF 20%, #8E6F68 18%, #DEE0E0 17%; brightness 114/255, cool
 
 ### On (5/5)
 [Film](https://www.instagram.com/reel/Dg5gXspBlAL/), posted 2026-12-13, 46.5 s, film, 62 shots measured (avg 0.75 s), viewed at 2 frames/s, seasonal
@@ -3973,6 +4996,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Two skaters lie on dark ice like snow angels while the drone rises until they are tiny. No logo.
 - **Steal:** Cut the same move across two places (jump on tarmac, land in snow), and after a run of sub-second shots finish on one long rising top shot.
 - **Weak:** No product or brand message at the end; the widescreen frame is small on a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; sounds: Ocean 41.5 s; -7.0 LUFS
+- **Camera measured:** locked 32%, pull out 13%, pan/track left 4%, pan/track right 3%, not readable 43%
+- **Colours:** #0D1B2E 22%, #667D8A 21%, #394859 20%, #C9D2CE 20%, #9AAAAE 17%; brightness 113/255, cool
 
 ### Patagonia (5/5)
 [Film](https://www.instagram.com/reel/DhLjqFLggeC/), posted 2026-12-20, 30.0 s, creator or talking head, 9 shots measured (avg 3.33 s), viewed at 1 frames/s, seasonal
@@ -3988,6 +5015,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Black card with a signed message, about 2.7 s.
 - **Steal:** Open on the most absurd proof of the claim (one second, mid-sentence), then rewind to the introduction and replay the set-up.
 - **Weak:** The middle cyclist section shows no test, so energy drops after the fish.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 83 words, voice 87% of film, 191 words a minute, recognition good, opens "Durable fish repellency?"
+- **Sound (software):** music part; from 9.5 s; -14.3 LUFS
+- **Camera measured:** locked 15%, not readable 85%
+- **Colours:** #B1B4BF 28%, #94797B 20%, #613C42 20%, #0E0D15 19%, #D6DAE1 14%; brightness 122/255, neutral
 
 ### Puma (2/5)
 [Film](https://www.instagram.com/reel/DfVDOg7tG2n/), posted 2026-11-04, 30.7 s, creator or talking head, 1 shots measured (avg 30.63 s), viewed at 1 frames/s
@@ -4003,6 +5034,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wave and kiss line, stops without a card.
 - **Steal:** Let one star address another by name from a real phone, unpolished, with clear subtitles.
 - **Weak:** No idea beyond the fame; the logo is often cropped off.
+- **Voice (software):** person speaking on camera, Portuguese, first word at 0 s, 85 words, voice 91% of film, 183 words a minute, recognition good, opens "Oi Lewis, parabéns por essa marca de 400 largadas."
+- **Sound (software):** music little or none; sudden hits at 6.0, 9.0, 13.2, 16.2, 17.7, 19.1 s; -14.9 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #987253 36%, #24232C 30%, #B3896B 20%, #58423E 8%, #DEC0A8 6%; brightness 101/255, warm
 
 ### Ray-Ban (4/5)
 [Film](https://www.instagram.com/reel/Dg70yzaKfjY/), posted 2026-12-14, 15.1 s, animation or CGI, 4 shots measured (avg 3.76 s), viewed at 2 frames/s
@@ -4018,6 +5053,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White double logo holds on purple with one ribbon crossing below; no call to action.
 - **Steal:** Start each product shot in near darkness and sweep one light along the engraved logo so the reveal itself is the action.
 - **Weak:** The link to the story world is only colour, a small crest and the end logo; a casual viewer may miss it until 13 s.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 144 bpm; D major; sounds: Whoosh, swoosh, swish 10.5 s; -14.1 LUFS
+- **Camera measured:** locked 33%, push in 16%, pull out 15%, not readable 36%
+- **Colours:** #080A12 29%, #242335 25%, #5D5975 22%, #3C3A55 20%, #9097A8 4%; brightness 51/255, cool
 
 ### Reebok (3/5)
 [Film](https://www.instagram.com/reel/DhDc5AsJzbf/), posted 2026-12-17, 6.2 s, animation or CGI, 1 shots measured (avg 6.04 s), viewed at 2 frames/s, seasonal
@@ -4033,6 +5072,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Globe held small in the frame with decorations; no price, date or logo.
 - **Steal:** Hide the product behind something that clears by itself (fog, snow, steam) and time the reveal for just after 1 s.
 - **Weak:** The camera moves away from the shoe so it ends small, a black strip shows along the bottom edge late on, and the 12/24 date is missing on screen.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; -14.4 LUFS
+- **Camera measured:** pull out 100%, not readable 0%
+- **Colours:** #060E12 48%, #302D31 20%, #515057 12%, #888990 10%, #BAC2CA 10%; brightness 59/255, neutral
 
 ### Salomon (3/5)
 [Film](https://www.instagram.com/reel/DhDdDP2NiTj/), posted 2026-12-17, 25.5 s, animation or CGI, 17 shots measured (avg 1.5 s), viewed at 2 frames/s
@@ -4048,6 +5091,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Three stacked logos over a dark starry mountain for 5 s, fading to grey.
 - **Steal:** Build one figure from separate video panels (one shows legs, one an arm, one a torso) taken from different people to say many people, one team.
 - **Weak:** Dark, abstract start and the brand comes in only at 20 s; the news is unclear until then.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; D major; sudden hits at 20.7 s; -14.6 LUFS
+- **Camera measured:** locked 40%, push in 5%, not readable 53%
+- **Colours:** #0D0C10 44%, #323035 19%, #606369 18%, #AA9181 10%, #DBEAEB 9%; brightness 67/255, neutral
 
 ### Stüssy (4/5)
 [Film](https://www.instagram.com/reel/DgsmmjEBEf6/), posted 2026-12-08, 39.9 s, film, 11 shots measured (avg 3.61 s), viewed at 1 frames/s
@@ -4063,6 +5110,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The painted sign lettering holds full frame, with a pale haze over it in the last second. No date or link.
 - **Steal:** Give the wearer one real physical job and shoot the boots at floor level while they work, with no posing and no beauty shot.
 - **Weak:** The partner brand and launch date are only in the caption, and what is being built is never made clear.
+- **Voice (software):** scene dialogue, English, first word at 1.3 s, 9 words, voice 8% of film, recognition fair
+- **Sound (software):** music little or none; sounds: Filing (rasp) 2.5 s, Rub 2.5 s, Tools 2.5 s, Light engine (high frequency) 13.5 s, Chainsaw 13.5 s, Engine 13.5 s; sudden hits at 3.9, 8.4, 10.1, 31.3, 34.8 s; -14.5 LUFS
+- **Camera measured:** locked 33%, not readable 67%
+- **Colours:** #817461 34%, #66503B 33%, #38261F 21%, #C7B69D 10%, #C1242C 2%; brightness 97/255, warm
 
 ### Supreme (5/5)
 [Film](https://www.instagram.com/reel/Dg_ldHAB0CF/), posted 2026-12-16, 60.7 s, product demo, 7 shots measured (avg 8.65 s), viewed at 1 frames/s
@@ -4078,6 +5129,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hand vacuum still moving on the curtain at 59 s, then a cut to black with no logo card or price.
 - **Steal:** Put the demo inside a familiar interface with several live windows, let one window take the lead every 8 seconds, and hide small events in the others to earn repeat views.
 - **Weak:** At phone size the vacuum is tiny for most of the minute, and nothing on screen names the product or Dyson.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 46 bpm; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #020305 61%, #656260 11%, #96918C 11%, #383234 9%, #C5C6C2 8%; brightness 49/255, neutral
 
 ### The North Face (3/5)
 [Film](https://www.instagram.com/reel/DhGKKM0px7R/), posted 2026-12-18, 21.2 s, film, 1 shots measured (avg 21.02 s), viewed at 1 frames/s, seasonal
@@ -4093,6 +5148,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Empty chairs keep passing.
 - **Steal:** Lock a symmetrical frame of a repeating machine (chairs, belt, escalator) and make one unit carry the product; let it come from far to near.
 - **Weak:** Too slow for a feed; giveaway details exist only in the caption and the last 3 s are empty.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Rain 9.0 s, Thunderstorm 9.0 s, Waves, surf 11.5 s, Thunder 9.0 s, Ocean 11.5 s; -14.2 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #D0D5DE 37%, #718AAE 36%, #545960 10%, #A0ACBB 8%, #323237 8%; brightness 156/255, cool
 
 ### Timberland (4/5)
 [Film](https://www.instagram.com/reel/Dg2-yD4BWRa/), posted 2026-12-13, 8.0 s, animation or CGI, 6 shots measured (avg 1.32 s), viewed at 2 frames/s
@@ -4108,6 +5167,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Two small logos on black for about 2 s.
 - **Steal:** For a collaboration, find a real scene that contains both logos as objects (tree plus lightning) and let that scene fade into the two marks.
 - **Weak:** No product, no date on screen (it is only in the caption), and so dark that much of it may read as a blank screen.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Thunderstorm 1.5 s, Thunder 1.5 s, Boom 5.5 s, Explosion 5.5 s; -14.6 LUFS
+- **Camera measured:** locked 12%, not readable 88%
+- **Colours:** #020305 72%, #141618 17%, #2E3032 7%, #696B6E 2%, #D4D5D6 1%; brightness 15/255, neutral
 
 ### Tommy Hilfiger (3/5)
 [Film](https://www.instagram.com/reel/DhImSevo_R0/), posted 2026-12-19, 40.2 s, interview, 31 shots measured (avg 1.29 s), viewed at 2 frames/s
@@ -4123,6 +5186,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Interview close-up, 'which I think this does.', eyes dropping; stops with no logo.
 - **Steal:** Give every key word of an interview answer its own one-second product shot, so the talk never stays on the face for more than two seconds.
 - **Weak:** Tiny thin subtitles get lost over the cream knit, and there is no end card.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 165 words, voice 100% of film, 247 words a minute, recognition good, opens "Hi, I'm Biata and we're at the Tommy Lefiger styling session."
+- **Sound (software):** music little or none; -14.2 LUFS
+- **Camera measured:** locked 15%, pull out 3%, push in 3%, not readable 77%
+- **Colours:** #1C1917 28%, #957159 25%, #603B27 21%, #C9BAAE 14%, #A12A1E 13%; brightness 86/255, warm
 
 ### Under Armour (2/5)
 [Film](https://www.instagram.com/reel/DhQaYwIB3l6/), posted 2026-12-22, 12.1 s, product demo, 5 shots measured (avg 2.38 s), viewed at 2 frames/s
@@ -4138,6 +5205,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Slow slide over the glove panel, no logo card.
 - **Steal:** Pair each wide product view with one macro of its richest texture, held long enough (3-4 s) for the sparkle to move.
 - **Weak:** Silent, no words on what or who it is for, and the last shot drags.
+- **Voice (software):** silent file
+- **Sound (software):** music none, silent file
+- **Camera measured:** push in 56%, pan/track left 33%, locked 11%, not readable 0%
+- **Colours:** #B0AEA5 37%, #8B8574 20%, #D5D8D1 16%, #100F0D 15%, #464336 13%; brightness 133/255, warm
 
 ### Uniqlo (4/5)
 [Film](https://www.instagram.com/reel/DhKa9U6Pngn/), posted 2026-12-20, 30.1 s, creator or talking head, 19 shots measured (avg 1.58 s), viewed at 2 frames/s
@@ -4153,6 +5224,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Smiling pose in the finished fleece, hands in pockets, logo over the chest.
 - **Steal:** Show the finished customised piece in the first 3 seconds, then run choose, make, hand over and wear in order, with one macro of the needle as the centre.
 - **Weak:** The end logo covers the zip and parts of the embroidery it is meant to celebrate; subtitles are small and pale on beige.
+- **Voice (software):** person speaking on camera, English, first word at 1.4 s, 73 words, voice 78% of film, 188 words a minute, recognition good, opens "Hi, I'm Emma. I'm at the Coal Drops Yard store today to try out"
+- **Sound (software):** music most of it; from 0.0 s; about 110 bpm; sudden hits at 24.0, 27.2 s; -14.2 LUFS
+- **Camera measured:** push in 24%, locked 11%, pan/track right 5%, not readable 59%
+- **Colours:** #D3C9C1 29%, #B59D8A 28%, #8D7260 21%, #654739 12%, #241D20 9%; brightness 143/255, warm
 
 ### Vans (5/5)
 [Film](https://www.instagram.com/reel/Dg-aFGBue9k/), posted 2026-12-15, 33.7 s, film, 36 shots measured (avg 0.93 s), viewed at 2 frames/s
@@ -4168,6 +5243,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Phone number card for about 3.6 s.
 - **Steal:** Build one giant branded prop in one loud colour, drive it through a grey real place, and let people physically interact with it; end on a working-looking phone number instead of a slogan.
 - **Weak:** No plain product name or shoe model; the message depends on calling or reading the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 4.0 s; about 94 bpm; sounds: Ice cream truck, ice cream van 30.5 s; -14.1 LUFS
+- **Camera measured:** locked 17%, push in 3%, not readable 78%
+- **Colours:** #1B181B 35%, #4E4045 24%, #888384 18%, #D02D7A 13%, #E9E7E7 10%; brightness 85/255, neutral
 
 ### Warby Parker (5/5)
 [Film](https://www.instagram.com/reel/Dgz5Strvkwr/), posted 2026-12-11, 78.4 s, film, 67 shots measured (avg 1.17 s), viewed at 2 frames/s
@@ -4183,6 +5262,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Long unbroken wait after 'Oh. Nice.': Anunoby gazes up and around while the colleague wipes glasses. No logo card.
 - **Steal:** Put a famous person in a job audition with silly tests, dress every character in the product, and never mention it as a feature; end by cutting from 1 s shots to one 12 s awkward hold.
 - **Weak:** 78 s is long; the astigmatism beat holds one face for over four seconds and there is no closing brand card.
+- **Voice (software):** scene dialogue, English, first word at 1.1 s, 122 words, voice 63% of film, 149 words a minute, recognition good, opens "Hello, I'm Oji."
+- **Sound (software):** music most of it; from 0.0 s; about 134 bpm; sudden hits at 53.6, 61.4, 71.8 s; -14.3 LUFS
+- **Camera measured:** locked 23%, push in 9%, not readable 62%
+- **Colours:** #1E191A 24%, #513A32 24%, #CFC9BE 21%, #94ACAC 17%, #7E6C66 14%; brightness 108/255, warm
 
 ### Woolmark (4/5)
 [Film](https://www.instagram.com/reel/DgWeAQghCZQ/), posted 2026-11-30, 66.8 s, film, 27 shots measured (avg 2.47 s), viewed at 2 frames/s
@@ -4198,6 +5281,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The hand lifts the yarn away and logo plus 'APPLICATIONS OPEN' holds on white, matching the opening so it can loop.
 - **Steal:** Hide the title under the product: a hand lifts it at 1 s to show the message, then repeat the identical move as the last shot so the film loops.
 - **Weak:** 66 s of craft with no label, prize amount or closing date; viewers get no reason to apply unless they read the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Cat 50.5 s, Purr 50.5 s, Steam 30.0 s, Aircraft 5.0 s; near silence at 62.9-63.2 s; sudden hits at 2.8, 21.7 s; -16.7 LUFS
+- **Camera measured:** locked 16%, pan/track left 6%, not readable 78%
+- **Colours:** #CAC4C0 36%, #AA9A94 27%, #896F66 18%, #5E443B 10%, #1D191D 9%; brightness 144/255, warm
 
 ### Zara (4/5)
 [Film](https://www.instagram.com/reel/DhDO1NXtdKn/), posted 2026-12-17, 23.2 s, animation or CGI, 1 shots measured (avg 23.1 s), viewed at 2 frames/s, seasonal
@@ -4213,6 +5300,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The deer walks alone near the centre as the flute player leaves right; stops mid-parade without a title or arrival.
 - **Steal:** Use one endless sideways scroll and bring in a new costumed character every 2-3 seconds, so a single take keeps renewing itself.
 - **Weak:** No brand mark or finish on screen; it stops before the party the caption promises.
+- **Voice (software):** voiceover, English, first word at 0.1 s, 52 words, voice 78% of film, 173 words a minute, recognition good, opens "On a cold winter's eve, the festive spirit had summoned townsfolk to a party"
+- **Sound (software):** music throughout; from 1.0 s; about 117 bpm; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #32343F 35%, #46484B 29%, #1D202B 22%, #746364 11%, #B39E98 3%; brightness 63/255, cool
 
 ## Technology, electronics, software, AI, telecom
 
@@ -4230,6 +5321,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 17-20: return to the opening picture with the line 'Gingerbread halls: decked.', so it loops.
 - **Steal:** Show the finished result for 3 s, rebuild it in five numbered labels worded in the theme's language, then end on the identical opening frame.
 - **Weak:** Steps are too quick and partly cropped for anyone to actually follow; it inspires more than it teaches.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; C major; sounds: Jingle bell 0.5 s, Bell 0.0 s, Jingle, tinkle 3.5 s; sudden hits at 4.2 s; -14.1 LUFS
+- **Camera measured:** locked 20%, not readable 79%
+- **Colours:** #1D3A2D 45%, #C48047 41%, #EDD7BA 6%, #765B43 5%, #B03438 3%; brightness 100/255, warm
 
 ### Airtel (5/5)
 [Film](https://www.instagram.com/reel/DhR-k-aTBxb/), posted 2026-12-23, 30.1 s, film, 22 shots measured (avg 1.36 s), viewed at 2 frames/s
@@ -4245,6 +5340,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 28-30: the woman keeps talking and smiling beside the offer, red background, logos up throughout.
 - **Steal:** Return to the same locked product shot twice, each time with one two-word benefit, and let the story between them prove it; then keep the lead actor talking inside the offer card.
 - **Weak:** No subtitles, so the spoken joke and the broken-vase moment are hard to follow on mute.
+- **Voice (software):** scene dialogue, Hinglish, first word at 0.2 s, 21 words, voice 27% of film, 157 words a minute, recognition good, opens "आज म्यूजिक ननस्टॉप!"
+- **Sound (software):** music throughout; from 1.5 s; about 110 bpm; -14.1 LUFS
+- **Camera measured:** locked 17%, not readable 83%
+- **Colours:** #211719 29%, #5F453D 22%, #8A6B5A 22%, #531D17 20%, #BFAD9C 7%; brightness 70/255, warm
 
 ### Anthropic (5/5)
 [Film](https://www.instagram.com/reel/DhOO6vlhRK-/), posted 2026-12-21, 15.6 s, montage, 20 shots measured (avg 0.78 s), viewed at 2 frames/s
@@ -4260,6 +5359,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wordmark 'Claude' wipes away to leave the star over the brain scan, near the opening picture so it loops.
 - **Steal:** Pick one shape and one height, crop 15-20 very different images to it, sort them by colour round the wheel, cut every half second, then return to image one for the name.
 - **Weak:** Says nothing about what the models do; that lives in the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 2.0 s; about 110 bpm; sounds: Steelpan 7.5 s; -14.1 LUFS
+- **Camera measured:** locked 40%, not readable 60%
+- **Colours:** #0D060F 41%, #3C374D 19%, #C9C1A9 18%, #6F7A8C 14%, #AE3F21 8%; brightness 72/255, neutral
 
 ### Apple (5/5)
 [Film](https://www.instagram.com/reel/Dg20w60M4Ki/), posted 2026-12-12, 20.8 s, montage, 18 shots measured (avg 1.15 s), viewed at 2 frames/s
@@ -4275,6 +5378,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White card: 'Shot on iPhone by World Surf League' to about 17.8 s, then '@wsl' to the end; about 4 s in total.
 - **Steal:** Show the unusual rig in the first 2 seconds, then let only the results play; let a hand reach to the lens and wash the frame pale as the way into the credit card.
 - **Weak:** Four seconds of static white at the end is a fifth of the running time.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; sounds: Ocean 19.0 s, Waves, surf 19.0 s, Water 19.0 s; -14.1 LUFS
+- **Camera measured:** locked 21%, not readable 79%
+- **Colours:** #071628 25%, #F7FBFC 21%, #99C5D3 20%, #1F4263 18%, #487F9D 16%; brightness 123/255, cool
 
 ### Bang & Olufsen (3/5)
 [Film](https://www.instagram.com/reel/Dgz5NRTwXvM/), posted 2026-12-11, 6.1 s, product demo, 1 shots measured (avg 6.01 s), viewed at 2 frames/s, seasonal
@@ -4290,6 +5397,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Speaker with finished bow, still, no card.
 - **Steal:** Print the brand name on a physical prop in the scene, such as ribbon, so no end card is needed.
 - **Weak:** Little happens and the product is never named or used.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; E major; -14.6 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #4B0E01 39%, #130E0D 27%, #2F0802 26%, #484445 6%, #A3A7AD 2%; brightness 28/255, warm
 
 ### boAt (3/5)
 [Film](https://www.instagram.com/reel/DhPW0WBA16Y/), posted 2026-12-22, 49.6 s, creator or talking head, 30 shots measured (avg 1.65 s), viewed at 2 frames/s
@@ -4305,6 +5416,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 47-49: creator points at camera, 'This one is definitely ... checking', then fades to black. No price or logo card.
 - **Steal:** Light the room in the product's own colour and answer each spoken feature with a one-second close-up of exactly that part.
 - **Weak:** First product appears after 16 s, and the thin script captions are hard to read over busy knitwear.
+- **Voice (software):** person speaking on camera, English, first word at 0.2 s, 179 words, voice 100% of film, 218 words a minute, recognition good, opens "One thing is very clear that I have always been a Slytherin and getting"
+- **Sound (software):** music part; from 15.5 s; sudden hits at 16.4 s; -14.5 LUFS
+- **Camera measured:** push in 30%, not readable 70%
+- **Colours:** #251F26 39%, #4A3C42 19%, #C3D1C3 15%, #A79B92 14%, #816965 13%; brightness 93/255, neutral
 
 ### Canon (3/5)
 [Film](https://www.instagram.com/reel/DhTGNkguyIw/), posted 2026-12-23, 46.6 s, creator or talking head, 16 shots measured (avg 2.91 s), viewed at 2 frames/s, seasonal
@@ -4320,6 +5435,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Dissolve to white, red Canon logo held about 2 s, fade to dark.
 - **Steal:** Colour-match the presenter's top to the work surface so the black product and the printed result are the only contrast in the frame.
 - **Weak:** A 9-second unbroken talking shot at 5.3 s with no subtitles loses anyone watching muted.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 129 words, voice 90% of film, 185 words a minute, recognition good, opens "A few months ago, I used my power shot to capture this photo of"
+- **Sound (software):** music part; from 13.0 s; sudden hits at 24.6 s; -14.1 LUFS
+- **Camera measured:** locked 57%, pan/track left 20%, not readable 24%
+- **Colours:** #C4BFCA 33%, #B97385 24%, #564E55 20%, #191C22 18%, #FBFAFE 6%; brightness 132/255, neutral
 
 ### Canva (3/5)
 [Film](https://www.instagram.com/reel/DhKo29CQsq6/), posted 2026-12-20, 23.6 s, product demo, 4 shots measured (avg 5.91 s), viewed at 1 frames/s
@@ -4335,6 +5454,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Cursor still drawing ripples on the page in the editor; no end card or call to action.
 - **Steal:** Show the finished effect for five seconds first, then type the real prompt on screen in full so viewers can copy it, then return to the effect in the tool.
 - **Weak:** The full prompt is on screen for under a second in tiny type, and interface text is too small for a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 1.0 s; about 99 bpm; sounds: Stream 22.0 s, Water tap, faucet 0.0 s, Sink (filling or washing) 0.0 s, New-age music 15.5 s; near silence at 21.9-22.2 s; -23.4 LUFS
+- **Camera measured:** locked 66%, not readable 34%
+- **Colours:** #F3F5F9 54%, #193863 17%, #54776C 15%, #979D8E 11%, #4F5ED4 2%; brightness 177/255, cool
 
 ### DJI (5/5)
 [Film](https://www.instagram.com/reel/DhN6778yWWv/), posted 2026-12-21, 34.9 s, product demo, 14 shots measured (avg 2.48 s), viewed at 2 frames/s, seasonal
@@ -4350,6 +5473,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 33-34.7: high view over the city with the hotel lit in gold lights; ends without logo card.
 - **Steal:** Hide each location change in a whip turn and place one impossible move, such as entering a window, before 10 s.
 - **Weak:** The label is tiny and hard to notice; a viewer may never learn which product made the shot.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; D major; sounds: Choir 27.5 s; -14.3 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #1D1B1F 33%, #443536 28%, #6794AF 19%, #7D5647 15%, #D49A6D 6%; brightness 74/255, neutral
 
 ### Dyson (4/5)
 [Film](https://www.instagram.com/reel/DhQXUxpBb88/), posted 2026-12-22, 90.3 s, creator or talking head, 110 shots measured (avg 0.82 s), viewed at 2 frames/s, seasonal
@@ -4365,6 +5492,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Decoration hung by the tree, then a tattooed hand lights a candle on a decorated mantel.
 - **Steal:** Open with a 3-second tease of the best later moments, then lock the camera, jump-cut the work, and use the product light on dirt as the visual proof between wides.
 - **Weak:** 90 s and 110 shots with only one title; about 15 s in a row (21.5-36.8 s) on tray and hob without the product.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Beatboxing 23.5 s, Printer 51.0 s, Vacuum cleaner 83.0 s, Mechanisms 51.0 s, Steam 11.5 s, Water tap, faucet 27.0 s; near silence at 34.1-36.5, 42.9-43.4, 51.5-51.9, 56.3-56.6, 56.7-57.1 s; sudden hits at 7.2, 36.4, 40.9, 43.4, 52.4, 57.1 s; -16.4 LUFS
+- **Camera measured:** locked 49%, not readable 51%
+- **Colours:** #8A7867 26%, #A99E8C 25%, #5F4D3D 19%, #CBC9BA 16%, #221D1B 15%; brightness 122/255, warm
 
 ### Figma (4/5)
 [Film](https://www.instagram.com/reel/DhGtWrTvhWe/), posted 2026-12-18, 17.7 s, product demo, 6 shots measured (avg 2.92 s), viewed at 2 frames/s, seasonal
@@ -4380,6 +5511,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hamster spinning in the finished email draft above the signature, Send button visible; no end card, so it can loop.
 - **Steal:** Demo a tool by making one silly thing from start to finish, crop tight on only the panel in use, and end with the result working in a real place such as an email.
 - **Weak:** No on-screen brand name or caption saying what feature this is; someone who does not know Figma may not know what tool they saw.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 89 bpm; sudden hits at 14.9 s; -14.2 LUFS
+- **Camera measured:** locked 6%, not readable 94%
+- **Colours:** #F4F3F8 82%, #9E6B61 9%, #C0B3B6 5%, #543429 2%, #335EC6 2%; brightness 222/255, neutral
 
 ### Google (5/5)
 [Film](https://www.instagram.com/reel/DhOT_yXxVvg/), posted 2026-12-21, 34.0 s, montage, 30 shots measured (avg 1.13 s), viewed at 2 frames/s
@@ -4395,6 +5530,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White frame; the coloured ring draws itself into the "G" and holds.
 - **Steal:** Let one typed question keep running across two or three different clips, then make the next footage the answer to it.
 - **Weak:** Captions sit on top of the search result text at 7.5-8.5 s, so the answer cannot be read in the time given.
+- **Voice (software):** voiceover, English, first word at 0.2 s, 56 words, voice 56% of film, 177 words a minute, recognition good, opens "Shakira is making history with the first World Cup halftime show."
+- **Sound (software):** music most of it; from 2.0 s; about 117 bpm; -14.1 LUFS
+- **Camera measured:** locked 6%, pull out 6%, pan/track left 5%, push in 4%, not readable 79%
+- **Colours:** #96796B 27%, #63483F 22%, #1D1B24 21%, #C6B199 18%, #F7FAF9 12%; brightness 120/255, warm
 
 ### GoPro (4/5)
 [Film](https://www.instagram.com/reel/DhLM_0iBGIf/), posted 2026-12-20, 17.8 s, other, 12 shots measured (avg 1.47 s), viewed at 2 frames/s
@@ -4410,6 +5549,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Hard cut to the white logo on black, held about 1.5 s.
 - **Steal:** Start one second before the biggest action, keep the whole attempt unbroken from the user's own viewpoint, and let the logo be the only branding.
 - **Weak:** The record (275 ft gap, 90 ft high) is only in the caption; a small on-screen height figure at 8 s would explain why it matters. The 11-15.5 s ride-out is slack.
+- **Voice (software):** none recognised
+- **Sound (software):** music little or none; sounds: Wind noise (microphone) 1.0 s, Motorcycle 8.5 s, Car 4.0 s; -14.1 LUFS
+- **Camera measured:** locked 8%, not readable 92%
+- **Colours:** #1B1413 31%, #5C4133 29%, #AE7242 15%, #819AC3 14%, #D7D0CA 11%; brightness 89/255, warm
 
 ### Huawei (4/5)
 [Film](https://www.instagram.com/reel/DhMkjzRjrG-/), posted 2026-12-21, 34.1 s, film, 23 shots measured (avg 1.48 s), viewed at 2 frames/s
@@ -4425,6 +5568,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White card with red flower logo and "HUAWEI".
 - **Steal:** Join problem and solution with one whip pan, so the helper appears as a surprise in the same room.
 - **Weak:** Landscape with tiny text on a phone; helper lines are flat after a good spill.
+- **Voice (software):** scene dialogue, English, first word at 3.0 s, 17 words, voice 24% of film, 126 words a minute, recognition fair, opens "Perfect."
+- **Sound (software):** music most of it; from 4.5 s; about 104 bpm; C minor; sounds: Percussion 30.5 s, Wind instrument, woodwind instrument 28.0 s, Marimba, xylophone 30.5 s, Saxophone 28.0 s; sudden hits at 4.6, 18.0 s; -14.1 LUFS
+- **Camera measured:** locked 24%, not readable 74%
+- **Colours:** #4B392B 24%, #796552 24%, #1A1717 24%, #FAFAFA 15%, #A9A096 13%; brightness 104/255, warm
 
 ### IBM (4/5)
 [Film](https://www.instagram.com/reel/DfQIgl9olBa/), posted 2026-11-02, 18.8 s, meme or skit, 17 shots measured (avg 1.1 s), viewed at 2 frames/s
@@ -4440,6 +5587,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Close push into glowing JSON text with "Jason?" over it.
 - **Steal:** Wrap an event tour in a one-line search joke: keep the premise text on screen for the whole tour, and remove it only when the punchline appears.
 - **Weak:** Joke needs coding knowledge, and nothing explains what the event announced.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; sounds: Mandolin 0.0 s, Plucked string instrument 1.5 s, Ukulele 9.5 s; -14.1 LUFS
+- **Camera measured:** locked 62%, push in 16%, not readable 22%
+- **Colours:** #14171E 28%, #39394A 26%, #A09F9A 24%, #7A656E 17%, #D7DCDF 5%; brightness 87/255, cool
 
 ### Insta360 (4/5)
 [Film](https://www.instagram.com/reel/DhSXSFEN_ja/), posted 2026-12-23, 11.1 s, product demo, 2 shots measured (avg 5.5 s), viewed at 2 frames/s, seasonal
@@ -4455,6 +5606,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Rider still gliding towards the lens, credit still on; no end card.
 - **Steal:** Ask a question over a distant view, then answer it by cutting to the subject's own camera view, and put the "shot on" credit exactly at that cut.
 - **Weak:** Second shot runs 7 s with little change and no offer or product picture.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 156 bpm; B major; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #CED3D8 22%, #2C5B92 21%, #17305C 21%, #A9B7C2 19%, #4792CD 18%; brightness 130/255, cool
 
 ### Intel (3/5)
 [Film](https://www.instagram.com/reel/Dg9Bx4RRHkF/), posted 2026-12-15, 79.6 s, interview, 9 shots measured (avg 8.83 s), viewed at 1 frames/s
@@ -4470,6 +5625,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Intel logo assembled from blue squares on dark blue.
 - **Steal:** Keep the speaker's face in the lower half all the time and change only the upper half to show exactly what they are naming.
 - **Weak:** Over 11 s of end cards, half of it unreadable legal text, and a QR code that a phone viewer cannot scan on their own screen.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 186 words, voice 84% of film, 167 words a minute, recognition good, opens "We stress our system, our product across different vectors like thermal power, battery life"
+- **Sound (software):** music part; from 2.5 s; near silence at 28.5-29.0, 76.3-76.8 s; sudden hits at 29.0, 36.3, 44.5, 55.3, 76.7 s; -14.0 LUFS
+- **Camera measured:** locked 18%, not readable 83%
+- **Colours:** #B3B1C7 25%, #808089 23%, #1B202E 22%, #3F4B64 19%, #D2E3E5 11%; brightness 119/255, cool
 
 ### JBL (4/5)
 [Film](https://www.instagram.com/reel/DhDjwFYx4A3/), posted 2026-12-17, 38.6 s, event, 49 shots measured (avg 0.79 s), viewed at 2 frames/s
@@ -4485,6 +5644,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The live group cheer freezes into a still in the middle of a three-strip layout with the title above and below, held about 3.5 s.
 - **Steal:** Split one sentence across several people so each says or carries a few words, then freeze the final group cheer into the title card.
 - **Weak:** Nothing in the first 2-3 s names the event or shows its two famous mentors, who are only named on the last card.
+- **Voice (software):** person speaking on camera, English, first word at 3.4 s, 69 words, voice 55% of film, 196 words a minute, recognition good, opens "We are writing and creating together."
+- **Sound (software):** music most of it; from 2.0 s; about 134 bpm; near silence at 0.0-0.4 s; sudden hits at 15.4 s; -14.1 LUFS
+- **Camera measured:** locked 28%, pull out 3%, not readable 69%
+- **Colours:** #151313 49%, #3C2B25 19%, #6F5544 14%, #9F9077 12%, #D7D7D1 6%; brightness 60/255, warm
 
 ### Jio (3/5)
 [Film](https://www.instagram.com/reel/DhFixQkztIb/), posted 2026-12-18, 12.1 s, animation or CGI, 2 shots measured (avg 6.02 s), viewed at 2 frames/s
@@ -4500,6 +5663,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** JioMart logo and three benefit icons hold still on blue.
 - **Steal:** Make the offer the reward of a fake interaction: scan, tick, then tickets burst past the phone's edges and hold for 3.5 s so they can be read.
 - **Weak:** Brand arrives late and the end card's blue and style have nothing to do with the red and gold before it.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; -8.7 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #B53137 25%, #DEE3DC 23%, #680F21 18%, #0676A7 18%, #E97B5E 17%; brightness 123/255, warm
 
 ### Leica (4/5)
 [Film](https://www.instagram.com/reel/DhN25NaAaPt/), posted 2026-12-21, 36.4 s, creator or talking head, 10 shots measured (avg 3.63 s), viewed at 1 frames/s, seasonal
@@ -4515,6 +5682,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Host at the table finishing 'sought after', reaching out to the side; ends without a sign-off.
 - **Steal:** Open with a line from later in the talk and pixelate the object, then run the same short ritual (bell, door, day count) before the reveal.
 - **Weak:** 12 s with one lens held small in the hand and no close-up of it.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 94 words, voice 100% of film, 155 words a minute, recognition good, opens "Very strange, the aperture turns the other way around."
+- **Sound (software):** music part; from 2.0 s; -14.2 LUFS
+- **Camera measured:** locked 67%, not readable 33%
+- **Colours:** #91908F 32%, #181922 23%, #BEBBBA 21%, #E1E1E1 13%, #634D46 11%; brightness 130/255, neutral
 
 ### Logitech (4/5)
 [Film](https://www.instagram.com/reel/DhGfMTIKhIs/), posted 2026-12-18, 101.8 s, creator or talking head, 65 shots measured (avg 1.56 s), viewed at 2 frames/s, seasonal
@@ -4530,6 +5701,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Young person holds up the speaker box among others opening gifts, 'Happy Holidays!'
 - **Steal:** Ask each stranger one question tied to the product (favourite song) before giving it; then hold the shot, uncut, when emotion arrives.
 - **Weak:** The product is never heard or seen working, and 102 s with five encounters sags after the strongest one at 35 s.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 272 words, voice 85% of film, 188 words a minute, recognition good, opens "It's the holidays and we're giving some stuff away"
+- **Sound (software):** music little or none; sudden hits at 16.9, 34.9, 42.8, 66.2, 71.4, 74.6 s; -14.1 LUFS
+- **Camera measured:** pan/track right 6%, push in 4%, locked 3%, not readable 86%
+- **Colours:** #AF9E89 27%, #887566 23%, #D2CBBF 20%, #65483C 16%, #251D1C 14%; brightness 129/255, warm
 
 ### Mailchimp (5/5)
 [Film](https://www.instagram.com/reel/Dd60Q8aR2t9/), posted 2026-09-30, 56.9 s, campaign cutdown, 28 shots measured (avg 2.03 s), viewed at 2 frames/s
@@ -4545,6 +5720,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Tiny figure cut off mid-sentence, 'Someone's got to end-', then blue logo card for 3 s.
 - **Steal:** Give a famous person their own job language and slip product names into it, then admit it is an ad on screen and cut them off mid-word.
 - **Weak:** Mailchimp's own part is 3 s of 57; five names is too many to remember.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 141 words, voice 80% of film, 186 words a minute, recognition good, opens "Hey, hey. Good to see you! How's the family?"
+- **Sound (software):** music part; from 2.0 s; near silence at 38.0-38.7, 44.5-45.7 s; sudden hits at 38.6, 45.6 s; -14.1 LUFS
+- **Camera measured:** locked 14%, pan/track left 3%, not readable 83%
+- **Colours:** #0B1217 29%, #9B917B 27%, #67553E 21%, #D6DDE4 19%, #1B69FC 5%; brightness 107/255, neutral
 
 ### Meta (5/5)
 [Film](https://www.instagram.com/reel/DhdgN6NBo5G/), posted 2026-12-23, 34.9 s, film, 21 shots measured (avg 1.66 s), viewed at 2 frames/s
@@ -4560,6 +5739,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** After the logos, one more close-up: smile, small line, wink.
 - **Steal:** Play a serious genre scene straight, reveal at 40% that the tense talk is a trivial request to the product, then put a short joke after the logo.
 - **Weak:** No captions, so muted viewers miss the set-up for 14 s.
+- **Voice (software):** scene dialogue, English, first word at 0.1 s, 84 words, voice 78% of film, 187 words a minute, recognition good, opens "Good job, Christian. Thank you!"
+- **Sound (software):** music throughout; from 0.0 s; about 144 bpm; sudden hits at 23.6, 32.2 s; -14.3 LUFS
+- **Camera measured:** locked 33%, pull out 20%, push in 9%, not readable 38%
+- **Colours:** #0E0D12 58%, #332E31 19%, #5C5B60 10%, #85898C 10%, #BDC9C8 3%; brightness 46/255, neutral
 
 ### Microsoft (5/5)
 [Film](https://www.instagram.com/reel/DhOgQBOhtNS/), posted 2026-12-21, 74.9 s, creator or talking head, 32 shots measured (avg 2.34 s), viewed at 2 frames/s
@@ -4575,6 +5758,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The presenter lowers the lid onto the box and rests both gloved hands on it; no logo card.
 - **Steal:** Withhold the object: gloves, sealed box and one intriguing line first, then title, then reveal; close by putting it back in the box so the series has a fixed ritual.
 - **Weak:** The tease at 0-4.9 s is repeated almost word for word at 18-22 s, so the reveal waits until 23 s. The spoken "Sealed 1985." also clashes with "1983" in the caption.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 219 words, voice 90% of film, 196 words a minute, recognition good, opens "The device that taught a generation to point and click."
+- **Sound (software):** music most of it; from 5.0 s; about 125 bpm; near silence at 61.0-61.3, 70.8-71.2, 72.8-73.8 s; sudden hits at 9.4, 15.9, 31.0, 71.2 s; -14.4 LUFS
+- **Camera measured:** locked 12%, push in 7%, tilt/drop down 3%, not readable 76%
+- **Colours:** #030A0D 31%, #A09788 22%, #CDC8BF 21%, #786754 15%, #3E3526 11%; brightness 101/255, warm
 
 ### Nothing (5/5)
 [Film](https://www.instagram.com/reel/DhNiZPcOMvt/), posted 2026-12-21, 14.0 s, behind the scenes, 13 shots measured (avg 1.06 s), viewed at 2 frames/s, seasonal
@@ -4590,6 +5777,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Wide window with three snowmen, trees and gifts under the full store sign, seen from the road.
 - **Steal:** Cut the making in 0.6 s bursts, then stop cutting: start on the smallest product detail and pull back in one shot until the shop name enters the frame.
 - **Weak:** The final wide is slightly dull and grey next to the crisp close-ups, and the location appears only in the caption.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 110 bpm; D minor; -14.0 LUFS
+- **Camera measured:** pull out 43%, not readable 57%
+- **Colours:** #57565A 27%, #BBB3AD 22%, #8E8581 19%, #26282F 17%, #E4D9D0 15%; brightness 129/255, neutral
 
 ### Notion (3/5)
 [Film](https://www.instagram.com/reel/DhD9tqDIScJ/), posted 2026-12-17, 41.6 s, interview, 25 shots measured (avg 1.66 s), viewed at 2 frames/s
@@ -4605,6 +5796,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** City skyline with hand-written 'GROWTH'; no end card.
 - **Steal:** Stack paper cut-outs on the frame one per phrase (bad news pile, then good news pile) to show the contrast while the speaker keeps talking.
 - **Weak:** The product is barely shown, so the claim about AI features has no proof.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 146 words, voice 99% of film, 212 words a minute, recognition good, opens "Sonsie Scoop is a local media company where we focus on good news in"
+- **Sound (software):** music most of it; from 0.0 s; about 134 bpm; -14.1 LUFS
+- **Camera measured:** locked 12%, tilt/drop down 3%, tilt/rise up 3%, not readable 79%
+- **Colours:** #5E4F58 30%, #AC9C96 24%, #241D1E 21%, #7A81C0 14%, #D9DEE1 10%; brightness 112/255, cool
 
 ### Nvidia (3/5)
 [Film](https://www.instagram.com/reel/DhGCdI7hosW/), posted 2026-12-18, 7.6 s, animation or CGI, 1 shots measured (avg 7.5 s), viewed at 2 frames/s, seasonal
@@ -4620,6 +5815,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White card with greeting and logo.
 - **Steal:** Put warm light in front and cold light through a window behind, then slide the camera slowly to reveal the light source as the only event.
 - **Weak:** Nothing happens beyond head tilts; no small story about getting untangled.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 134 bpm; C major; -14.1 LUFS
+- **Camera measured:** locked 100%, not readable 0%
+- **Colours:** #73504F 26%, #C57D5D 24%, #EAE8E8 21%, #402527 15%, #8D95B0 13%; brightness 133/255, warm
 
 ### OnePlus (3/5)
 [Film](https://www.instagram.com/reel/DhDW68ASpc_/), posted 2026-12-17, 76.1 s, animation or CGI, 1 shots measured (avg 76.0 s), viewed at 1 frames/s
@@ -4635,6 +5834,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** White frame, then the red OnePlus logo centred.
 - **Steal:** Make a timeline film as one sideways scroll led by a single coloured line that turns into each milestone.
 - **Weak:** Artwork uses a small band of a tall frame and the handwriting is far too small on a phone; the title then holds about 15 s with almost nothing new.
+- **Voice (software):** voiceover, English, first word at 4.8 s, 88 words, voice 30% of film, 235 words a minute, recognition good, opens "What if progress was never a race to be won?"
+- **Sound (software):** music throughout; from 0.0 s; about 170 bpm; F minor; sounds: New-age music 7.5 s; sudden hits at 24.2, 43.6 s; -14.3 LUFS
+- **Camera measured:** pan/track right 98%, not readable 0%
+- **Colours:** #FBFCFD 74%, #F2F4F7 25%, #8F9EB9 1%, #3C3A3E 0%, #DD3B3B 0%; brightness 248/255, neutral
 
 ### OpenAI (5/5)
 [Film](https://www.instagram.com/reel/DhN37F4pskE/), posted 2026-12-21, 78.4 s, animation or CGI, 13 shots measured (avg 6.03 s), viewed at 1 frames/s
@@ -4650,6 +5853,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Glass knot turns back into a flat green drawing, wipes away, and 'OpenAI' holds on white for about 4 s.
 - **Steal:** Give every claim the same two-step: draw it as a flat blueprint with the line of text, then morph into the finished realistic object on the same silhouette.
 - **Weak:** The claims are illustrated, not evidenced: no real result, user or screen appears. Landscape text would be small on a phone.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 117 bpm; A minor; -14.1 LUFS
+- **Camera measured:** locked 3%, not readable 97%
+- **Colours:** #F3F2F6 44%, #C1CAD4 20%, #8C96AE 15%, #171C20 11%, #525965 10%; brightness 181/255, cool
 
 ### Perplexity (5/5)
 [Film](https://www.instagram.com/reel/DhDxhDPSvQR/), posted 2026-12-17, 71.7 s, film, 26 shots measured (avg 2.76 s), viewed at 2 frames/s
@@ -4665,6 +5872,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Office wide dims under 'Build with Perplexity', then white logo on black.
 - **Steal:** Place result cards in the clean empty part of a real shot (train window sky, blurred skyline) so the update appears where the character is looking.
 - **Weak:** Dense code and database wording at phone size will lose anyone who is not a developer.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; sudden hits at 24.2 s; -14.1 LUFS
+- **Camera measured:** locked 73%, not readable 26%
+- **Colours:** #0A0F17 55%, #2E363A 19%, #626060 10%, #8E969D 10%, #C8C4BB 5%; brightness 53/255, cool
 
 ### Pinterest (4/5)
 [Film](https://www.instagram.com/reel/DhNwR7ZKSwY/), posted 2026-12-21, 34.3 s, creator or talking head, 27 shots measured (avg 1.26 s), viewed at 2 frames/s, seasonal
@@ -4680,6 +5891,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Person sips from a coupe next to the tree with a pleased look to camera.
 - **Steal:** Show the screen inspiration first, look at the camera, then build it for real, ending on the same object at full size.
 - **Weak:** No Pinterest cue at the end, and 5.5 s of scrolling before any action.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 125 bpm; sounds: Jingle bell 1.0 s, Jingle, tinkle 11.0 s, Bell 1.0 s; -14.1 LUFS
+- **Camera measured:** locked 14%, not readable 86%
+- **Colours:** #A58A6E 26%, #36251E 25%, #655841 23%, #D2C5AE 17%, #B63437 9%; brightness 109/255, warm
 
 ### Reddit (2/5)
 [Film](https://www.instagram.com/reel/DhTAhsLtNWc/), posted 2026-12-23, 5.2 s, meme or skit, 1 shots measured (avg 5.23 s), viewed at 2 frames/s
@@ -4695,6 +5910,9 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Holds on the cat looking out from behind the laptop.
 - **Steal:** Put the relatable line on an ordinary object first, then pan once to the punchline within 1.5 s.
 - **Weak:** Nothing links it to Reddit on screen, and the cat's face is cut off by the laptop for the whole hold.
+- **Voice (software):** no sound file
+- **Camera measured:** not readable 100%
+- **Colours:** #4F5253 32%, #272A2B 27%, #D1CBC1 25%, #817F7C 12%, #EF3C0B 4%; brightness 108/255, warm
 
 ### Samsung (5/5)
 [Film](https://www.instagram.com/reel/DhKQ7Q4C41T/), posted 2026-12-21, 27.9 s, animation or CGI, 3 shots measured (avg 9.28 s), viewed at 2 frames/s
@@ -4710,6 +5928,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 26-27.8: event title with date switches to the centred Samsung logo on black.
 - **Steal:** Repeat one staging exactly for each past product, then show the same staging empty to make people want the next one; reuse the light beam as a letter in the title.
 - **Weak:** Long stretches of near-black, first at 2-3 s, invite a scroll; date text is very small.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 2.0 s; about 117 bpm; A major; near silence at 0.0-2.6 s; sudden hits at 1.9, 3.0 s; -14.1 LUFS
+- **Camera measured:** push in 80%, not readable 20%
+- **Colours:** #000204 74%, #1E1F20 11%, #3F4144 8%, #727374 5%, #B9B9B9 3%; brightness 21/255, neutral
 
 ### Shopify (3/5)
 [Film](https://www.instagram.com/reel/Dg5XjFpR_aj/), posted 2026-12-13, 14.6 s, meme or skit, 7 shots measured (avg 2.08 s), viewed at 2 frames/s
@@ -4725,6 +5947,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** The viewer's door swings shut on them mid-point.
 - **Steal:** Repeat one gesture in six places from the victim's point of view, raise the intrusion each time, and end by shutting the door on it.
 - **Weak:** No order screen, sale number or Shopify mark appears, so the link to the brand rests on the account name.
+- **Voice (software):** scene dialogue, English, first word at 0.9 s, 36 words, voice 48% of film, recognition good, opens "I just got an order."
+- **Sound (software):** music little or none; sounds: Printer 13.0 s; sudden hits at 2.7, 9.5, 12.1 s; -14.3 LUFS
+- **Camera measured:** locked 26%, not readable 74%
+- **Colours:** #856A5E 25%, #1E191D 24%, #4B3E3E 22%, #B2907D 21%, #DAD1C9 8%; brightness 97/255, warm
 
 ### Slack (3/5)
 [Film](https://www.instagram.com/reel/DgvfrUzxA3P/), posted 2026-12-09, 27.1 s, creator or talking head, 9 shots measured (avg 2.99 s), viewed at 2 frames/s
@@ -4740,6 +5966,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Slack logo holds, then about half a second of black.
 - **Steal:** Show simplification literally: strip the busy desktop interface until it shrinks into a phone while the presenter keeps talking below it.
 - **Weak:** No frontline worker is shown using it, and the first 2.5 s say nothing about the product.
+- **Voice (software):** person speaking on camera, English, first word at 0 s, 70 words, voice 83% of film, 188 words a minute, recognition good, opens "So we're going to nail it."
+- **Sound (software):** music throughout; from 0.0 s; about 89 bpm; near silence at 1.8-2.1 s; sudden hits at 2.2, 10.7 s; -14.3 LUFS
+- **Camera measured:** locked 5%, not readable 95%
+- **Colours:** #722B84 31%, #3D193E 23%, #957B7B 20%, #6C4C49 15%, #F8F9FB 11%; brightness 100/255, cool
 
 ### Sonos (4/5)
 [Film](https://www.instagram.com/reel/DgfktmpohxK/), posted 2026-12-03, 43.6 s, film, 40 shots measured (avg 1.09 s), viewed at 2 frames/s
@@ -4755,6 +5985,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 41-43.5: fades to about 2 s of plain black, no logo.
 - **Steal:** Give each room one activity and one product, and join the rooms with a whip pan so a 40 s day feels like one evening.
 - **Weak:** With no text or logo, and two seconds of black at the end, a muted viewer may not know it is Sonos or what the point is.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 0.0 s; about 110 bpm; sounds: Piano 3.5 s, Electric piano 0.0 s, Keyboard (musical) 3.5 s; near silence at 3.5-3.9, 7.5-8.2 s; sudden hits at 3.9, 5.8, 8.1 s; -14.1 LUFS
+- **Camera measured:** push in 14%, pull out 13%, locked 5%, tilt/drop down 3%, not readable 65%
+- **Colours:** #100A09 28%, #795443 24%, #9D8377 22%, #47291F 20%, #DDC8B4 7%; brightness 79/255, warm
 
 ### Sony (4/5)
 [Film](https://www.instagram.com/reel/DhGWXCYBAi0/), posted 2026-12-18, 11.1 s, other, 8 shots measured (avg 1.38 s), viewed at 2 frames/s
@@ -4770,6 +6004,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 9.5-11: pull-back from the finished figure to a full-size pencil, revealing the scale.
 - **Steal:** Keep the object in the same place and size for every stage, then save the pull-back that reveals its real scale for the last second.
 - **Weak:** Nothing links the film to Sony without the caption.
+- **Voice (software):** scene dialogue, English, first word at 8.0 s, 6 words, voice 14% of film, recognition good, opens "Hi, my name is Peter Parker."
+- **Sound (software):** music most of it; from 5.0 s; about 134 bpm; sounds: Breathing 2.5 s, Police car (siren) 1.0 s, Snoring 2.5 s, Emergency vehicle 1.0 s; near silence at 3.2-3.6 s; sudden hits at 3.7 s; -14.1 LUFS
+- **Camera measured:** not readable 100%
+- **Colours:** #0A0A0E 76%, #AF3030 9%, #661417 6%, #B38C7B 5%, #654F55 4%; brightness 28/255, warm
 
 ### Spotify (3/5)
 [Film](https://www.instagram.com/reel/DhQ2lZOh9-e/), posted 2026-12-22, 31.3 s, event, 16 shots measured (avg 1.95 s), viewed at 2 frames/s
@@ -4785,6 +6023,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Performer mid-line, mic hiding the face, blue light column behind; no call to action.
 - **Steal:** Open on a half-second venue wide with the brand mark and artist name in frame, then go straight to the performer.
 - **Weak:** No name, song or 'watch in full' message on screen, so new viewers need the caption.
+- **Voice (software):** song with words
+- **Sound (software):** music throughout; from 0.5 s; about 94 bpm; G minor; -14.1 LUFS
+- **Camera measured:** not readable 96%
+- **Colours:** #060D31 41%, #090C6D 25%, #1F3157 17%, #BECDD8 9%, #706E90 9%; brightness 47/255, cool
 
 ### Squarespace (5/5)
 [Film](https://www.instagram.com/reel/DgacqhiBG5I/), posted 2026-12-01, 81.4 s, creator or talking head, 38 shots measured (avg 2.14 s), viewed at 2 frames/s
@@ -4800,6 +6042,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Presenter shrinks and walks back into the title page, 'to see what you build.'; logos visible, small.
 - **Steal:** Let the presenter physically act out each feature inside the interface: ride it, sit in it, get glitched by it, and never repeat a position.
 - **Weak:** 81 s and the first trend only begins at 9.5 s; two brown-on-black copies make the chapter cards muddy.
+- **Voice (software):** person speaking on camera, English, first word at 0.3 s, 164 words, voice 96% of film, 126 words a minute, recognition good, opens "Hi, Puno here, Squarespace Circle Partner."
+- **Sound (software):** music little or none; sounds: Plop 26.5 s; near silence at 26.8-27.1, 55.5-55.9, 65.1-65.4, 68.5-68.9 s; sudden hits at 0.8, 9.7, 24.7, 27.1, 32.3, 36.3 s; -14.3 LUFS
+- **Camera measured:** locked 24%, tilt/drop down 12%, not readable 63%
+- **Colours:** #0D0D0D 45%, #D6C1BC 18%, #F7F4F5 18%, #54362D 12%, #977B63 7%; brightness 101/255, warm
 
 ### Teenage Engineering (5/5)
 [Film](https://www.instagram.com/reel/DgsLWxJIcGm/), posted 2026-12-08, 49.7 s, film, 25 shots measured (avg 1.99 s), viewed at 2 frames/s
@@ -4815,6 +6061,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Pictogram logo of three shapes settles on black.
 - **Steal:** Return to one identical overhead packshot between use cases, with a hand switching the setting, so it works as both chapter break and explanation.
 - **Weak:** The feature text is very small and gone by 5 s; the rest never says what each press is set to.
+- **Voice (software):** none recognised
+- **Sound (software):** music most of it; from 0.0 s; about 117 bpm; sounds: Effects unit 0.0 s, Livestock, farm animals, working animals 35.0 s, Guitar 23.0 s, Goat 35.0 s, Plucked string instrument 23.0 s, Distortion 0.0 s; near silence at 3.9-4.2, 4.3-4.9, 18.9-19.3, 22.8-23.2, 35.7-36.5 s; sudden hits at 0.9, 5.0, 19.3, 23.2, 36.4, 45.7 s; -14.4 LUFS
+- **Camera measured:** locked 26%, not readable 74%
+- **Colours:** #DFDEE2 50%, #121215 19%, #BDBBBD 13%, #958884 9%, #554543 8%; brightness 160/255, neutral
 
 ### Wix (5/5)
 [Film](https://www.instagram.com/reel/DhAxNchhNsi/), posted 2026-12-16, 46.2 s, creator or talking head, 54 shots measured (avg 0.85 s), viewed at 2 frames/s
@@ -4830,6 +6080,10 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** Mirrored product page laid over a face looking at camera, with no caption, logo card or call to action.
 - **Steal:** Make the emotional problem a physical picture effect in second one (face split into misaligned tiles), then reuse the same picture as the hero image of the finished site.
 - **Weak:** So many text styles and effects that the actual steps in the product are hard to follow.
+- **Voice (software):** person speaking on camera, English, first word at 0.1 s, 158 words, voice 95% of film, 217 words a minute, recognition good, opens "disconnection. I've had this feeling for months as a creator,"
+- **Sound (software):** music part; from 6.5 s; sudden hits at 7.5 s; -14.1 LUFS
+- **Camera measured:** locked 26%, pan/track right 9%, push in 4%, pull out 3%, not readable 56%
+- **Colours:** #0F1012 42%, #A2A498 15%, #46302A 15%, #D7DFD1 15%, #786962 14%; brightness 85/255, warm
 
 ### Xiaomi (5/5)
 [Film](https://www.instagram.com/reel/Df43_N1OT7Y/), posted 2026-11-18, 19.4 s, product demo, 14 shots measured (avg 1.38 s), viewed at 2 frames/s
@@ -4845,3 +6099,7 @@ Quality is an editorial 1-5 score as an advert reference. Times are in seconds. 
 - **Ending:** 17.3-19.3: black, then small orange logo, then black.
 - **Steal:** Pick one brand colour for sky and product, keep everything else black, and let a single moving bar of light do the reveal.
 - **Weak:** Hands and box take a third of the film with no benefit stated; nothing says why the rear screen matters.
+- **Voice (software):** none recognised
+- **Sound (software):** music throughout; from 1.5 s; about 134 bpm; D# minor; near silence at 17.3-17.8 s; sudden hits at 18.1 s; -14.2 LUFS
+- **Camera measured:** push in 37%, not readable 63%
+- **Colours:** #0B0809 53%, #873140 18%, #4A1921 16%, #D2CCCB 7%, #A26E70 6%; brightness 46/255, warm

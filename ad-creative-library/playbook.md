@@ -199,3 +199,16 @@ One recent film from each of 315 brands' own Instagram pages was measured and re
 3. A slow title card or empty black that wastes 2 to 11 seconds.
 4. A widescreen film dropped into a vertical feed with tiny details.
 5. No subtitles on a talking film.
+
+## 14. Voice, sound, camera and colour in one page [measured]
+Full version with word budgets and per-reel tables: `sound-and-voice.md`. Find examples fast in `brand-films-index.md`.
+
+1. **About half the best films have no speech**, and none of our 22 reels has any. Add a voice only when it adds something the picture cannot.
+2. **The best voiceovers talk at a normal pace but fill only about a third of the film.** 12-20 words is enough for 15 s.
+3. **A person on camera starts within a tenth of a second** and talks at about 190 words a minute.
+4. **Silence, then the hit.** About 0.4 s of near silence, then the reveal. Once or twice in 15 s.
+5. **Let the product make the sound** before any music or whoosh.
+6. **Still camera by default, one clear move** for the moment that matters.
+7. **Three colours** cover about three quarters of a typical film. Choose them before the prompt.
+8. **Finish at -14 LUFS**, peaks at or below -1 dB.
+9. Before any Higgsfield prompt, write five lines: voice, music, real sounds, the hit, camera and colour.
