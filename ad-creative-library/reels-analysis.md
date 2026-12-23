@@ -3,7 +3,7 @@
 Analysed 23-24 December 2026.
 
 **How to read this.** Shot counts, shot lengths, tempo and sound-to-cut timing were measured from the video files. Shots, light,
-colour and story were read from still frames (24 per film, plus one frame per shot for the six fast-cut films), not from watching playback.
+colour and story were read from still frames (24 per film, then a second pass at two frames per second, see `reels-timelines.md`), not from watching playback.
 **I could not listen to the audio.** Sound notes come from loudness, spectrograms and speech detection, so they say what the sound
 *does* (pulse, hits, drop-outs, ambience), not which instrument or song it is. Anything marked *likely* is an inference.
 Production facts (tools, credits, technique) are stated only where the caption gives them.
@@ -109,7 +109,7 @@ to the sound: clearly LVMH and the iPhone spec. The detector misread joins insid
 ### 10. Cartier 2026 festive film
 - **Idea:** baby panthers deliver gifts across the world's rooftops: Paris, New York, London, back to Place Vendôme.
 - **Shots:** 38. Wide city, cub mischief, reaction close-up, repeat. One landmark in each wide, so no captions are needed. Eiffel Tower beam works as a spotlight; the adult panther appears only as a shadow on a wall (19-21 s).
-- **Product:** one clean shot of the panther necklace at 36 s, held 2.1 s, placed at the emotional centre (sleeping boy, cub meets toy).
+- **Product:** one clean shot of an open panther bracelet at 36 s, held 2.1 s, placed at the emotional centre (sleeping boy, cub meets toy).
 - **Format trick:** the opening title is upright; from 1 s the film is turned 90 degrees, so the viewer rotates the phone and watches full-screen widescreen.
 - **Take:** a brand symbol turned into characters can return every year.
 
@@ -137,7 +137,7 @@ to the sound: clearly LVMH and the iPhone spec. The detector misread joins insid
 
 ### 14. Cartier 2025 festive film
 - **Idea:** a night bellboy, a painting of cubs, the cubs climb out, wreck and decorate the shop, and return to the painting.
-- **Structure:** clue (fern leaf in a case, 5 s), empty painting (10 s), chaos (13-44 s), black panther statue stops them (45 s), boy returns, tree is perfect, painting now has a red ribbon, a smile.
+- **Structure:** clue (fern leaf in a case, 5 s), painting with cubs (10 s), same painting empty (15 s), chaos (16-44 s), black panther statue stops them (45 s), boy returns, tree is perfect, painting now has a red ribbon, a smile.
 - **Product:** watches, necklace, handbag, ring and bracelet each appear because a cub touches them.
 - **Sound:** quiet mystery, a big low hit at 13 s when the cubs appear, building pulse, sudden drop to near silence at 33 s for the tree and ring.
 - **Same rotated-phone trick** as #10.
