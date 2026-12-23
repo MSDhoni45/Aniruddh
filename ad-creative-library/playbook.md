@@ -150,3 +150,52 @@ Tempo guide: about 70-75 beats a minute gives a natural 0.8 s cut; faster rhythm
 
 **The common thread:** strong brands repeat one asset for years and change the story around it. Before making ads for a brand, list its 2-4 codes.
 If it has none, creating one (a colour, a character, a shape, a sound) comes before the first film.
+
+
+## 13. What 315 real brand films showed
+
+One recent film from each of 315 brands' own Instagram pages was measured and read frame by frame (`brand-films.md`). 97 were scored 5 out of 5.
+294 of them were posted in December 2026 and 113 are seasonal, so treat snow, red and gifts as the season, not as a rule.
+
+**Numbers [measured]**
+
+| | All 315 | The 97 best |
+|---|---|---|
+| Middle length | 27.5 s | 33.7 s |
+| 20 s or shorter | 127 | 28 |
+| Middle average shot | 2.0 s | 1.7 s |
+| Vertical | 280 | 78 |
+| Story film or animation | 107 | 59 |
+| Product demo | 49 | 7 |
+
+- **A story or an animated idea beats a demo.** 41 of 60 story films were scored 5, against 7 of 49 product demos. This is our editorial score, not sales or views.
+- **Cutting to the beat is rare.** Of 172 films with at least 10 cuts, only 14 clearly cut on sound hits (for example LVMH, New Balance, Laverne, Anthropic, Wix, Oakley). The rest cut on an action, a look or a line of speech.
+- Length does not decide quality. 8-second and 2-minute films both reached 5.
+
+**Twelve devices to reuse**
+
+| Device | Do this | Seen in |
+|---|---|---|
+| Product gets a job | Make it the tool, the food, the portal or the character in the scene | Adidas, Gatorade, Crocs, COS, Cartier |
+| Locked frame, one change | Keep the camera still; swap the person, product or letter | Audi, Estée Lauder, Airbnb, Samsung, Gap |
+| Same shape, many images | Line up one curve or circle across 15-20 pictures, half a second each, end on the first | Anthropic |
+| Ritual borrowed | Rebuild something people know by heart and break it at the reveal | Nike start lights, Duolingo game draw |
+| Straight-faced genre | Play a heist, spy film or drama seriously; the product is the punchline | Laverne, Selfridges, Meta, Zomato, BYD |
+| Loop of three | Arrive, act, get interrupted; grow it each time | Gucci |
+| Result first | Show the finished thing, rebuild it in numbered steps, return to frame one | Adobe |
+| Proof on screen | Show the bad number, do the task, show the good number on the same screen | BYD, Red Bull |
+| Making, then one long shot | Fast hands at work, then stop cutting and pull back | Nothing, New Balance |
+| Hide the join in the effect | Glow, dust, a hand or a door carries us to the next place | Olipop, Emirates |
+| One travelling colour | One red object crosses every shot | Ferrero Rocher, Ducati |
+| Funny rule list | "How to do X like a local"; the product is just one rule | Perrier |
+
+**Openings that work:** the odd proof first (a fish thrown at a jacket, Patagonia), the finished result, a face or hand coming at the lens, one blunt line of text, or a familiar film genre from the first frame.
+
+**Endings:** in batch after batch most films had no logo card. They stop on the product, a face or a joke, or return to the first frame. Use a card only when the film has a title, date or offer to give.
+
+**Mistakes seen again and again**
+1. Text too small or too pale for a phone.
+2. The key fact (name, price, date, joke) is only in the caption, so the film alone makes no sense.
+3. A slow title card or empty black that wastes 2 to 11 seconds.
+4. A widescreen film dropped into a vertical feed with tiny details.
+5. No subtitles on a talking film.
