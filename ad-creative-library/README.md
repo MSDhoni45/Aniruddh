@@ -13,6 +13,7 @@ Reference memory for making brand ad films and reels. Built 23-24 December 2026.
 | `brand-films-index.md` | The 315 films sorted by type, length, voice, language, music, sound trick, pace, colour and season |
 | `brand-films.jsonl` | Same data for searching (`quality`, `type`, `seasonal`, `voice`, `sound`, `camera_measured`, `colour_measured`). After editing, run `python3 build_films.py` and `python3 build_index.py` |
 | `higgsfield.md` | How to make our ads in Higgsfield: models, limits, prices, prompt recipe, voice, music, effects |
+| `productions/` | What we made: ideas, jobs, costs, fixes, captions, status |
 | `ideas.md` | First idea shortlist, waiting for approval |
 | `brands.md` | 360 brands: how each was built, ad style, codes, one campaign, one technique to use |
 | `brands.jsonl` | Same data for searching. After editing, run `python3 build_brands.py` |

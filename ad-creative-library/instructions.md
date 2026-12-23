@@ -5,8 +5,8 @@ Read this first in any new session. Written 24 December 2026 from the creator's 
 ## Standing instructions
 1. **Learn deeply and remember.** How ads are made: ideas, shots, cuts, music, voice, sound, "every single minimalist details". This library is that memory, to be used for all future ads.
 2. **Order of work:** analyse, then ideas, then the creator approves, then videos, then posting.
-3. **Nothing is made or posted without approval.** On 24 December they said "don't create anything right now". That holds until they say to start.
-4. **Videos will be generated in "Hexfed".** We read this as Higgsfield and told the creator so; they have not corrected or confirmed it.
+3. **Nothing is made or posted without approval.** On 24 December they approved four Christmas films (`productions/2026-12-christmas.md`). Later videos need a new go-ahead, and so does posting.
+4. **Videos are generated in Higgsfield** (confirmed, spelled out by the creator), with the **Muse** model at 720p, 15-25 s, at most 20-25 credits a video. They upscale later.
 5. **Post to** Instagram, LinkedIn and X.
 
 ## What was asked and where it is
@@ -21,6 +21,6 @@ Read this first in any new session. Written 24 December 2026 from the creator's 
 | Ideas | 5 drafted, none approved | `ideas.md` |
 
 ## Still open
-- Is the first video for Influnexus or for a client?
-- Which idea is approved?
-- Has the creator confirmed Higgsfield?
+- Posting approval for the four Christmas films.
+- They mentioned about 10 videos; 4 are made. Brands and ideas for the other 6 are open.
+- The five Influnexus ideas in `ideas.md` are not approved.
