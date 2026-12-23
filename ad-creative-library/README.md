@@ -9,6 +9,7 @@ Reference memory for making brand ad films and reels. Built 23-24 December 2026.
 | `reels-timelines.md` | The same 22 reels second by second, usable as shot lists |
 | `brand-films.md` | 315 recent brand films from the brands' own Instagram pages: opening, timeline, camera, look, text, product, cuts, ending, technique |
 | `brand-films.jsonl` | Same data for searching (`quality`, `type`, `seasonal`). After editing, run `python3 build_films.py` |
+| `higgsfield.md` | How to make our ads in Higgsfield: models, limits, prices, prompt recipe, voice, music, effects |
 | `ideas.md` | First idea shortlist, waiting for approval |
 | `brands.md` | 360 brands: how each was built, ad style, codes, one campaign, one technique to use |
 | `brands.jsonl` | Same data for searching. After editing, run `python3 build_brands.py` |
