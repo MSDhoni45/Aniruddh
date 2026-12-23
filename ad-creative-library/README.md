@@ -4,7 +4,8 @@ Reference memory for making brand ad films and reels. Built 23-24 December 2026.
 
 | File | Use it for |
 |---|---|
-| `playbook.md` | Start here. Idea engines, formats, shots, cuts, sound, colour, templates, checklist |
+| `instructions.md` | Read first. What the creator asked for, the approval rule, what is still open |
+| `playbook.md` | Then this. Idea engines, formats, shots, cuts, sound, colour, templates, checklist |
 | `reels-analysis.md` | The 22 reference reels, film by film, with measurements |
 | `reels-timelines.md` | The same 22 reels second by second, usable as shot lists |
 | `brand-films.md` | 315 recent brand films from the brands' own Instagram pages: opening, timeline, camera, look, text, product, cuts, ending, technique |
