@@ -58,3 +58,9 @@ Flaws that got through in the New Year series, never to repeat: Titan's sparks b
 - The four first Christmas films are rejected: do not post them.
 - After 4 January: they want the series to continue ("and after that also"); brands and dates not chosen yet.
 - The five Influnexus ideas in `ideas.md` are not approved.
+
+## STOP on video generation (creator, 24 December)
+"Did you follow all the rules and generated the videos? And if not, then don't generate anything. Don't waste my time and credits both."
+- No new video may be generated until the creator says to start again. Three films had been made by then (LEGO, Pampers, Fevicol; 70 credits).
+- They did NOT meet every rule: the written side-by-side gate was not done before spending; the model returned 5, 3 and 5 cuts where the plans had 16, 16 and about 9; the Fevicol sun jumps from the horizon to floating; Pampers shows its product only near the end. Extra cuts were added in the edit (LEGO 9, Pampers 7).
+- Before any restart: write the gate for each film, and give the model one reference picture per planned shot, because it made roughly one shot per picture.
