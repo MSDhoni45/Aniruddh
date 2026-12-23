@@ -24,7 +24,7 @@ then write the one-sentence idea before any script, prompt or shot list.
 - Brand films: one film per brand, the most-liked usable video among the six latest posts Instagram shows without a login. It is not the brand's best or only work.
   Frames were viewed at 1 to 3 per second, so shots under half a second can be missed. Sound was measured, never heard. Measured shot counts can be wrong with
   dissolves and flashes; the `cuts` field says so. First-pass notes on 32 fast films were corrected after a denser second look; four random entries checked again all matched.
-- Voice, sound, camera and colour are software measurements, never checked by ear. Speech recognition is good in 117 of the 141 speaking films and weaker elsewhere, above all in Hindi and Tamil.
+- Voice, sound, camera and colour are software measurements, never checked by ear. Speech recognition is good in 118 of the 141 speaking films and weaker elsewhere, above all in Hindi and Tamil.
   Opening words can contain errors, so do not quote them. Sound names are guesses, tempo can be half or double, and about 60% of shot time has no readable camera move.
   Three films have a silent file (La Roche-Posay, Stripe Press, Under Armour) and three no sound file (Axe, Reddit, Rhode).
 - No film for 45 brands. Page closed to visitors, not found or not usable: Bottega Veneta, Heineken, Guinness, Corona, Absolut, Johnnie Walker, Aperol, Moët & Chandon,
