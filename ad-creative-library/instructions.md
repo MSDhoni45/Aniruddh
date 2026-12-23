@@ -13,6 +13,8 @@ Read this first in any new session. Written 24 December 2026 from the creator's 
 8. **Storyboard images are drawn by Claude itself**, not generated in Higgsfield. Show the creator the idea and storyboard before any video.
 9. **Claude approves its own idea and storyboard** by comparing them honestly with the 22 links and the brand films. The creator does not want to be asked at each step. If it does not match, redo it; if it does, go on to one video within the credit limit. Posting still needs their word.
 10. **Length:** 20, 25 or 30 seconds at most.
+11. **No text on the video.** (24 December: "texting is looking bad here".) No titles, closing lines, brand names or small print over the picture. Put the line, the brand and "Unofficial concept film, made with AI" in the caption, and turn on the platform's AI label when posting. If subtitles ever seem needed, ask first.
+12. **Do not generate a video unless the idea and the storyboard truly meet the standard of the 22 links.** When in doubt, stop at the storyboard. No second take without the creator's word.
 
 ## What was asked and where it is
 | Request | Status | Where |
