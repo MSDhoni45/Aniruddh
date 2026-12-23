@@ -20,6 +20,23 @@ Read this first in any new session. Written 24 December 2026 from the creator's 
 15. **Finish for free.** Sharpness and sound are improved on this machine, not with credits ("Don't use credit, whatever needs to be done").
 16. **Check every shot for what it could wrongly suggest about the brand** (an aircraft must never look damaged; faces must look natural) before posting.
 
+## The 100% match gate (24 December, after the New Year series; overrides anything looser above)
+The creator said the New Year films were not made "exactly like 100%" as told, and ordered: "until and unless the intelligence of your thing matches that, don't waste any credit". New ideas, but the same style, editing, quality and music as the references. Work through this for every film, in writing, in its `productions/` folder. **Any "no" means no video credits are spent.**
+
+**Before any video credit**
+1. Name one main reference from the 22 links and up to two supporting films scored 5 out of 5 in `brand-films.md`. Open their timed notes, not just the summary.
+2. Write a side-by-side table, reference against our plan: idea type, opening second, number and length of shots, camera moves, light and colours, how real it looks, where the product appears, music type and tempo, silences and hits, ending. Every row must match in kind; the idea itself must be new.
+3. Vary the structure. Do not reuse "six shots of about three seconds" for every film: the shot count and rhythm come from the reference.
+4. Plan the sound second by second from the reference's measured sound in `sound-and-voice.md`.
+5. Put the storyboard next to the reference's frames. If it looks weaker, change the storyboard and compare again. Stop there if it still does not match, and say so.
+6. Look for physical mistakes in the storyboard (scale, clock hands, wheels, hands, eyes, toy-looking people) and fix them there.
+
+**After the video, before delivering or posting**
+7. Check every second in frames, cuts and sound against the same table. Never call a film finished, or recommend posting it, with a known flaw: fix it within the credit limit, or tell the creator plainly.
+8. Say what could not be checked (sound cannot be heard, only measured).
+
+Flaws that got through in the New Year series, never to repeat: Titan's sparks before the hands met, toy-looking Starbucks figures, IndiGo's wheels reappearing, no side-by-side comparison with the references. The creator said to leave those films as they are.
+
 ## What was asked and where it is
 | Request | Status | Where |
 |---|---|---|
