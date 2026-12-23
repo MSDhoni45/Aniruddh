@@ -43,7 +43,7 @@ Several films share a technique on purpose, because the references do: tiny peop
 | 25 | PlayStation | Japan | Neighbours who have never met play each other all night, using the windows of two tower blocks as the screen. | Eurowings | 22 s | 9.5 |
 | 26 | Netflix | United States | When you fall asleep in front of the screen, the characters climb out and put you to bed. | Cartier (2026 film) | 22 s | 9 |
 | 27 | Spotify | Sweden | The camera slides along a night train, and every carriage is living inside its own song. | FreShine Curtains | 24 s | 9 |
-| 28 | WhatsApp | United States | A message crosses the sea as two small grey birds, and they turn blue the moment it is read. | Cartier (2025 film) | 22 s | 9 |
+| 28 | WhatsApp | United States | A message crosses the sea as two small grey birds, and they turn blue the moment it is read. | Cartier (2025 film) | 22 s | 8.5 |
 | 29 | Singapore Airlines | Singapore | Along one aircraft cabin, each window shade that lifts shows a different season of the world. | Emirates | 21 s | 9 |
 | 30 | Burger King | United States | Knights cross the land to the dragon's cave, not to fight it, but to get their burgers flame-grilled. | Redivider for Woolmark | 23 s | 9.5 |
 | 31 | Heinz | United States | In a Western town everybody runs for cover when a stranger in a spotless white suit walks in eating a hot dog with Heinz ketchup. | Redivider for Woolmark | 22 s | 9 |
@@ -711,7 +711,7 @@ A message crosses the sea as two small grey birds, and they turn blue the moment
 - 14-18 s: The two grey birds land side by side on a washing line outside a kitchen window, a nurse in uniform inside picks up a phone and holds it to the ear
 - 18-22 s: The nurse laughs with wet eyes, on the line the two birds have turned bright blue, wings raised so that they form two tick marks
 
-**Score 9/10. Watch:** Blue birds must read as ticks in under a second. Birds land with wings forming tick shapes naturally.
+**Score 8.5/10. Watch:** The two blue birds do not yet read as two ticks; a second drawing showed three birds and was rejected. Birds land with wings forming tick shapes naturally.
 
 ## 29. Singapore Airlines: Eight window shades
 

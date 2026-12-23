@@ -23,7 +23,7 @@ G={1:(9,"Panels must fold, not morph. Make the unfolding shot first as a short t
 22:(9,"Thar grille needs a real photo, or it may look like another car."),23:(9,"Sev must stay thin and crisp close up."),
 24:(9,"Hands on the loom are the hard part."),25:(9.5,"Symbols must be exact; check each window shape."),
 26:(9,"Invented characters only."),27:(9,"Six short pieces of original music are needed."),
-28:(9,"Blue birds must read as ticks in under a second."),29:(9,"Same cabin in every window shot."),
+28:(8.5,"The two blue birds do not yet read as two ticks; a second drawing showed three birds and was rejected."),29:(9,"Same cabin in every window shot."),
 30:(9.5,"Dragon real and calm, food appetising."),31:(9,"One slow drop is the whole film; test that shot first."),
 32:(8.5,"Tiny crowd must look alive; biscuit pattern correct."),33:(9,"Statues stay bronze and stone."),
 34:(9.5,"Tornado stays small and playful."),35:(9,"Folding must be clean, like card."),
