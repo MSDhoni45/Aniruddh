@@ -15,6 +15,8 @@ Read this first in any new session. Written 24 December 2026 from the creator's 
 10. **Length:** 20, 25 or 30 seconds at most.
 11. **No text on the video.** (24 December: "texting is looking bad here".) No titles, closing lines, brand names or small print over the picture. Put the line, the brand and "Unofficial concept film, made with AI" in the caption, and turn on the platform's AI label when posting. If subtitles ever seem needed, ask first.
 12. **Do not generate a video unless the idea and the storyboard truly meet the standard of the 22 links.** When in doubt, stop at the storyboard. No second take without the creator's word.
+13. **Do not waste credits.** Quote first. Make difficult shots one at a time as short clips and check each before the next. Keep good shots and remake only the weak ones. Leave unused credits unspent.
+14. **References for the video model:** the real product photo and finished realistic frames only. Never give it the storyboard drawing, because it copies the drawn look.
 
 ## What was asked and where it is
 | Request | Status | Where |

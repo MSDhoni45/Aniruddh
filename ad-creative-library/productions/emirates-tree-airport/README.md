@@ -21,3 +21,17 @@
 **Next time:** give Muse only the real photo and describe the layout in words, or use finished realistic stills as references, never the 3D sketch.
 
 **Caption:** Look again. That is not a runway. 🎄✈️ Every branch leads home. Merry Christmas! Unofficial concept film, made with AI. #Emirates #A380 #Dubai #Christmas #AIfilm #ConceptAd
+
+## Version 2 (24 December 2026): the current film
+The creator allowed 22 more credits. Only the three weak shots were remade, one storyboard first (`storyboard-fixes.jpg`), for **17 credits** (39 in total for the film). 24.6 s, no text, not posted.
+
+| Shot | Seconds | Source |
+|---|---|---|
+| Runway becomes a branch | 0-4.5 | new, job `dc57bc82-f3c6-4abb-8477-858def4262c4`, 5 credits |
+| Crew with gifts | 4.5-7 | first take |
+| Bauble reflection | 7-9.5 | new, job `21578581-2898-4d32-a765-128fc28e78f7`, 4 credits |
+| Take-off, falling snow, climb | 9.5-17.2 | first take |
+| Child, tree, star | 17.2-24.6 | new, job `d7b9fa9d-c179-4030-adb0-cef5475e7178`, 8 credits; star lights at 20.1 s on the sound hit |
+
+**What worked:** references were the real aircraft photo and finished realistic frames, never the 3D sketch; one shot per request; the layout described in words; the next shot started only after the last one was checked.
+**Still imperfect:** the aircraft is simpler and has coloured wing lights in the room shot; the climb shot (first take) is slightly softer than the new shots; the tower in the window is only suggested, not an exact Burj Khalifa.
