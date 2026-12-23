@@ -8,6 +8,11 @@ Read this first in any new session. Written 24 December 2026 from the creator's 
 3. **Nothing is made or posted without approval.** On 24 December they approved four Christmas films (`productions/2026-12-christmas.md`). Later videos need a new go-ahead, and so does posting.
 4. **Videos are generated in Higgsfield** (confirmed, spelled out by the creator), with the **Muse** model at 720p, 15-25 s, at most 20-25 credits a video. They upscale later.
 5. **Post to** Instagram, LinkedIn and X.
+6. **The 22 links are the standard** (24 December: "all those are like best", "exactly the similar ideas"). The first four Christmas films were rejected as "trash": cute Santa stories on one template, invented products, no storyboard. Never repeat that.
+7. **Every film from now on:** open `reels-timelines.md` and `reels-analysis.md` and name the links it learns from; one idea in one sentence built on one impossible picture; then a storyboard; then video.
+8. **Storyboard images are drawn by Claude itself**, not generated in Higgsfield. Show the creator the idea and storyboard before any video.
+9. **Claude approves its own idea and storyboard** by comparing them honestly with the 22 links and the brand films. The creator does not want to be asked at each step. If it does not match, redo it; if it does, go on to one video within the credit limit. Posting still needs their word.
+10. **Length:** 20, 25 or 30 seconds at most.
 
 ## What was asked and where it is
 | Request | Status | Where |

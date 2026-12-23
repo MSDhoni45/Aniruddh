@@ -9,6 +9,7 @@ Models and prices change, so quote again before every job. Balance on that day: 
 |---|---|---|---|
 | Kling 4.5 Preview, draft | 480p | 15 | Testing movement and timing |
 | Seedance 2.5, draft | 480p | 45 | Testing with references, then finishing the same draft |
+| **Muse Video 2.0** (the creator's choice) | 720p, sound | 15 | Finished clips of 4-30 s, 1 credit a second; up to 20 images, 5 videos, 5 audio clips. Follows timed cuts well. Copies the look of reference images, so never give it sketches |
 | MAGI-2 | 1080p, sound | 37.5 | Cheaper finished clips; slower |
 | Kling 4.5 Preview | 1080p | 37.5 | Finished clips up to 45 s |
 | Kling 4.0 | 1080p | 56.25 | Ordered keyframes, references, editing |

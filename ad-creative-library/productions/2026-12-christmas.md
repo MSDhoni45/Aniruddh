@@ -12,7 +12,7 @@ These are **unofficial concept films**. No brand commissioned them. No logos are
 
 ## Result (24 December 2026)
 All four made in one attempt each: Muse Video 2.0, 9:16, 720 x 1280, 20 s, 20 credits each, 80 in total. Checked frame by frame at 2 per second; sound measured, not heard.
-Status: **waiting for the creator to watch them. Not posted.** Finished files were sent in the chat; the untouched originals are in the creator's Higgsfield library.
+Status: **rejected by the creator on 24 December ("trash"). Do not post or copy.** Finished files were sent in the chat; the untouched originals are in the creator's Higgsfield library.
 
 | # | Higgsfield job | Changed in the edit |
 |---|---|---|
