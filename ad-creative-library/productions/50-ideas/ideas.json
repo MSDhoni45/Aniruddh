@@ -912,41 +912,41 @@
  {
   "brand": "Haldiram's",
   "country": "India",
-  "sector": "Snacks",
-  "title": "The bhujia harvest",
-  "seconds": 20,
-  "reference": "8 Equidim miniatures on fabric",
-  "support": "Sephora; Our Place",
-  "cuts": "6 macro shots, 3 s, last 4 s",
-  "idea": "Tiny farmers harvest fields of golden bhujia as if it were wheat.",
-  "look": "late sun on gold, red scarves as accent",
-  "product": "Bhujia is the landscape; red pack at end",
-  "sound": "Wind through dry stalks that is really crunch; sickle swishes; folk flute at 5; 0.3 s silence at 15.7; one huge crunch at 16",
-  "risk": "Bhujia must look like the real thin sev; people alive, not dolls",
+  "sector": "Food",
+  "title": "One rustle",
+  "seconds": 22,
+  "reference": "6 Lacoste detective (small clue, comic pay-off)",
+  "support": "Uber; Zomato; Oatly",
+  "cuts": "13 shots, 0.9-3 s, faster and faster until the crowd",
+  "idea": "In a house where everyone is fast asleep, the tiny rustle of one Haldiram's pack makes relatives appear from everywhere.",
+  "look": "warm lazy afternoon, cream walls, one red pack",
+  "product": "Red pack from 4 s to the end",
+  "sound": "Ceiling fan and soft snores; one tiny pack rustle at 6 in total silence; doors, steps and lids in rising rhythm 9-14; stop; crunching together from 17",
+  "risk": "Hands and faces natural in the crowd; pack label still",
   "frames": [
    {
     "t": "0-4",
-    "pic": "A field at sunset in which every plant is a tall crisp crinkly strand of deep-fried golden bhujia sev, thick noodle-like oily crunchy strands with spice specks, not wheat, no ears of grain, a tiny farmer in a red turban walks between strands taller than himself"
+    "pic": "Wide silent afternoon: a grandfather in white kurta tiptoes past a dozen sleeping relatives"
    },
    {
     "t": "4-7",
-    "pic": "Tiny women in bright saris cut thick crinkly golden sev strands with sickles, crumbs and spice flying in backlight, clearly fried bhujia, not wheat"
+    "pic": "Close in the kitchen: his fingers pinch the corner of the red Haldiram's pack, one tiny tear"
    },
    {
-    "t": "7-10",
-    "pic": "A tiny bullock cart piled high with tangled golden sev strands rolls between whole roasted peanuts as big as boulders and green curry leaves as big as boats"
+    "t": "7-9",
+    "pic": "A sleeping aunt's eyes snap open, pink curler in her fringe"
    },
    {
-    "t": "10-13",
-    "pic": "Tiny farmers toss the bhujia into the wind to winnow it, gold dust in the sun"
+    "t": "9-14",
+    "pic": "Relatives come from impossible places: window, cupboard, steel drum, loft"
    },
    {
-    "t": "13-16",
-    "pic": "They pour the harvest from baskets over a white ceramic cliff"
+    "t": "14-17",
+    "pic": "High view: the whole family round him with hands held out to the open pack"
    },
    {
-    "t": "16-20",
-    "pic": "Real scale: a hand lifts a pinch of bhujia from a white bowl beside a red Haldiram's pack on a train window table, tiny farmers wiping their brows on the rim"
+    "t": "17-22",
+    "pic": "All squeezed together on the kitchen floor munching bhujia, grandfather smiling"
    }
   ]
  },
@@ -1281,41 +1281,41 @@
  {
   "brand": "Oreo",
   "country": "United States",
-  "sector": "Snacks",
-  "title": "The high dive",
+  "sector": "Food",
+  "title": "Twist",
   "seconds": 20,
-  "reference": "8 Equidim miniatures (tiny action on the product)",
-  "support": "Nike; New Balance",
-  "cuts": "9 shots, 1.2-3.5 s",
-  "idea": "In a packed stadium of tiny people, an Oreo makes the perfect dive into a glass of milk.",
-  "look": "competition-pool blue, white milk, black biscuit",
-  "product": "Oreo and milk from 3 s",
-  "sound": "Echoing pool hall, whistle; crowd hush at 9; near silence as it falls 11-13; a tiny splash at 13; roar; spoon chime",
-  "risk": "Embossed biscuit correct; crowd alive",
+  "reference": "4 Cartier cutdown (one clean visual joke) stretched to a town",
+  "support": "Nike; New Balance; Hyundai",
+  "cuts": "12 shots, 0.9-2.8 s, each on a twist",
+  "idea": "When a boy twists his Oreo open, every round thing in town twists open too, with white cream inside.",
+  "look": "sunny small town, black, white and one blue T-shirt",
+  "product": "Oreo at 0-3 s and 16-20 s; its shape in every shot",
+  "sound": "Porch birds; biscuit twist click at 2; each round thing answers with the same click, louder and lower; stop at 16; one lick, a small laugh",
+  "risk": "Cream always thick and clean; nobody in danger",
   "frames": [
    {
     "t": "0-3",
-    "pic": "Wide: a small Olympic-style diving arena on a kitchen table, stands full of tiny living spectators around a tall glass of milk"
+    "pic": "Macro: a boy's fingers twist an Oreo apart, white cream showing"
    },
    {
     "t": "3-6",
-    "pic": "Low angle up a ten-metre diving tower: a single Oreo biscuit stands on its edge at the end of the board"
+    "pic": "A black manhole cover twists by itself and lifts on white cream, a dog stares"
    },
    {
     "t": "6-9",
-    "pic": "Tiny judges in blazers lean forward, a tiny coach bites a towel"
+    "pic": "The town hall clock twists open like a biscuit, pigeons fly up"
    },
    {
     "t": "9-12",
-    "pic": "Slow motion: the Oreo spins edge-on through the air above the glass, crowd blurred"
+    "pic": "A car wheel twists open with cream inside, a mechanic is speechless"
    },
    {
-    "t": "12-15",
-    "pic": "Macro from the side of the glass: the Oreo enters the milk upright with almost no splash, a crown of white drops"
+    "t": "12-16",
+    "pic": "High view of a park: trampoline and round lids all twisted open, children cheering"
    },
    {
-    "t": "15-20",
-    "pic": "Under the milk line the Oreo floats up, tiny crowd standing and cheering, a normal-sized child's hand reaches in for it"
+    "t": "16-20",
+    "pic": "The boy on the porch licks the cream off his half, glass of milk beside him"
    }
   ]
  },
@@ -1613,82 +1613,82 @@
  {
   "brand": "Mastercard",
   "country": "United States",
-  "sector": "Payments",
-  "title": "Two umbrellas",
-  "seconds": 20,
-  "reference": "13 Prada Galleria (long, still, graphic)",
-  "support": "Anthropic; Audi",
-  "cuts": "6 top views, 3-4 s",
-  "idea": "From above, a red umbrella and a yellow umbrella keep missing each other in a grey crowd until they overlap.",
-  "look": "wet grey street from above, hundreds of black umbrellas, two colours",
-  "product": "The two overlapping circles at the end",
-  "sound": "Rain on umbrellas; two instruments, one for each colour, never together; rain stops at 15.6; both play one chord at 16; small tap beep at 19",
-  "risk": "Only one red and one yellow; circles overlap exactly at the end",
+  "sector": "Finance",
+  "title": "Tap",
+  "seconds": 23,
+  "reference": "14 Cartier 2025 (magic builds through the night)",
+  "support": "Virgin Atlantic; Airbnb",
+  "cuts": "10 shots, 1.8-3.2 s",
+  "idea": "A grandmother taps her card on closed, forgotten things and they open just for the two of them.",
+  "look": "grey rain turning to warm bulbs and deep blue",
+  "product": "Black card with red and yellow circles at 3, 11 and 15 s",
+  "sound": "Rain and gulls; soft tap tone at 4; carousel organ wakes; sea rolls back at 12; stars at 16; full waltz",
+  "risk": "Card shows no readable number or name; hands correct",
   "frames": [
    {
     "t": "0-3",
-    "pic": "Straight top view of a wet grey crossing full of black umbrellas, one round red umbrella at the left edge"
+    "pic": "Wide: a rainy seaside funfair closed for winter, grandmother and granddaughter at the gate"
    },
    {
     "t": "3-6",
-    "pic": "Straight top view of a station square, black umbrellas, one round yellow umbrella at the right edge"
+    "pic": "Her card taps the brass lion's nose on the carousel"
    },
    {
     "t": "6-10",
-    "pic": "Top view: red and yellow umbrellas pass on either side of a tram without seeing each other"
+    "pic": "The carousel wakes in a wave of warm bulbs"
    },
    {
-    "t": "10-13",
-    "pic": "Top view of a stair: the red goes up, the yellow goes down, one black umbrella between them"
+    "t": "10-14",
+    "pic": "She taps the sea wall and the sea rolls aside, showing a path of sand"
    },
    {
-    "t": "13-16",
-    "pic": "Top view: black umbrellas thin out, the red and yellow umbrella face each other across an empty shining square"
+    "t": "14-18",
+    "pic": "She taps a street lamp and the stars come out"
    },
    {
-    "t": "16-20",
-    "pic": "Top view: the red and the yellow umbrella side by side, edges overlapping into two crossing circles with orange in the middle, two pairs of shoes below"
+    "t": "18-23",
+    "pic": "The two laugh on one carousel horse in the blue evening"
    }
   ]
  },
  {
   "brand": "Michelin",
   "country": "France",
-  "sector": "Tyres and food",
-  "title": "The road on the plate",
-  "seconds": 21,
-  "reference": "8 Equidim miniatures (product as landscape)",
-  "support": "Volvo Trucks; Our Place",
-  "cuts": "8 shots, 1.8-3.5 s",
-  "idea": "A chef plates a dish like a mountain road, and a tiny car races through the sauce without slipping.",
-  "look": "dark restaurant, one spotlight, glossy sauce",
-  "product": "Tyres in macro at 7 and 13 s",
-  "sound": "Kitchen whispers; plate set down; tiny engine at 4; tyre squeal that is really a fork on china at 11; pause at 16; bell on the pass at 17",
-  "risk": "Car tiny but real; sauce looks edible",
+  "sector": "Automotive",
+  "title": "The ice ballet",
+  "seconds": 22,
+  "reference": "9 Woolmark (genre played straight)",
+  "support": "Volvo Trucks; Hyundai",
+  "cuts": "11 shots, 1.5-3.2 s",
+  "idea": "A whole town slides on ice like a grand ballet, and one car on Michelin tyres simply drives through it and stops.",
+  "look": "pale blue morning, cream stone, one dark green car",
+  "product": "Tyre macro at 9 s, car from 12 s",
+  "sound": "Waltz strings played seriously; shoes hissing on ice; music thins to only the tyre's crisp crunch at 9; music stops when the car stops; duck: one quack",
+  "risk": "Slips graceful, nobody falls or is hurt; tyre name correct",
   "frames": [
    {
     "t": "0-3",
-    "pic": "Overhead: a chef's hand with a spoon pulls one shining dark sauce line in bends across a wide white plate"
+    "pic": "A postman glides across an icy square on one leg like a dancer, letters in the air"
    },
    {
     "t": "3-6",
-    "pic": "A tiny real 1960s blue rally car, five centimetres long, dirty, with a tiny living driver at the wheel, no logos, climbs over the plate rim with headlights on"
+    "pic": "A waiter spins with a tray held high"
    },
    {
     "t": "6-9",
-    "pic": "Macro at road level: the tiny car's black rubber Michelin tyres with real tread grip in the wet glossy sauce bend like a mountain road, drops flying, driver visible"
+    "pic": "A line of townspeople slides past in a curve, a dachshund at the end"
    },
    {
-    "t": "9-13",
-    "pic": "The tiny car climbs a winding track on a mountain of potato puree through a forest of herbs, salt falling like snow, headlights in the dust"
+    "t": "9-12",
+    "pic": "Macro: a Michelin tyre rolls firmly over clear ice, crystals crushed"
    },
    {
-    "t": "13-17",
-    "pic": "The tiny car brakes exactly at the edge of the plate, one wheel over the rim, the giant chef's face above with raised eyebrow"
+    "t": "12-17",
+    "pic": "The green car drives calmly through the sliding dancers"
    },
    {
-    "t": "17-21",
-    "pic": "The plate goes over the dining table in white gloves, guests lean in, faint tyre tracks in the sauce"
+    "t": "17-22",
+    "pic": "The car stops exactly at the crossing for a duck, the town holds a final pose behind"
    }
   ]
  },

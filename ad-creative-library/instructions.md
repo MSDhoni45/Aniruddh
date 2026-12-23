@@ -23,6 +23,12 @@ Read this first in any new session. Written 24 December 2026 from the creator's 
 ## The 100% match gate (24 December, after the New Year series; overrides anything looser above)
 The creator said the New Year films were not made "exactly like 100%" as told, and ordered: "until and unless the intelligence of your thing matches that, don't waste any credit". New ideas, but the same style, editing, quality and music as the references. Work through this for every film, in writing, in its `productions/` folder. **Any "no" means no video credits are spent.**
 
+**Added by the creator on 24 December, for the 50 films (`productions/50-ideas/`)**
+- Every film must be different from every other: idea, story and look. No two films may lean on the same trick.
+- The brand must clearly come up in the film itself (real product, colours or shape in the picture), without text laid over the video.
+- The creator approved generating all 50 on one condition: a film that passes every rule is made; one that does not is improved first, then made. "Without rules, it should not do anything."
+- Work in small batches, check every second of a batch, and carry the lessons into the next. Maximum 25 credits a film; no second take without asking.
+
 **Before any video credit**
 1. Name one main reference from the 22 links and up to two supporting films scored 5 out of 5 in `brand-films.md`. Open their timed notes, not just the summary.
 2. Write a side-by-side table, reference against our plan: idea type, opening second, number and length of shots, camera moves, light and colours, how real it looks, where the product appears, music type and tempo, silences and hits, ending. Every row must match in kind; the idea itself must be new.

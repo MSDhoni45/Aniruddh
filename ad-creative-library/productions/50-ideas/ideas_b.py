@@ -313,8 +313,12 @@ f("Twinings","United Kingdom","Tea","Where the fog comes from",21,"20 Laverne pe
 if __name__=="__main__":
     import json; from collections import Counter
     from fixes import OV
+    from replaced import new
+    old=len(A); new(f); N={a['brand']:a for a in A[old:]}; del A[old:]
+    for i,a in enumerate(A):
+        if a['brand'] in N: A[i]=N[a['brand']]
     for a in A:
-        for k,t in OV.get(a['brand'],{}).items(): a['frames'][k-1]['pic']=t
+        for k,t in (() if a['brand'] in N else OV.get(a['brand'],{}).items()): a['frames'][k-1]['pic']=t
     json.dump(A,open('ideas.json','w'),indent=1,ensure_ascii=False)
     print(len(A),len({a['brand'] for a in A}),Counter(a['country'] for a in A)); print(Counter(a['reference'].split()[0] for a in A))
     print([ (a['brand'],a['seconds']) for a in A if not 20<=a['seconds']<=25], Counter(len(a['frames']) for a in A))

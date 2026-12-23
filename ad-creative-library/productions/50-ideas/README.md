@@ -1,18 +1,18 @@
 # 50 brand film ideas and storyboards (24 December 2026)
 
-50 brands, 50 different ideas, 20-25 seconds each. **No video has been made. The creator approves each film before any video credit is spent.**
+50 brands, 50 different ideas, 20-25 seconds each. The creator approved making all 50 on 24 December, on condition that each passes every rule first.
 All are unofficial concepts, not commissioned by the brands. The brand name, line and "Unofficial concept film, made with AI" go in the caption, never on the picture.
 
 **How each was checked:** idea type, shot count and length, light, product, music and ending were set against one of the 22 links, using the saved measurements and notes. Storyboards that looked weaker were redrawn. The score is an editorial judgement of the storyboard, not a prediction of views. A finished video can still come out weaker than its storyboard.
 
-**Not checked:** sound is a plan only. Originality was searched for 12 ideas (Pampers, Fevicol, Toyota, Netflix, Burger King, KitKat, Sony, Mastercard, LEGO, Heinz, Jumeirah and an earlier snowman idea); the rest were not searched. The first Heinz idea was dropped because it was close to Heinz's own 2024 film "The Wait". Mastercard has used red and yellow objects seen from above before ("Believe in Experiences"), so film 40 is the least original. A Greek LEGO campaign, "Building Memories", also used the pain of stepping on bricks; the bomb suit was not found.
+**Not checked:** sound is a plan only. Originality was searched for 12 ideas (Pampers, Fevicol, Toyota, Netflix, Burger King, KitKat, Sony, Mastercard, LEGO, Heinz, Jumeirah and an earlier snowman idea); the rest were not searched. The first Heinz idea was dropped because it was close to Heinz's own 2024 film "The Wait". The first Mastercard idea was dropped because Mastercard has used red and yellow objects seen from above ("Believe in Experiences"); Haldiram's, Oreo and Michelin were replaced because they shared the tiny-people trick with Amul. A Greek LEGO campaign, "Building Memories", also used the pain of stepping on bricks; the bomb suit was not found.
 
 **Before each video:** make the hardest shot first as a short clip, use real product photos as references, stay inside 20-25 credits.
 
 Rebuild: `python3 ideas_b.py && python3 build.py <folder with full-size sheets>`.
 
 **Verdict:** a storyboard scoring 9 or more is ready for the creator's approval. Below 9 is on hold until its named weak point is solved; do not make those videos yet.
-Several films share a technique on purpose, because the references do: tiny people (17, 23, 32, 41), a serious genre played straight (2, 11, 30, 31, 38, 46), a view from above that turns into the product (5, 6, 40). Do not post two of the same group close together.
+Several films share a technique on purpose, because the references do: a serious genre played straight (2, 11, 30, 31, 38, 41, 46), a view from above that turns into the product (5, 6). Do not post two of the same group close together.
 
 | # | Brand | Country | Idea | Main reference | Length | Score |
 |---|---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Several films share a technique on purpose, because the references do: tiny peop
 | 20 | boAt | India | One press on the earbuds and Mumbai's towers jump up and down like the bars of an equaliser. | LVMH | 20 s | 9 |
 | 21 | Swiggy Instamart | India | A cook tosses a dosa, sees there is no coconut for the chutney, and the order arrives before the dosa lands. | socl.ae (iPhone spec) | 22 s | 9 |
 | 22 | Mahindra | India | A wildlife film crew hides in the grass for days to film a shy wild Thar coming to the river to drink. | Eurowings | 23 s | 9 |
-| 23 | Haldiram's | India | Tiny farmers harvest fields of golden bhujia as if it were wheat. | Equidim (Lacoste spec) | 20 s | 9 |
+| 23 | Haldiram's | India | In a house where everyone is fast asleep, the tiny rustle of one Haldiram's pack makes relatives appear from everywhere. | Lacoste, episode 3 | 22 s | 9.5 |
 | 24 | Jaipur Rugs | India | Each knot a weaver ties makes something real appear in the desert: one blue knot, one lake. | Prada, Kelvin Harrison Jr. | 24 s | 9 |
 | 25 | PlayStation | Japan | Neighbours who have never met play each other all night, using the windows of two tower blocks as the screen. | Eurowings | 22 s | 9.5 |
 | 26 | Netflix | United States | When you fall asleep in front of the screen, the characters climb out and put you to bed. | Cartier (2026 film) | 22 s | 9 |
@@ -47,7 +47,7 @@ Several films share a technique on purpose, because the references do: tiny peop
 | 29 | Singapore Airlines | Singapore | Along one aircraft cabin, each window shade that lifts shows a different season of the world. | Emirates | 21 s | 9 |
 | 30 | Burger King | United States | Knights cross the land to the dragon's cave, not to fight it, but to get their burgers flame-grilled. | Redivider for Woolmark | 23 s | 9.5 |
 | 31 | Heinz | United States | In a Western town everybody runs for cover when a stranger in a spotless white suit walks in eating a hot dog with Heinz ketchup. | Redivider for Woolmark | 22 s | 9 |
-| 32 | Oreo | United States | In a packed stadium of tiny people, an Oreo makes the perfect dive into a glass of milk. | Equidim (Lacoste spec) | 20 s | 8.5 |
+| 32 | Oreo | United States | When a boy twists his Oreo open, every round thing in town twists open too, with white cream inside. | Cartier (cutdown) | 20 s | 9 |
 | 33 | KitKat | Switzerland | Someone snaps a KitKat on a park bench, and every statue in the city sits down for a break. | Cartier (2026 film) | 22 s | 9 |
 | 34 | Dyson | United Kingdom | A person walks a small, badly behaved tornado on a lead through London, then takes it home to dry their hair. | Cartier (cutdown) | 22 s | 9.5 |
 | 35 | Samsung | South Korea | On moving day one person folds the piano, the sofa and the bed in half and puts them in a pocket. | Mercedes-Benz USA x Coca-Cola | 22 s | 9 |
@@ -55,8 +55,8 @@ Several films share a technique on purpose, because the references do: tiny peop
 | 37 | Nivea | Germany | A desert of cracked earth turns out to be the back of a hand in winter, and the snow that heals it is cream. | Yousef Farouk for Laverne | 20 s | 8.5 |
 | 38 | Pampers | United States | Putting a sleeping baby into the cot is run like a Moon landing, with the whole family as mission control. | socl.ae (iPhone spec) | 24 s | 9.5 |
 | 39 | DHL | Germany | One yellow box is passed from hand to hand round the world without ever slowing down. | Bleu de Chanel | 20 s | 9 |
-| 40 | Mastercard | United States | From above, a red umbrella and a yellow umbrella keep missing each other in a grey crowd until they overlap. | Prada Galleria | 20 s | 9 |
-| 41 | Michelin | France | A chef plates a dish like a mountain road, and a tiny car races through the sauce without slipping. | Equidim (Lacoste spec) | 21 s | 8.5 |
+| 40 | Mastercard | United States | A grandmother taps her card on closed, forgotten things and they open just for the two of them. | Cartier (2025 film) | 23 s | 9 |
+| 41 | Michelin | France | A whole town slides on ice like a grand ballet, and one car on Michelin tyres simply drives through it and stops. | Redivider for Woolmark | 22 s | 9.5 |
 | 42 | Faber-Castell | Germany | A dog drawn on a wall in red pencil follows a girl home through the city, because she is holding its stick: the pencil. | Prada, Maya Hawke | 23 s | 9.5 |
 | 43 | Barilla | Italy | A full orchestra tunes up and plays, and every instrument is made of pasta. | Ralph Lauren | 22 s | 9 |
 | 44 | Samsonite | United States | Suitcases race round the airport carousel like horses at a derby, and the whole arrivals hall bets with its eyes. | socl.ae (iPhone spec) | 22 s | 9 |
@@ -575,28 +575,28 @@ A wildlife film crew hides in the grass for days to film a shy wild Thar coming 
 
 **Score 9/10. Watch:** Thar grille needs a real photo, or it may look like another car. Vehicle behaves like an animal by movement only; no face added.
 
-## 23. Haldiram's: The bhujia harvest
+## 23. Haldiram's: One rustle
 
 ![](boards/23.jpg)
 
-Tiny farmers harvest fields of golden bhujia as if it were wheat.
+In a house where everyone is fast asleep, the tiny rustle of one Haldiram's pack makes relatives appear from everywhere.
 
 | | Reference | Ours |
 |---|---|---|
-| Film | 8 Equidim miniatures on fabric | supported by Sephora; Our Place |
-| Length and shots | 15.5 s, 6 shots, average 2.6 s | 20 s, 6 macro shots, 3 s, last 4 s |
-| Sound | music throughout, about 188 bpm; silence 5.1-5.4 s; hits 5.4 s, 10.6 s | Wind through dry stalks that is really crunch; sickle swishes; folk flute at 5; 0.3 s silence at 15.7; one huge crunch at 16 |
-| Colour | #191923 32%, #D7B59F 20%, #393138 19%, #555359 18%, #83736C 11% | late sun on gold, red scarves as accent |
-| Product | see `reels-timelines.md` | Bhujia is the landscape; red pack at end |
+| Film | 6 Lacoste detective (small clue, comic pay-off) | supported by Uber; Zomato; Oatly |
+| Length and shots | 20.1 s, 13 shots, average 1.5 s | 22 s, 13 shots, 0.9-3 s, faster and faster until the crowd |
+| Sound | music most of it, about 144 bpm; silence -; hits - | Ceiling fan and soft snores; one tiny pack rustle at 6 in total silence; doors, steps and lids in rising rhythm 9-14; stop; crunching together from 17 |
+| Colour | #31769C 24%, #C5BFC5 24%, #0A4E74 23%, #729DBB 20%, #092C2C 8% | warm lazy afternoon, cream walls, one red pack |
+| Product | see `reels-timelines.md` | Red pack from 4 s to the end |
 
-- 0-4 s: A field at sunset in which every plant is a tall crisp crinkly strand of deep-fried golden bhujia sev, thick noodle-like oily crunchy strands with spice specks, not wheat, no ears of grain, a tiny farmer in a red turban walks between strands taller than himself
-- 4-7 s: Tiny women in bright saris cut thick crinkly golden sev strands with sickles, crumbs and spice flying in backlight, clearly fried bhujia, not wheat
-- 7-10 s: A tiny bullock cart piled high with tangled golden sev strands rolls between whole roasted peanuts as big as boulders and green curry leaves as big as boats
-- 10-13 s: Tiny farmers toss the bhujia into the wind to winnow it, gold dust in the sun
-- 13-16 s: They pour the harvest from baskets over a white ceramic cliff
-- 16-20 s: Real scale: a hand lifts a pinch of bhujia from a white bowl beside a red Haldiram's pack on a train window table, tiny farmers wiping their brows on the rim
+- 0-4 s: Wide silent afternoon: a grandfather in white kurta tiptoes past a dozen sleeping relatives
+- 4-7 s: Close in the kitchen: his fingers pinch the corner of the red Haldiram's pack, one tiny tear
+- 7-9 s: A sleeping aunt's eyes snap open, pink curler in her fringe
+- 9-14 s: Relatives come from impossible places: window, cupboard, steel drum, loft
+- 14-17 s: High view: the whole family round him with hands held out to the open pack
+- 17-22 s: All squeezed together on the kitchen floor munching bhujia, grandfather smiling
 
-**Score 9/10. Watch:** Sev must stay thin and crisp close up. Bhujia must look like the real thin sev; people alive, not dolls.
+**Score 9.5/10. Watch:** Crowded kitchen: count hands and faces. Hands and faces natural in the crowd; pack label still.
 
 ## 24. Jaipur Rugs: One blue knot
 
@@ -782,28 +782,28 @@ In a Western town everybody runs for cover when a stranger in a spotless white s
 
 **Score 9/10. Watch:** One slow drop is the whole film; test that shot first. Real actor feel, no real star; drop slow and thick; bottle label correct.
 
-## 32. Oreo: The high dive
+## 32. Oreo: Twist
 
 ![](boards/32.jpg)
 
-In a packed stadium of tiny people, an Oreo makes the perfect dive into a glass of milk.
+When a boy twists his Oreo open, every round thing in town twists open too, with white cream inside.
 
 | | Reference | Ours |
 |---|---|---|
-| Film | 8 Equidim miniatures (tiny action on the product) | supported by Nike; New Balance |
-| Length and shots | 15.5 s, 6 shots, average 2.6 s | 20 s, 9 shots, 1.2-3.5 s |
-| Sound | music throughout, about 188 bpm; silence 5.1-5.4 s; hits 5.4 s, 10.6 s | Echoing pool hall, whistle; crowd hush at 9; near silence as it falls 11-13; a tiny splash at 13; roar; spoon chime |
-| Colour | #191923 32%, #D7B59F 20%, #393138 19%, #555359 18%, #83736C 11% | competition-pool blue, white milk, black biscuit |
-| Product | see `reels-timelines.md` | Oreo and milk from 3 s |
+| Film | 4 Cartier cutdown (one clean visual joke) stretched to a town | supported by Nike; New Balance; Hyundai |
+| Length and shots | 5.0 s, 3 + logo shots, average 1.3 s | 20 s, 12 shots, 0.9-2.8 s, each on a twist |
+| Sound | music throughout, about 117 bpm; silence -; hits - | Porch birds; biscuit twist click at 2; each round thing answers with the same click, louder and lower; stop at 16; one lick, a small laugh |
+| Colour | #181D22 38%, #050608 33%, #2E3234 16%, #484C50 9%, #71706F 5% | sunny small town, black, white and one blue T-shirt |
+| Product | see `reels-timelines.md` | Oreo at 0-3 s and 16-20 s; its shape in every shot |
 
-- 0-3 s: Wide: a small Olympic-style diving arena on a kitchen table, stands full of tiny living spectators around a tall glass of milk
-- 3-6 s: Low angle up a ten-metre diving tower: a single Oreo biscuit stands on its edge at the end of the board
-- 6-9 s: Tiny judges in blazers lean forward, a tiny coach bites a towel
-- 9-12 s: Slow motion: the Oreo spins edge-on through the air above the glass, crowd blurred
-- 12-15 s: Macro from the side of the glass: the Oreo enters the milk upright with almost no splash, a crown of white drops
-- 15-20 s: Under the milk line the Oreo floats up, tiny crowd standing and cheering, a normal-sized child's hand reaches in for it
+- 0-3 s: Macro: a boy's fingers twist an Oreo apart, white cream showing
+- 3-6 s: A black manhole cover twists by itself and lifts on white cream, a dog stares
+- 6-9 s: The town hall clock twists open like a biscuit, pigeons fly up
+- 9-12 s: A car wheel twists open with cream inside, a mechanic is speechless
+- 12-16 s: High view of a park: trampoline and round lids all twisted open, children cheering
+- 16-20 s: The boy on the porch licks the cream off his half, glass of milk beside him
 
-**Score 8.5/10. Watch:** Tiny crowd must look alive; biscuit pattern correct. Embossed biscuit correct; crowd alive.
+**Score 9/10. Watch:** Every twist must look like the same biscuit twist. Cream always thick and clean; nobody in danger.
 
 ## 33. KitKat: The statues take a break
 
@@ -967,51 +967,51 @@ One yellow box is passed from hand to hand round the world without ever slowing 
 
 **Score 9/10. Watch:** Box keeps the same size and height in every cut. Box same size, same centre, moving left to right in all shots.
 
-## 40. Mastercard: Two umbrellas
+## 40. Mastercard: Tap
 
 ![](boards/40.jpg)
 
-From above, a red umbrella and a yellow umbrella keep missing each other in a grey crowd until they overlap.
+A grandmother taps her card on closed, forgotten things and they open just for the two of them.
 
 | | Reference | Ours |
 |---|---|---|
-| Film | 13 Prada Galleria (long, still, graphic) | supported by Anthropic; Audi |
-| Length and shots | 15.0 s, 4 shots, average 3.8 s | 20 s, 6 top views, 3-4 s |
-| Sound | music throughout, about 82 bpm; silence -; hits - | Rain on umbrellas; two instruments, one for each colour, never together; rain stops at 15.6; both play one chord at 16; small tap beep at 19 |
-| Colour | #5E5356 46%, #49393F 21%, #1F1C23 15%, #7C757D 14%, #E3DEE0 4% | wet grey street from above, hundreds of black umbrellas, two colours |
-| Product | see `reels-timelines.md` | The two overlapping circles at the end |
+| Film | 14 Cartier 2025 (magic builds through the night) | supported by Virgin Atlantic; Airbnb |
+| Length and shots | 60.0 s, 31 shots, average 1.9 s | 23 s, 10 shots, 1.8-3.2 s |
+| Sound | music throughout, about 170 bpm; silence 0.0-0.3 s; hits - | Rain and gulls; soft tap tone at 4; carousel organ wakes; sea rolls back at 12; stars at 16; full waltz |
+| Colour | #341D0E 34%, #1B0C07 34%, #4C2F19 19%, #765339 9%, #B19170 4% | grey rain turning to warm bulbs and deep blue |
+| Product | see `reels-timelines.md` | Black card with red and yellow circles at 3, 11 and 15 s |
 
-- 0-3 s: Straight top view of a wet grey crossing full of black umbrellas, one round red umbrella at the left edge
-- 3-6 s: Straight top view of a station square, black umbrellas, one round yellow umbrella at the right edge
-- 6-10 s: Top view: red and yellow umbrellas pass on either side of a tram without seeing each other
-- 10-13 s: Top view of a stair: the red goes up, the yellow goes down, one black umbrella between them
-- 13-16 s: Top view: black umbrellas thin out, the red and yellow umbrella face each other across an empty shining square
-- 16-20 s: Top view: the red and the yellow umbrella side by side, edges overlapping into two crossing circles with orange in the middle, two pairs of shoes below
+- 0-3 s: Wide: a rainy seaside funfair closed for winter, grandmother and granddaughter at the gate
+- 3-6 s: Her card taps the brass lion's nose on the carousel
+- 6-10 s: The carousel wakes in a wave of warm bulbs
+- 10-14 s: She taps the sea wall and the sea rolls aside, showing a path of sand
+- 14-18 s: She taps a street lamp and the stars come out
+- 18-23 s: The two laugh on one carousel horse in the blue evening
 
-**Score 9/10. Watch:** Only one red and one yellow umbrella. Only one red and one yellow; circles overlap exactly at the end.
+**Score 9/10. Watch:** Card shows no number or name. Card shows no readable number or name; hands correct.
 
-## 41. Michelin: The road on the plate
+## 41. Michelin: The ice ballet
 
 ![](boards/41.jpg)
 
-A chef plates a dish like a mountain road, and a tiny car races through the sauce without slipping.
+A whole town slides on ice like a grand ballet, and one car on Michelin tyres simply drives through it and stops.
 
 | | Reference | Ours |
 |---|---|---|
-| Film | 8 Equidim miniatures (product as landscape) | supported by Volvo Trucks; Our Place |
-| Length and shots | 15.5 s, 6 shots, average 2.6 s | 21 s, 8 shots, 1.8-3.5 s |
-| Sound | music throughout, about 188 bpm; silence 5.1-5.4 s; hits 5.4 s, 10.6 s | Kitchen whispers; plate set down; tiny engine at 4; tyre squeal that is really a fork on china at 11; pause at 16; bell on the pass at 17 |
-| Colour | #191923 32%, #D7B59F 20%, #393138 19%, #555359 18%, #83736C 11% | dark restaurant, one spotlight, glossy sauce |
-| Product | see `reels-timelines.md` | Tyres in macro at 7 and 13 s |
+| Film | 9 Woolmark (genre played straight) | supported by Volvo Trucks; Hyundai |
+| Length and shots | 53.3 s, 50 + logo shots, average 1.0 s | 22 s, 11 shots, 1.5-3.2 s |
+| Sound | music throughout, about 94 bpm; silence -; hits - | Waltz strings played seriously; shoes hissing on ice; music thins to only the tyre's crisp crunch at 9; music stops when the car stops; duck: one quack |
+| Colour | #0A1415 36%, #243333 28%, #4A5450 18%, #79837B 11%, #B5BFB0 6% | pale blue morning, cream stone, one dark green car |
+| Product | see `reels-timelines.md` | Tyre macro at 9 s, car from 12 s |
 
-- 0-3 s: Overhead: a chef's hand with a spoon pulls one shining dark sauce line in bends across a wide white plate
-- 3-6 s: A tiny real 1960s blue rally car, five centimetres long, dirty, with a tiny living driver at the wheel, no logos, climbs over the plate rim with headlights on
-- 6-9 s: Macro at road level: the tiny car's black rubber Michelin tyres with real tread grip in the wet glossy sauce bend like a mountain road, drops flying, driver visible
-- 9-13 s: The tiny car climbs a winding track on a mountain of potato puree through a forest of herbs, salt falling like snow, headlights in the dust
-- 13-17 s: The tiny car brakes exactly at the edge of the plate, one wheel over the rim, the giant chef's face above with raised eyebrow
-- 17-21 s: The plate goes over the dining table in white gloves, guests lean in, faint tyre tracks in the sauce
+- 0-3 s: A postman glides across an icy square on one leg like a dancer, letters in the air
+- 3-6 s: A waiter spins with a tray held high
+- 6-9 s: A line of townspeople slides past in a curve, a dachshund at the end
+- 9-12 s: Macro: a Michelin tyre rolls firmly over clear ice, crystals crushed
+- 12-17 s: The green car drives calmly through the sliding dancers
+- 17-22 s: The car stops exactly at the crossing for a duck, the town holds a final pose behind
 
-**Score 8.5/10. Watch:** Car must not look like a toy when it moves. Car tiny but real; sauce looks edible.
+**Score 9.5/10. Watch:** Slides stay graceful; nobody falls. Slips graceful, nobody falls or is hurt; tyre name correct.
 
 ## 42. Faber-Castell: The drawn dog
 
