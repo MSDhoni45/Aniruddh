@@ -38,7 +38,7 @@ One film a day, 25 December 2026 to 12 February 2027, on Influnexus Instagram (r
 | 2027-01-25 | 7 | Hermès | 17:30 | 18:00 | 10:45 | 18:15 | @hermes | Hermès |
 | 2027-01-26 | 36 | Canon | 21:15 | 21:45 | 11:45 | 09:30 | @canonusa | Canon USA |
 | 2027-01-27 | 15 | Toyota | 11:00 | 11:30 | 17:30 | 10:15 | @toyotausa | Toyota Motor Corporation |
-| 2027-01-28 | 28 | WhatsApp | 20:30 | 21:00 | 10:15 | 17:15 | none confirmed | WhatsApp |
+| 2027-01-28 | 28 | WhatsApp | 20:30 | 21:00 | 10:15 | 17:15 | @whatsapp | WhatsApp |
 | 2027-01-29 | 35 | Samsung | 21:00 | 21:30 | 10:30 | 09:15 | @samsung | Samsung Electronics |
 | 2027-01-30 | 43 | Barilla | 10:00 | 10:30 | 11:15 | 17:45 | @barilla | Barilla Group |
 | 2027-01-31 | 11 | The North Face | 20:45 | 21:15 | 17:15 | 08:45 | @thenorthface | The North Face |

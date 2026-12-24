@@ -1,6 +1,6 @@
 # Replies and share messages (ready to paste)
 
-No connected tool can reply, send DMs or share from @influnexus or LinkedIn, so these are pasted by hand. Never invent a price, a client or a result.
+Until @influnexus is connected to Upload-Post, these are pasted by hand. Once connected: Instagram comments can be read and answered there, each reply shown to the creator for approval first. LinkedIn has no reply tool. Never invent a price, a client or a result.
 
 | Someone writes | Reply |
 |---|---|
