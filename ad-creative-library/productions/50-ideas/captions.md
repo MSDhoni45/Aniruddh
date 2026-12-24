@@ -10,12 +10,12 @@ Closing lines for every post:
 | # | Brand | Line | Hashtags | Status |
 |---|---|---|---|---|
 | 1 | IKEA | The house comes flat too. | #IKEA #AIFilm #ConceptAd #Advertising #Reels | Ready |
-| 2 | LEGO | Every parent knows this mission. | #LEGO #AIFilm #ConceptAd #Advertising #Reels | Not ready |
+| 2 | LEGO | Every parent knows this mission. | #LEGO #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 3 | Sony | Turn the world into pigeons. | #Sony #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 4 | Google Maps | Home is one small blue dot away. | #GoogleMaps #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 5 | Rolex | The sea has always kept time. | #Rolex #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 6 | Dior | A garden, getting dressed. | #Dior #AIFilm #ConceptAd #Advertising #Reels | Ready |
-| 7 | Hermès | Some gifts arrive at a gallop. | #Herms #AIFilm #ConceptAd #Advertising #Reels | Ready |
+| 7 | Hermès | Some gifts arrive at a gallop. | #Hermes #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 8 | Louis Vuitton | Pack light. Go deep. | #LouisVuitton #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 9 | Adidas | Even the street wants three stripes. | #Adidas #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 10 | Puma | Your shadow is already ahead. | #Puma #AIFilm #ConceptAd #Advertising #Reels | Ready |
@@ -26,7 +26,7 @@ Closing lines for every post:
 | 15 | Toyota | Still starts. | #Toyota #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 16 | Volvo | Everyone rides belted. Everyone. | #Volvo #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 17 | Amul | Sledging season, Indian kitchen edition. | #Amul #AIFilm #ConceptAd #Advertising #Reels | Ready |
-| 18 | Fevicol | Nobody wanted the match to end. | #Fevicol #AIFilm #ConceptAd #Advertising #Reels | Not ready |
+| 18 | Fevicol | Nobody wanted the match to end. | #Fevicol #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 19 | Taj Hotels | One umbrella. Enough for the whole city. | #TajHotels #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 20 | boAt | The city finally has bass. | #boAt #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 21 | Swiggy Instamart | Forgot the chutney? The dosa is still in the air. (It's a joke, not a delivery promise.) | #SwiggyInstamart #AIFilm #ConceptAd #Advertising #Reels | Ready |
@@ -46,7 +46,7 @@ Closing lines for every post:
 | 35 | Samsung | Fold the city. Put it in your pocket. | #Samsung #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 36 | Canon | The best shot is the one you wait for. | #Canon #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 37 | Nivea | Winter was only skin deep. | #Nivea #AIFilm #ConceptAd #Advertising #Reels | Ready |
-| 38 | Pampers | The nursery has landed. | #Pampers #AIFilm #ConceptAd #Advertising #Reels | Not ready |
+| 38 | Pampers | The nursery has landed. | #Pampers #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 39 | DHL | It never touched the ground. Almost. | #DHL #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 40 | Mastercard | One tap and the seaside wakes up. | #Mastercard #AIFilm #ConceptAd #Advertising #Reels | Ready |
 | 41 | Michelin | Everybody slides. One car stops. | #Michelin #AIFilm #ConceptAd #Advertising #Reels | Ready |
