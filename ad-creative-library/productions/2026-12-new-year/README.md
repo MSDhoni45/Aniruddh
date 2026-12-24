@@ -19,7 +19,7 @@ One film a day, following the Emirates film on 24 December. Each is 20 s, vertic
 Credits: 20 for each film; Tanishq and IndiGo 24 each because one shot was remade. Storyboard images about 2 a film.
 
 **Why two shots were remade:** in the first IndiGo take-off the paper tore away and the aircraft looked as if it was breaking up in the air (never do this for an airline). In Tanishq the actor's eyes glowed.
-**Known small flaws:** Titan's sparks start a moment before the hands meet; the sleeping Starbucks figures look like models; the IndiGo landing gear reappears for a moment.
+**Fixed on 24 December (12 credits):** Titan's hands now meet before the sparks; the sleeping Starbucks people are remade and look real; the IndiGo wheels stay up in the climb (they still fold away in the take-off shot, which is correct). New Buffer files are in `posts.json`; Titan's 31 December personal LinkedIn post already uses the new film.
 **Not checked by ear:** sound was measured, not heard.
 
 ## Posting
@@ -53,3 +53,5 @@ Have a brand that deserves one unforgettable image? Send us a message.
 #BrandFilm #AIFilmmaking #Advertising #Aviation #Christmas
 ```
 Tag: id 5042, link https://www.linkedin.com/company/emirates, entity urn:li:organization:5042, vanityName emirates, localizedName Emirates, start 0, length 8.
+
+Booked 24 December: LinkedIn page Emirates (sent 16:00 on 24 Dec) and Asian Paints 25 Dec 16:00; Instagram Asian Paints reel 25 Dec 12:30.

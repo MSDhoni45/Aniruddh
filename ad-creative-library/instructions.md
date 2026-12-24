@@ -69,3 +69,7 @@ Flaws that got through in the New Year series, never to repeat: Titan's sparks b
 "follow the rules, and yeah, generate remaining one. And if you don't follow the rules, then don't generate it, because I don't want cheap quality works... when you generate it, then upscale it like free, like 1080p every videos... don't generate the video until and unless it follows all the rules. And we have different characters, different ideas, different type of storyboards, for everything. So complete it right now, and don't ask me any permission because I'm going to sleep."
 - Generate the remaining 47 of the 50. No permission questions. Each film: written gate first (`productions/50-ideas/gates.md`), one picture per planned shot, at most 25 credits, one take, free 1080p finish. A film that cannot pass the gate is held, not made.
 - Nothing about posting the 50 films was asked.
+
+## Fix everything (creator, 24 December)
+"fix all, I mean all, like all the remaining one right now." This allowed credits for fixes. Rule kept: free edit first, then
+only the faulty shot as a 4 s clip, never a whole film. A film with a known flaw is never called "ready".
