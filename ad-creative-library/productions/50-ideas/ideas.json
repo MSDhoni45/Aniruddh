@@ -528,40 +528,56 @@
   "brand": "Ferrari",
   "country": "Italy",
   "sector": "Cars",
-  "title": "The day the red left",
-  "seconds": 24,
+  "title": "The tower turns to look",
+  "seconds": 22,
   "reference": "14 Cartier 2025 (magic builds through a city)",
   "support": "Ferrero Rocher; Asics",
-  "cuts": "14 shots, 1.2-2.5 s",
-  "idea": "All the red in an Italian hill town drains away in streams, runs downhill and becomes one car.",
-  "look": "town slowly turns grey, the only red is the flow; warm stone",
-  "product": "Car from 18 s",
-  "sound": "Quiet market sounds; trickle of liquid from 3; streams join as a rising hum; 0.4 s silence at 17.6; V12 bark at 18; echoes through the lanes",
-  "risk": "Flow must read as light silk paint, never blood: glossy, bright, floating above ground",
+  "cuts": "10 shots, 2.2 s on average",
+  "idea": "The tower stood straight until a red Ferrari drove past; it leaned over to look and never straightened up.",
+  "look": "early morning, white marble, green lawn, one red car",
+  "product": "Car from 6 s, badge at 8.4 s",
+  "sound": "morning birds and a slow broom, no music; a far V8 at 3 s; it grows, the cup rattles; at 8.4 s it roars past with a warm echo; a long low stone creak from 10 to 13 s; sudden silence with one bird; the engine fades far away; one small mandolin phrase and the broom starts again",
+  "risk": "Comic, no damage; tower straight in shot 1 and leaning from shot 6",
   "frames": [
    {
-    "t": "0-3",
-    "pic": "Macro: a bright red tomato on a market stall turns pale grey, a ribbon of glossy red colour lifts off it like floating silk paint"
+    "t": "0-2.8",
+    "pic": "early morning, a round white marble tower stands straight and vertical on an empty lawn, nothing moves"
    },
    {
-    "t": "3-7",
-    "pic": "Italian hill town lane: red shutters, a red Vespa and geraniums lose their colour as glossy red ribbons float off them"
+    "t": "2.8-4.6",
+    "pic": "an old street sweeper stops, a hand to the ear, espresso on the wall behind"
    },
    {
-    "t": "7-10",
-    "pic": "A person in a cafe looks surprised as the red leaves their lipstick and scarf in a thin floating ribbon"
+    "t": "4.6-6",
+    "pic": "close, the espresso trembles in its cup, rings spread"
    },
    {
-    "t": "10-14",
-    "pic": "Aerial: dozens of bright red ribbons of colour stream through a grey stone hill town toward the main square"
+    "t": "6-8.4",
+    "pic": "a red Ferrari comes round the corner of the old wall, pigeons fly up"
    },
    {
-    "t": "14-18",
-    "pic": "In the square the ribbons whirl together into a glossy red shape, townspeople standing back in grey clothes"
+    "t": "8.4-9.8",
+    "pic": "extreme close, red bodywork, spinning wheel and the yellow prancing horse shield, road rushing"
    },
    {
-    "t": "18-24",
-    "pic": "A gleaming red Ferrari 12-cylinder coupe stands in the grey town square, the only red thing in the picture, a child in grey points at it"
+    "t": "9.8-12.4",
+    "pic": "the red Ferrari passes in front of the tower, and the tower slowly bends over to look after it"
+   },
+   {
+    "t": "12.4-14.2",
+    "pic": "close on the top balcony tilting, pigeons slide and flap off"
+   },
+   {
+    "t": "14.2-16.2",
+    "pic": "the sweeper's face looking up, jaw open"
+   },
+   {
+    "t": "16.2-18.2",
+    "pic": "the Ferrari disappears down an empty old street"
+   },
+   {
+    "t": "18.2-22",
+    "pic": "wide, the tower stays leaning, the sweeper tilts the head and body to the same angle to look at it, then goes on sweeping"
    }
   ]
  },

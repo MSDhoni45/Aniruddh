@@ -3,6 +3,9 @@
 50 brands, 50 different ideas, 20-25 seconds each. The creator approved making all 50 on 24 December, on condition that each passes every rule first.
 All are unofficial concepts, not commissioned by the brands. The brand name, line and "Unofficial concept film, made with AI" go in the caption, never on the picture.
 
+**Status, 24 December:** 47 films made after passing the written gate, all finished in 1080p, none posted. `gates.md` is the final shot plan for each film (it replaces the older frames below where they differ, for example Hermès, Uniqlo, WhatsApp, Nivea, Dior, Rolex, Puma and Ferrari), `results.md` is what the check of the finished film found, `captions.md` has the captions. LEGO, Fevicol and Pampers were made before the gate and are not ready.
+The scores below are for the first storyboards; the ones under 9 were redrawn or replanned before passing the gate.
+
 **How each was checked:** idea type, shot count and length, light, product, music and ending were set against one of the 22 links, using the saved measurements and notes. Storyboards that looked weaker were redrawn. The score is an editorial judgement of the storyboard, not a prediction of views. A finished video can still come out weaker than its storyboard.
 
 **Not checked:** sound is a plan only. Originality was searched for 12 ideas (Pampers, Fevicol, Toyota, Netflix, Burger King, KitKat, Sony, Mastercard, LEGO, Heinz, Jumeirah and an earlier snowman idea); the rest were not searched. The first Heinz idea was dropped because it was close to Heinz's own 2024 film "The Wait". The first Mastercard idea was dropped because Mastercard has used red and yellow objects seen from above ("Believe in Experiences"); Haldiram's, Oreo and Michelin were replaced because they shared the tiny-people trick with Amul. A Greek LEGO campaign, "Building Memories", also used the pain of stepping on bricks; the bomb suit was not found.
@@ -11,7 +14,6 @@ All are unofficial concepts, not commissioned by the brands. The brand name, lin
 
 Rebuild: `python3 ideas_b.py && python3 build.py <folder with full-size sheets>`.
 
-**Verdict:** a storyboard scoring 9 or more is ready for the creator's approval. Below 9 is on hold until its named weak point is solved; do not make those videos yet.
 Several films share a technique on purpose, because the references do: a serious genre played straight (2, 11, 30, 31, 38, 41, 46), a view from above that turns into the product (5, 6). Do not post two of the same group close together.
 
 | # | Brand | Country | Idea | Main reference | Length | Score |
@@ -29,7 +31,7 @@ Several films share a technique on purpose, because the references do: a serious
 | 11 | The North Face | United States | Three mountaineers in full kit climb a supermarket freezer aisle as if it were Everest, for the last tub of ice cream. | Redivider for Woolmark | 24 s | 9.5 |
 | 12 | Uniqlo | Japan | A shop assistant folds up the seasons, a sunset, a snowfield, a spring meadow, and puts them neatly on the shelf. | Eurowings | 22 s | 8.5 |
 | 13 | Porsche | Germany | One curve keeps the same place in the frame through a wave, a dune, a cat's back and a hill, and the last one is a 911. | LVMH | 20 s | 8.5 |
-| 14 | Ferrari | Italy | All the red in an Italian hill town drains away in streams, runs downhill and becomes one car. | Cartier (2025 film) | 24 s | 8.5 |
+| 14 | Ferrari | Italy | The tower stood straight until a red Ferrari drove past; it leaned over to look and never straightened up. | Cartier (2025 film) | 24 s | 8.5 |
 | 15 | Toyota | Japan | Archaeologists in the far future brush the sand off a Hilux as if it were a dinosaur, and it starts. | Mercedes-Benz USA x Coca-Cola | 24 s | 9.5 |
 | 16 | Volvo | Sweden | The same passenger seat, the same click of the belt, for everything a family can't bear to break. | Prada Galleria | 21 s | 9 |
 | 17 | Amul | India | Tiny children sledge down a hot paratha mountain on a slab of butter. | Equidim (Lacoste spec) | 20 s | 9 |
@@ -364,28 +366,11 @@ One curve keeps the same place in the frame through a wave, a dune, a cat's back
 
 **Score 8.5/10. Watch:** Shapes are close, not exact; the curve is lined up in the edit. The curve must line up in every frame; done in the edit with stills and small motion.
 
-## 14. Ferrari: The day the red left
+## 14. Ferrari: The tower turns to look
 
-![](boards/14.jpg)
+The tower stood straight until a red Ferrari drove past; it leaned over to look and never straightened up.
 
-All the red in an Italian hill town drains away in streams, runs downhill and becomes one car.
-
-| | Reference | Ours |
-|---|---|---|
-| Film | 14 Cartier 2025 (magic builds through a city) | supported by Ferrero Rocher; Asics |
-| Length and shots | 60.0 s, 31 shots, average 1.9 s | 24 s, 14 shots, 1.2-2.5 s |
-| Sound | music throughout, about 170 bpm; silence 0.0-0.3 s; hits - | Quiet market sounds; trickle of liquid from 3; streams join as a rising hum; 0.4 s silence at 17.6; V12 bark at 18; echoes through the lanes |
-| Colour | #341D0E 34%, #1B0C07 34%, #4C2F19 19%, #765339 9%, #B19170 4% | town slowly turns grey, the only red is the flow; warm stone |
-| Product | see `reels-timelines.md` | Car from 18 s |
-
-- 0-3 s: Macro: a bright red tomato on a market stall turns pale grey, a ribbon of glossy red colour lifts off it like floating silk paint
-- 3-7 s: Italian hill town lane: red shutters, a red Vespa and geraniums lose their colour as glossy red ribbons float off them
-- 7-10 s: A person in a cafe looks surprised as the red leaves their lipstick and scarf in a thin floating ribbon
-- 10-14 s: Aerial: dozens of bright red ribbons of colour stream through a grey stone hill town toward the main square
-- 14-18 s: In the square the ribbons whirl together into a glossy red shape, townspeople standing back in grey clothes
-- 18-24 s: A gleaming red Ferrari 12-cylinder coupe stands in the grey town square, the only red thing in the picture, a child in grey points at it
-
-**Score 8.5/10. Watch:** Red must look like silk, never like blood. Flow must read as light silk paint, never blood: glossy, bright, floating above ground.
+The film uses this idea, not the first one (the red leaving a town), whose board is `boards/14.jpg`. Shot plan: `gates.md`, film 14.
 
 ## 15. Toyota: The dig
 
