@@ -3,7 +3,7 @@
 50 brands, 50 different ideas, 20-25 seconds each. The creator approved making all 50 on 24 December, on condition that each passes every rule first.
 All are unofficial concepts, not commissioned by the brands. The brand name, line and "Unofficial concept film, made with AI" go in the caption, never on the picture.
 
-**Status, 24 December:** 47 films made after passing the written gate, all finished in 1080p, none posted. `gates.md` is the final shot plan for each film (it replaces the older frames below where they differ, for example Hermès, Uniqlo, WhatsApp, Nivea, Dior, Rolex, Puma and Ferrari), `results.md` is what the check of the finished film found, `captions.md` has the captions. LEGO, Fevicol and Pampers were made before the gate and are not ready.
+**Status, 24 December:** all 50 films made and finished in 1080p, known faults fixed (`fixes.md`), none posted. `gates.md` is the final shot plan for each film (it replaces the older frames below where they differ, for example Hermès, Uniqlo, WhatsApp, Nivea, Dior, Rolex, Puma and Ferrari), `results.md` is what the check of the finished film found, `captions.md` has the captions. LEGO, Fevicol and Pampers were made before the gate and are not ready.
 The scores below are for the first storyboards; the ones under 9 were redrawn or replanned before passing the gate.
 
 **How each was checked:** idea type, shot count and length, light, product, music and ending were set against one of the 22 links, using the saved measurements and notes. Storyboards that looked weaker were redrawn. The score is an editorial judgement of the storyboard, not a prediction of views. A finished video can still come out weaker than its storyboard.
