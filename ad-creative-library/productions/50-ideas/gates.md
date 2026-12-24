@@ -148,6 +148,28 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 15-16.2 | c6 | a finger in an orange sleeve presses the brass doorbell |
 | 16.2-22 | 6 | the cook slides a bowl of white coconut chutney onto the table, the dosa lands flat on the plate beside it, everyone breathes out and smiles |
 
+## 22. Mahindra, Wild Thar: PASS
+
+- **Reference:** 3 Eurowings. Long, almost still observation with one tiny subject and patience before the event (2-4 s holds). Here: a wildlife film whose shy animal is a Thar.
+- **Film:** 23 s, 12 shots, 1.9 s a shot on average, one picture for each shot
+- **Sound:** birdsong and whispered breath, shutter clicks; a low engine purr like a growl at 4 s; soft splash; one loud twig snap at 16.6 and everything stops; the engine bolts at 18.6; laughter and birds.
+- **Brand, realism and risks:** Red Thar from 4 s in most shots. It behaves like an animal by movement only: no face, no eyes. Nobody drives visibly. Deer are never touched.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.6 | 1 | dawn forest, two wildlife photographers in camouflage lie in dry grass, whispering breath |
+| 2.6-4 | c1 | close, one eye at the viewfinder, holding still |
+| 4-6.8 | 2 | through the trees a red Mahindra Thar rolls slowly out of the mist between the trunks and stops, as wary as a deer |
+| 6.8-8.4 | c2 | close, round headlamp behind grass blades, a dragonfly lands, the lamp blinks once |
+| 8.4-9.8 | c3 | the photographer puts a finger to the lips |
+| 9.8-12.4 | 3 | the Thar rolls gently down to the river beside drinking spotted deer |
+| 12.4-13.8 | c4 | low close, the front wheel steps slowly into the clear water |
+| 13.8-16.2 | 4 | a small red toy-size Thar follows close behind the big one, white egrets around |
+| 16.2-17.4 | 5 | a boot snaps a dry twig, the photographer behind winces |
+| 17.4-18.6 | c5 | all the deer lift their heads at once |
+| 18.6-21 | 6 | the big Thar and the small one bolt up the bank with the deer, water and dust flying |
+| 21-23 | c6 | the photographers hug each other, overjoyed |
+
 ## 23. Haldiram's, One rustle: PASS
 
 - **Reference:** 6 Lacoste detective. A small clue, a chase that grows, a comic pay-off; the clue is shown before anyone understands it (15.0). Here: one rustle of a pack wakes a whole house; cuts get faster until the crowd.
@@ -249,6 +271,90 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 12.8-15.6 | 5 | extreme slow motion, the stranger leans far back, the red drop falls past the white suit by a centimetre |
 | 15.6-22 | 6 | the drop has landed on a small boy's french fry on the porch, the suit is still white, the boy eats it, the whole town cheers from the windows, Heinz bottle beside him |
 
+## 32. Oreo, Twist: PASS
+
+- **Reference:** 4 Cartier cutdown (one clean visual joke, no explanation) on the editing of the brand film library's fast match-cut films. Here: one twist, answered by every round thing in town.
+- **Film:** 20 s, 10 shots, 2.0 s a shot on average, one picture for each shot
+- **Sound:** porch birds; one biscuit twist click at 1.4 s; each round thing answers with the same click, louder and lower each time, over a bouncy double bass and finger snaps; everything stops at 15.2; one lick; one small laugh.
+- **Brand, realism and risks:** Oreo in the first and last seconds and its shape in every shot. Cream thick, clean and white. Nobody in danger; the car is parked.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | close, a child's hands twist an Oreo open, white cream |
+| 2-3.8 | 2 | a round iron manhole cover twists and lifts by itself on white cream, a dog tilts its head |
+| 3.8-6.2 | 3 | the clock face on the tower twists out on a thick layer of white cream, pigeons fly up |
+| 6.2-7.6 | c4 | a police officer looks up, mouth open |
+| 7.6-9 | c3 | the black vinyl record sign over the music shop twists open, cream inside |
+| 9-10.8 | 4 | a mechanic pulls at the wheel of a station wagon, it comes off with a layer of white cream |
+| 10.8-12.4 | c5 | a round barbecue lid twists up on cream, the family stares |
+| 12.4-15.2 | 5 | high view over the park, the bandstand roof and a trampoline are Oreos, children bounce and cheer |
+| 15.2-18 | 6 | quiet porch step, the boy licks the cream, a glass of milk beside him |
+| 18-20 | c6 | close, the boy grins with cream on the lip |
+
+## 33. KitKat, The statues take a break: PASS
+
+- **Reference:** 10 Cartier 2026. Quiet mischief across a city, statues and animals of the house behave like the living (33-42.9 s). Here: one SNAP and the statues of a city take their break.
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Sound:** city birds; one very crisp SNAP at 1 s is the only hit; stone creaks, a bronze sigh; a lazy upright bass and brushes from 3.4 s; a clock strikes at 17.2, the bass stops; a stone scrape; silence and birds.
+- **Brand, realism and risks:** Red wrapper at 0, 15.4 and 18.4 s. Statues stay bronze and stone, general figures, no real person.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | macro on a park bench, two hands snap a KitKat finger in half, crumbs fly, red wrapper beside |
+| 2-3.4 | c1 | extreme close, a bronze general's face, the eyes open and look down |
+| 3.4-5.6 | 2 | the bronze general climbs down and sits on the step of the empty plinth with a sigh |
+| 5.6-6.8 | c2 | close, bronze boots dangle and tap the stone |
+| 6.8-8.8 | 3 | stone women holding up a balcony let go and stretch their arms, the balcony stays |
+| 8.8-10 | c3 | one stone woman rubs her stiff neck |
+| 10-11.8 | 4 | a marble athlete lies on the grass, chin on hand, joggers pass |
+| 11.8-13 | c5 | a bronze horse drinks from the fountain |
+| 13-15.4 | 5 | the bronze general sits on the bench beside a young man in a red scarf |
+| 15.4-17.2 | c6 | close, the young man offers a KitKat finger to the bronze hand |
+| 17.2-18.4 | c4 | empty plinth, pigeons fly up as the clock strikes |
+| 18.4-22 | 6 | the general is back on the plinth, stiff again, but a red KitKat wrapper is in his bronze hand; the young man walks away and glances back |
+
+## 34. Dyson, Walking the tornado: PASS
+
+- **Reference:** 4 Cartier cutdown (one joke carried through) with 13 Prada (dry, elegant street walk). Here: a woman walks a small tornado like a dog; it goes home into its machine.
+- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each shot
+- **Sound:** a metal clip jingle and small gusts, footsteps; light bassoon and plucked strings from 3.6 s; leaves rustle, a wet shake; at 12.4 s music holds; a click at 14.8 and the wild wind turns into one smooth soft airflow; a sigh.
+- **Brand, realism and risks:** The hairdryer is on screen from 12.4 s to the end, nearly half the film. Tornado stays dog-sized and playful, no damage.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.4 | 1 | grey London street, a woman in a long coat walks a knee-high spinning tornado on a red lead, completely serious |
+| 2.4-3.6 | c1 | close, her hand holds the red lead, it tugs |
+| 3.6-5.4 | c4 | a real small dog and the tornado sniff at each other |
+| 5.4-7.4 | 2 | the tornado dives into a pile of autumn leaves, she pulls it back |
+| 7.4-8.8 | c3 | a passer-by grabs after his flying cap |
+| 8.8-10.8 | 3 | in rain the tornado shakes itself like a wet dog and soaks a neighbour with an umbrella |
+| 10.8-12.4 | 4 | at the front door she points inside, the tornado hangs its head and goes in |
+| 12.4-15.2 | 5 | white bathroom, her hair wet, she holds out a grey and pink Dyson hairdryer and the tornado is drawn into it |
+| 15.2-17 | c6 | extreme close, the pink ring of the hairdryer, the tiny tornado spins neatly inside, then clear smooth air |
+| 17-22 | 6 | she dries her hair in the mirror, now smooth and shining, the red lead hangs on its hook, a tiny satisfied smile |
+
+## 35. Samsung, Fold it and go: PASS
+
+- **Reference:** 11 Mercedes x Coca-Cola. One clean satisfying gesture per shot on a pale set, every action ends in the product. Here: the opening click of a folding phone teaches a student to fold the whole flat.
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Sound:** one precise click at 0.8 s; each fold has the real sound of the thing made small, a piano chord squashed, springs, a bicycle bell, always ending in the same click; light plucked rhythm made from the clicks from 7 s; silence at 15.6; the last click opens the phone at 17.6 and warm music opens with it.
+- **Brand, realism and risks:** Phone in the first second and the last five. Things fold like stiff card and stay solid, no melting. Invented faces.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.6 | c6 | macro, a hand folds a black foldable Samsung phone shut with a clean click |
+| 1.6-3.6 | 1 | the student in a cream jacket looks round the small flat with piano, sofa and bicycle, then at the hand, getting an idea |
+| 3.6-5.8 | 2 | the student folds the black upright piano in half like a card |
+| 5.8-7 | c1 | extreme close, the two halves of the keyboard close together |
+| 7-8.8 | 3 | the green sofa is folded into a cube |
+| 8.8-10 | c3 | hands press it flat into a small square |
+| 10-11.2 | c2 | the student's concentrated face, tongue between the teeth |
+| 11.2-12.6 | c5 | open palm with tiny folded piano, sofa, bicycle and bed |
+| 12.6-14.2 | 4 | the tiny pieces are stacked neatly on one hand |
+| 14.2-15.6 | 5 | they slide into the jeans pocket |
+| 15.6-17.2 | c4 | a flatmate stands in the door with a box and stares at the empty room |
+| 17.2-22 | 6 | in the empty sunny room the student unfolds the phone into a wide screen, a friend waves on it |
+
 ## 36. Canon, The patient one: PASS
 
 - **Reference:** 13 Prada Galleria. One locked frame holds 0-5.8 s while life enters and leaves it; product stays in the middle; very quiet. Here: one locked frame holds 0-18.5 s while five seasons pass, then two release shots.
@@ -265,6 +371,73 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 14.4-18.8 | 5 | exactly the same locked frame, spring again, chicks chirp in a nest on the hat, a kingfisher lands on the branch, the finger slowly presses the shutter |
 | 18.8-23 | 6 | extreme slow motion, the kingfisher dives into the water, a crown of drops hangs in the air |
 
+## 39. DHL, The box never stops: PASS
+
+- **Reference:** 21 Bleu de Chanel. About one shot a second, cut on movement (9.9-12). Here: 14 shots, every cut on the hand-over, box at the same place in the frame.
+- **Film:** 19 s, 14 shots, 1.4 s a shot on average, one picture for each shot
+- **Sound:** every catch is a drum hit from a different country, one rhythm that builds and speeds up without a break; at 15.8 s one beat of nothing; a door bell; the box is set down softly; a small breath and mountain birds.
+- **Brand, realism and risks:** Yellow box with red letters in the centre of every frame, always moving left to right, always the same size. Respectful, natural people.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.6 | 1 | a tailor hands a yellow DHL box out of frame to the right |
+| 1.6-2.9 | 2 | a rider on a galloping horse in snow takes the same box and passes it on |
+| 2.9-4.1 | c1 | a man on a palm river jetty hands it to a boy |
+| 4.1-5.3 | 3 | a trader in a wooden boat catches it |
+| 5.3-6.5 | c2 | desert town, a robed man hands it to a motorcyclist |
+| 6.5-7.7 | 4 | a carnival dancer takes it through the confetti |
+| 7.7-8.9 | c3 | a conductor reaches it out of a red mountain train |
+| 8.9-10.1 | 5 | a sailor in orange takes it on a deck in spray |
+| 10.1-11.3 | c4 | two chefs pass it over steaming pans |
+| 11.3-12.5 | 6 | two cyclists pass it side by side on a desert road |
+| 12.5-13.6 | c5 | a roller skater hands it over on a cobbled street |
+| 13.6-14.7 | c6 | a float plane pilot takes it at a lake |
+| 14.7-16.2 | 7 | a courier in yellow and red jumps up the steps with it |
+| 16.2-19 | 8 | wooden mountain house, an old woman receives the box, holds it close and smiles, stillness |
+
+## 40. Mastercard, Tap: PASS
+
+- **Reference:** 14 Cartier 2025. A child and a quiet place, magic builds through the night in long shots (56.5 s film, 1.8-4 s shots). Here: one tap of a card wakes a closed seaside.
+- **Film:** 23 s, 11 shots, 2.1 s a shot on average, one picture for each shot
+- **Sound:** rain and gulls; a soft two-note tap tone at 4 s; an old carousel organ wheezes awake; the same tone at 11 and the sea draws back with a deep rush; the tone at 14.8 and a shimmer; then a full warm waltz to the end.
+- **Brand, realism and risks:** Card with red and yellow circles at 3.6, 9.2, 10.8 s. No readable name or number on it. Lion mouth and hands correct.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.4 | 1 | rain, a grandmother and a girl stand at the locked gate of a closed seaside funfair |
+| 2.4-3.6 | c1 | close, chain and rusty padlock, drops; the lock springs open |
+| 3.6-5.6 | 2 | the girl holds a black Mastercard to a brass lion's mouth, a warm glow answers |
+| 5.6-8 | 3 | the whole carousel lights up behind them, golden bulbs, their faces shine |
+| 8-9.2 | c4 | close, a painted carousel horse's eye, bulbs reflected, it blinks |
+| 9.2-10.8 | c3 | the grandmother holds up the card with the red and yellow circles against the sea |
+| 10.8-13.2 | 4 | she taps the card on the sea wall, the sea rolls back and opens a sand path |
+| 13.2-14.4 | c5 | rubber boots run along the wet sand path |
+| 14.4-16.6 | 5 | on the pier she taps a lamp post, the clouds part and stars come out |
+| 16.6-18.4 | c6 | from behind, both look up at the Milky Way, hand in hand |
+| 18.4-23 | 6 | they ride the glowing carousel horse together, laughing, camera drifts slowly round |
+
+## 41. Michelin, The ice ballet: PASS
+
+- **Reference:** 9 Woolmark. Genre played completely straight. Here: a town slipping on ice is filmed as a grand ballet; only the tyre does not dance.
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Sound:** a grand serious waltz for strings; shoes hiss on ice; at 9.4 s the orchestra thins to one instrument and the crisp crunch of the tyre leads; music stops dead when the car stops at 17; one quack; one last chord for the pose.
+- **Brand, realism and risks:** Tyre with its name fills the picture from 9.4 s and again at 18.4. Slips are graceful, nobody falls or is hurt.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.4 | 1 | a postman glides across an icy French square on one leg like a dancer, letters flying |
+| 2.4-3.6 | c1 | close, a leather shoe slides over ice drawing a fine line |
+| 3.6-5.4 | 2 | a waiter spins past with a tray held high |
+| 5.4-6.6 | c3 | envelopes float down in the cold air |
+| 6.6-8.4 | 3 | a line of townspeople holding each other glides by, a dachshund at the end |
+| 8.4-9.4 | c4 | the dachshund's paws run on the spot |
+| 9.4-11.8 | 4 | extreme close, a Michelin winter tyre rolls slowly, tread biting the ice, perfectly steady |
+| 11.8-13.4 | c5 | an old woman in a beret drives the small green car, calm, both hands on the wheel |
+| 13.4-16 | 5 | the green car drives straight through the dancing crowd, they glide round it |
+| 16-18.4 | 6 | it stops exactly at the crossing for a duck |
+| 18.4-20 | c6 | close, the duck walks past the still Michelin tyre and looks at it |
+| 20-22 | c2 | the postman holds his final pose, arm up, out of breath, a small bow |
+
 ## 42. Faber-Castell, The drawn dog: PASS
 
 - **Reference:** 15 Drawing Prada. A hand-drawn creature shares a real street with a real person and has its own opinion (1.5-2.9, 5-6.4, 10-10.4 s); 7 shots in 13 s. Here: a red pencil-line dog on real walls, 6 longer shots, joke and feeling carried by the dog.
@@ -280,6 +453,49 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 10.5-14 | 4 | the wall ends at a wide road, the drawn dog sits down at the last corner and droops its ears, the girl turns back |
 | 14-18.5 | 5 | the girl kneels on the empty crossing unrolling paper and drawing one red line, the flat drawn dog runs along the paper to her |
 | 18.5-23 | 6 | night bedroom, slow push in, the drawn dog breathes asleep in its drawn basket on the paper above the sleeping girl, pencil tin on the table |
+
+## 43. Barilla, The pasta orchestra: PASS
+
+- **Reference:** 16 Ralph Lauren. Dark stage, warm gold, near silence before one big hit. Here: a home cook snaps spaghetti and, for 15 seconds, conducts an orchestra of pasta.
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each shot
+- **Sound:** one dry snap at 1 s; then only pasta sounds, plucked spaghetti, ridges scraped, taps and rattles in rhythm; real strings and brass join at 7 s and swell; the biggest hit at 15.4; total silence with falling flour; water boiling, a fork, a child laughs.
+- **Brand, realism and risks:** Blue Barilla box in the first and last shot; pasta in every shot. Instruments easy to recognise. Food stays appetising.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.6 | c6 | close, hands snap a bundle of spaghetti over a pot, the blue Barilla box beside the stove |
+| 1.6-3.8 | 1 | on the snap: the same man in tails lifts one spaghetti as a baton on a dark golden stage, the orchestra waits |
+| 3.8-5 | c1 | close, he closes his eyes, the baton trembles |
+| 5-7 | 2 | a harp strung with spaghetti is plucked |
+| 7-8.4 | c2 | macro, a bow moves over a violin made of ridged lasagne |
+| 8.4-10.2 | 3 | a horn player blows a horn of curled pasta |
+| 10.2-11.4 | c4 | pasta bows and spirals tremble as notes on the music stand |
+| 11.4-14 | 4 | wide, the full hall, an organ of giant macaroni pipes glows, everyone plays |
+| 14-15.2 | c5 | extreme close, mallet hits a drum of rolled dough, flour jumps |
+| 15.2-16.8 | 5 | the drummer's last hit, a cloud of flour hangs in the light |
+| 16.8-22 | 6 | back in the warm kitchen, he still holds the spaghetti in the air, the family at the table laughs, steam, blue Barilla box on the counter |
+
+## 44. Samsonite, The carousel derby: PASS
+
+- **Reference:** 12 iPhone spec film. A race with comedy and quick reaction cuts. Here: suitcases on an airport belt are a horse race; the blue Samsonite wins.
+- **Film:** 21 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Sound:** dull airport hum; a bell and a gate bang at 3.4 s; hooves made of wheel noise, a racing brass tune, the crowd rises; at 12 s all sound stops for a camera shutter and one breath; a roar; at 18.8 only the clean click of the handle.
+- **Brand, realism and risks:** Blue Samsonite is in front from 2 s to the end. No faces on the cases, no speech, no announcer words.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | bored passengers wait at an empty baggage belt |
+| 2-3.4 | c1 | close, the rubber curtain bulges, the nose of a blue case pushes through |
+| 3.4-5.2 | 2 | the curtain bursts open like a starting gate, the blue Samsonite and rivals shoot out side by side |
+| 5.2-6.4 | c3 | extreme close, spinning wheels of the blue case, dust and speed |
+| 6.4-8.2 | 3 | the cases lean into the bend like racehorses, the blue one moves up on the outside |
+| 8.2-9.6 | 4 | the crowd is now a racecourse crowd, boarding passes in the air, screaming |
+| 9.6-10.8 | c4 | a woman in a straw hat follows through binoculars, mouth open |
+| 10.8-12 | c2 | a child on shoulders points and yells |
+| 12-14.6 | 5 | photo finish in extreme slow motion, the blue case crosses the white line a handle's width ahead of an old leather trunk |
+| 14.6-16.2 | c5 | the winner rolls a lap of honour with a wreath of yellow flowers |
+| 16.2-18.8 | 6 | the owner proudly lifts the wreathed case, confetti, applause |
+| 18.8-21 | c6 | close, a hand takes the handle, the Samsonite name plate, handle clicks |
 
 ## 46. Bateel, The perfect heist: PASS
 
@@ -301,3 +517,25 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 14.4-16 | c5 | macro, two gloved fingers lift one glossy date filled with an almond |
 | 16-17.4 | c6 | a guard with a torch stands in the vault door and raises an eyebrow |
 | 17.4-21 | 6 | masks up, the two thieves and the guard sit on gold bars sharing dates and small cups of coffee, smiling |
+
+## 48. Havaianas, Every step is a beach: PASS
+
+- **Reference:** 4 Cartier cutdown and 12 iPhone spec film (one relaxed hero, one repeated trick). Here: each step of the flip-flop leaves a piece of beach in a frozen city.
+- **Film:** 20 s, 12 shots, 1.7 s a shot on average, one picture for each shot
+- **Sound:** icy wind and traffic; with each flap of the sandal one second of beach, waves, a samba guitar, then wind again; the flaps come faster; from 11 s the beach stays; full samba with whistles and laughter; ends on one wave.
+- **Brand, realism and risks:** Sandal with its name at 0 and 9.8 s, on his feet all through. Feet and toes natural, five toes. Footprints clear.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.8 | 1 | macro, a yellow and green Havaianas flip-flop lands on snow, the snow turns to warm sand |
+| 1.8-3.8 | 2 | a relaxed young man in shorts and a bright shirt strolls through a freezing city crowd in black coats |
+| 3.8-5 | c1 | a frozen woman in a woolly hat turns her head and stares |
+| 5-6.8 | 3 | from behind, a trail of sandy footprints follows him on the snow |
+| 6.8-8 | c3 | a small crab walks out of a footprint over the icy kerb |
+| 8-9.8 | 4 | in the subway he stands in a circle of sand and sunlight, a passenger looks down |
+| 9.8-11.2 | c2 | close, both flip-flops wiggle, sun on the toes |
+| 11.2-13 | 5 | a palm tree has grown from a footprint in the street, passers-by stop |
+| 13-14.4 | c5 | an office worker sits on the kerb, takes off a shoe and sock, puts a bare foot on the sand |
+| 14.4-15.6 | c4 | a grey scarf drops on the sand |
+| 15.6-18.4 | 6 | the whole city square is a beach, people in suits play football barefoot |
+| 18.4-20 | c6 | close, briefcase and football in the sand, game behind |
