@@ -2,10 +2,117 @@
 
 Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines.md`. A film is sent to video only with PASS. The result after the video is in `results.md`.
 
+## 1. IKEA, The flat-pack house: PASS
+
+- **Reference:** 1 Emirates gift plane, with 12 iPhone spec film for the crowd comedy. One impossible object, daylight, shown like real news. Here: a whole house arrives as one flat box.
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each
+- **Sound:** crane motor and birds; every panel lands with one wooden thud that builds a slow rhythm; 0.4 s of silence at 16; one big soft thump as the roof drops; a warm accordion phrase; ends with the dry click of the leftover dowel.
+- **Brand, realism and risks:** IKEA name in the first two seconds and at 17 s. Panels move as solid wood, nothing melts. Instruction sheet has drawings only.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.2 | c1 | a cardboard box as tall as a house front with the blue and yellow IKEA logo, a small child touches it |
+| 2.2-4.2 | 1 | wide, a crane lowers the tennis-court-sized flat box between two red wooden houses |
+| 4.2-6 | 2 | neighbours fold the giant cardboard lid back, flat house walls stacked inside |
+| 6-7.6 | c2 | three neighbours read a wordless instruction sheet as big as a blanket, one scratches their head |
+| 7.6-9.2 | 3 | six neighbours push a hex key as long as a car |
+| 9.2-10.2 | c4 | close on straining, laughing faces |
+| 10.2-11.4 | c3 | a mallet drives in a wooden dowel thick as an arm |
+| 11.4-13.6 | 4 | a complete house wall tilts upright on ropes |
+| 13.6-14.8 | c5 | an old couple with coffee cups stare over the fence |
+| 14.8-17.2 | 5 | the crane sets the roof on the finished house, the crowd steps back |
+| 17.2-19.2 | c6 | evening inside, a family at the table, a blue IKEA bag on the door |
+| 19.2-22 | 6 | from across the street, the warm house, a hand holds one leftover dowel |
+
+## 3. Sony, The noise is pigeons: PASS
+
+- **Reference:** 13 Prada Galleria (locked frames) and 16 Ralph Lauren (noise, silence, one hit). Here: city noise is pigeons sitting all over one commuter until one tap.
+- **Film:** 21 s, 12 shots, 1.8 s a shot on average, one picture for each
+- **Sound:** traffic, drills and hundreds of cooing birds grow until 11 s; one soft tap; a burst of wings for one second; then near silence for the rest with a single quiet piano line and one breath.
+- **Brand, realism and risks:** Headphones on the head in almost every shot, hero at 9.4-12.4 s. Birds stay separate, none fly into each other, none hurt.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.6 | 1 | locked wide, a commuter waits at a crossing with pigeons on head, shoulders and arms |
+| 2.6-4 | c2 | a pigeon on the shoulder stares straight into the lens |
+| 4-6.2 | 2 | on an underground platform, still covered in pigeons, nobody else notices |
+| 6.2-7.4 | c3 | pigeons sit on polished shoes and the briefcase |
+| 7.4-9.4 | 3 | close, the tired face between fat pigeons, eyes closed |
+| 9.4-11 | c1 | extreme close, the matte black Sony headphones |
+| 11-12.4 | 4 | a finger taps the ear cup, a feather drifts |
+| 12.4-14.2 | c4 | low angle, every pigeon bursts upward at once |
+| 14.2-15.8 | 5 | wide, wings swirl away, the commuter perfectly still |
+| 15.8-17.4 | c5 | close, the face relaxes, one feather falls |
+| 17.4-19 | c6 | from above, alone on the empty crossing |
+| 19-21 | 6 | locked wide, the same crossing in soft sun, a small smile |
+
+## 4. Google Maps, The blue dot walks you home: PASS
+
+- **Reference:** 14 Cartier 2025 (a small glowing companion leads someone through the night, 1.8-4 s shots) with 2 TruHauz (one object always in frame). Here: the blue dot on the map is real and walks a traveller home.
+- **Film:** 23 s, 12 shots, 1.9 s a shot on average, one picture for each
+- **Sound:** steady rain and footsteps; the ball hums softly and gives a small chirp at each corner; a lone accordion joins at 15.6; a door latch; rain, and one last soft chirp as the light dims.
+- **Brand, realism and risks:** Google Maps on the phone in the first second; white-ringed blue dot in every shot, always the same size. Wet reflections follow the ball.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.8 | c1 | rainy night, a hand holds a phone with Google Maps, a blue dot glowing on the map |
+| 1.8-3.4 | c2 | the glowing blue ball has dropped out of the phone onto wet cobblestones with a splash of light |
+| 3.4-5.4 | 1 | the lost traveller looks from the phone to the ball at their feet |
+| 5.4-7.4 | 2 | from behind, the traveller follows the rolling ball up a narrow alley |
+| 7.4-8.8 | c3 | ground height, the ball rolls toward the lens, the traveller far behind |
+| 8.8-10.8 | 3 | the ball bounces down a long stone stair, blue light on every step |
+| 10.8-12.2 | c4 | a cat watches it pass, blue light in its eyes |
+| 12.2-14.2 | 4 | the ball waits at a red pedestrian light, a yellow tram passes |
+| 14.2-15.6 | c5 | it hops over the tram rails |
+| 15.6-18 | 5 | across an empty square under strings of lights, the traveller runs and laughs |
+| 18-21 | 6 | a door opens, warm light, an older parent opens their arms, the ball on the doormat |
+| 21-23 | c6 | close, the ball rests between two pairs of shoes and its light softly dims |
+
+## 5. Rolex, The lighthouse keeps time: PASS
+
+- **Reference:** 19 Hublot teaser. Dark, withheld, one light sweeps; the watch is understood late. Here: a lighthouse beam round twelve rocks is the second hand of a watch.
+- **Film:** 20 s, 10 shots, 2.0 s a shot on average, one picture for each
+- **Sound:** low sea and wind; one soft tick each time the beam crosses a rock; the ticks stop at 12.8; near silence; one deep bell as the watch appears; ticking returns alone.
+- **Brand, realism and risks:** Watch on the wrist at 9.8 s and full frame from 13.4 s. Dial keeps the real layout, hands do not jump. Beam turns clockwise.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.6 | 1 | black storm sea, a white lighthouse, one golden beam |
+| 2.6-4.2 | c2 | inside, the great glass lens turns |
+| 4.2-5.6 | c4 | a wave breaks on a rock as the beam passes |
+| 5.6-8.4 | 2 | straight from above, the beam sweeps slowly clockwise across a perfect ring of twelve rocks |
+| 8.4-9.8 | c6 | sailors on a small wooden ship look up, faces gold |
+| 9.8-11.4 | c3 | a wet hand on the ship's wheel, a steel watch with a green bezel on the wrist |
+| 11.4-13.4 | 3 | from above, the ship slips safely between two rocks |
+| 13.4-17 | 4 | straight from above, the same ring is now the dial of a Rolex Submariner, second hand moving where the beam was |
+| 17-18.4 | c5 | extreme close, the glowing markers and second hand |
+| 18.4-20 | c1 | extreme close, golden light crosses the crown and the name Rolex |
+
+## 6. Dior, The garden wears a dress: PASS
+
+- **Reference:** 20 Laverne perfume (slow, flowing, real wind) with 21 Bleu de Chanel for the label detail. Here: a garden seen from above is a gown, and the wind lifts it.
+- **Film:** 21 s, 11 shots, 1.9 s a shot on average, one picture for each
+- **Sound:** birds and garden shears; a solo cello from 5.8; wind grows; 0.4 s hush at 13.2; warm strings open as the gown turns; soft rustle of petals; one last snip.
+- **Brand, realism and risks:** The gown shape is clear from 5.8 s; the Dior label is the ending. Petals stay petals. The gown is modest and full.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | dawn mist, a gardener in white gloves clips one pink rose |
+| 2-3.2 | c2 | macro, scissors cut the stem, dew flies |
+| 3.2-5.8 | 2 | the camera rises over hedges and rose beds that curve like seams |
+| 5.8-8.8 | 3 | straight from above, the whole garden is the shape of a full-skirted gown |
+| 8.8-10.2 | c3 | the gardener holds the straw hat, looks up as wind rises |
+| 10.2-12.2 | 4 | thousands of pink petals lift from the beds together |
+| 12.2-13.6 | c4 | petals spiral against the pale sky |
+| 13.6-16.4 | 5 | a model turns slowly on the lawn in a gown made of those petals |
+| 16.4-17.6 | c5 | the petal hem sweeps over wet grass |
+| 17.6-19 | 6 | a gloved hand places the last petal on the bodice |
+| 19-21 | c1 | macro, among petals, the white woven label Christian Dior Paris |
+
 ## 7. Hermès, The ribbon gallops: PASS
 
 - **Reference:** 16 Ralph Lauren. One line of light runs through the film like a fuse and becomes horse and rider (2.5-7.4), silence before the hit (15.5). Here: one orange silk ribbon becomes a horse, runs through Paris and ends as the bow on the box; hooves are the only rhythm.
-- **Film:** 20 s, 10 shots, 2.0 s a shot on average, one picture for each shot
+- **Film:** 20 s, 10 shots, 2.0 s a shot on average, one picture for each
 - **Sound:** only hoofbeats and silk rustle from the first second, light and quick on wood, then ringing on stone; deep brass enters at 6.6 s and climbs; at 15.4 s everything stops dead; one soft leather creak and the tight pull of a silk bow; a single long cello note.
 - **Brand, realism and risks:** Orange box with brown edge is the house's best-known object and closes the film. The horse must read as silk ribbon, light and loose, never as plastic. No logo needed in the picture.
 
@@ -22,10 +129,26 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 13-15.6 | 5 | the ribbon horse rears up on the pale stone bridge against the sky, then its shape loosens into flying ribbon |
 | 15.6-20 | c6 | gloved hands hold an orange box, the last ribbon loops round it, ties itself into a bow and lies still |
 
+## 8. Louis Vuitton, Down into the trunk: PASS
+
+- **Reference:** 5 FreShine slide. First-person ride in one take, something passes the lens every couple of seconds. Here: the drawers of a travel trunk are countries.
+- **Film:** 24 s, one take through 6 moments, one picture for each
+- **Sound:** latches clack; a wooden lift motor runs all the way; each drawer opens its own real sound, desert wind and bells, a steam whistle, rain on leaves, muffled snow; a small brass bell; sea and one bird.
+- **Brand, realism and risks:** Monogram canvas frames every second of the film. Edges stay straight. Small real people only at a distance.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-3 | 1 | two gloved hands open the brass latches of a tall Louis Vuitton monogram trunk in an attic, warm light pours out |
+| 3-7 | 2 | the camera glides in and down; a drawer of gold holds a real desert at sunset with camels |
+| 7-11 | 3 | a dark monogram edge passes the lens; the next drawer is a blue-tiled station with a steam train |
+| 11-15 | 4 | another edge passes; a monsoon jungle with a green river and a wooden boat |
+| 15-19 | 5 | another edge passes; a red drawer with a snowy mountain village at night, snow blows out at the lens |
+| 19-24 | 6 | the camera comes out into sun on a terrace above the sea, hands set the closed trunk down |
+
 ## 9. Adidas, The crossing gets up: PASS
 
 - **Reference:** 21 Bleu de Chanel. Percussive, about one shot a second, one person, body details, product last (9.9-12). Here: 12 shots driven by footsteps, product and stripes complete only at the end.
-- **Film:** 20 s, 11 shots, 1.8 s a shot on average, one picture for each shot
+- **Film:** 20 s, 11 shots, 1.8 s a shot on average, one picture for each
 - **Sound:** walk-signal beeps in the rain become the beat at 2 s; footsteps are the drums, breath is the hi-hat, bass joins at 6.4 s; it all stops for half a second at 14.2; then slap, slap, slap as the three stripes land; one deep bass hit and rain.
 - **Brand, realism and risks:** Three stripes are in nearly every shot, small adidas logo on the chest at the end. Always exactly three. Jacket must be plain before 14.4 s.
 
@@ -43,10 +166,32 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 14.4-16.4 | c6 | extreme close, the three white stripes land one, two, three down the black sleeve |
 | 16.4-20 | 6 | the runner stands under the street lamp catching breath, three clean stripes on the sleeve, small smile, slow push in |
 
+## 10. Puma, The shadow is faster: PASS
+
+- **Reference:** 18 Cartier teaser (a wait, a small clue, a look) with 16 Ralph Lauren's single hit. Here: a sprinter's shadow is a running puma.
+- **Film:** 20 s, 12 shots, 1.7 s a shot on average, one picture for each
+- **Sound:** only breath and spikes on the track; a very low purr hidden under it; at 4.8 one gunshot of a start clap; a single drum pattern while running; everything stops at 11; one soft paw thud; purr; drum returns quietly to the end.
+- **Brand, realism and risks:** Puma shoe in the first second, logo on the vest at 16.8 s. The shadow stays joined to the runner while running. No cat is ever seen, only its shadow.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.6 | c1 | macro, a Puma running shoe set on the starting block |
+| 1.6-3.4 | 1 | wide, the sprinter crouches beside a huge orange wall, an ordinary shadow |
+| 3.4-4.8 | c2 | extreme close, the eyes |
+| 4.8-5.8 | c3 | the shoes explode off the blocks, red dust |
+| 5.8-8.2 | 2 | running at full speed, the shadow on the wall is a leaping puma |
+| 8.2-9.6 | c4 | the wall alone, the great cat's shadow stretches across it |
+| 9.6-11 | 3 | close, the shoes hit the track, the big cat's shadow runs on the wall right behind |
+| 11-13.4 | 4 | the sprinter stops, bent over, breathing; the puma shadow sits and turns its head |
+| 13.4-14.8 | c5 | a hand laid flat on the wall over the shadow of a paw |
+| 14.8-16.8 | 5 | the sprinter smiles, the shadow lowers its head to the hand |
+| 16.8-18.2 | c6 | the leaping cat on the black vest, breathing |
+| 18.2-20 | 6 | wide, the sprinter walks away, the cat's shadow walks beside |
+
 ## 11. The North Face, Expedition to the freezer aisle: PASS
 
 - **Reference:** 9 Woolmark. A serious genre played straight for a silly subject; the genre is clear at once, the truth arrives after a few seconds (0-5.4). Here: mountain film to 2.8 s, then the reveal of the freezer aisle.
-- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each shot
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each
 - **Sound:** howling wind, breath in a mask, radio crackle, rope strain, all serious; low orchestral drone from 5 s; axe bite and metal clicks; at 14.5 s the wind cuts dead and there is only a cheerful tinny shop jingle and a till beep; at 18 s wind and a full heroic orchestra return.
 - **Brand, realism and risks:** The North Face jackets fill nearly every shot, logo on the chest. Deadpan faces, nobody laughs. Rope and hands must look real.
 
@@ -64,10 +209,56 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 16.8-18 | c6 | the cashier watches them and raises an eyebrow |
 | 18-22 | 6 | the three stand on the freezer cabinet as on a summit, lifting the ice cream tub, slow heroic push in |
 
+## 12. Uniqlo, Folding the seasons: PASS
+
+- **Reference:** 3 Eurowings (calm, one hero colour, soft glow) with 9 Woolmark (cloth behaves like nature). Here: a shop assistant folds the weather and puts it on the shelf.
+- **Film:** 21 s, 12 shots, 1.8 s a shot on average, one picture for each
+- **Sound:** real sound of each weather, rain, muffled snow, sea, and each fold presses it into silence; one plucked string per fold; at 17 all three play softly together; a shop door bell.
+- **Brand, realism and risks:** Uniqlo sign in the first and last shot. The folded sky, snow and sunset look like real knit and cloth. One assistant throughout.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.8 | c1 | early morning, a shop assistant rolls up the shutter under the red Uniqlo sign, grey sky |
+| 1.8-4.2 | 1 | the assistant takes hold of the corner of the grey sky and pulls it down like cloth, blue behind it |
+| 4.2-5.6 | c2 | macro, the corner of grey sky folded in two hands, raindrops slide off |
+| 5.6-7.6 | 2 | in the now sunny street the assistant holds the folded grey stack |
+| 7.6-9.8 | 3 | in a white park the assistant folds the snow into a square |
+| 9.8-11 | c3 | close, hands smooth it, tiny flakes rise |
+| 11-13.6 | 4 | on a beach the assistant pulls the sunset down like a silk sheet |
+| 13.6-15 | c4 | close, the folded sunset in the arms lights the face orange |
+| 15-17 | 5 | in the bright shop three stacks go on the shelf: grey, white and orange |
+| 17-18.4 | c5 | close, the three stacks, a last patting hand |
+| 18.4-19.8 | c6 | a customer opens the orange knit, warm light on the face |
+| 19.8-21 | 6 | the customer walks out past the Uniqlo sign, warm and smiling |
+
+## 13. Porsche, One curve: PASS
+
+- **Reference:** 7 LVMH Paris windows. Fast pictures on a beat, 47 of 53 cuts on the beat, average 0.8 s, then one hold. Here: one curve stays in place through nature until it is a 911.
+- **Film:** 20 s, 14 shots, 1.4 s a shot on average, one picture for each
+- **Sound:** one plucked string on every cut, each a step higher; everything cuts to nothing at 10; a slow breath; a flat-six engine starts at 14 and settles; the road; one last string.
+- **Brand, realism and risks:** Free edit afterwards: line up every curve to the roof line and add a faster second run of the pictures on the beat. Brand from 10 s to the end, crest and name readable.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.1 | 1 | a smooth ocean swell rolls, side-on |
+| 1.1-2.2 | 2 | wind moves over one green hill |
+| 2.2-3.3 | 3 | sand smokes off one dune |
+| 3.3-4.4 | 4 | a sleeping ginger cat's back rises with a breath |
+| 4.4-5.5 | 5 | light slides along a cello lying on its side |
+| 5.5-6.6 | 6 | a whale's back rises and shines |
+| 6.6-7.7 | c4 | a swan's white back on dark water |
+| 7.7-8.8 | c5 | snow blows off one white drift |
+| 8.8-10 | 8 | the sun lights the edge of a planet |
+| 10-14 | 9 | in a dark studio a line of light slides along the roof of a silver Porsche 911, side-on |
+| 14-15 | c2 | the round headlight comes on |
+| 15-16 | c3 | a hand on the thin wheel with the Porsche crest |
+| 16-18 | c6 | the 911 drives along an empty coast road, side-on |
+| 18-20 | c1 | dark studio, rear view, red lights, the name Porsche |
+
 ## 14. Ferrari, The day the red left: PASS
 
 - **Reference:** 14 Cartier 2025. A quiet place, one witness, magic builds and leaves one changed detail behind (painting, 56.5 s). Here: a tower that was straight until a Ferrari passed; the sweeper is the only witness.
-- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each shot
+- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each
 - **Sound:** morning birds and a slow broom, no music; a far V8 at 3 s; it grows, the cup rattles; at 8.4 s it roars past with a warm echo; a long low stone creak from 10 to 13 s; sudden silence with one bird; the engine fades far away; one small mandolin phrase and the broom starts again.
 - **Brand, realism and risks:** Red car and yellow shield are clear from 6 s. Comic, no damage: no cracks, no falling stone. The tower must be straight in shot 1 and leaning from shot 6 on.
 
@@ -87,7 +278,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 15. Toyota, The dig: PASS
 
 - **Reference:** 11 Mercedes x Coca-Cola. It opens on close details (0-4.4 s, about 1 s each), holds the whole car back until 4.5 s, shows force through a small object (cola tilting, 11 s) and releases in dust and spray (12-15 s). Here: details 0-9.5, whole truck held back to 9.5, force shown by sand falling off the dashboard, release at 16.
-- **Film:** 21 s, 11 shots, 1.9 s a shot on average, one picture for each shot
+- **Film:** 21 s, 11 shots, 1.9 s a shot on average, one picture for each
 - **Sound:** only soft brushes, breath and desert wind at first; low tense strings creep in from 5 s; complete silence from 14.4 to 15 s; then a starter motor, one cough and the engine bursts alive at 15 s with a big low hit, warm rolling guitar and drums as the truck drives out; engine passes the camera.
 - **Brand, realism and risks:** Name readable from 7.6 s, grille badge at the end. Same truck in every picture: beige 1980s pickup. Comic surprise from the team, never danger. Order matters: parts first, whole truck once.
 
@@ -105,10 +296,76 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 15-16.4 | c6 | the exhaust coughs out sand and smoke, the archaeologists jump back with arms up |
 | 16.4-21 | 6 | headlights blazing, the dusty pickup drives up out of the pit straight at the camera and past it, dust fills the frame |
 
+## 16. Volvo, Belted in: PASS
+
+- **Reference:** 13 Prada Galleria. The same locked frame, only the contents change. Here: one passenger seat, one belt click, for everything a family cannot bear to break.
+- **Film:** 21 s, 13 shots, 1.6 s a shot on average, one picture for each
+- **Sound:** the belt click starts every shot and is the rhythm; under it a quiet car, blinker, a hum; no music until 16; then a slow warm piano; the last click is the softest; tyres on wet leaves.
+- **Brand, realism and risks:** Volvo buckle in the first second, Volvo car at the end. Seat and camera identical in every seat shot. Belt sits correctly on the grandmother.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.2 | c1 | macro, a belt clicks into a Volvo buckle |
+| 1.2-3.2 | 1 | locked view of the passenger seat, a three-storey wedding cake wears the belt |
+| 3.2-4.2 | c3 | close, the little sugar couple behind the belt |
+| 4.2-6 | 2 | same frame, a tuba wears the belt, autumn outside |
+| 6-7.8 | 3 | same frame, a snowman wears the belt, snow outside |
+| 7.8-9.4 | 4 | same frame, a goldfish bowl wears the belt, rain outside |
+| 9.4-10.4 | c4 | close, the goldfish looks out |
+| 10.4-12 | 5 | same frame, an olive tree in a pot wears the belt, summer outside |
+| 12-13.4 | 6 | same frame, a shaggy dog in a harness |
+| 13.4-14.4 | c5 | close, wet nose, brown eyes |
+| 14.4-16 | 7 | same frame, the seat is empty, evening |
+| 16-19 | 8 | same frame, a grandmother with a small suitcase, she smiles at the driver |
+| 19-21 | c6 | outside, the dark blue Volvo drives away under autumn trees |
+
+## 17. Amul, Butter sledge: PASS
+
+- **Reference:** 8 Equidim, Lacoste miniatures. Food or cloth becomes a landscape, living people two centimetres tall. The only film of the 50 that keeps this trick. Here: children sledge down a hot paratha on butter.
+- **Film:** 20 s, 11 shots, 1.8 s a shot on average, one picture for each
+- **Sound:** a sizzle that sounds like mountain wind; tiny faraway children's laughter; a dhol starts at 6.6 and speeds up; it stops in the air at 12; one soft splat; giggles; a crisp tear and a satisfied breath.
+- **Brand, realism and risks:** Amul pack in the first and last shot. The children are living people, warm and safe, never eaten. Butter keeps its slab shape.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.8 | c1 | a hand peels open an Amul Butter pack in a warm kitchen, hot parathas behind |
+| 1.8-3.4 | 1 | the slab sits on the steaming paratha mountain and starts to melt |
+| 3.4-5.4 | 2 | tiny children in woollen caps climb the flaky layers with a rope |
+| 5.4-6.6 | c3 | macro, tiny mittens pull the rope over a crisp edge |
+| 6.6-8.8 | 3 | four of them ride the butter like a sledge |
+| 8.8-10.2 | c5 | from above, a melted golden trail winds down the paratha |
+| 10.2-11.4 | c2 | the sledge comes straight at the lens, arms in the air |
+| 11.4-13.6 | 4 | slow motion, it jumps off a crisp fold, golden drops hang |
+| 13.6-15.2 | 5 | it lands in a pool of melted butter, splash |
+| 15.2-16.8 | c6 | the children lie on their backs in butter, laughing |
+| 16.8-20 | 6 | a normal-sized hand tears the paratha, the Amul pack beside it |
+
+## 19. Taj Hotels, One umbrella: PASS
+
+- **Reference:** 4 Cartier cutdown (one clean visual joke, one uniformed hero) with 14 Cartier 2025's night city. Here: a doorman opens an umbrella for one guest and it keeps growing.
+- **Film:** 21 s, 12 shots, 1.8 s a shot on average, one picture for each
+- **Sound:** heavy rain; the umbrella's ratchet clicks, each click deeper, until 10; the rain stops dead at 10.6; a single santoor; one dog sneeze; one drop; the door, warm lobby air.
+- **Brand, realism and risks:** Taj plaque in the first second, hotel through the film. One umbrella, always black, handle always in the doorman's hand. Nobody is hurt or homeless.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.6 | c1 | monsoon night, rain runs down a brass plaque with the word Taj |
+| 1.6-3.6 | 1 | a guest hurries from a black and yellow taxi in front of the grand domed hotel, soaked |
+| 3.6-5.6 | 2 | a turbaned doorman raises a black umbrella over the guest with a calm smile |
+| 5.6-6.8 | c2 | macro, a white-gloved thumb presses the umbrella catch once more |
+| 6.8-8.8 | 3 | the umbrella is now as wide as the entrance, over the taxi and a chai seller |
+| 8.8-10.2 | c3 | from below, its edge sweeps out over the street, the rain curtain moves away |
+| 10.2-12.8 | 4 | from the air, one enormous umbrella covers the hotel and the seafront, rain pouring off the edge |
+| 12.8-14.2 | c4 | the chai seller holds out a palm and finds it dry |
+| 14.2-16 | 5 | beneath it hundreds of people and balloon sellers look up |
+| 16-17.2 | c5 | a street dog looks up at the dry sky |
+| 17.2-18.2 | c6 | macro, one last drop falls from an umbrella rib |
+| 18.2-21 | 6 | the doorman, one hand on the handle, opens the hotel door for the guest and bows slightly |
+
 ## 20. boAt, Skyline equaliser: PASS
 
 - **Reference:** 7 LVMH windows. 47 of 53 cuts land on a sound hit; fast glowing façades, blue-black between (measured). Here: every cut on the beat of a skyline that is itself the equaliser.
-- **Film:** 20 s, 12 shots, 1.7 s a shot on average, one picture for each shot
+- **Film:** 20 s, 12 shots, 1.7 s a shot on average, one picture for each
 - **Sound:** muffled train and street for 1.6 s; then a heavy Indian bass track with dhol and synth, about 100 beats a minute, every tower jump on a kick; all sound cuts out at 14.2 for half a second; one huge bass drop at 14.6; at 17 s the music becomes thin and small, as heard outside the earbuds.
 - **Brand, realism and risks:** Earbud in the first and last shot, brand red in every picture. Towers move as solid light bars, nobody is in danger.
 
@@ -130,7 +387,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 21. Swiggy Instamart, The dosa is still in the air: PASS
 
 - **Reference:** 12 iPhone spec film. A slow object turns in the air (12-16.8 s) while a race happens around it. Here: the dosa hangs in the air in five shots, real time everywhere else.
-- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each shot
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each
 - **Sound:** sizzle and a whoosh; at 2 s time slows to a low drone and a heartbeat; scooter shots at full speed with fast tabla and percussion; back to the drone for each dosa shot; doorbell at 15 s; silence; the dosa lands with a flat slap at 18 s and the tune finishes happily.
 - **Brand, realism and risks:** Orange brand bag, jacket and app from 6 s. The caption will say this is a joke and claims no delivery time. Dosa stays the same size and colour.
 
@@ -151,7 +408,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 22. Mahindra, Wild Thar: PASS
 
 - **Reference:** 3 Eurowings. Long, almost still observation with one tiny subject and patience before the event (2-4 s holds). Here: a wildlife film whose shy animal is a Thar.
-- **Film:** 23 s, 12 shots, 1.9 s a shot on average, one picture for each shot
+- **Film:** 23 s, 12 shots, 1.9 s a shot on average, one picture for each
 - **Sound:** birdsong and whispered breath, shutter clicks; a low engine purr like a growl at 4 s; soft splash; one loud twig snap at 16.6 and everything stops; the engine bolts at 18.6; laughter and birds.
 - **Brand, realism and risks:** Red Thar from 4 s in most shots. It behaves like an animal by movement only: no face, no eyes. Nobody drives visibly. Deer are never touched.
 
@@ -173,7 +430,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 23. Haldiram's, One rustle: PASS
 
 - **Reference:** 6 Lacoste detective. A small clue, a chase that grows, a comic pay-off; the clue is shown before anyone understands it (15.0). Here: one rustle of a pack wakes a whole house; cuts get faster until the crowd.
-- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each
 - **Sound:** ceiling fan, soft snores, a clock; the kitchen is completely silent; one tiny pack rustle at 7.6 s, very clear; then doors, steps, lids and bangles in a rising rhythm with playful dholak from 9.8; full stop at 15 s; then crunching together, laughter and a warm harmonium tune.
 - **Brand, realism and risks:** Pack and name at 5.2 s, 7.2, 15 and 17.4. Faces and hands natural in the crowd. Drum is an open rice drum, children climb out laughing.
 
@@ -192,10 +449,32 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 15-17.4 | 5 | high view, the whole family round him, all hands held out to the pack |
 | 17.4-22 | 6 | everyone squeezed on the kitchen floor munching bhujia, the grandfather smiles and gives in |
 
+## 24. Jaipur Rugs, One blue knot: PASS
+
+- **Reference:** 17 Drawing Prada (one world made inside another, hands at work). Here: each knot a weaver ties makes something real grow in the desert.
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each
+- **Sound:** the loom is the music, beat, thread pull, comb thump; each knot is followed by one new real sound, water, birds, leaves; a pause at 16.8; a sarangi opens over the oasis; one last comb beat.
+- **Brand, realism and risks:** Loom plate at 0 s and label at 20 s. Hands and knots believable. One weaver throughout.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | close, weathered hands tie one bright blue knot on a loom with a small brass plate Jaipur Rugs |
+| 2-3.4 | c2 | in cracked desert, clear water bubbles up |
+| 3.4-5.6 | 2 | beyond the open wall of the hut a round blue pond now lies in the sand |
+| 5.6-6.8 | c1 | balls of blue, green and red wool in a basket |
+| 6.8-8.8 | 3 | the hands tie green knots, a comb beats them down |
+| 8.8-11 | 4 | green palms and grass rise round the pond, goats arrive |
+| 11-12.2 | c3 | a goat drinks, the loom reflected |
+| 12.2-13.8 | c5 | a comb beats red and pink knots into a flower |
+| 13.8-16 | 5 | the weaver looks up, a line of flowers blooms to the door |
+| 16-17.2 | c4 | close, her smiling eyes |
+| 17.2-20 | 6 | from the air, the oasis has exactly the pattern and borders of a rug, the weaver at its fringe |
+| 20-22 | c6 | a hand lifts the woven corner with the label Jaipur Rugs, grass grows beside it |
+
 ## 25. PlayStation, The building plays: PASS
 
 - **Reference:** 3 Eurowings. Only the lights glow, very few shots (0-4, 4-6, 6-9.3, 9.3-12.8), camera glides, empty blue-black sky. Here: six shots of 3-4.5 s with the same blue-black sky and windows as the only light.
-- **Film:** 22 s, 6 shots, 3.7 s a shot on average, one picture for each shot
+- **Film:** 22 s, 6 shots, 3.7 s a shot on average, one picture for each
 - **Sound:** quiet night hum and a far train; one soft controller click with every window change from 3 s; a slow synthesizer pulse builds from 7 s; at 15 s total blackout and silence for one second; at 17 s a whole building cheers behind glass and the warm chord lands.
 - **Brand, realism and risks:** Controller at 4 s, the four shapes at 11 s: brand is clear without a logo. Shapes must stay triangle, circle, cross, square. Real buildings and window grids, small light spill.
 
@@ -211,7 +490,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 26. Netflix, They tuck you in: PASS
 
 - **Reference:** 10 Cartier 2026. Quiet night visitors, mischief, a sleeper, they leave (33-42.9 s: boy asleep, cub enters). Here: characters leave the screen to tuck the viewer in.
-- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each shot
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each
 - **Sound:** battle noise from the TV; a snore at 2 s and the battle stops in the middle of a shout; tiny armour squeaks, tiptoes, a shush; soft clarinet and celesta like a lullaby; blanket rustle; one loud crunch at 17 s and everyone freezes; at 20.5 s two soft low thuds and quiet.
 - **Brand, realism and risks:** Red glow and the N on the set in shots 3 and 11. All characters invented. Tender, never a threat to the sleeper.
 
@@ -229,10 +508,68 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 16.6-18.2 | c6 | the knight eats one piece of popcorn with guilty eyes |
 | 18.2-22 | 6 | calm room, the sleeper tucked in, on the TV the three sit squeezed on one sofa watching over the sleeper, red glow |
 
+## 27. Spotify, Every carriage a different song: PASS
+
+- **Reference:** 5 FreShine slide. One take, constant speed, something wipes the lens every few seconds, sound changes with it. Here: every carriage of a night train lives in its own song.
+- **Film:** 24 s, one take through 7 moments, one picture for each
+- **Sound:** train wheels never stop underneath; each wall is a hard change of music: waltz strings, techno, wedding drums and shehnai, a slow cello under water; outside all of it plays softly together; one click and only the wheels remain.
+- **Brand, realism and risks:** Spotify logo in the first second, green light in the first carriage. All music is new and instrumental, no singing. Dancers and drummers natural.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.6 | c1 | in a dark carriage a thumb rests on a phone with the green Spotify logo and presses play |
+| 2.6-5 | 1 | the camera pulls back and starts to slide sideways past the tired commuter |
+| 5-9 | 2 | a dark carriage wall wipes the lens; the next carriage is a golden ballroom, couples waltz |
+| 9-13 | 3 | a wall wipes the lens; a violet techno club, hands in the air |
+| 13-16.5 | 4 | a wall wipes the lens; a village wedding with drums and marigolds |
+| 16.5-20 | 5 | a wall wipes the lens; under blue water a cellist floats and plays among fish |
+| 20-24 | 6 | the camera is outside: the whole night train crosses a bridge, each window row a different colour, reflected in black water |
+
+## 28. WhatsApp, Two birds, two ticks: PASS
+
+- **Reference:** 14 Cartier 2025 (small animals carry the story at night and weather). Here: a voice message crosses the sea as two small grey birds that turn blue when it is played.
+- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each
+- **Sound:** one breath into a phone, no words; wings and sea wind; a single piano note at each landing; rain; the wind drops at 14; two small chirps as they turn blue; soft laughter, sea.
+- **Brand, realism and risks:** WhatsApp chat and the two ticks in the first second and again at 14.2 s, so the birds are understood. Two birds always, same small kind, grey until 15.8 s, then blue.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.8 | c1 | a phone with a WhatsApp voice message and two small grey ticks beside it |
+| 1.8-3.6 | 1 | an old fisherman on a harbour wall holds the phone, two small grey birds beside him lift off |
+| 3.6-6 | 2 | the two birds fly close together low over a stormy grey sea |
+| 6-8.2 | 3 | they rest on a container ship's rail in the rain, leaning on each other |
+| 8.2-10 | c4 | at dusk they pass under a lit suspension bridge |
+| 10-12 | 4 | they weave between glass towers |
+| 12-14.2 | 5 | they land on a washing line outside a kitchen window, a nurse picks up the phone |
+| 14.2-15.8 | c5 | a thumb presses play, the two small ticks turn blue |
+| 15.8-19 | 6 | on the line the two birds have turned bright blue and lift their wings, the nurse laughs with wet eyes |
+| 19-22 | c6 | the old fisherman looks at the phone and smiles as the sun breaks through |
+
+## 29. Singapore Airlines, Eight window shades: PASS
+
+- **Reference:** 1 Emirates gift plane (calm, polished cabin) with 13 Prada's repeated frame. Here: each window shade that lifts shows another season of the world.
+- **Film:** 21 s, 11 shots, 1.9 s a shot on average, one picture for each
+- **Sound:** soft cabin hush; each shade slides with the same gentle click; each window adds one instrument, flute, bamboo, strings, bells; at 15.4 all play together; a single cabin chime and the quiet of the sky.
+- **Brand, realism and risks:** Batik uniform from the first second, full aircraft with the airline's name for the last three seconds. Aircraft level and calm throughout.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | a dim quiet cabin, a cabin attendant in the dark blue batik uniform lifts one white shade |
+| 2-4.4 | 2 | the oval window is full of cherry blossom hills in pink light |
+| 4.4-5.6 | c6 | one pink petal lies on a leather armrest |
+| 5.6-6.8 | c3 | a child's hand pushes up the next shade |
+| 6.8-8.8 | 3 | green rice terraces in golden light |
+| 8.8-10.2 | c4 | green and gold light moves over a cup of tea |
+| 10.2-12.2 | 4 | a red and gold autumn forest |
+| 12.2-14.2 | 5 | snow mountains under green northern lights |
+| 14.2-15.4 | c5 | a sleeping passenger's calm face in green light |
+| 15.4-18 | 6 | wide down the cabin, all shades open, each window throws a different colour across the aisle, the attendant walks through |
+| 18-21 | c1 | outside at blue hour a Singapore Airlines aircraft flies calmly above the clouds |
+
 ## 30. Burger King, The dragon's kitchen: PASS
 
 - **Reference:** 9 Woolmark. A film genre played completely straight, threat growing in steps (jeans, figure, street, motorway), shots of 1-2 s, then the turn. Here: fantasy-war film played straight, steps are cave, eye, dragon, fire, then the turn into a kitchen.
-- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each
 - **Sound:** storm, rain on armour, heavy slow war drums and a low choir building; a huge breath in at 10.6 s; dead silence for half a second at 11.6; the fire roars at 12 s and shrinks into a kitchen sizzle at 14.4; the choir comes back suddenly cheerful and light; a small counter bell rings at 19 s.
 - **Brand, realism and risks:** Flame grilling is the brand's own point. Paper with the name at 15.8 s, crown at 19 s. Dragon calm and photoreal, nobody is hurt, food looks fresh.
 
@@ -254,7 +591,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 31. Heinz, The white suit: PASS
 
 - **Reference:** 9 Woolmark (genre played straight) with 16 Ralph Lauren (near silence for about 4 s, then one hit). Here: Western duel whose danger is one drop of ketchup over a white suit.
-- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each shot
+- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each
 - **Sound:** wind, a creaking sign, slow spurs; shutters slam at 6-9 s; a single tolling guitar note; heartbeat; almost total silence from 11 to 15.6 s while the drop hangs and falls; a tiny soft plop; then the town cheers and a happy harmonica and guitar tune.
 - **Brand, realism and risks:** Bottle at 3.8 s and in the last shot, ketchup is the star. Invented actor. Drop thick and slow. Suit must stay white.
 
@@ -274,7 +611,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 32. Oreo, Twist: PASS
 
 - **Reference:** 4 Cartier cutdown (one clean visual joke, no explanation) on the editing of the brand film library's fast match-cut films. Here: one twist, answered by every round thing in town.
-- **Film:** 20 s, 10 shots, 2.0 s a shot on average, one picture for each shot
+- **Film:** 20 s, 10 shots, 2.0 s a shot on average, one picture for each
 - **Sound:** porch birds; one biscuit twist click at 1.4 s; each round thing answers with the same click, louder and lower each time, over a bouncy double bass and finger snaps; everything stops at 15.2; one lick; one small laugh.
 - **Brand, realism and risks:** Oreo in the first and last seconds and its shape in every shot. Cream thick, clean and white. Nobody in danger; the car is parked.
 
@@ -294,7 +631,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 33. KitKat, The statues take a break: PASS
 
 - **Reference:** 10 Cartier 2026. Quiet mischief across a city, statues and animals of the house behave like the living (33-42.9 s). Here: one SNAP and the statues of a city take their break.
-- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each
 - **Sound:** city birds; one very crisp SNAP at 1 s is the only hit; stone creaks, a bronze sigh; a lazy upright bass and brushes from 3.4 s; a clock strikes at 17.2, the bass stops; a stone scrape; silence and birds.
 - **Brand, realism and risks:** Red wrapper at 0, 15.4 and 18.4 s. Statues stay bronze and stone, general figures, no real person.
 
@@ -316,7 +653,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 34. Dyson, Walking the tornado: PASS
 
 - **Reference:** 4 Cartier cutdown (one joke carried through) with 13 Prada (dry, elegant street walk). Here: a woman walks a small tornado like a dog; it goes home into its machine.
-- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each shot
+- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each
 - **Sound:** a metal clip jingle and small gusts, footsteps; light bassoon and plucked strings from 3.6 s; leaves rustle, a wet shake; at 12.4 s music holds; a click at 14.8 and the wild wind turns into one smooth soft airflow; a sigh.
 - **Brand, realism and risks:** The hairdryer is on screen from 12.4 s to the end, nearly half the film. Tornado stays dog-sized and playful, no damage.
 
@@ -336,7 +673,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 35. Samsung, Fold it and go: PASS
 
 - **Reference:** 11 Mercedes x Coca-Cola. One clean satisfying gesture per shot on a pale set, every action ends in the product. Here: the opening click of a folding phone teaches a student to fold the whole flat.
-- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each
 - **Sound:** one precise click at 0.8 s; each fold has the real sound of the thing made small, a piano chord squashed, springs, a bicycle bell, always ending in the same click; light plucked rhythm made from the clicks from 7 s; silence at 15.6; the last click opens the phone at 17.6 and warm music opens with it.
 - **Brand, realism and risks:** Phone in the first second and the last five. Things fold like stiff card and stay solid, no melting. Invented faces.
 
@@ -358,7 +695,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 36. Canon, The patient one: PASS
 
 - **Reference:** 13 Prada Galleria. One locked frame holds 0-5.8 s while life enters and leaves it; product stays in the middle; very quiet. Here: one locked frame holds 0-18.5 s while five seasons pass, then two release shots.
-- **Film:** 23 s, 6 shots, 3.8 s a shot on average, one picture for each shot
+- **Film:** 23 s, 6 shots, 3.8 s a shot on average, one picture for each
 - **Sound:** no music for the first 18 seconds, only the pond: frogs and mist, then crickets, then dry leaves and wind, then muffled snow and one robin, then birdsong; total silence at 18.3; one crisp camera shutter click at 18.8 s; a deep slow-motion splash and one warm piano chord that rings out.
 - **Brand, realism and risks:** The white Canon telephoto lens is in the centre of the frame for 18 s. The person breathes and blinks in every season, so never looks lifeless. Seasons change by soft dissolve; body, stool and tripod must not move.
 
@@ -371,10 +708,26 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 14.4-18.8 | 5 | exactly the same locked frame, spring again, chicks chirp in a nest on the hat, a kingfisher lands on the branch, the finger slowly presses the shutter |
 | 18.8-23 | 6 | extreme slow motion, the kingfisher dives into the water, a crown of drops hangs in the air |
 
+## 37. Nivea, The cracked desert: PASS
+
+- **Reference:** 20 Laverne perfume (one long slow idea, then the product) with 8's change of scale. Here: a cracked desert is the back of a hand in winter, and the snow that heals it is cream.
+- **Film:** 19 s, 6 shots, 3.2 s a shot on average, one picture for each
+- **Sound:** dry wind and creaking earth; the first flake lands with a soft thud; a low warm choir; everything hushes at 9.4; the click of a tin lid at 12.8; one slow breath; light footsteps in snow.
+- **Brand, realism and risks:** Nivea tin fills the picture from 12.6 s, blue sky and white repeat its colours. No medical claim. Skin natural. Change of scale reads in one look.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-3.6 | 1 | slow flight over endless cracked dry earth, one tiny traveller with a scarf |
+| 3.6-6.2 | 2 | big soft white flakes start to fall, the traveller looks up |
+| 6.2-9.4 | 3 | white covers the plain, the cracks close |
+| 9.4-12.6 | 4 | slow pull back: the tiny traveller stands on the back of a giant hand, white cream spreads across the skin |
+| 12.6-16 | 5 | at a frosty window hands hold an open blue Nivea tin, a thumb takes a little cream |
+| 16-19 | 6 | the traveller strolls on over a smooth white plain under a clean blue sky |
+
 ## 39. DHL, The box never stops: PASS
 
 - **Reference:** 21 Bleu de Chanel. About one shot a second, cut on movement (9.9-12). Here: 14 shots, every cut on the hand-over, box at the same place in the frame.
-- **Film:** 19 s, 14 shots, 1.4 s a shot on average, one picture for each shot
+- **Film:** 19 s, 14 shots, 1.4 s a shot on average, one picture for each
 - **Sound:** every catch is a drum hit from a different country, one rhythm that builds and speeds up without a break; at 15.8 s one beat of nothing; a door bell; the box is set down softly; a small breath and mountain birds.
 - **Brand, realism and risks:** Yellow box with red letters in the centre of every frame, always moving left to right, always the same size. Respectful, natural people.
 
@@ -398,7 +751,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 40. Mastercard, Tap: PASS
 
 - **Reference:** 14 Cartier 2025. A child and a quiet place, magic builds through the night in long shots (56.5 s film, 1.8-4 s shots). Here: one tap of a card wakes a closed seaside.
-- **Film:** 23 s, 11 shots, 2.1 s a shot on average, one picture for each shot
+- **Film:** 23 s, 11 shots, 2.1 s a shot on average, one picture for each
 - **Sound:** rain and gulls; a soft two-note tap tone at 4 s; an old carousel organ wheezes awake; the same tone at 11 and the sea draws back with a deep rush; the tone at 14.8 and a shimmer; then a full warm waltz to the end.
 - **Brand, realism and risks:** Card with red and yellow circles at 3.6, 9.2, 10.8 s. No readable name or number on it. Lion mouth and hands correct.
 
@@ -419,7 +772,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 41. Michelin, The ice ballet: PASS
 
 - **Reference:** 9 Woolmark. Genre played completely straight. Here: a town slipping on ice is filmed as a grand ballet; only the tyre does not dance.
-- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each
 - **Sound:** a grand serious waltz for strings; shoes hiss on ice; at 9.4 s the orchestra thins to one instrument and the crisp crunch of the tyre leads; music stops dead when the car stops at 17; one quack; one last chord for the pose.
 - **Brand, realism and risks:** Tyre with its name fills the picture from 9.4 s and again at 18.4. Slips are graceful, nobody falls or is hurt.
 
@@ -441,7 +794,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 42. Faber-Castell, The drawn dog: PASS
 
 - **Reference:** 15 Drawing Prada. A hand-drawn creature shares a real street with a real person and has its own opinion (1.5-2.9, 5-6.4, 10-10.4 s); 7 shots in 13 s. Here: a red pencil-line dog on real walls, 6 longer shots, joke and feeling carried by the dog.
-- **Film:** 23 s, 6 shots, 3.8 s a shot on average, one picture for each shot
+- **Film:** 23 s, 6 shots, 3.8 s a shot on average, one picture for each
 - **Sound:** the dog has only pencil sounds: scratchy little steps, a scribbled bark; soft city air; light playful piano and pizzicato strings from 4 s; the music and scratching stop at 11.5 s for one sad second; one long pencil line at 15 s brings the melody back; it slows to a lullaby and soft scratchy breathing at the end.
 - **Brand, realism and risks:** Red pencil in the girl's hand in five shots, the pencil tin at the end. Dog stays a flat line on real surfaces, never a 3D animal. Crossing is empty of traffic, so the scene is safe.
 
@@ -457,7 +810,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 43. Barilla, The pasta orchestra: PASS
 
 - **Reference:** 16 Ralph Lauren. Dark stage, warm gold, near silence before one big hit. Here: a home cook snaps spaghetti and, for 15 seconds, conducts an orchestra of pasta.
-- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each shot
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each
 - **Sound:** one dry snap at 1 s; then only pasta sounds, plucked spaghetti, ridges scraped, taps and rattles in rhythm; real strings and brass join at 7 s and swell; the biggest hit at 15.4; total silence with falling flour; water boiling, a fork, a child laughs.
 - **Brand, realism and risks:** Blue Barilla box in the first and last shot; pasta in every shot. Instruments easy to recognise. Food stays appetising.
 
@@ -478,7 +831,7 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 ## 44. Samsonite, The carousel derby: PASS
 
 - **Reference:** 12 iPhone spec film. A race with comedy and quick reaction cuts. Here: suitcases on an airport belt are a horse race; the blue Samsonite wins.
-- **Film:** 21 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Film:** 21 s, 12 shots, 1.8 s a shot on average, one picture for each
 - **Sound:** dull airport hum; a bell and a gate bang at 3.4 s; hooves made of wheel noise, a racing brass tune, the crowd rises; at 12 s all sound stops for a camera shutter and one breath; a roar; at 18.8 only the clean click of the handle.
 - **Brand, realism and risks:** Blue Samsonite is in front from 2 s to the end. No faces on the cases, no speech, no announcer words.
 
@@ -497,10 +850,32 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 16.2-18.8 | 6 | the owner proudly lifts the wreathed case, confetti, applause |
 | 18.8-21 | c6 | close, a hand takes the handle, the Samsonite name plate, handle clicks |
 
+## 45. Ray-Ban, Lower the sun: PASS
+
+- **Reference:** 18 Cartier teaser (small move, held look) with 12's quick reactions. Here: each time the sunglasses slide down, the sun goes down with them.
+- **Film:** 20 s, 12 shots, 1.7 s a shot on average, one picture for each
+- **Sound:** noon cicadas; a tiny squeak each time the glasses slide and the whole world bends to evening crickets; push up, cicadas again; a lazy surf guitar underneath; silence at 15; the click of folding frames; crickets.
+- **Brand, realism and risks:** Glasses in almost every shot, name readable at 2 s and 18.4 s. Light on the face always matches the sky.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | noon at a desert motel, someone in black Ray-Ban Wayfarers leans on the wall |
+| 2-3.4 | c1 | extreme close, the lens with the Ray-Ban name, the sun reflected |
+| 3.4-5.4 | 2 | a finger slides the glasses a little down the nose, the light on the face turns orange |
+| 5.4-7.4 | 3 | behind, the sun has dropped to the horizon, long shadows |
+| 7.4-8.6 | c2 | a guest on a sunbed squints at the sky, confused |
+| 8.6-10.4 | 4 | the finger pushes the glasses up: bright noon again |
+| 10.4-11.4 | c4 | a lizard on a stone looks up |
+| 11.4-12.8 | c3 | the glasses slide again: dusk, the neon sign flickers on |
+| 12.8-15 | 5 | close, glasses low, eyes look over them, night and neon behind |
+| 15-16.6 | c5 | three guests with towels stare at the stars |
+| 16.6-18.4 | 6 | the person folds the glasses under a sky full of stars |
+| 18.4-20 | c6 | the folded Ray-Bans on a wooden rail, moonlight, motel neon |
+
 ## 46. Bateel, The perfect heist: PASS
 
 - **Reference:** 9 Woolmark for the genre played straight, 19 Hublot for black with one gleam (0.3-3.2 s). Here: silent heist film, black, laser red, then warm gold, 1.4-2.5 s shots; the turn is that they ignore the diamonds.
-- **Film:** 21 s, 11 shots, 1.9 s a shot on average, one picture for each shot
+- **Film:** 21 s, 11 shots, 1.9 s a shot on average, one picture for each
 - **Sound:** breath, rope and tiny metal clicks; a low heist pulse from 3 s that tightens; lock thunk at 8 s; the pulse walks on past the diamonds; total silence at 12.2 s as the box opens; one soft bite; then a warm relaxed oud phrase with hand percussion to the end.
 - **Brand, realism and risks:** Box with the brand name at 12.4 s and in the last shot. Dates natural and glossy. Comic crime without weapons or violence. Watch for doubled box lid lettering.
 
@@ -518,10 +893,31 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 16-17.4 | c6 | a guard with a torch stands in the vault door and raises an eyebrow |
 | 17.4-21 | 6 | masks up, the two thieves and the guard sit on gold bars sharing dates and small cups of coffee, smiling |
 
+## 47. Jumeirah, The hotel sets sail: PASS
+
+- **Reference:** 1 Emirates gift plane. An impossible thing filmed as if it happened, bystanders included. Here: the sail-shaped hotel lifts anchor one evening and sails.
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each
+- **Sound:** evening waves; one deep ship's horn at 2.4; ropes and chain; murmurs; a hush at 13; a great cloth fills with wind; oud and low strings; the horn again, far away.
+- **Brand, realism and risks:** The hotel is in almost every shot and stays whole, upright and level. Guests calm. Jumeirah on the cup at 12.2 s.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.4 | 1 | dusk, a quiet Dubai beach, the white sail-shaped Burj Al Arab on its island, a couple walk a dog |
+| 2.4-4.2 | 2 | on the terrace staff in white pull in a thick rope and a brass anchor, calm and proud |
+| 4.2-5.4 | c2 | the anchor breaks out of the water, dripping |
+| 5.4-7 | c4 | in the gold lobby a concierge in cream uniform turns a ship's wheel |
+| 7-9 | 3 | from the beach, the whole tower slides slowly to the left, a white wake behind it, people stand up |
+| 9-10.2 | c1 | a child points, ice cream melting |
+| 10.2-12.2 | 4 | on a high balcony two guests with tea watch the shore lights slide away |
+| 12.2-13.4 | c6 | a gold-rimmed Jumeirah tea cup slides slowly across a tablecloth |
+| 13.4-16 | 5 | from the air, the tower glides over dark blue sea with a long wake, dhows escort it |
+| 16-17.6 | c5 | an old dhow captain with a lamp salutes |
+| 17.6-22 | 6 | past a child's shoulder, the lit sail is tiny on the horizon beside a thin moon |
+
 ## 48. Havaianas, Every step is a beach: PASS
 
 - **Reference:** 4 Cartier cutdown and 12 iPhone spec film (one relaxed hero, one repeated trick). Here: each step of the flip-flop leaves a piece of beach in a frozen city.
-- **Film:** 20 s, 12 shots, 1.7 s a shot on average, one picture for each shot
+- **Film:** 20 s, 12 shots, 1.7 s a shot on average, one picture for each
 - **Sound:** icy wind and traffic; with each flap of the sandal one second of beach, waves, a samba guitar, then wind again; the flaps come faster; from 11 s the beach stays; full samba with whistles and laughter; ends on one wave.
 - **Brand, realism and risks:** Sandal with its name at 0 and 9.8 s, on his feet all through. Feet and toes natural, five toes. Footprints clear.
 
@@ -539,3 +935,47 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 14.4-15.6 | c4 | a grey scarf drops on the sand |
 | 15.6-18.4 | 6 | the whole city square is a beach, people in suits play football barefoot |
 | 18.4-20 | c6 | close, briefcase and football in the sand, game behind |
+
+## 49. DJI, The lost balloon: PASS
+
+- **Reference:** 14 Cartier 2025 (a child, a small helper, magic at dusk) with 2 TruHauz (one red thing always in frame). Here: a drone brings back a lost balloon.
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each
+- **Sound:** a child's gasp; soft propellers that sound like a small voice; wind grows with height; wings; almost silence above the clouds; one plucked string when the balloon is caught; propellers hum down; a laugh.
+- **Brand, realism and risks:** DJI drone from 2 s, name on the arm at 13.2 s. Balloon same size and red. Drone never close to the child's face, no danger.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | a child on a rooftop loses a red balloon, the hand still up |
+| 2-3.6 | c1 | small hands unfold a grey DJI drone on a wooden table |
+| 3.6-5.6 | 2 | the drone lifts off beside the child and follows the balloon |
+| 5.6-6.8 | c3 | close, the drone's round camera eye, the red balloon reflected |
+| 6.8-9 | 3 | the red balloon ahead between tall towers, sun flashing |
+| 9-10.8 | c4 | it slips through a flock of white pigeons |
+| 10.8-13.2 | 4 | the drone and the balloon alone above soft clouds |
+| 13.2-14.8 | c5 | the white string hooks round the drone's arm, the letters DJI on it |
+| 14.8-17 | 5 | both sink back toward the city lights |
+| 17-18.2 | c2 | the child with the remote control sees them coming |
+| 18.2-20.4 | 6 | the drone hovers low, the child takes the string |
+| 20.4-22 | c6 | close, the child hugs the balloon and laughs |
+
+## 50. Twinings, Where the fog comes from: PASS
+
+- **Reference:** 20 Laverne perfume (one slow flowing element) with 16's hush. Here: all the fog in London rises from one cup of tea.
+- **Film:** 21 s, 12 shots, 1.8 s a shot on average, one picture for each
+- **Sound:** a kettle whistle becomes a far ship's horn; the fog softens the city, bells and buses through cotton; a hush at 14.8; one sip; a sigh; then birds, sun, the city wakes.
+- **Brand, realism and risks:** Twinings box in the first second, tag on the cup at 17.8 s. Steam moves like steam. Skyline believable.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | c1 | dawn, hot water is poured into a white cup, a Twinings box beside it on an attic windowsill |
+| 2-4 | 1 | the cup steams above the London roofs |
+| 4-5.4 | c2 | macro, steam rolls over the sill like water over a weir |
+| 5.4-7.4 | 2 | it flows down the roof tiles |
+| 7.4-10.2 | 3 | from the air, thick white fog fills London, only towers rise out of it |
+| 10.2-11.6 | c3 | a cyclist and a street lamp fade into white |
+| 11.6-13.6 | 4 | a red bus glows in the fog, people at the stop close their eyes and breathe in |
+| 13.6-14.8 | c4 | a postal worker breathes in, smiling |
+| 14.8-16.6 | 5 | at the window an old person lifts the cup and sips |
+| 16.6-17.8 | c5 | in a lane the fog runs backwards toward the attic window |
+| 17.8-19 | c6 | macro, the last wisp slips into the cup, clear amber tea |
+| 19-21 | 6 | the old person lowers the cup and smiles, the city behind is clear and golden |
