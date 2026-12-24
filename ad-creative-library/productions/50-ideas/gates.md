@@ -2,6 +2,88 @@
 
 Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines.md`. A film is sent to video only with PASS. The result after the video is in `results.md`.
 
+## 7. Hermès, The ribbon gallops: PASS
+
+- **Reference:** 16 Ralph Lauren. One line of light runs through the film like a fuse and becomes horse and rider (2.5-7.4), silence before the hit (15.5). Here: one orange silk ribbon becomes a horse, runs through Paris and ends as the bow on the box; hooves are the only rhythm.
+- **Film:** 20 s, 10 shots, 2.0 s a shot on average, one picture for each shot
+- **Sound:** only hoofbeats and silk rustle from the first second, light and quick on wood, then ringing on stone; deep brass enters at 6.6 s and climbs; at 15.4 s everything stops dead; one soft leather creak and the tight pull of a silk bow; a single long cello note.
+- **Brand, realism and risks:** Orange box with brown edge is the house's best-known object and closes the film. The horse must read as silk ribbon, light and loose, never as plastic. No logo needed in the picture.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.8 | c1 | macro, the loose end of an orange silk ribbon on a wooden spool twitches by itself |
+| 1.8-3.2 | 1 | the ribbon rises from the workbench and curls into the head and neck of a horse |
+| 3.2-5.2 | 2 | the silk ribbon horse leaps out of the attic window over the zinc roofs of Paris |
+| 5.2-6.6 | c2 | extreme close, soft silk hooves strike wet cobbles, small splash |
+| 6.6-8.8 | 3 | low angle, the ribbon horse gallops down the street, loose silk streaming behind, a cyclist looks back |
+| 8.8-10 | c4 | the cyclist's astonished face as orange silk whips past |
+| 10-11.8 | 4 | the horse passes the cafe tables, the waiter saves his tray |
+| 11.8-13 | c3 | close side view, the silk mane streams in the wind |
+| 13-15.6 | 5 | the ribbon horse rears up on the pale stone bridge against the sky, then its shape loosens into flying ribbon |
+| 15.6-20 | c6 | gloved hands hold an orange box, the last ribbon loops round it, ties itself into a bow and lies still |
+
+## 9. Adidas, The crossing gets up: PASS
+
+- **Reference:** 21 Bleu de Chanel. Percussive, about one shot a second, one person, body details, product last (9.9-12). Here: 12 shots driven by footsteps, product and stripes complete only at the end.
+- **Film:** 20 s, 11 shots, 1.8 s a shot on average, one picture for each shot
+- **Sound:** walk-signal beeps in the rain become the beat at 2 s; footsteps are the drums, breath is the hi-hat, bass joins at 6.4 s; it all stops for half a second at 14.2; then slap, slap, slap as the three stripes land; one deep bass hit and rain.
+- **Brand, realism and risks:** Three stripes are in nearly every shot, small adidas logo on the chest at the end. Always exactly three. Jacket must be plain before 14.4 s.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | low macro, exactly three painted white stripes of a zebra crossing peel up from wet black asphalt |
+| 2-3.2 | c1 | close, black running shoes hit wet asphalt with spray |
+| 3.2-5.2 | 2 | behind the runner in plain black, exactly three white stripes skim over the road after him |
+| 5.2-6.4 | c2 | the runner looks back over his shoulder, breathing hard |
+| 6.4-8.2 | 3 | high view, the three parallel stripes sweep round a line of cars like a race track, the runner ahead |
+| 8.2-9.2 | c5 | side close, the plain black sleeve pumping, no stripes on it |
+| 9.2-10.4 | c4 | the runner crosses under a red traffic light, reflections in the road |
+| 10.4-12.4 | 4 | the three stripes loop round a street lamp, the runner jumps the barrier through the loop |
+| 12.4-14.4 | 5 | tunnel, side view, runner and three stripes neck and neck, lights streak |
+| 14.4-16.4 | c6 | extreme close, the three white stripes land one, two, three down the black sleeve |
+| 16.4-20 | 6 | the runner stands under the street lamp catching breath, three clean stripes on the sleeve, small smile, slow push in |
+
+## 11. The North Face, Expedition to the freezer aisle: PASS
+
+- **Reference:** 9 Woolmark. A serious genre played straight for a silly subject; the genre is clear at once, the truth arrives after a few seconds (0-5.4). Here: mountain film to 2.8 s, then the reveal of the freezer aisle.
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each shot
+- **Sound:** howling wind, breath in a mask, radio crackle, rope strain, all serious; low orchestral drone from 5 s; axe bite and metal clicks; at 14.5 s the wind cuts dead and there is only a cheerful tinny shop jingle and a till beep; at 18 s wind and a full heroic orchestra return.
+- **Brand, realism and risks:** The North Face jackets fill nearly every shot, logo on the chest. Deadpan faces, nobody laughs. Rope and hands must look real.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.8 | 1 | three roped climbers in yellow, red and black The North Face jackets lean into a howling blizzard |
+| 2.8-4.2 | c1 | extreme close, frosted goggles, strip lights of a supermarket reflected in them |
+| 4.2-6.8 | 2 | reveal, the same three walk roped together down an ordinary supermarket freezer aisle, frost blowing from the open doors |
+| 6.8-7.9 | c2 | close, crampon boots click on shiny floor tiles |
+| 7.9-9.6 | 3 | an ice axe bites into thick frost beside the frozen peas |
+| 9.6-10.8 | c3 | a glove clips a carabiner to a shelf rail |
+| 10.8-13.2 | 4 | the climber in red hangs from the rope along the freezer, reaching for a tub of ice cream on top |
+| 13.2-14.5 | c4 | close, gloved fingertips just short of the tub |
+| 14.5-16.8 | 5 | a shopper with a red basket reaches past them, takes something and waits politely |
+| 16.8-18 | c6 | the cashier watches them and raises an eyebrow |
+| 18-22 | 6 | the three stand on the freezer cabinet as on a summit, lifting the ice cream tub, slow heroic push in |
+
+## 14. Ferrari, The day the red left: PASS
+
+- **Reference:** 14 Cartier 2025. A quiet place, one witness, magic builds and leaves one changed detail behind (painting, 56.5 s). Here: a tower that was straight until a Ferrari passed; the sweeper is the only witness.
+- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each shot
+- **Sound:** morning birds and a slow broom, no music; a far V8 at 3 s; it grows, the cup rattles; at 8.4 s it roars past with a warm echo; a long low stone creak from 10 to 13 s; sudden silence with one bird; the engine fades far away; one small mandolin phrase and the broom starts again.
+- **Brand, realism and risks:** Red car and yellow shield are clear from 6 s. Comic, no damage: no cracks, no falling stone. The tower must be straight in shot 1 and leaning from shot 6 on.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.8 | c1 | early morning, a round white marble tower stands straight and vertical on an empty lawn, nothing moves |
+| 2.8-4.6 | 2 | an old street sweeper stops, a hand to the ear, espresso on the wall behind |
+| 4.6-6 | c3 | close, the espresso trembles in its cup, rings spread |
+| 6-8.4 | 3 | a red Ferrari comes round the corner of the old wall, pigeons fly up |
+| 8.4-9.8 | c2 | extreme close, red bodywork, spinning wheel and the yellow prancing horse shield, road rushing |
+| 9.8-12.4 | 5 | the red Ferrari passes in front of the tower, and the tower slowly bends over to look after it |
+| 12.4-14.2 | c4 | close on the top balcony tilting, pigeons slide and flap off |
+| 14.2-16.2 | c5 | the sweeper's face looking up, jaw open |
+| 16.2-18.2 | c6 | the Ferrari disappears down an empty old street |
+| 18.2-22 | 6 | wide, the tower stays leaning, the sweeper tilts the head and body to the same angle to look at it, then goes on sweeping |
+
 ## 15. Toyota, The dig: PASS
 
 - **Reference:** 11 Mercedes x Coca-Cola. It opens on close details (0-4.4 s, about 1 s each), holds the whole car back until 4.5 s, shows force through a small object (cola tilting, 11 s) and releases in dust and spray (12-15 s). Here: details 0-9.5, whole truck held back to 9.5, force shown by sand falling off the dashboard, release at 16.
@@ -23,6 +105,71 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 15-16.4 | c6 | the exhaust coughs out sand and smoke, the archaeologists jump back with arms up |
 | 16.4-21 | 6 | headlights blazing, the dusty pickup drives up out of the pit straight at the camera and past it, dust fills the frame |
 
+## 20. boAt, Skyline equaliser: PASS
+
+- **Reference:** 7 LVMH windows. 47 of 53 cuts land on a sound hit; fast glowing façades, blue-black between (measured). Here: every cut on the beat of a skyline that is itself the equaliser.
+- **Film:** 20 s, 12 shots, 1.7 s a shot on average, one picture for each shot
+- **Sound:** muffled train and street for 1.6 s; then a heavy Indian bass track with dhol and synth, about 100 beats a minute, every tower jump on a kick; all sound cuts out at 14.2 for half a second; one huge bass drop at 14.6; at 17 s the music becomes thin and small, as heard outside the earbuds.
+- **Brand, realism and risks:** Earbud in the first and last shot, brand red in every picture. Towers move as solid light bars, nobody is in danger.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-1.6 | 1 | macro, a finger presses a black boAt earbud into an ear, city lights blurred |
+| 1.6-3.2 | 2 | a row of identical dark low towers across black water, dead quiet |
+| 3.2-5.6 | 3 | on the beat the same towers shoot up and drop like equaliser bars, windows filling red from the bottom, white at the tips, reflections jump in the water |
+| 5.6-6.6 | c1 | extreme close, the listener's face, eyes open, red light pulsing on the skin |
+| 6.6-8.4 | 4 | rooftop, washing lines bounce and a family dances, red towers pump behind |
+| 8.4-9.4 | c2 | a glass of chai on the wall, rings jump on every beat |
+| 9.4-11 | 5 | street, autorickshaws bounce on their wheels in time, headlights flash |
+| 11-12 | c5 | the rickshaw driver taps the handlebar and grins |
+| 12-13 | c4 | a rooftop dog bobs its head to the beat |
+| 13-14.4 | 6 | low angle between two towers rushing up and down |
+| 14.4-17 | 7 | across the water the bars settle into one smooth mountain-shaped wave, glowing red |
+| 17-20 | 8 | train doorway, the young person with boAt earbuds nods, eyes closed, a calm ordinary skyline slides past |
+
+## 21. Swiggy Instamart, The dosa is still in the air: PASS
+
+- **Reference:** 12 iPhone spec film. A slow object turns in the air (12-16.8 s) while a race happens around it. Here: the dosa hangs in the air in five shots, real time everywhere else.
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each shot
+- **Sound:** sizzle and a whoosh; at 2 s time slows to a low drone and a heartbeat; scooter shots at full speed with fast tabla and percussion; back to the drone for each dosa shot; doorbell at 15 s; silence; the dosa lands with a flat slap at 18 s and the tune finishes happily.
+- **Brand, realism and risks:** Orange brand bag, jacket and app from 6 s. The caption will say this is a joke and claims no delivery time. Dosa stays the same size and colour.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2 | 1 | a home cook tosses a big golden dosa from the pan high into the air |
+| 2-3.8 | c5 | extreme slow motion, the dosa turns in the air, steam frozen around it |
+| 3.8-5 | c3 | an empty steel bowl beside half a coconut, no chutney |
+| 5-6.2 | c2 | the cook's eyes go wide, mouth open |
+| 6.2-8 | 2 | the cook grabs a phone with an orange Swiggy Instamart screen while the dosa still hangs above |
+| 8-10 | 3 | a rider in orange races a scooter through a night market, orange Instamart bag on the back |
+| 10-11.2 | c4 | the scooter wheel cuts through a puddle, orange above |
+| 11.2-13.2 | 4 | kitchen, the dosa has turned only a little, the grandmother watches it over her glasses |
+| 13.2-15 | 5 | the rider runs up the apartment stairs with an orange bag |
+| 15-16.2 | c6 | a finger in an orange sleeve presses the brass doorbell |
+| 16.2-22 | 6 | the cook slides a bowl of white coconut chutney onto the table, the dosa lands flat on the plate beside it, everyone breathes out and smiles |
+
+## 23. Haldiram's, One rustle: PASS
+
+- **Reference:** 6 Lacoste detective. A small clue, a chase that grows, a comic pay-off; the clue is shown before anyone understands it (15.0). Here: one rustle of a pack wakes a whole house; cuts get faster until the crowd.
+- **Film:** 22 s, 12 shots, 1.8 s a shot on average, one picture for each shot
+- **Sound:** ceiling fan, soft snores, a clock; the kitchen is completely silent; one tiny pack rustle at 7.6 s, very clear; then doors, steps, lids and bangles in a rising rhythm with playful dholak from 9.8; full stop at 15 s; then crunching together, laughter and a warm harmonium tune.
+- **Brand, realism and risks:** Pack and name at 5.2 s, 7.2, 15 and 17.4. Faces and hands natural in the crowd. Drum is an open rice drum, children climb out laughing.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.6 | 1 | silent afternoon, a grandfather in white tiptoes between a dozen sleeping relatives |
+| 2.6-4 | c1 | close, bare feet step past a sleeping arm |
+| 4-5.2 | c2 | the ceiling fan turns slowly, seen from the floor |
+| 5.2-7.2 | 2 | in the kitchen he holds the red Haldiram's pack, eyes wide, pinching the corner |
+| 7.2-8.6 | c3 | extreme close, two fingers tear the corner a few millimetres |
+| 8.6-9.8 | 3 | a sleeping aunt's eyes snap open |
+| 9.8-10.8 | c4 | an uncle's eye opens on his pillow |
+| 10.8-11.8 | c5 | two children sit straight up |
+| 11.8-12.8 | c6 | many bare feet and sari hems rush over the floor |
+| 12.8-15 | 4 | relatives appear from the window, a cupboard, a steel drum and the loft |
+| 15-17.4 | 5 | high view, the whole family round him, all hands held out to the pack |
+| 17.4-22 | 6 | everyone squeezed on the kitchen floor munching bhujia, the grandfather smiles and gives in |
+
 ## 25. PlayStation, The building plays: PASS
 
 - **Reference:** 3 Eurowings. Only the lights glow, very few shots (0-4, 4-6, 6-9.3, 9.3-12.8), camera glides, empty blue-black sky. Here: six shots of 3-4.5 s with the same blue-black sky and windows as the only light.
@@ -38,6 +185,27 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 11-15 | 4 | wide, triangle, circle, cross and square made of lit windows pulse on the two towers, slow push in |
 | 15-18 | 5 | everything goes black at once, one window stays lit, a small person inside raises both arms |
 | 18-22 | 6 | balconies full of neighbours in pyjamas waving and laughing across the gap, controllers in hand, warm light, slow rise |
+
+## 26. Netflix, They tuck you in: PASS
+
+- **Reference:** 10 Cartier 2026. Quiet night visitors, mischief, a sleeper, they leave (33-42.9 s: boy asleep, cub enters). Here: characters leave the screen to tuck the viewer in.
+- **Film:** 22 s, 11 shots, 2.0 s a shot on average, one picture for each shot
+- **Sound:** battle noise from the TV; a snore at 2 s and the battle stops in the middle of a shout; tiny armour squeaks, tiptoes, a shush; soft clarinet and celesta like a lullaby; blanket rustle; one loud crunch at 17 s and everyone freezes; at 20.5 s two soft low thuds and quiet.
+- **Brand, realism and risks:** Red glow and the N on the set in shots 3 and 11. All characters invented. Tender, never a threat to the sleeper.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.2 | 1 | night living room, a person asleep on the sofa with popcorn, TV light on the face |
+| 2.2-3.4 | c1 | close, the remote slips out of the sleeping hand |
+| 3.4-5.4 | 2 | on the TV the battle has stopped, a knight presses the hands against the glass and looks out |
+| 5.4-6.8 | c2 | a steel glove grips the edge of the TV frame from inside |
+| 6.8-9.2 | 3 | the knight climbs out of the screen, an astronaut helps, a detective follows |
+| 9.2-10.4 | c3 | the detective puts a finger to the lips |
+| 10.4-11.8 | c4 | armoured feet tiptoe between popcorn on the carpet |
+| 11.8-13.6 | 4 | the three creep over the carpet, the knight holding the armour quiet |
+| 13.6-16.6 | 5 | the astronaut lays a knitted blanket over the sleeper |
+| 16.6-18.2 | c6 | the knight eats one piece of popcorn with guilty eyes |
+| 18.2-22 | 6 | calm room, the sleeper tucked in, on the TV the three sit squeezed on one sofa watching over the sleeper, red glow |
 
 ## 30. Burger King, The dragon's kitchen: PASS
 
@@ -60,6 +228,26 @@ Rule: `../../instructions.md`. Reference seconds are from `../../reels-timelines
 | 15.8-17.6 | 5 | a steel gauntlet lifts a finished flame-grilled burger off its Burger King paper, smoke rising |
 | 17.6-19 | c6 | a muddy knight bites the burger and closes his eyes in joy |
 | 19-22 | 6 | wide, a long polite queue of knights at the cave, the dragon in a gold paper crown hands over the next burger |
+
+## 31. Heinz, The white suit: PASS
+
+- **Reference:** 9 Woolmark (genre played straight) with 16 Ralph Lauren (near silence for about 4 s, then one hit). Here: Western duel whose danger is one drop of ketchup over a white suit.
+- **Film:** 22 s, 10 shots, 2.2 s a shot on average, one picture for each shot
+- **Sound:** wind, a creaking sign, slow spurs; shutters slam at 6-9 s; a single tolling guitar note; heartbeat; almost total silence from 11 to 15.6 s while the drop hangs and falls; a tiny soft plop; then the town cheers and a happy harmonica and guitar tune.
+- **Brand, realism and risks:** Bottle at 3.8 s and in the last shot, ketchup is the star. Invented actor. Drop thick and slow. Suit must stay white.
+
+| Time | Picture | What happens |
+|---|---|---|
+| 0-2.6 | 1 | dusty Western street at noon, a lone stranger in a spotless white suit holds a hot dog |
+| 2.6-3.8 | c2 | spurs and white boots stop in the dust |
+| 3.8-6 | 2 | low angle, a glass Heinz ketchup bottle in front, the white suit walks past behind it |
+| 6-7.8 | 3 | townspeople run indoors, a barber pulls his customer in, horses turn away |
+| 7.8-8.8 | c4 | a hand pulls a wooden shutter closed |
+| 8.8-9.8 | c3 | saloon door, one frightened eye between the slats |
+| 9.8-11 | c1 | extreme close, narrowed eyes under the white brim |
+| 11-12.8 | c5 | macro, thick ketchup swells into a heavy drop at the end of the hot dog |
+| 12.8-15.6 | 5 | extreme slow motion, the stranger leans far back, the red drop falls past the white suit by a centimetre |
+| 15.6-22 | 6 | the drop has landed on a small boy's french fry on the porch, the suit is still white, the boy eats it, the whole town cheers from the windows, Heinz bottle beside him |
 
 ## 36. Canon, The patient one: PASS
 
