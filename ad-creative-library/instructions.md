@@ -64,3 +64,8 @@ Flaws that got through in the New Year series, never to repeat: Titan's sparks b
 - No new video may be generated until the creator says to start again. Three films had been made by then (LEGO, Pampers, Fevicol; 70 credits).
 - They did NOT meet every rule: the written side-by-side gate was not done before spending; the model returned 5, 3 and 5 cuts where the plans had 16, 16 and about 9; the Fevicol sun jumps from the horizon to floating; Pampers shows its product only near the end. Extra cuts were added in the edit (LEGO 9, Pampers 7).
 - Before any restart: write the gate for each film, and give the model one reference picture per planned shot, because it made roughly one shot per picture.
+
+## Restart (creator, 24 December, later the same night)
+"follow the rules, and yeah, generate remaining one. And if you don't follow the rules, then don't generate it, because I don't want cheap quality works... when you generate it, then upscale it like free, like 1080p every videos... don't generate the video until and unless it follows all the rules. And we have different characters, different ideas, different type of storyboards, for everything. So complete it right now, and don't ask me any permission because I'm going to sleep."
+- Generate the remaining 47 of the 50. No permission questions. Each film: written gate first (`productions/50-ideas/gates.md`), one picture per planned shot, at most 25 credits, one take, free 1080p finish. A film that cannot pass the gate is held, not made.
+- Nothing about posting the 50 films was asked.
