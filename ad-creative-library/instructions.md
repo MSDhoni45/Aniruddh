@@ -79,3 +79,10 @@ only the faulty shot as a 4 s clip, never a whole film. A film with a known flaw
 - A 720p film stretched to 1080p is not 1080p. Rebuild the detail with the free AI upscaler (`productions/upscale/README.md`) and compare before posting.
 - The first second must already show the strange or strong image. No slow opening.
 - Finish the whole job first, then report.
+
+## Daily growth review (creator, 25 December)
+"Use the best thing so that it could go viral... over LinkedIn, Instagram, and X also... figure out everything from your end every day and fix it and sort it."
+- Every night, read the real numbers of the sent posts (Buffer `list_posts` with `includeMetrics`), write them in `productions/growth-log.md`,
+  and improve the next posts' first line, cover frame, opening or time from what worked. Change one thing at a time so the result can be read.
+- Never invent numbers, never promise views or clients, never buy views or mass-message. Spend no credits without a yes.
+- X is not connected. Texts are ready in `productions/x-posts.md`.
