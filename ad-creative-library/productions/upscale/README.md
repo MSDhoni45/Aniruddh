@@ -8,3 +8,10 @@ The films were made at 720p and first only stretched to 1080p. The creator saw i
 4. Check each film against the old one, upload it to Buffer, run `swap.py KEY ASSET`, then put the new asset into every post already booked. Keep captions, tags and collaborators; send the cover time and title again.
 
 In posts.json, `upscaled: true` marks a finished film. Do not post a film without it if its upscaled version can be ready in time.
+
+## Extra checks added 25 December (do these on every film before uploading)
+- `python3 loc.py KEY out/KEY.mp4` compares the whole film with the approved final, area by area. Above about 20 means something
+  is missing or different: Dyson scored 37 because its source had no brand name. Look at the worst frames; fine texture scores up to 16.
+- `picklib.py` now refuses a source that differs from the approved final and falls back to the final itself.
+- Look at one full frame of any fine pattern (fabric, mesh, tiles). The upscaler turned the Levi's denim sea into netting, so its
+  first 3.5 s keep 70% of the approved picture. Correct such shots the same way (ffmpeg blend with `enable`).
