@@ -73,3 +73,9 @@ Flaws that got through in the New Year series, never to repeat: Titan's sparks b
 ## Fix everything (creator, 24 December)
 "fix all, I mean all, like all the remaining one right now." This allowed credits for fixes. Rule kept: free edit first, then
 only the faulty shot as a 4 s clip, never a whole film. A film with a known flaw is never called "ready".
+
+## Quality and openings (creator, 25 December)
+"The quality of the video is at 720 pixel only... main aim of this brand video things are to get viral... without wasting zero credits."
+- A 720p film stretched to 1080p is not 1080p. Rebuild the detail with the free AI upscaler (`productions/upscale/README.md`) and compare before posting.
+- The first second must already show the strange or strong image. No slow opening.
+- Finish the whole job first, then report.
