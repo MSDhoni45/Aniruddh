@@ -126,7 +126,7 @@ Which brand should we do next?
 
 ## 2026-12-30 Heinz
 ```
-The bravest suit in the restaurant.
+The bravest suit in town.
 
 An imagined film for Heinz. Unofficial concept, made with AI by Influnexus. Not affiliated with the brand.
 
@@ -445,7 +445,7 @@ Which brand should we do next?
 
 ## 2027-01-23 Samsonite
 ```
-And they're off, on belt number four.
+And they're off, on the baggage belt.
 
 An imagined film for Samsonite. Unofficial concept, made with AI by Influnexus. Not affiliated with the brand.
 
@@ -511,7 +511,7 @@ Which brand should we do next?
 
 ## 2027-01-29 Samsung
 ```
-Fold the city. Put it in your pocket.
+Fold the flat. Put it in your pocket.
 
 An imagined film for Samsung. Unofficial concept, made with AI by Influnexus. Not affiliated with the brand.
 

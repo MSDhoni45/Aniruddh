@@ -10,5 +10,6 @@ Four reviewers looked at two frames of every second, without seeing earlier verd
 | Status | Films |
 |---|---|
 | Fixed and in the booked posts | Swiggy Instamart, Tanishq (its name still never appears in the film) |
-| Need new shots, waiting for the creator's yes | Titan (31 Dec), Haldiram's (4 Jan), Mahindra (14 Jan), Faber-Castell (18 Jan) |
+| New shots made 27 December (29 credits, 6 of 7 usable; Mahindra running shot rejected because the small car loses its roof) | Titan, Haldiram's, Mahindra, Faber-Castell: being edited in |
+| Corrected | Rolls-Royce, Burger King, Dyson, Coca-Cola, Nike, Starbucks |
 | Being recut free | the rest, in posting order |
