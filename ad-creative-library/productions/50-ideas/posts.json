@@ -179,8 +179,8 @@
   "no": 17,
   "date": "2026-12-31",
   "brand": "Amul",
-  "asset": "6b2e7c01c070b81a60d2a2ac",
-  "thumbnailOffset": 7500,
+  "asset": "6b302154065091f2aa00e3d1",
+  "thumbnailOffset": 6667,
   "instagram_handle": "amul_india",
   "reel_at": "2026-12-31T20:30:00+05:30",
   "story_at": "2026-12-31T21:00:00+05:30",
@@ -193,7 +193,9 @@
   "linkedin_personal": "Amul, this one started with a single line: \"Sledging season, Indian kitchen edition.\"\n\nFour tiny children go sledging down a hot paratha on a block of butter.\n\nFood filmed as a mountain. Steam becomes weather.\n\nButter on paratha: how much is too much?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Amul #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d11056d3bd61a112756af",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2e7c01c070b81a60d2a2ac",
+  "audit_fixed": true
  },
  {
   "no": 1,
@@ -255,8 +257,8 @@
   "no": 49,
   "date": "2027-01-03",
   "brand": "DJI",
-  "asset": "6b2eaa921d8c8e1d2d30f845",
-  "thumbnailOffset": 19300,
+  "asset": "6b302156060acb19829b568a",
+  "thumbnailOffset": 19600,
   "instagram_handle": "djiglobal",
   "reel_at": "2027-01-03T20:45:00+05:30",
   "story_at": "2027-01-03T21:15:00+05:30",
@@ -277,7 +279,9 @@
   "linkedin_personal": "DJI, this one started with a single line: \"He let go. It didn't.\"\n\nA child loses a red balloon, and a small drone flies across the city to bring it back.\n\nOne red dot in a golden sky gives the eye something to hope for.\n\nWhat did you lose to the sky as a child?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#DJI #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d13f0a8521f015f9b634f",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2eaa921d8c8e1d2d30f845",
+  "audit_fixed": true
  },
  {
   "no": 23,
@@ -359,8 +363,8 @@
   "no": 38,
   "date": "2027-01-07",
   "brand": "Pampers",
-  "asset": "6b2f7f1b1d8c8e1d2d31dc36",
-  "thumbnailOffset": 19000,
+  "asset": "6b302159c070b81a60d4ac69",
+  "thumbnailOffset": 17958,
   "instagram_handle": "pampersus",
   "reel_at": "2027-01-07T20:30:00+05:30",
   "story_at": "2027-01-07T21:00:00+05:30",
@@ -381,13 +385,15 @@
   "linkedin_personal": "Procter & Gamble, this one started with a single line: \"The nursery has landed.\"\n\nA family runs bedtime like a Moon landing, with grandparents at mission control.\n\nReal parents already whisper like this. We only added the headsets.\n\nWhat was your most careful landing?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Pampers #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d13b1a757e353b427e42e",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2f7f1b1d8c8e1d2d31dc36",
+  "audit_fixed": true
  },
  {
   "no": 33,
   "date": "2027-01-08",
   "brand": "KitKat",
-  "asset": "6b2f7f1e6744d51de7464196",
+  "asset": "6b30215c065091f2aa00e3e0",
   "thumbnailOffset": 15700,
   "instagram_handle": "kitkat",
   "reel_at": "2027-01-08T21:00:00+05:30",
@@ -401,7 +407,9 @@
   "linkedin_personal": "KitKat, this one started with a single line: \"Even statues need a break.\"\n\nA snap in the park, and every statue in the city finally sits down.\n\nThe ones who never move are the ones who are tired.\n\nWhich statue near you deserves a break?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#KitKat #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d13a4a2e584b19b558499",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2f7f1e6744d51de7464196",
+  "audit_fixed": true
  },
  {
   "no": 10,
@@ -491,8 +499,8 @@
   "no": 26,
   "date": "2027-01-12",
   "brand": "Netflix",
-  "asset": "6b2f917f6744d51de74657b1",
-  "thumbnailOffset": 8300,
+  "asset": "6b302161065091f2aa00e3e8",
+  "thumbnailOffset": 6342,
   "instagram_handle": "netflix",
   "reel_at": "2027-01-12T21:15:00+05:30",
   "story_at": "2027-01-12T21:45:00+05:30",
@@ -513,7 +521,9 @@
   "linkedin_personal": "Netflix, this one started with a single line: \"They were scary until bedtime.\"\n\nA viewer falls asleep, and a knight, a detective and an astronaut climb out of the TV to tuck them in.\n\nThe scariest characters get the softest job.\n\nWhich character would you want to tuck you in?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Netflix #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d138aa058d7495b46c17f",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2f917f6744d51de74657b1",
+  "audit_fixed": true
  },
  {
   "no": 5,
@@ -567,8 +577,8 @@
   "no": 25,
   "date": "2027-01-15",
   "brand": "PlayStation",
-  "asset": "6b2fa5e637cd7419796780de",
-  "thumbnailOffset": 11100,
+  "asset": "6b30215f6744d51de7472adb",
+  "thumbnailOffset": 9600,
   "instagram_handle": "playstation",
   "reel_at": "2027-01-15T21:00:00+05:30",
   "story_at": "2027-01-15T21:30:00+05:30",
@@ -589,7 +599,9 @@
   "linkedin_personal": "Sony Interactive Entertainment, this one started with a single line: \"Two buildings. One game.\"\n\nTwo neighbours play each other using the windows of whole apartment blocks as the screen.\n\nOne dark building is the best screen in the city.\n\nWhich game would you play on a building?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#PlayStation #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d1387a8521f015f9b62c5",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2fa5e637cd7419796780de",
+  "audit_fixed": true
  },
  {
   "no": 50,

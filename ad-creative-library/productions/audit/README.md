@@ -11,5 +11,5 @@ Four reviewers looked at two frames of every second, without seeing earlier verd
 |---|---|
 | Fixed and in the booked posts | Swiggy Instamart, Tanishq (its name still never appears in the film) |
 | New shots made 27 December (29 credits, 6 of 7 usable; Mahindra running shot rejected because the small car loses its roof) | Titan, Haldiram's, Mahindra, Faber-Castell: being edited in |
-| Corrected | Rolls-Royce, Burger King, Dyson, Coca-Cola, Nike, Starbucks |
+| Corrected | Rolls-Royce, Burger King, Dyson, Coca-Cola, Heinz, Amul, Nike, DJI, Starbucks, Pampers, KitKat, Netflix, PlayStation |
 | Being recut free | the rest, in posting order |
