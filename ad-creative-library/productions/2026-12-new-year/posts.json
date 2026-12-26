@@ -188,8 +188,8 @@
   "date": "2027-01-02",
   "brand": "Royal Enfield",
   "title": "The headlamp that brought the sunrise",
-  "asset": "6b2e99b81f019993af962fbc",
-  "thumbnailOffset": 7500,
+  "asset": "6b3023bf6744d51de7472df3",
+  "thumbnailOffset": 6292,
   "instagram_handle": "royalenfield",
   "annotation": {
    "id": "571383",
@@ -204,7 +204,9 @@
   "linkedin_page": "Royal Enfield, we think somebody has to deliver the first sunrise of the year.\n\nA headlamp clicks on in the dark. Wherever the beam touches the mountains, morning stays. At the top, the rider switches it off, and the real sun is already there.\n\nOne beam, one road, one idea.\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\nHave a brand that deserves one unforgettable image? Send us a message.\n\n#RoyalEnfield #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "linkedin_personal": "Royal Enfield, for a rider the year does not start at midnight. It starts at first light, somewhere high up.\n\nSo in this film the bike carries the sunrise up the mountain. The part I like most is a tiny click at the end.\n\nWhere is your first ride of 2027?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#RoyalEnfield #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "asset_720": "6b2c4fb4ec14156b701941f2",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2e99b81f019993af962fbc",
+  "audit_fixed": true
  },
  {
   "key": "indigo",

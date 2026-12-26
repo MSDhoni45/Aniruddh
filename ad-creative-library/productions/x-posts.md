@@ -423,7 +423,7 @@ Which brand should we do next?
 
 ## 2027-01-21 Volvo
 ```
-Everyone rides belted. Everyone.
+Everyone rides safely. Everyone.
 
 An imagined film for Volvo. Unofficial concept, made with AI by Influnexus. Not affiliated with the brand.
 
