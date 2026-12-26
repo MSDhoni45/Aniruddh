@@ -149,8 +149,8 @@
   "no": 31,
   "date": "2026-12-30",
   "brand": "Heinz",
-  "asset": "6b2e62c26744d51de7450092",
-  "thumbnailOffset": 13800,
+  "asset": "6b301f7c90bc66985356a4ac",
+  "thumbnailOffset": 11800,
   "instagram_handle": "heinz",
   "reel_at": "2026-12-30T11:00:00+05:30",
   "story_at": "2026-12-30T11:30:00+05:30",
@@ -171,7 +171,9 @@
   "linkedin_personal": "Kraft Heinz, this one started with a single line: \"The bravest suit in town.\"\n\nA stranger in a white suit walks into town with a hot dog, and the whole street holds its breath.\n\nA showdown needs something to lose. Here it is a clean suit.\n\nWhite shirt, ketchup: do you take the risk?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Heinz #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d11022b17905d139e246c",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2e62c26744d51de7450092",
+  "audit_fixed": true
  },
  {
   "no": 17,
