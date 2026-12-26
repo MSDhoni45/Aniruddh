@@ -1167,7 +1167,7 @@
   "no": 9,
   "date": "2027-02-04",
   "brand": "Adidas",
-  "asset": "6b2d1314a2e584b19b5583d7",
+  "asset": "6b3036d7060acb19829b74c7",
   "thumbnailOffset": 7500,
   "instagram_handle": "adidas",
   "reel_at": "2027-02-04T20:30:00+05:30",
@@ -1187,14 +1187,16 @@
   "story": "Even the street wants three stripes. An imagined film for @adidas.",
   "linkedin_page": "adidas, we imagined a film for Adidas: three stripes peel off a zebra crossing and chase a runner through the city until they land on the sleeve.\n\nThe logo was already on the street. We only let it move.\n\nNo dialogue. No text added on screen.\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\nHave a brand that deserves one unforgettable image? Send us a message.\n\n#Adidas #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "linkedin_personal": "adidas, this one started with a single line: \"Even the street wants three stripes.\"\n\nThree stripes peel off a zebra crossing and chase a runner through the city until they land on the sleeve.\n\nThe logo was already on the street. We only let it move.\n\nWhere else have you seen three stripes?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Adidas #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
-  "posted": {}
+  "posted": {},
+  "asset_720": "6b2d1314a2e584b19b5583d7",
+  "upscaled": true
  },
  {
   "no": 12,
   "date": "2027-02-05",
   "brand": "Uniqlo",
-  "asset": "6b2d131ce38776fb6ffdd781",
-  "thumbnailOffset": 13200,
+  "asset": "6b3036e56744d51de74748f2",
+  "thumbnailOffset": 9825,
   "instagram_handle": "uniqlo",
   "reel_at": "2027-02-05T21:00:00+05:30",
   "story_at": "2027-02-05T21:30:00+05:30",
@@ -1213,14 +1215,16 @@
   "story": "He folds the weather, so you can wear it. An imagined film for @uniqlo.",
   "linkedin_page": "UNIQLO, we imagined a film for Uniqlo: a shop assistant folds up the rain, the snow and a sunset, and puts them neatly on the shelf.\n\nA small, careful gesture makes an impossible thing look normal.\n\nNo dialogue. No text added on screen.\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\nHave a brand that deserves one unforgettable image? Send us a message.\n\n#Uniqlo #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "linkedin_personal": "UNIQLO, this one started with a single line: \"He folds the weather, so you can wear it.\"\n\nA shop assistant folds up the rain, the snow and a sunset, and puts them neatly on the shelf.\n\nA small, careful gesture makes an impossible thing look normal.\n\nWhich season would you fold first?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Uniqlo #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
-  "posted": {}
+  "posted": {},
+  "asset_before_audit": "6b2d131ce38776fb6ffdd781",
+  "audit_fixed": true
  },
  {
   "no": 47,
   "date": "2027-02-06",
   "brand": "Jumeirah",
-  "asset": "6b2d13eb2b17905d139e2898",
-  "thumbnailOffset": 15700,
+  "asset": "6b3036ef514d5c2662e56fee",
+  "thumbnailOffset": 13200,
   "instagram_handle": "jumeirah",
   "reel_at": "2027-02-06T10:00:00+05:30",
   "story_at": "2027-02-06T10:30:00+05:30",
@@ -1239,14 +1243,16 @@
   "story": "The hotel is going out for the evening. An imagined film for @jumeirah.",
   "linkedin_page": "Jumeirah, we imagined a film for you: a Dubai landmark lifts its anchor at dusk and sails out for the evening.\n\nPeople have always said the building looks like a sail. So we let it go.\n\nNo dialogue. No text added on screen.\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\nHave a brand that deserves one unforgettable image? Send us a message.\n\n#Jumeirah #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "linkedin_personal": "Jumeirah, this one started with a single line: \"The hotel is going out for the evening.\"\n\nA Dubai landmark lifts its anchor at dusk and sails out for the evening.\n\nPeople have always said the building looks like a sail. So we let it go.\n\nWhere should it sail first?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Jumeirah #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
-  "posted": {}
+  "posted": {},
+  "asset_before_audit": "6b2d13eb2b17905d139e2898",
+  "audit_fixed": true
  },
  {
   "no": 37,
   "date": "2027-02-07",
   "brand": "Nivea",
-  "asset": "6b2d13aee38776fb6ffdd84b",
-  "thumbnailOffset": 10300,
+  "asset": "6b3037014875339418da2363",
+  "thumbnailOffset": 7600,
   "instagram_handle": "niveausa",
   "reel_at": "2027-02-07T20:45:00+05:30",
   "story_at": "2027-02-07T21:15:00+05:30",
@@ -1265,7 +1271,9 @@
   "story": "Winter was only skin deep. An imagined film for @niveausa.",
   "linkedin_page": "Beiersdorf, we imagined a film for Nivea: a traveller crosses a cracked desert as snow arrives, and the desert turns out to be a hand.\n\nThe scale stays secret for as long as possible.\n\nNo dialogue. No text added on screen.\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\nHave a brand that deserves one unforgettable image? Send us a message.\n\n#Nivea #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "linkedin_personal": "Beiersdorf, this one started with a single line: \"Winter was only skin deep.\"\n\nA traveller crosses a cracked desert as snow arrives, and the desert turns out to be a hand.\n\nThe scale stays secret for as long as possible.\n\nWhen did you realise where we were?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Nivea #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
-  "posted": {}
+  "posted": {},
+  "asset_before_audit": "6b2d13aee38776fb6ffdd84b",
+  "audit_fixed": true
  },
  {
   "no": 48,
