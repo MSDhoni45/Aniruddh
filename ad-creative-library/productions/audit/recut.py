@@ -23,7 +23,9 @@ for i,s in enumerate(seg):
     if s.get('rev'): v+=',reverse,setpts=PTS-STARTPTS'
     if s.get('mirror'): v+=',hflip'
     F.append(v+f',fps=24,setsar=1,format=yuv420p[v{i}]')
-    t0=int(s.get('a',a/24)*R);n=round(d/24*R);p=round(tot/24*R);pre=D if i else 0
+    t0=int(s.get('a',a/24)*R);n=round(d/24*R);p=round(tot/24*R);cont=i and abs(t0-pe)<R*0.15
+    if cont:t0=pe   # sound simply runs on: no crossfade
+    pre=D if i and not cont else 0;pe=t0+n
     c=A[max(0,t0-pre):t0+n];pad=n+pre-len(c);c=np.pad(c,((pre-(t0-max(0,t0-pre)),0),(0,0))) if t0<pre else c;c=np.pad(c,((0,max(0,n+pre-len(c))),(0,0)))[:n+pre].copy()
     q=np.linspace(0,1,D)[:,None]
     if pre: c[:D]*=np.sin(q*np.pi/2);aud[p-D:p]*=np.cos(q*np.pi/2)
