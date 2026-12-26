@@ -16,3 +16,28 @@ Buffer refreshed its LinkedIn numbers at 15:16 IST and its Instagram numbers at 
 
 What it suggests (few posts, so not proof): one simple human joke in the first line did best. The same film did very differently on the page and on the
 own profile, so one result is not a rule. Average watch time on Instagram is 3 to 8 seconds, so openings matter most.
+
+## 26 December, read 22:10 IST
+Instagram views and likes are the public counts at 22:10 IST. Buffer refreshed Instagram watch time and shares at 13:37 IST and LinkedIn at about 15:17 IST.
+
+| Post | Where | Result |
+|---|---|---|
+| LEGO | Instagram (10:00) | 1,837 views, 13 likes after 12 hours; average watch 12.4 s |
+| Fevicol | Instagram (25 Dec 21:00) | 1,407 views, 10 likes, 1 share; average watch 9.7 s |
+| Levi's | Instagram (12:30) | 1,325 views, 10 likes after under 10 hours; average watch 6.7 s, read after only about an hour |
+| Asian Paints | Instagram (25 Dec 12:30) | 412 views, 6 likes; average watch 9.5 s |
+| Emirates (24 Dec) | Instagram | 1,518 views, 42 likes, 9 shares, 5 saves; average watch 5.6 s |
+| Fevicol | Influnexus LinkedIn page | 36,909 impressions, 27,864 people reached, 17,342 video views, 64 reactions, 4 comments, 2 shares |
+| Fevicol | own LinkedIn | 658 impressions, 276 views |
+| Asian Paints | own LinkedIn | 2,274 impressions, 1,003 views, 8 reactions, 1 comment |
+| Asian Paints | Influnexus LinkedIn page | 241 impressions, 117 views |
+| LEGO | Influnexus LinkedIn page | 6 impressions at 15:17 IST, too early |
+| Levi's | own LinkedIn | 9 impressions at 15:17 IST, too early |
+
+Followers of @influnexus: 375 (373 yesterday).
+
+What it suggests (few posts, so not proof): LEGO has the most views of the film posts and the longest watch time. It opens on a moment everybody knows, asks a question
+and says who to send it to. Shares are still very low on every film.
+
+Changed tonight (one thing): the seven New Year captions without a share line now have one ("Send this to ..."): Tanishq, Rolls-Royce, Burberry, Coca-Cola, Titan, Royal Enfield, IndiGo.
+All 50 brand films already had one. Check whether shares go up from 27 December.
