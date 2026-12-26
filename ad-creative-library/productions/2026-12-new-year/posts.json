@@ -140,8 +140,8 @@
   "date": "2026-12-31",
   "brand": "Titan",
   "title": "Someone has to move midnight",
-  "asset": "6b2e7c0437cd741979663112",
-  "thumbnailOffset": 5000,
+  "asset": "6b3025be6744d51de74730f1",
+  "thumbnailOffset": 3833,
   "instagram_handle": "titanwatchesindia",
   "annotation": {
    "id": "10663350",
@@ -156,7 +156,9 @@
   "linkedin_page": "Titan Watches India, we found out who works the night shift inside your watch.\n\nRopes, head torches, a gold minute hand the size of a bridge. They have one job on 31 December, and at twelve sharp the fireworks go off under the glass.\n\nHappy New Year to everyone who works while the rest of us count down.\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\nHave a brand that deserves one unforgettable image? Send us a message.\n\n#Titan #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "linkedin_personal": "Titan Watches India, tonight everyone will look at a watch at the same moment.\n\nSo we imagined the people inside it, hauling the hands to twelve so the rest of us can celebrate.\n\nThis one is for everybody working tonight. Who should we thank?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Titan #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "asset_720": "6b2cfe34a757e353b427c50f",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2e7c0437cd741979663112",
+  "audit_fixed": true
  },
  {
   "key": "nike",

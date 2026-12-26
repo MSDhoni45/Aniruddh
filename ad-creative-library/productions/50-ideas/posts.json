@@ -287,8 +287,8 @@
   "no": 23,
   "date": "2027-01-04",
   "brand": "Haldiram's",
-  "asset": "6b2eaabf6744d51de7455d2a",
-  "thumbnailOffset": 17500,
+  "asset": "6b30250f065091f2aa00e8f2",
+  "thumbnailOffset": 12000,
   "instagram_handle": "haldirams_nagpur",
   "reel_at": "2027-01-04T17:30:00+05:30",
   "story_at": "2027-01-04T18:00:00+05:30",
@@ -301,7 +301,9 @@
   "linkedin_personal": "Haldiram's, this one started with a single line: \"Open one pack. Meet the whole family.\"\n\nA grandfather opens one packet of bhujia as quietly as he can. The entire family wakes up.\n\nEvery home knows this sound, so the joke needs no words.\n\nWho hears the packet first in your house?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Haldirams #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d13692b17905d139e27dc",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2eaabf6744d51de7455d2a",
+  "audit_fixed": true
  },
  {
   "no": 13,
@@ -565,8 +567,8 @@
   "no": 22,
   "date": "2027-01-14",
   "brand": "Mahindra",
-  "asset": "6b2fa5d81d8c8e1d2d320cc7",
-  "thumbnailOffset": 9400,
+  "asset": "6b302528514d5c2662e556ed",
+  "thumbnailOffset": 8025,
   "instagram_handle": "mahindra_auto",
   "reel_at": "2027-01-14T20:30:00+05:30",
   "story_at": "2027-01-14T21:00:00+05:30",
@@ -579,7 +581,9 @@
   "linkedin_personal": "Mahindra, this one started with a single line: \"Seen in the wild.\"\n\nTwo wildlife photographers whisper in the grass as a rare animal comes to drink. It has four wheels.\n\nWe kept every rule of a nature documentary and changed only the animal.\n\nWhat is the rarest thing you have spotted in the wild?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#Mahindra #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d135fa8521f015f9b628a",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2fa5d81d8c8e1d2d320cc7",
+  "audit_fixed": true
  },
  {
   "no": 25,
@@ -673,7 +677,7 @@
   "no": 42,
   "date": "2027-01-18",
   "brand": "Faber-Castell",
-  "asset": "6b2fb88c1d8c8e1d2d3225e6",
+  "asset": "6b30252d90bc66985356ac36",
   "thumbnailOffset": 6700,
   "instagram_handle": "fabercastellglobal",
   "reel_at": "2027-01-18T17:30:00+05:30",
@@ -695,7 +699,9 @@
   "linkedin_personal": "Faber-Castell Group, this one started with a single line: \"She drew a dog. It followed her home.\"\n\nA girl draws a dog in red pencil, and it follows her home along the walls of the city.\n\nThe dog only exists where there is something to be drawn on. That one rule wrote the story.\n\nWhat did you draw that you wish had come alive?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#FaberCastell #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d13daa8521f015f9b6330",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2fb88c1d8c8e1d2d3225e6",
+  "audit_fixed": true
  },
  {
   "no": 29,
