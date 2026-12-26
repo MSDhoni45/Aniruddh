@@ -1,5 +1,7 @@
 # Results after the video (every film checked at 2 frames a second, cuts and sound measured, not heard)
 
+> **27 December: these verdicts are out of date.** A stricter audit found faults in many films marked "no fault seen". Use `../audit/README.md`.
+
 | # | Film | Credits | Cuts planned / made | Free fixes | Known weak points | Verdict |
 |---|---|---|---|---|---|---|
 | 15 | Toyota | 21 | 10 / 10 | Removed the headlight shot: the round lamp did not match the truck's square lamps. Now 19.6 s, 9 cuts. Final review: TOYOTA on the grille stays correctly spelled as the truck passes | None seen | Ready, no fault seen |

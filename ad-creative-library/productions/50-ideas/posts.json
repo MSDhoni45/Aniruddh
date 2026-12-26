@@ -59,7 +59,7 @@
   "no": 21,
   "date": "2026-12-27",
   "brand": "Swiggy Instamart",
-  "asset": "6b2e4ca6c7a95724520221b6",
+  "asset": "6b301846060acb19829b49b4",
   "thumbnailOffset": 2800,
   "instagram_handle": "swiggyindia",
   "reel_at": "2026-12-27T20:45:00+05:30",
@@ -81,7 +81,9 @@
   "linkedin_personal": "Instamart, this one started with a single line: \"Forgot the chutney? The dosa is still in the air.\"\n\nSomeone flips a dosa, remembers the chutney, orders it, and the dosa is still in the air when it arrives. (It is a joke, not a delivery promise.)\n\nThe whole film lives inside one flip.\n\nWhat do you always forget to buy?\n\nUnofficial concept film, made with AI by Influnexus. Not commissioned by or affiliated with the brand.\n\n#SwiggyInstamart #BrandFilm #AIFilmmaking #Advertising #CreativeDirection",
   "posted": {},
   "asset_720": "6b2d10fba8521f015f9b5f27",
-  "upscaled": true
+  "upscaled": true,
+  "asset_before_audit": "6b2e4ca6c7a95724520221b6",
+  "audit_fixed": true
  },
  {
   "no": 30,
