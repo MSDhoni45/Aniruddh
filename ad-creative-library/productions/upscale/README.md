@@ -16,3 +16,5 @@ In posts.json, `upscaled: true` marks a finished film. Do not post a film withou
 - Look at one full frame of any fine pattern (fabric, mesh, tiles). The upscaler turned the Levi's denim sea into netting, so its
   first 3.5 s keep 70% of the approved picture. Correct such shots the same way (ffmpeg blend with `enable`).
 - After a trimmed opening, `loc.py` can be one frame out of step and score very high; rerun it with a third argument 0.0416 s less than the trim (Nike: 2.5584).
+
+The cloud computer sleeps when the session is idle and stops the upscaler. Always keep a background watcher running next to it, and book posts well ahead.
