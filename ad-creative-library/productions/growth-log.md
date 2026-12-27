@@ -41,3 +41,26 @@ and says who to send it to. Shares are still very low on every film.
 
 Changed tonight (one thing): the seven New Year captions without a share line now have one ("Send this to ..."): Tanishq, Rolls-Royce, Burberry, Coca-Cola, Titan, Royal Enfield, IndiGo.
 All 50 brand films already had one. Check whether shares go up from 27 December.
+
+## 27 December, read 22:10 IST
+All numbers from Buffer: Instagram refreshed at 13:38 IST, LinkedIn at 15:17 IST. Public Instagram counts were not read tonight.
+
+| Post | Where | Result |
+|---|---|---|
+| LEGO | Instagram | 1,859 views, 14 likes, 0 shares; average watch 12.2 s |
+| Emirates (24 Dec) | Instagram | 1,522 views, 42 likes, 10 shares, 5 saves; average watch 5.6 s |
+| Fevicol | Instagram | 1,409 views, 11 likes, 1 share; average watch 9.6 s |
+| Levi's | Instagram | 1,334 views, 11 likes, 0 shares; average watch 8.4 s |
+| Asian Paints | Instagram | 415 views, 7 likes; average watch 9.5 s |
+| Tanishq | Instagram | 15 views after about an hour, too early |
+| Fevicol | Influnexus LinkedIn page | 36,981 impressions, 17,377 video views, 65 reactions, 7 comments |
+| Asian Paints | Influnexus LinkedIn page | 265 impressions, 125 views |
+| Levi's / LEGO | Influnexus LinkedIn page | 107 / 15 impressions |
+| Asian Paints | own LinkedIn | 2,305 impressions, 1,011 views, 8 reactions, 2 comments |
+| Fevicol / Swiggy Instamart / LEGO / Levi's | own LinkedIn | 683 / 252 / 66 / 41 impressions |
+
+What it suggests (few posts, so not proof): Instagram views stop growing after about a day (LEGO +22, Fevicol +2 since last night). No film post on
+Instagram has a comment yet. Shares cannot be judged until the new share lines have run for a few days.
+
+Changed tonight (one thing): six New Year Instagram captions had no question for the viewer, so each got one easy question: Rolls-Royce, Burberry,
+Titan, Nike, IndiGo, Starbucks. Check whether comments appear.
