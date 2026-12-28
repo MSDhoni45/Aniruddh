@@ -64,3 +64,25 @@ Instagram has a comment yet. Shares cannot be judged until the new share lines h
 
 Changed tonight (one thing): six New Year Instagram captions had no question for the viewer, so each got one easy question: Rolls-Royce, Burberry,
 Titan, Nike, IndiGo, Starbucks. Check whether comments appear.
+
+## 28 December, read 22:08 IST
+All numbers from Buffer: Instagram refreshed at 13:39 IST, LinkedIn at about 15:17 IST.
+
+| Post | Where | Result |
+|---|---|---|
+| LEGO / Emirates / Fevicol / Levi's | Instagram | 1,864 / 1,524 / 1,413 / 1,341 views (almost no growth since yesterday) |
+| Swiggy Instamart (27 Dec 20:45) | Instagram | 230 views, 1 like; average watch 6.8 s |
+| Tanishq (27 Dec 12:30) | Instagram | 115 views, 1 like; average watch 2.9 s, the lowest film reel so far |
+| Rolls-Royce (28 Dec 12:30) | Instagram | 14 views after about an hour, too early |
+| Fevicol | Influnexus LinkedIn page | 37,033 impressions, 17,412 views, 65 reactions, 7 comments |
+| Swiggy Instamart / Burger King / Tanishq | Influnexus LinkedIn page | 93 / 45 / 24 impressions |
+| Asian Paints | own LinkedIn | 2,318 impressions, 2 comments |
+| Swiggy Instamart / Tanishq / Rolls-Royce | own LinkedIn | 311 / 54 / 22 impressions |
+
+What it suggests (few posts, so not proof): reels of 27 December were weak. Paper Birds part 4 (25 Dec) got 1,267 views and parts 5 and 6 about 150, so part of the
+drop may not be the films. Reels whose first line is a moment everybody knows (LEGO, Fevicol) did better than Tanishq, whose first line is more poetic.
+
+Changed tonight (one thing): the first line of the Heinz reel (30 Dec) is now "Everyone knows how a white suit and a hot dog end."
+
+Instagram is full in Buffer (10 of 10): nine places hold Paper Birds parts 8-15. The Burberry story and the Dyson reel and story get booked during 29 December as places open.
+The Royal Enfield post for the own LinkedIn (2 Jan) is a draft in Buffer, not scheduled; asked the creator.
