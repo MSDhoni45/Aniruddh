@@ -86,3 +86,24 @@ Changed tonight (one thing): the first line of the Heinz reel (30 Dec) is now "E
 
 Instagram is full in Buffer (10 of 10): nine places hold Paper Birds parts 8-15. The Burberry story and the Dyson reel and story get booked during 29 December as places open.
 The Royal Enfield post for the own LinkedIn (2 Jan) is a draft in Buffer, not scheduled; asked the creator.
+
+## 29 December, read 22:08 IST
+All numbers from Buffer: Instagram refreshed at 13:40 IST, LinkedIn at 15:17 IST.
+
+| Post | Where | Result |
+|---|---|---|
+| Burger King (28 Dec 17:30) | Instagram | 1,814 views, 20 likes, 1 share; average watch 11.5 s. Within 20 hours |
+| LEGO / Emirates / Fevicol / Levi's | Instagram | 1,869 / 1,524 / 1,414 / 1,342 views (flat) |
+| Swiggy Instamart (27 Dec 20:45) | Instagram | 394 views; average watch 8.2 s |
+| Rolls-Royce (28 Dec 12:30) | Instagram | 127 views, 2 likes; average watch 4.9 s |
+| Tanishq (27 Dec 12:30) | Instagram | 125 views; average watch 3.2 s |
+| Burberry (29 Dec 12:30) | Instagram | 46 views after about an hour, too early |
+| Fevicol | Influnexus LinkedIn page | 37,082 impressions, 7 comments |
+| Swiggy Instamart / Burger King / Tanishq / Dyson / Rolls-Royce | Influnexus LinkedIn page | 291 / 55 / 26 / 26 / 12 impressions |
+| Asian Paints | own LinkedIn | 2,349 impressions, 2 comments |
+| Swiggy Instamart / Burger King / Dyson / Rolls-Royce / Burberry | own LinkedIn | 318 / 155 / 87 / 75 / 33 impressions |
+
+What it suggests (few posts, so not proof): the two reels watched longest (LEGO 12.1 s, Burger King 11.5 s) are also the two with most views. The last two 12:30 reels
+with a full day of numbers (Tanishq, Rolls-Royce) stayed near 125 views, while 10:00, 17:30 and 21:00 slots reached 1,400 to 1,870. Levi's did reach 1,342 at 12:30, so film and time are mixed up.
+
+Changed tonight (one thing): the Titan reel on 31 December moves from 12:30 to 17:30 (story 18:00), the slot Burger King had. If it does well, move more 12:30 reels.

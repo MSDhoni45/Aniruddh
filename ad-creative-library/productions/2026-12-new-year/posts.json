@@ -158,7 +158,9 @@
   "asset_720": "6b2cfe34a757e353b427c50f",
   "upscaled": true,
   "asset_before_audit": "6b2e7c0437cd741979663112",
-  "audit_fixed": true
+  "audit_fixed": true,
+  "reel_at": "2026-12-31T17:30:00+05:30",
+  "story_at": "2026-12-31T18:00:00+05:30"
  },
  {
   "key": "nike",
