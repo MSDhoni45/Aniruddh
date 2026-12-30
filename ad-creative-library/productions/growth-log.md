@@ -128,3 +128,7 @@ What it suggests (few posts, so not proof): the six 12:30 reels with a full day 
 11.5 to 12.1 s) are also the three with most views.
 
 Changed tonight (one thing): the Nike reel on 1 January moves from 12:30 to 17:30 (story 18:00), the same test as Titan on 31 December.
+
+Comments (checked 30 December): Windsor.ai is connected to the Influnexus LinkedIn page (account 96421359) and has `list_comments` and `reply_to_comment`, but its "write actions" setting is off, so even
+reading is refused. Once the creator turns it on, read the 7 comments on the Fevicol post (`urn:li:ugcPost:7542091986707750912`) and show the replies to the creator before sending them.
+The free Windsor plan holds one account, so @influnexus on Instagram does not fit there; it still needs Connectoo with the Meta app. Own LinkedIn comments: no connected tool can read them.
