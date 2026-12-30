@@ -107,3 +107,24 @@ What it suggests (few posts, so not proof): the two reels watched longest (LEGO 
 with a full day of numbers (Tanishq, Rolls-Royce) stayed near 125 views, while 10:00, 17:30 and 21:00 slots reached 1,400 to 1,870. Levi's did reach 1,342 at 12:30, so film and time are mixed up.
 
 Changed tonight (one thing): the Titan reel on 31 December moves from 12:30 to 17:30 (story 18:00), the slot Burger King had. If it does well, move more 12:30 reels.
+
+## 30 December, read 22:08 IST
+All numbers from Buffer: Instagram refreshed at 13:40 IST, LinkedIn at 15:17 IST. No failed posts.
+
+| Post | Where | Result |
+|---|---|---|
+| Dyson (29 Dec 21:15) | Instagram | 1,952 views, 8 likes; average watch 11.8 s. Best film reel so far, within 17 hours |
+| LEGO / Burger King / Emirates / Fevicol / Levi's | Instagram | 1,869 / 1,827 / 1,524 / 1,414 / 1,343 views (flat) |
+| Asian Paints / Swiggy Instamart / Burberry | Instagram | 416 / 395 / 338 views; Burberry average watch 8.5 s |
+| Tanishq / Rolls-Royce | Instagram | 142 / 127 views; average watch 4.7 / 4.9 s |
+| Heinz (30 Dec 11:00) / Coca-Cola (12:30) | Instagram | 73 / 9 views, read after about 3 hours and 1 hour, too early |
+| Fevicol | Influnexus LinkedIn page | 37,090 impressions, 17,448 views, 64 reactions, 7 comments |
+| Swiggy / Asian Paints / Levi's / Burberry / Burger King / Dyson | Influnexus LinkedIn page | 298 / 273 / 123 / 56 / 55 / 32 impressions |
+| Asian Paints | own LinkedIn | 2,365 impressions, 2 comments |
+| Fevicol / Swiggy / Burger King / Burberry / Dyson / Heinz / Coca-Cola | own LinkedIn | 691 / 320 / 183 / 175 / 172 / 58 / 17 impressions |
+
+What it suggests (few posts, so not proof): the six 12:30 reels with a full day of numbers have a median of 377 views (127 to 1,524). The five at other times (10:00, 17:30,
+20:45, 21:00, 21:15) have a median of 1,827 (395 to 1,952). The films differ too, so time is not the only cause. The three reels watched longest (LEGO, Dyson, Burger King,
+11.5 to 12.1 s) are also the three with most views.
+
+Changed tonight (one thing): the Nike reel on 1 January moves from 12:30 to 17:30 (story 18:00), the same test as Titan on 31 December.
