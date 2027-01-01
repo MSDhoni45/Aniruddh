@@ -132,3 +132,26 @@ Changed tonight (one thing): the Nike reel on 1 January moves from 12:30 to 17:3
 Comments (checked 30 December): Windsor.ai is connected to the Influnexus LinkedIn page (account 96421359) and has `list_comments` and `reply_to_comment`, but its "write actions" setting is off, so even
 reading is refused. Once the creator turns it on, read the 7 comments on the Fevicol post (`urn:li:ugcPost:7542091986707750912`) and show the replies to the creator before sending them.
 The free Windsor plan holds one account, so @influnexus on Instagram does not fit there; it still needs Connectoo with the Meta app. Own LinkedIn comments: no connected tool can read them.
+
+## 1 January 2027, read 22:08 IST
+The 31 December run reached the session 21 hours late, so there is no reading for that day and the Nike reel went out at 20:10 instead of 17:30.
+Numbers from Buffer: Instagram refreshed at 13:42 IST, LinkedIn at 15:29 IST. The Fevicol, Titan and Amul page rows come from Windsor.ai. No failed posts.
+
+| Post | Where | Result |
+|---|---|---|
+| Dyson / Burger King | Instagram | 1,988 / 1,828 views; average watch 11.7 / 11.5 s (flat) |
+| Swiggy Instamart / Burberry | Instagram | 396 / 349 views; average watch 8.2 / 8.5 s |
+| Titan (31 Dec 17:30) | Instagram | 241 views, 3 likes, 1 share; average watch 7.8 s, after about 20 hours |
+| Coca-Cola (30 Dec 12:30) / Heinz (30 Dec 11:00) | Instagram | 177 / 140 views; average watch 6.4 / 8.3 s |
+| Amul (31 Dec 20:30) | Instagram | 141 views; average watch 5.6 s, after about 17 hours |
+| Nike / IKEA (1 Jan evening) | Instagram | no numbers yet |
+| Fevicol | Influnexus LinkedIn page | 37,095 impressions, 7 comments |
+| Titan / Amul / IKEA | Influnexus LinkedIn page | 135 / 37 / 25 impressions |
+| Burberry / Dyson / Burger King / Heinz | own LinkedIn | 282 / 251 / 227 / 213 impressions |
+| Amul / Titan / IKEA / Nike | own LinkedIn | 52 / 46 / 52 / 13 impressions; Amul 2 comments, Titan 1 |
+
+What it suggests (few posts, so not proof): the evening test did not help. Titan at 17:30 got 241 views and Amul at 20:30 got 141, so a later time alone does not bring views.
+Changing the first line of Heinz did not clearly help either (140 views). What the strongest reels still share is a long average watch, over 11 seconds. No more reels are moved for now.
+
+Changed tonight (one thing): the Porsche captions (5 January). The frame check showed that the recut film opens on the car, while the text said the car waits until second ten.
+Both booked LinkedIn posts and the Instagram text now match the film, with a new question: "Where else have you seen this curve?"
