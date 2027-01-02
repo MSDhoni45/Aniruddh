@@ -155,3 +155,21 @@ Changing the first line of Heinz did not clearly help either (140 views). What t
 
 Changed tonight (one thing): the Porsche captions (5 January). The frame check showed that the recut film opens on the car, while the text said the car waits until second ten.
 Both booked LinkedIn posts and the Instagram text now match the film, with a new question: "Where else have you seen this curve?"
+
+## 2 January 2027, read 22:08 IST
+Numbers from Buffer: Instagram refreshed at 13:43 IST, LinkedIn at 15:31 IST. No failed posts.
+
+| Post | Where | Result |
+|---|---|---|
+| IKEA (1 Jan 21:30) | Instagram | 668 views, 7 likes, 2 shares in about 16 hours; average watch 11.6 s |
+| Titan / Amul | Instagram | 271 / 146 views; average watch 7.7 / 5.4 s |
+| Royal Enfield (2 Jan 12:30) | Instagram | 164 views, 9 likes, 1 save in about an hour; average watch 6.6 s |
+| Nike (1 Jan 20:10) | Instagram | 117 views, no likes, in about 17 hours; average watch 3.6 s |
+| Ray-Ban (2 Jan 10:00) | Instagram | 18 views after about 3 hours; average watch 4.2 s |
+| Titan / Nike / Amul / IKEA / Ray-Ban | Influnexus LinkedIn page | 136 / 92 / 37 / 31 / 13 impressions |
+| IKEA / Amul / Titan / Nike / Royal Enfield | own LinkedIn | 78 / 64 / 48 / 37 / 17 impressions; Amul 2 comments, Titan 1 |
+
+What it suggests (few posts, so not proof): watch time again goes with views. IKEA was watched for 11.6 s and got the most views of the new reels, Nike for 3.6 s and got few.
+Nike and IKEA went out 80 minutes apart on the same evening, so the time of day does not explain the gap.
+
+Changed tonight (one thing): the first line of the Haldiram's reel (4 January) is now "Try opening this packet quietly. We will wait.", a moment people know, instead of "Open one pack. Meet the whole family."
